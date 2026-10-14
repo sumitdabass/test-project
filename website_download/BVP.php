@@ -99,7 +99,6 @@ include __DIR__ . '/include/components/page-hero.php';
 <div class="ipu-body">
 
   <div class="ipu-body__intro">
-<picture><source srcset="assets/images/IP-University-b-tech-admission.webp" type="image/webp"><img fetchpriority="high" decoding="async" width="1000" height="600" src="assets/images/IP-University-b-tech-admission.jpg" class="main-img" alt="Bharati Vidyapeeth's College of Engineering IP University"></picture>
 
 
 <h2>About Bharati Vidyapeeth's College of Engineering (IP University)</h2>

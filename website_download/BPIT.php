@@ -67,7 +67,6 @@ include __DIR__ . '/include/components/page-hero.php';
 <div class="ipu-body">
 
   <div class="ipu-body__intro">
-    <picture><source srcset="assets/images/IP-University-b-tech-admission.webp" type="image/webp"><img fetchpriority="high" decoding="async" width="1000" height="600" src="assets/images/IP-University-b-tech-admission.jpg" class="ipu-body__hero-img" alt="BPIT College IP University"></picture>
     <h2>About BPIT College (IP University)</h2>
     <p>
 Bhagwan Parshuram Institute of Technology (BPIT), located in Rohini Delhi, is a reputed engineering and management college affiliated with Guru Gobind Singh Indraprastha University (GGSIPU). The college offers industry-oriented programs with good placement support and technical exposure.
