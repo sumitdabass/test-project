@@ -1,0 +1,74 @@
+#!/usr/bin/env bash
+# Stage 3 (Phase 5a): 21 hero-banner pages onto the unified shell (commit 4adbeac). Three batches, lowest traffic first.
+# Usage:  bash docs/ops/deploy-stage3-banner-pages.sh X            # deploy batch X + verify
+#         bash docs/ops/deploy-stage3-banner-pages.sh X --verify    # verify only (read-only)
+# SEO guard: title, meta description, canonical AND a fingerprint of all JSON-LD blocks are captured BEFORE upload and must match AFTER.
+# Known drift tolerated (exactly one line): live ipu-btech-cutoff-2025.php says 'USAR Dwarka', git has the corrected 'USAR' label.
+set -euo pipefail
+REPO="$(cd "$(dirname "$0")/../.." && pwd)"
+WEB="$REPO/website_download"
+KEY="$HOME/.ssh/davyas-active"; HOST="ipuc@ipu.co.in"
+SSH="ssh -i $KEY -o BatchMode=yes"
+BACKUPS="$HOME/ipu-prod-backups"; SITE="https://ipu.co.in"
+BASE_REF="4adbeac~1"      # git state of these pages before conversion (= live, except the one known line)
+UA="Mozilla/5.0 (compatible; ipu-deploy-verify)"
+
+X=(ipu-colleges-in-dwarka mbs-college-admission mabs-admission hmr-admission iitm-admission trinity-law-admission dspsr-admission)
+Y=(gtbit-admission ipu-cet-cutoff-2025 ipu-mba-cutoff-2025 maims-admission bvicam-admission ipu-bjmc-cutoff-2025 jims-admission)
+Z=(msi-admission ipu-bcom-cutoff-2025 ipu-law-cutoff-2025 ipu-ba-economics-cutoff-2025 ipu-cutoff-analysis ipu-btech-cutoff-2025 vips-admission)
+BATCH="${1:-}"; MODE="${2:-deploy}"
+case "$BATCH" in X) SLUGS=("${X[@]}");; Y) SLUGS=("${Y[@]}");; Z) SLUGS=("${Z[@]}");; *) echo "usage: $0 X|Y|Z [--verify]"; exit 64;; esac
+PAGES=(); for s in "${SLUGS[@]}"; do PAGES+=("$s.php"); done
+q() { grep -v 'post-quantum\|store now\|server may need' || true; }
+
+# "title|description|canonical|md5 of normalised JSON-LD blocks (in order)"
+seo_sig() {
+  curl -s -A "$UA" "$SITE/$1" | python3 -c '
+import sys, re, json, hashlib
+h = sys.stdin.read()
+g = lambda p: (re.search(p, h, re.S) or [None, ""])[1]
+ld = []
+for x in re.findall(r"<script type=\"application/ld\+json\">(.*?)</script>", h, re.S):
+    try: ld.append(json.dumps(json.loads(x), sort_keys=True))
+    except Exception: ld.append("INVALID")
+print(g(r"<title>(.*?)</title>") + "|" + g(r"<meta name=\"description\" content=\"(.*?)\"") + "|" + g(r"<link rel=\"canonical\" href=\"(.*?)\"") + "|" + hashlib.md5("\n".join(ld).encode()).hexdigest() + "|" + str(len(ld)))'
+}
+SIGS="$BACKUPS/stage3-$BATCH-seo-sigs"
+
+verify() {
+  set +o pipefail
+  local fail=0 html code
+  ok() { echo "  ok   $1"; }; bad() { echo "  FAIL $1"; fail=1; }
+  for p in "${PAGES[@]}"; do
+    html="$(curl -s -A "$UA" -w '\n%{http_code}' "$SITE/$p")"; code="${html##*$'\n'}"
+    [ "$code" = 200 ] && ok "$p 200" || bad "$p returned $code"
+    echo "$html" | grep -Eq 'Fatal error|Parse error|Warning:|Notice:|Deprecated:' && bad "$p shows a PHP error"
+    echo "$html" | grep -q 'class="ipu-body"' && ok "$p on unified shell" || bad "$p not on unified shell"
+    [ "$(echo "$html" | sed -n '/<\/head>/,$p' | grep -Eo '<h1[ >]' | wc -l | tr -d ' ')" = 1 ] && ok "$p one H1" || bad "$p H1 count != 1"
+    [ "$(echo "$html" | grep -o 'id="enquiry-form"' | wc -l | tr -d ' ')" = 1 ] && ok "$p one enquiry form" || bad "$p enquiry form count != 1"
+    echo "$html" | grep -q '100,000+' && ok "$p stats strip" || bad "$p stats strip missing"
+    if [ -f "$SIGS/$p.sig" ]; then
+      [ "$(seo_sig "$p")" = "$(cat "$SIGS/$p.sig")" ] && ok "$p title/description/canonical/JSON-LD unchanged" || bad "$p SEO tags or JSON-LD CHANGED vs pre-deploy"
+    fi
+  done
+  return $fail
+}
+if [ "$MODE" = "--verify" ]; then verify; exit $?; fi
+
+echo "== 1. drift check: live must equal git $BASE_REF =="
+for f in "${PAGES[@]}"; do
+  norm() { if [ "$f" = ipu-btech-cutoff-2025.php ]; then sed "s/'USAR Dwarka'/'USAR'/"; else cat; fi; }
+  if ! git -C "$REPO" show "$BASE_REF:website_download/$f" | cmp -s - <($SSH -n $HOST "cat public_html/$f" 2> >(q >&2) | norm); then
+    echo "DRIFT in $f - live differs from git. STOP and investigate."; exit 2
+  fi
+done
+echo "  no drift (${#PAGES[@]} pages)"
+echo "== 2. capture SEO tags + JSON-LD, backup live files =="
+mkdir -p "$SIGS"; BK="$BACKUPS/stage3-$BATCH-$(date +%Y%m%d-%H%M%S)"; mkdir -p "$BK"
+for f in "${PAGES[@]}"; do seo_sig "$f" > "$SIGS/$f.sig"; $SSH -n $HOST "cat public_html/$f" > "$BK/$f" 2> >(q >&2); done
+echo "  backup in $BK"
+echo "== 3. upload =="
+cd "$WEB"; rsync -aR -e "$SSH" "${PAGES[@]}" "$HOST:public_html/" 2> >(q >&2)
+echo "== 4. verify =="
+verify && echo "ALL OK - batch $BATCH live. Rollback: bash docs/ops/rollback-stage1.sh $BK" \
+       || { echo "VERIFY FAILED - roll back: bash docs/ops/rollback-stage1.sh $BK"; exit 1; }
