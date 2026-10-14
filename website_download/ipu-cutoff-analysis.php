@@ -163,7 +163,7 @@ include 'include/components/hero-banner.php';
     <li><strong>Plan choice filling:</strong> List aspirational, realistic, and safe choices based on cutoff ranges.</li>
     <li><strong>Factor in category and quota:</strong> Reserved categories and Delhi quota have more relaxed cutoffs.</li>
   </ol>
-  <p>For free personalized rank analysis and college prediction across any course, call <a href="tel:+919899991342" style="color:#1a3a9c;font-weight:600">9899991342</a>. Our counsellors have access to detailed cutoff databases and can help you optimize your choice filling strategy.</p>
+  <p>For free personalized rank analysis and college prediction across any course, call <a href="tel:+919899991342" style="color:#1a3a9c;font-weight:600">9899991342</a>. Our experts have access to detailed cutoff databases and can help you optimize your choice filling strategy.</p>
 
   <!-- ===== Key Admission Dates ===== -->
   <h2>Key IPU Admission Dates to Remember</h2>

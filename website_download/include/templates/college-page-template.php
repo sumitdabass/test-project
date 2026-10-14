@@ -289,7 +289,7 @@ unset($hero_title, $hero_breadcrumbs, $hero_compact);
 <!-- CTA Strip -->
 <?php
 $cta_heading = 'Need Help with ' . $short_name . ' Admission?';
-$cta_subtext  = 'Get free expert counselling on cutoffs, choice filling and management quota';
+$cta_subtext  = 'Call now for free expert guidance on cutoffs, choice filling and management quota';
 include 'include/components/cta-strip.php';
 unset($cta_heading, $cta_subtext);
 ?>

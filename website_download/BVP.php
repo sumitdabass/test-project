@@ -290,7 +290,7 @@ Master of Computer Applications program focuses on software development, program
 <section class="cta-counselling-section" style="background: linear-gradient(135deg, #0b2c5d 0%, #1a4d8a 100%); color: white; padding: 40px 20px; margin: 40px 0; border-radius: 10px;">
   <div style="text-align: center;">
     <h3 style="font-size: 24px; margin-bottom: 15px;">Get Expert Counselling for BVP Admission</h3>
-    <p style="font-size: 15px; margin-bottom: 20px;">Call our expert counsellors now for:</p>
+    <p style="font-size: 15px; margin-bottom: 20px;">Call our experts now for:</p>
     <ul style="list-style: none; padding: 0; text-align: center;">
       <li style="margin: 8px 0;">✓ B.Tech admission process & cutoff analysis</li>
       <li style="margin: 8px 0;">✓ Management quota guidance</li>

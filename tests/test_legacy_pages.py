@@ -41,7 +41,7 @@ def _get(url):
 
 
 BASE = json.load(open(ROOT / "tests" / "fixtures" / "legacy_baseline.json"))
-ALLOWED_NEW = {"Enquire", "Need Admission Guidance?", "Talk to our expert counsellors for free guidance on IPU admissions", "Call: 9899991342"}
+ALLOWED_NEW = {"Enquire", "Need Admission Guidance?", "Call our experts for free guidance on IPU admissions", "Call Now: 9899991342"}
 
 
 def _converted(page):

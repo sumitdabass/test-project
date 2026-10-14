@@ -8,12 +8,12 @@
  *   include 'include/components/cta-strip.php';
  */
 $cta_heading = $cta_heading ?? 'Need Admission Guidance?';
-$cta_subtext = $cta_subtext ?? 'Talk to our expert counsellors for free guidance on IPU admissions';
+$cta_subtext = $cta_subtext ?? 'Call our experts for free guidance on IPU admissions';
 $cta_card    = $cta_card    ?? false;   // true = rounded card for use inside .ipu-body__rest
 $cta_call = function () { ?>
   <a href="tel:+919899991342" class="ipu-cta-call" data-cta-src="hero">
     <svg width="20" height="20" viewBox="0 0 24 24" fill="#0d1b6e" aria-hidden="true"><path d="M6.62 10.79a15.05 15.05 0 006.59 6.59l2.2-2.2a1 1 0 011.01-.24 11.36 11.36 0 003.58.57 1 1 0 011 1V20a1 1 0 01-1 1A17 17 0 013 4a1 1 0 011-1h3.5a1 1 0 011 1 11.36 11.36 0 00.57 3.58 1 1 0 01-.25 1.01l-2.2 2.2z"/></svg>
-    Call: 9899991342
+    Call Now: 9899991342
   </a>
 <?php };
 if ($cta_card): ?>

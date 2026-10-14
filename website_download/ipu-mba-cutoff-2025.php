@@ -202,7 +202,7 @@ include 'include/components/hero-banner.php';
 </section>
 
 <!-- CTA Strip -->
-<?php $cta_heading = "Need Help with MBA Cutoff Analysis?"; $cta_subtext = "Get free college prediction based on your CAT/CMAT score – expert counsellors available Mon-Sat"; include 'include/components/cta-strip.php'; ?>
+<?php $cta_heading = "Need Help with MBA Cutoff Analysis?"; $cta_subtext = "Get free college prediction based on your CAT/CMAT score – call our experts, available Mon-Sat"; include 'include/components/cta-strip.php'; ?>
 
 <!-- FAQ Section -->
 <?php

@@ -70,7 +70,7 @@ unset($hero_h1, $hero_intro, $hero_breadcrumbs, $hero_show_enquire);
     <?php
     $cta_card = true;
     $cta_heading = 'Need Help with ' . $short_name . ' Admission?';
-    $cta_subtext = 'Get free expert counselling on cutoffs, choice filling and management quota';
+    $cta_subtext = 'Call now for free expert guidance on cutoffs, choice filling and management quota';
     include 'include/components/cta-strip.php';
     ?>
 

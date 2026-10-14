@@ -95,7 +95,7 @@ include 'include/components/hero-banner.php';
 
   <p>Guru Gobind Singh Indraprastha University (GGSIPU) is one of Delhi's largest state universities, operating a network of 80+ affiliated colleges and constituent university schools. Whether you are looking for engineering, law, management, media, or commerce programmes, IPU has a college for you. This complete directory lists every major IPU college organised by course type, with location details and key programmes offered.</p>
 
-  <p>Need help picking the right IPU college for your profile? Call <a href="tel:+919899991342"><strong>9899991342</strong></a> for free personalised guidance from our expert counsellors.</p>
+  <p>Need help picking the right IPU college for your profile? Call <a href="tel:+919899991342"><strong>9899991342</strong></a> for free personalised guidance from our experts.</p>
 
   <!-- Engineering Colleges -->
   <h2 id="engineering">Engineering Colleges (B.Tech) Under IPU</h2>
@@ -468,7 +468,7 @@ include 'include/components/hero-banner.php';
     <li><strong>Infrastructure &amp; faculty:</strong> Visit the campus or research student reviews before making your choice.</li>
   </ul>
 
-  <p>Not sure which college fits your JEE/CUET rank and preferences? Call <a href="tel:+919899991342"><strong>9899991342</strong></a> for free expert guidance &mdash; our counsellors have helped thousands of students pick the right IPU college. For the full step-by-step process, see our <a href="/GGSIPU-counselling-for-B-Tech-admission.php">IPU Counselling Process Guide</a>.</p>
+  <p>Not sure which college fits your JEE/CUET rank and preferences? Call <a href="tel:+919899991342"><strong>9899991342</strong></a> for free expert guidance &mdash; our experts have helped thousands of students pick the right IPU college. For the full step-by-step process, see our <a href="/GGSIPU-counselling-for-B-Tech-admission.php">IPU Counselling Process Guide</a>.</p>
 
   <!-- Disclaimer -->
   <div style="background:#fffbeb;border-left:4px solid #f59e0b;padding:16px 20px;border-radius:0 8px 8px 0;margin-top:32px">

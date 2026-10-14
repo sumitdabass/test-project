@@ -182,7 +182,7 @@ include 'include/components/hero-banner.php';
 </section>
 
 <!-- CTA Strip -->
-<?php $cta_heading = "Confused About IPU CET vs CUET?"; $cta_subtext = "Get free guidance on which exam to prepare for and college prediction – expert counsellors available Mon-Sat"; include 'include/components/cta-strip.php'; ?>
+<?php $cta_heading = "Confused About IPU CET vs CUET?"; $cta_subtext = "Get free guidance on which exam to prepare for and college prediction – call our experts, available Mon-Sat"; include 'include/components/cta-strip.php'; ?>
 
 <!-- FAQ Section -->
 <?php

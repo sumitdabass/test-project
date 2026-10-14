@@ -181,7 +181,7 @@ include 'include/components/hero-banner.php';
   </table>
   </div>
 
-  <p>Not sure which BCA college is right for you? Call <a href="tel:+919899991342"><strong>9899991342</strong></a> &mdash; our counsellors will recommend the best college based on your CUET score and preferences.</p>
+  <p>Not sure which BCA college is right for you? Call <a href="tel:+919899991342"><strong>9899991342</strong></a> &mdash; our experts will recommend the best college based on your CUET score and preferences.</p>
 
   <h2>BCA Curriculum at IPU &ndash; What You Will Study</h2>
   <p>The 4-year BCA programme at IPU is divided into 8 semesters under the NEP 2020 four-year UG framework with multiple exit options. The curriculum covers:</p>
