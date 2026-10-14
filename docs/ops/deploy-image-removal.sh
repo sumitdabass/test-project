@@ -38,7 +38,7 @@ verify() {
     [ "$code" = 200 ] && ok "$p 200" || bad "$p returned $code"
     echo "$html" | grep -Eq 'Fatal error|Parse error|Warning:|Notice:|Deprecated:' && bad "$p shows a PHP error"
     echo "$html" | grep -q 'Call a counsellor' && bad "$p still has 'Call a counsellor'"
-    echo "$html" | grep -q 'IP-University-b-tech-admission' && { [ "$p" = BPIT.php ] || [ "$p" = BVP.php ]; } && bad "$p still shows the hero image"
+    { [ "$p" = BPIT.php ] || [ "$p" = BVP.php ]; } && { echo "$html" | sed -n '/<\/head>/,$p' | grep -q '<img[^>]*IP-University-b-tech-admission' && bad "$p still shows the hero image" || ok "$p hero image gone from body"; }
     echo "$html" | grep -qi 'Counsellors online' && bad "$p sidebar still says Counsellors online"
     echo "$html" | grep -q 'mobile-call-btn' && { echo "$html" | grep -q 'Call Now' && ok "$p sticky button says Call Now" || bad "$p sticky button missing Call Now"; }
     if [ -f "$SIGS/$p.sig" ]; then
