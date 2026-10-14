@@ -35,29 +35,39 @@
 
 <!-- Hero -->
 <?php
-$hero_title = "College Admission in Delhi 2026 Through IPU";
+$hero_h1 = "College Admission in Delhi 2026 Through IPU";
 $hero_breadcrumbs = [['Home', '/'], ['Admissions', '/ipu-admission-guide.php'], ['College Admission Delhi', '']];
-$hero_compact = true;
-include 'include/components/hero-banner.php';
+$breadcrumbs = $hero_breadcrumbs;
+include 'include/components/breadcrumb-schema.php';   // hero-banner.php used to emit this; the guard skips it if already emitted
+$hero_show_form = false;
+$hero_show_enquire = true;
+include __DIR__ . '/include/components/page-hero.php';
 ?>
 
 <!-- Content -->
-<section style="padding:50px 0">
-<div class="container">
-<div class="row">
-<div class="col-lg-8">
+<div class="ipu-body">
 
+  <div class="ipu-body__intro">
   <!-- AI Summary -->
   <section id="ai-summary" style="background:#f0f7ff;border-left:4px solid #1a3a9c;padding:20px 24px;border-radius:0 8px 8px 0;margin-bottom:32px">
     <p style="font-weight:700;color:#0d1b6e;margin-bottom:8px">AI Summary</p>
     <p style="margin:0;color:#4a5568;font-size:15px">Guru Gobind Singh Indraprastha University (GGSIPU) is the largest state university in Delhi with 60+ affiliated colleges offering B.Tech, MBA, Law, BBA, BJMC, B.Com, and more. Admission is through JEE Main, CUET, CLAT, or CAT depending on the course. IPU provides affordable quality education in Delhi with centralised counselling and transparent seat allotment.</p>
   </section>
 
-  <h1>College Admission in Delhi 2026 – Complete IPU Guide</h1>
+  <h2>College Admission in Delhi 2026 – Complete IPU Guide</h2>
 
   <p>Looking for college admission in Delhi? Guru Gobind Singh Indraprastha University (GGSIPU) is your gateway to 60+ affiliated colleges across the national capital offering professional courses in engineering, management, law, media, commerce, and more. IPU combines Delhi's educational ecosystem with affordable fees and centralised admission. Call <a href="tel:+919899991342">9899991342</a> for free guidance on the best college and course for your profile.</p>
 
-  <h2>Why Choose IPU for College Admission in Delhi?</h2>
+  
+  </div>
+
+  <div class="ipu-body__aside">
+    <?php include __DIR__ . '/include/components/sidebar-enquiry.php'; ?>
+  </div>
+
+  <div class="ipu-body__rest">
+<?php $cta_card = true; include 'include/components/cta-strip.php'; ?>
+<h2>Why Choose IPU for College Admission in Delhi?</h2>
   <ul>
     <li><strong>60+ Affiliated Colleges</strong> – Largest network of professional colleges in Delhi</li>
     <li><strong>Affordable Fees</strong> – Government university rates, significantly cheaper than private universities</li>
@@ -113,14 +123,9 @@ include 'include/components/hero-banner.php';
   </ul>
 
   <p>Delhi offers unmatched opportunities for higher education, and IPU makes it accessible and affordable. Call <a href="tel:+919899991342">9899991342</a> for free personalised guidance on the right college and course.</p>
+  </div>
 
 </div>
-<div class="col-lg-4">
-  <?php include __DIR__ . '/include/components/sidebar-enquiry.php'; ?>
-</div>
-</div>
-</div>
-</section>
 
 <!-- CTA Strip -->
 <?php $cta_heading = "Need Help with College Admission in Delhi?"; $cta_subtext = "Get free expert counselling on courses, colleges and the IPU admission process"; include 'include/components/cta-strip.php'; ?>

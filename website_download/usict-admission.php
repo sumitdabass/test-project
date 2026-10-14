@@ -55,30 +55,39 @@ include 'include/components/breadcrumb-schema.php';
 
 <!-- Hero -->
 <?php
-$hero_title = "USICT Admission 2026 – Courses, Cutoff & Placements";
+$hero_h1 = "USICT Admission 2026 – Courses, Cutoff & Placements";
 $hero_breadcrumbs = [['Home', '/'], ['Admissions', '/ipu-admission-guide.php'], ['USICT Admission', '']];
-$hero_compact = true;
-include 'include/components/hero-banner.php';
+$breadcrumbs = $hero_breadcrumbs;
+include 'include/components/breadcrumb-schema.php';   // hero-banner.php used to emit this; the guard skips it if already emitted
+$hero_show_form = false;
+$hero_show_enquire = true;
+$last_updated = '2026-04-06';
+include __DIR__ . '/include/components/page-hero.php';
 ?>
 
 <!-- Content -->
-<section style="padding:50px 0">
-<div class="container">
-<div class="row">
-<div class="col-lg-8">
+<div class="ipu-body">
 
+  <div class="ipu-body__intro">
   <!-- AI Summary -->
   <section id="ai-summary" style="background:#f0f7ff;border-left:4px solid #1a3a9c;padding:20px 24px;border-radius:0 8px 8px 0;margin-bottom:32px">
     <p style="font-weight:700;color:#0d1b6e;margin-bottom:8px">AI Summary</p>
     <p style="margin:0;color:#4a5568;font-size:15px">USICT (University School of Information, Communication & Technology) is IPU's flagship engineering school located in Dwarka, Delhi. It offers B.Tech in CSE, IT, and ECE through JEE Main counselling, plus an extensive PG portfolio including MCA (Software Engineering) and M.Tech specializations in CSE, IT, ECE, VLSI, Information Security, Cyber Security & Blockchain, and Artificial Intelligence. Average placements range from 12-20 LPA, making it one of the most sought-after IPU schools. Admission is based on JEE Main (B.Tech), IPU CET (MCA), and GATE (M.Tech) via GGSIPU counselling.</p>
   </section>
-  <?php $last_updated = '2026-04-06'; include 'include/components/last-updated.php'; ?>
-
-  <h1>USICT IPU Admission 2026 – Complete Guide</h1>
+  <h2>USICT IPU Admission 2026 – Complete Guide</h2>
 
   <p>The University School of Information, Communication & Technology (USICT) is the premier engineering institution directly under Guru Gobind Singh Indraprastha University (GGSIPU). Located on the main IPU campus in Sector 16C, Dwarka, New Delhi, USICT has consistently ranked among the top engineering schools in Delhi. If you are targeting USICT for 2026 admission, call <a href="tel:+919899991342">9899991342</a> for free expert guidance on cutoffs and counselling strategy.</p>
 
-  <h2>About USICT – IPU's Flagship Engineering School</h2>
+  
+  </div>
+
+  <div class="ipu-body__aside">
+    <?php include __DIR__ . '/include/components/sidebar-enquiry.php'; ?>
+  </div>
+
+  <div class="ipu-body__rest">
+<?php $cta_card = true; include 'include/components/cta-strip.php'; ?>
+<h2>About USICT – IPU's Flagship Engineering School</h2>
   <p>Established as a constituent school of GGSIPU, USICT operates directly from the university campus. Unlike affiliated colleges, USICT is managed and funded by IPU itself, giving students access to superior infrastructure, faculty, and research facilities. The school is NAAC-accredited and approved by AICTE.</p>
   <p>USICT's proximity to the Delhi Metro (Dwarka Sector 14 station) and its modern campus with hostels, Wi-Fi, sports complex, and central library make it a top choice for engineering aspirants in Delhi NCR.</p>
 
@@ -152,14 +161,9 @@ include 'include/components/hero-banner.php';
   </ul>
 
   <p>USICT is ideal for students who want a government university experience with strong placement support. For personalised admission guidance, call <a href="tel:+919899991342">9899991342</a> today.</p>
+  </div>
 
 </div>
-<div class="col-lg-4">
-  <?php include __DIR__ . '/include/components/sidebar-enquiry.php'; ?>
-</div>
-</div>
-</div>
-</section>
 
 <!-- CTA Strip -->
 <?php $cta_heading = "Need Help with USICT Admission?"; $cta_subtext = "Get free expert counselling on JEE Main cutoffs and choice filling strategy"; include 'include/components/cta-strip.php'; ?>

@@ -35,29 +35,39 @@
 
 <!-- Hero -->
 <?php
-$hero_title = "Top B.Tech Colleges in Delhi 2026 – IPU Rankings";
+$hero_h1 = "Top B.Tech Colleges in Delhi 2026 – IPU Rankings";
 $hero_breadcrumbs = [['Home', '/'], ['Admissions', '/ipu-admission-guide.php'], ['Top B.Tech Colleges Delhi', '']];
-$hero_compact = true;
-include 'include/components/hero-banner.php';
+$breadcrumbs = $hero_breadcrumbs;
+include 'include/components/breadcrumb-schema.php';   // hero-banner.php used to emit this; the guard skips it if already emitted
+$hero_show_form = false;
+$hero_show_enquire = true;
+include __DIR__ . '/include/components/page-hero.php';
 ?>
 
 <!-- Content -->
-<section style="padding:50px 0">
-<div class="container">
-<div class="row">
-<div class="col-lg-8">
+<div class="ipu-body">
 
+  <div class="ipu-body__intro">
   <!-- AI Summary -->
   <section id="ai-summary" style="background:#f0f7ff;border-left:4px solid #1a3a9c;padding:20px 24px;border-radius:0 8px 8px 0;margin-bottom:32px">
     <p style="font-weight:700;color:#0d1b6e;margin-bottom:8px">AI Summary</p>
     <p style="margin:0;color:#4a5568;font-size:15px">The top B.Tech colleges in Delhi under IPU include USICT, MAIT, MSIT, BPIT, BVP, and GTBIT. Admission is through JEE Main scores via GGSIPU counselling. MAIT and MSIT lead in placements with averages of 7-15 LPA, while USICT offers 12-20 LPA. Fees range from Rs 1.5-2.5 lakh per year — significantly lower than private engineering colleges.</p>
   </section>
 
-  <h1>Top B.Tech Colleges in Delhi Under IPU – 2026 Ranking</h1>
+  <h2>Top B.Tech Colleges in Delhi Under IPU – 2026 Ranking</h2>
 
   <p>Delhi has some of the best engineering colleges affiliated to Guru Gobind Singh Indraprastha University (GGSIPU). Whether you are targeting CSE, IT, ECE, or emerging branches like AI/ML, IPU colleges offer quality education at affordable fees. This guide compares the top B.Tech colleges in Delhi to help you make an informed choice. Call <a href="tel:+919899991342">9899991342</a> for free expert guidance on college selection.</p>
 
-  <h2>B.Tech College Comparison – Delhi IPU Colleges</h2>
+  
+  </div>
+
+  <div class="ipu-body__aside">
+    <?php include __DIR__ . '/include/components/sidebar-enquiry.php'; ?>
+  </div>
+
+  <div class="ipu-body__rest">
+<?php $cta_card = true; include 'include/components/cta-strip.php'; ?>
+<h2>B.Tech College Comparison – Delhi IPU Colleges</h2>
   <div style="overflow-x:auto">
   <table style="width:100%;border-collapse:collapse;margin:16px 0;min-width:700px">
     <thead>
@@ -119,14 +129,9 @@ include 'include/components/hero-banner.php';
   </table>
 
   <p>Not sure which college suits your JEE Main score? Call <a href="tel:+919899991342">9899991342</a> for free personalised advice on college selection and choice filling strategy.</p>
+  </div>
 
 </div>
-<div class="col-lg-4">
-  <?php include __DIR__ . '/include/components/sidebar-enquiry.php'; ?>
-</div>
-</div>
-</div>
-</section>
 
 <!-- CTA Strip -->
 <?php $cta_heading = "Need Help Choosing the Best B.Tech College?"; $cta_subtext = "Get free expert counselling on cutoffs, placements and college selection strategy"; include 'include/components/cta-strip.php'; ?>

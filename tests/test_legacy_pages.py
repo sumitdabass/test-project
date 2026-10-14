@@ -93,7 +93,10 @@ def test_converted_page_invariants(server, page):
     assert g(r'<meta name="robots" content="(.*?)"') == b["robots"]
     assert [json.loads(x) for x in re.findall(r'<script type="application/ld\+json">(.*?)</script>', html, re.S)] == b["jsonld"]
     body = html.split("</head>")[-1]
-    assert len(re.findall(r"<h1[\s>]", body)) == len(b["h1"]) == 1
+    h1_now = [re.sub(r"<[^>]+>", "", m).strip() for m in re.findall(r"<h1[^>]*>(.*?)</h1>", body, re.S)]
+    assert len(b["h1"]) in (1, 2)
+    assert h1_now == b["h1"][:1]                 # exactly one H1, identical to the page's original (hero) H1
+    demoted = b["h1"][1] if len(b["h1"]) == 2 else None      # owner-approved: the second (body) H1 became an H2, same text
     assert html.count('id="enquiry-form"') == 1
     for legacy in ("blog-wrapper", "pt-130", "breadcrumb-item", "blog-details"):
         assert legacy not in html, legacy                       # head <style> blocks included
@@ -116,6 +119,9 @@ def test_converted_page_invariants(server, page):
     # headings: same ordered list apart from the CTA card heading and the sidebar form heading
     drop = {"Need Admission Guidance?", "Get Free Admission Guidance"}
     got = [re.sub(r"<[^>]+>", "", m).strip() for m in re.findall(r"<h[23][^>]*>(.*?)</h[23]>", body, re.S)]
+    if demoted is not None:
+        assert demoted in got, "demoted body H1 missing as H2"
+        got.remove(demoted)
     assert [h for h in got if h not in drop] == [h for h in b["headings"] if h not in drop]
     known = {"top-btech-colleges-ipu-comparison.php": {"canonical count 0 != 1"},
              **{p: {"BreadcrumbList count 2 > 1"} for p in ("ipu-ba-economics-cutoff-2025.php", "ipu-bcom-cutoff-2025.php", "ipu-bjmc-cutoff-2025.php",
@@ -124,5 +130,5 @@ def test_converted_page_invariants(server, page):
 
 
 def test_baseline_covers_in_scope_pages_and_all_are_converted():
-    assert len(BASE) == 52
+    assert len(BASE) == 77
     assert CONVERTED == sorted(BASE), [p for p in sorted(BASE) if p not in CONVERTED]

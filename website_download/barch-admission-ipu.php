@@ -54,32 +54,41 @@ include 'include/components/breadcrumb-schema.php';
 
 <!-- Hero -->
 <?php
-$hero_title = "B.Arch Admission in IP University 2026";
+$hero_h1 = "B.Arch Admission in IP University 2026";
 $hero_breadcrumbs = [['Home', '/'], ['Admissions', '/ipu-admission-guide.php'], ['B.Arch Admission', '']];
-$hero_compact = true;
-include 'include/components/hero-banner.php';
+$breadcrumbs = $hero_breadcrumbs;
+include 'include/components/breadcrumb-schema.php';   // hero-banner.php used to emit this; the guard skips it if already emitted
+$hero_show_form = false;
+$hero_show_enquire = true;
+$last_updated = '2026-04-06';
+include __DIR__ . '/include/components/page-hero.php';
 ?>
 
 <!-- Content -->
-<section style="padding:50px 0">
-<div class="container">
-<div class="row">
-<div class="col-lg-8">
+<div class="ipu-body">
 
+  <div class="ipu-body__intro">
   <!-- AI Summary -->
   <section id="ai-summary" style="background:#f0f7ff;border-left:4px solid #1a3a9c;padding:20px 24px;border-radius:0 8px 8px 0;margin-bottom:32px">
     <p style="font-weight:700;color:#0d1b6e;margin-bottom:8px">AI Summary</p>
     <p style="margin:0;color:#4a5568;font-size:15px">B.Arch (Bachelor of Architecture) at IPU is a 5-year professional degree programme (Programme Code 100). Admission is based on NATA (National Aptitude Test in Architecture) only &mdash; per UG Brochure 2026-27 Ch 2 p.31, &ldquo;there shall be no CET conducted by the University for Admissions to B.Arch Programme.&rdquo; NATA is followed by IPU centralised counselling. The programme covers architectural design, structural engineering, building construction, urban planning, and sustainability. Graduates can register with the Council of Architecture and practise as licensed architects.</p>
   </section>
-  <?php $last_updated = '2026-04-06'; include 'include/components/last-updated.php'; ?>
-
-  <h1>B.Arch Admission in IP University 2026 &ndash; Complete Guide</h1>
+  <h2>B.Arch Admission in IP University 2026 &ndash; Complete Guide</h2>
 
   <p>The Bachelor of Architecture (B.Arch) at Guru Gobind Singh Indraprastha University (GGSIPU) is a 5-year professional degree programme (Programme Code 100) that prepares students for careers in architecture, urban design, and construction. B.Arch admission is based on <strong>NATA (National Aptitude Test in Architecture)</strong> only — the University does NOT conduct its own CET for B.Arch (UG Brochure 2026-27 Ch 2 p.31). NATA is followed by centralised IPU counselling.</p>
 
   <p>Thinking about pursuing B.Arch at IPU? Call <a href="tel:+919899991342"><strong>9899991342</strong></a> for free expert guidance on the admission process, NATA preparation, and college selection.</p>
 
-  <h2>Why Choose B.Arch at IPU?</h2>
+  
+  </div>
+
+  <div class="ipu-body__aside">
+    <?php include __DIR__ . '/include/components/sidebar-enquiry.php'; ?>
+  </div>
+
+  <div class="ipu-body__rest">
+<?php $cta_card = true; include 'include/components/cta-strip.php'; ?>
+<h2>Why Choose B.Arch at IPU?</h2>
   <p>Studying architecture at an IPU-affiliated college offers several advantages:</p>
   <ul>
     <li><strong>Council of Architecture approved:</strong> IPU B.Arch programmes are approved by the Council of Architecture (CoA), making graduates eligible for professional registration and practice.</li>
@@ -225,14 +234,9 @@ include 'include/components/hero-banner.php';
   </ul>
 
   <p>B.Arch at IPU gives you a Council of Architecture-approved degree in the national capital, with excellent exposure to both heritage and contemporary architecture. For personalised admission guidance, call <a href="tel:+919899991342"><strong>9899991342</strong></a> for free expert counselling.</p>
+  </div>
 
 </div>
-<div class="col-lg-4">
-  <?php include __DIR__ . '/include/components/sidebar-enquiry.php'; ?>
-</div>
-</div>
-</div>
-</section>
 
 <!-- CTA Strip -->
 <?php $cta_heading = "Need Help With B.Arch Admission at IPU?"; $cta_subtext = "Get free expert counselling on NATA preparation, college selection and admission strategy"; include 'include/components/cta-strip.php'; ?>

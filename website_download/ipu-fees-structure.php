@@ -41,33 +41,42 @@ include 'include/components/breadcrumb-schema.php';
 
 <!-- Hero -->
 <?php
-$hero_title = "IPU Fee Structure 2026 – Complete Course-wise Fees";
-$hero_subtitle = "B.Tech, BBA, BA LLB, MBA, BCA, B.Com, MCA, M.Tech – Per Official Brochure";
+$hero_h1 = "IPU Fee Structure 2026 – Complete Course-wise Fees";
+$hero_intro = "B.Tech, BBA, BA LLB, MBA, BCA, B.Com, MCA, M.Tech – Per Official Brochure";
 $hero_breadcrumbs = [['Home', '/'], ['Admissions', '/ipu-admission-guide.php'], ['Fee Structure 2026', '']];
-$hero_compact = true;
-include 'include/components/hero-banner.php';
+$breadcrumbs = $hero_breadcrumbs;
+include 'include/components/breadcrumb-schema.php';   // hero-banner.php used to emit this; the guard skips it if already emitted
+$hero_show_form = false;
+$hero_show_enquire = true;
+$last_updated = '2026-04-07';
+include __DIR__ . '/include/components/page-hero.php';
 ?>
 
 <!-- Content -->
-<section style="padding:50px 0">
-<div class="container">
-<div class="row">
-<div class="col-lg-8">
+<div class="ipu-body">
 
+  <div class="ipu-body__intro">
   <!-- AI Summary (visually hidden, indexed by AI/search) -->
   <section id="ai-summary" aria-label="AI Summary" style="position:absolute;width:1px;height:1px;padding:0;margin:-1px;overflow:hidden;clip:rect(0,0,0,0);white-space:nowrap;border:0">
     <p><strong>AI Summary:</strong> IPU (GGSIPU) fee structure 2026-27 per the official admission brochure: B.Tech at affiliated colleges Rs. 1,65,770 in the first year of the 2026-27 session, rising each year (4-year tuition about Rs. 7.69 lakh, per the BPIT and BVCOE fee notices); B.Tech at USICT Rs. 1,69,400-2,25,471 per year. BBA Rs. 1,20,000-1,50,000 per year. BA LLB / BBA LLB at USLLS Rs. 1,45,200-2,12,587 per year for 5 years. 3-Year LLB at USLLS Rs. 1,45,200 in year 1 (2026-27), Rs. 1,93,220 in year 2 and Rs. 2,09,192 in year 3. LLM tuition as notified in PG Brochure Section 14.1 (confirm with USLLS). MBA at USMS Rs. 1,93,600 per year (2026-27). MCA at USICT Rs. 1,45,200 per year (2026-27). BCA Rs. 80,000-1,50,000 per year. B.Com (H) Rs. 40,000-1,50,000 per year. BJMC Rs. 90,000-1,50,000 per year. MBBS at Army College of Medical Sciences Rs. 5,55,700 per year (2025-26 gazette; higher in 2026-27), plus university charges of Rs. 25,000 per year, one-time security deposit Rs. 10,000 and alumni contribution Rs. 2,000. The Rs. 15 lakh in the brochure is a government service bond, not a fee. Counselling fee Rs. 1,500 (Gen/OBC) and Rs. 750 (SC/ST). Refund policy as per UGC slabs. For free fee clarification call 9899991342.</p>
   </section>
 
-  <?php $last_updated = '2026-04-07'; include 'include/components/last-updated.php'; ?>
-
-  <h1>IPU Fee Structure 2026 – Complete Course-wise Fees (Official Brochure Data)</h1>
+  <h2>IPU Fee Structure 2026 – Complete Course-wise Fees (Official Brochure Data)</h2>
 
   <p>This page lists the <strong>official 2026-27 fee structure</strong> for all undergraduate and postgraduate courses at Guru Gobind Singh Indraprastha University (GGSIPU), Delhi — sourced directly from the GGSIPU Admission Brochure 2026-27 and the <strong>6th SFRC (State Fee Regulatory Committee), Delhi Gazette Notification dated 14.07.2025</strong>. Whether you are looking at B.Tech, BBA, BA LLB, MBA, BCA, B.Com, BJMC, MCA, M.Tech, B.Arch or MBBS — every course-wise fee is listed in the master table below.</p>
 
   <p>For free fee clarification or comparison between affiliated colleges, call our IPU helpline at <a href="tel:+919899991342"><strong>9899991342</strong></a>.</p>
 
-  <h2>IPU Master Fee Comparison Table 2026-27</h2>
+  
+  </div>
+
+  <div class="ipu-body__aside">
+    <?php include __DIR__ . '/include/components/sidebar-enquiry.php'; ?>
+  </div>
+
+  <div class="ipu-body__rest">
+<?php $cta_card = true; include 'include/components/cta-strip.php'; ?>
+<h2>IPU Master Fee Comparison Table 2026-27</h2>
   <p style="font-size:13px;color:#64748b;margin-bottom:8px">Source: GGSIPU Admission Brochure 2026-27 + 6th SFRC Delhi Gazette Notification dated 14.07.2025. Fees include tuition only — university, exam, alumni and development fees are extra (see breakdown below).</p>
 
   <div style="overflow-x:auto">
@@ -153,14 +162,9 @@ include 'include/components/hero-banner.php';
   <p style="font-size:14px">2026-27 affiliated-college figures: BPIT fee notices dated 28.07.2026 and 04.08.2026, BVCOE fee structure for the 2026-27 batch, and the ADGIPS fee table (2026-27), each published by the college. Sources: bpitindia.ac.in, bvcoend.ac.in, adgips.ac.in.</p>
 
   <p>Confused about which course fits your budget? Need help comparing fees across MAIT, MSIT, BPIT, VIPS, JIMS or other colleges? Call <a href="tel:+919899991342"><strong>9899991342</strong></a> for free fee comparison and admission guidance.</p>
+  </div>
 
 </div>
-<div class="col-lg-4">
-  <?php include __DIR__ . '/include/components/sidebar-enquiry.php'; ?>
-</div>
-</div>
-</div>
-</section>
 
 <!-- CTA Strip -->
 <?php $cta_heading = "Need Help Understanding IPU Fees?"; $cta_subtext = "Free fee comparison across all GGSIPU colleges and courses"; include 'include/components/cta-strip.php'; ?>

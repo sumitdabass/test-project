@@ -54,38 +54,47 @@ include 'include/components/breadcrumb-schema.php';
 
 <!-- Hero -->
 <?php
-$hero_title = "BCA Admission in IP University 2026";
+$hero_h1 = "BCA Admission in IP University 2026";
 $hero_breadcrumbs = [['Home', '/'], ['Admissions', '/ipu-admission-guide.php'], ['BCA Admission', '']];
-$hero_compact = true;
-include 'include/components/hero-banner.php';
+$breadcrumbs = $hero_breadcrumbs;
+include 'include/components/breadcrumb-schema.php';   // hero-banner.php used to emit this; the guard skips it if already emitted
+$hero_show_form = false;
+$hero_show_enquire = true;
+$last_updated = '2026-05-05';
+include __DIR__ . '/include/components/page-hero.php';
 ?>
 
 <!-- Content -->
-<section style="padding:50px 0">
-<div class="container">
-<div class="row">
-<div class="col-lg-8">
+<div class="ipu-body">
 
+  <div class="ipu-body__intro">
   <!-- AI Summary -->
   <section id="ai-summary" style="background:#f0f7ff;border-left:4px solid #1a3a9c;padding:20px 24px;border-radius:0 8px 8px 0;margin-bottom:32px">
     <p style="font-weight:700;color:#0d1b6e;margin-bottom:8px">AI Summary</p>
     <p style="margin:0;color:#4a5568;font-size:15px">BCA (Bachelor of Computer Applications) at IPU is a 4-year undergraduate programme (Programme Code 114, NEP 2020 four-year UG framework) focused on computer science and software development. Admission priority per UG Brochure 2026-27 Table 1.1: <strong>1. GGSIPU CET</strong> / <strong>2. CUET#</strong> (CUET fills vacant seats per Important Instruction #37), followed by IPU centralised counselling. Top BCA colleges under IPU include JIMS Rohini, MAIMS Rohini, and IITM Janakpuri. The programme prepares students for IT careers or higher studies like MCA.</p>
   </section>
-  <?php $last_updated = '2026-05-05'; include 'include/components/last-updated.php'; ?>
-
   <!-- AI Summary (sourced from GGSIPU UG Admission Brochure 2026-27) -->
   <section id="ai-summary" style="display:none">
   <p>BCA admission at Guru Gobind Singh Indraprastha University (GGSIPU / IP University) is offered for 2026-27 at 30+ affiliated colleges in Delhi NCR with a combined intake of approximately 3,500+ seats; BCA is not offered at any on-campus University School of Studies. The largest single-college intake is at VIPS-TC Pitampura (300 seats — 180 Shift 1 + 120 Shift 2), followed by Maharaja Surajmal Institute Janakpuri (240) and IITM Innovation Janakpuri (240). Admission priority is <strong>1. GGSIPU CET</strong> / <strong>2. CUET#</strong> (per UG Brochure 2026-27 Table 1.1; CUET fills vacant seats per Important Instruction #37), followed by centralised online counselling at ipu.ac.in. Affiliated colleges charge Rs. 70,000-1,20,000/year tuition per the 6th SFRC Delhi Gazette Notification dated 14.07.2025. Eligibility: Class 12 pass with Mathematics OR Computer Science OR any subject related to Computer Science, min 50% aggregate with English pass (45% reserved). The BCA programme is 4 years (Code 114) under NEP 2020. For free admission counselling call 9899991342.</p>
   </section>
 
-  <h1>BCA Admission in IP University 2026 &ndash; Complete Guide</h1>
+  <h2>BCA Admission in IP University 2026 &ndash; Complete Guide</h2>
 
   <p>The Bachelor of Computer Applications (BCA) is one of the most popular undergraduate programmes at Guru Gobind Singh Indraprastha University (GGSIPU). This <strong>4-year degree programme (Programme Code 114, NEP 2020 four-year UG framework)</strong> is ideal for students who want to build a career in information technology, software development, or data science without pursuing a B.Tech. IPU BCA admission 2026 priority per the UG Brochure 2026-27 is <strong>1. GGSIPU CET</strong> followed by <strong>2. CUET#</strong> (which fills vacant seats per Important Instruction #37), then centralised IPU counselling.</p>
 
   <p>If you are planning to apply for BCA at IPU, call <a href="tel:+919899991342"><strong>9899991342</strong></a> for free expert guidance on college selection and the admission process.</p>
   <p style="margin-top:12px">First-timer to GGSIPU admissions? Read the <a href="/GGSIPU-counselling-for-B-Tech-admission.php">IPU Counselling &mdash; Step by Step</a> for the full round-wise walkthrough.</p>
 
-  <h2>Why Choose BCA at IPU?</h2>
+  
+  </div>
+
+  <div class="ipu-body__aside">
+    <?php include __DIR__ . '/include/components/sidebar-enquiry.php'; ?>
+  </div>
+
+  <div class="ipu-body__rest">
+<?php $cta_card = true; include 'include/components/cta-strip.php'; ?>
+<h2>Why Choose BCA at IPU?</h2>
   <p>IPU's BCA programme stands out for several reasons:</p>
   <ul>
     <li><strong>Industry-relevant curriculum:</strong> The syllabus covers programming languages (C, C++, Java, Python), database management, web development, data structures, operating systems, and emerging technologies like AI and cloud computing.</li>
@@ -204,14 +213,9 @@ include 'include/components/hero-banner.php';
   </ul>
 
   <p>The BCA programme at IPU gives you a solid foundation in computer science without the rigour of a 4-year B.Tech. If you are good at coding and interested in IT, this is an excellent choice. For personalised admission guidance, call <a href="tel:+919899991342"><strong>9899991342</strong></a>.</p>
+  </div>
 
 </div>
-<div class="col-lg-4">
-  <?php include __DIR__ . '/include/components/sidebar-enquiry.php'; ?>
-</div>
-</div>
-</div>
-</section>
 
 <!-- CTA Strip -->
 <?php $cta_heading = "Need Help With BCA Admission at IPU?"; $cta_subtext = "Get free expert counselling on BCA colleges, CUET preparation and admission strategy"; include 'include/components/cta-strip.php'; ?>

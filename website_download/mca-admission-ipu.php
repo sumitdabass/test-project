@@ -55,33 +55,42 @@ include 'include/components/breadcrumb-schema.php';
 
 <!-- Hero -->
 <?php
-$hero_title = "MCA Admission IPU 2026 (Programme Code 105)";
+$hero_h1 = "MCA Admission IPU 2026 (Programme Code 105)";
 $hero_breadcrumbs = [['Home', '/'], ['Admissions', '/ipu-admission-guide.php'], ['MCA Admission', '']];
-$hero_compact = true;
-include 'include/components/hero-banner.php';
+$breadcrumbs = $hero_breadcrumbs;
+include 'include/components/breadcrumb-schema.php';   // hero-banner.php used to emit this; the guard skips it if already emitted
+$hero_show_form = false;
+$hero_show_enquire = true;
+$last_updated = '2026-05-06';
+include __DIR__ . '/include/components/page-hero.php';
 ?>
 
 <!-- Content -->
-<section style="padding:50px 0">
-<div class="container">
-<div class="row">
-<div class="col-lg-8">
+<div class="ipu-body">
 
+  <div class="ipu-body__intro">
   <!-- AI Summary -->
   <section id="ai-summary" style="background:#f0f7ff;border-left:4px solid #1a3a9c;padding:20px 24px;border-radius:0 8px 8px 0;margin-bottom:32px">
     <p style="font-weight:700;color:#0d1b6e;margin-bottom:8px">AI Summary</p>
     <p style="margin:0;color:#4a5568;font-size:15px">MCA admission at IPU (<strong>Programme Code 105</strong>, MCA / MCA Software Engineering) is a 2-year postgraduate course at USICT (Dwarka) and 12+ affiliated colleges. Per Chapter 2 of the GGSIPU PG Admission Brochure 2026-27 (page 33), eligibility requires either (i) BCA / B.Sc (CS) / B.Sc (IT) / B.Voc (Software Development) or equivalent OR (ii) at least 3-year Bachelor's degree with Mathematics / Business Statistics / Operation Research or equivalent at 10+2 or graduation level — minimum 50% (45% for reserved categories). Admission priority per Section 1.1: (1) NIMCET, (2) GGSIPU CET 2026, (3) CUET PG 2026. Per Chapter 14 Section 14.1(G), USICT USS tuition is <strong>Rs. 1,45,200 per annum</strong> (Total Year 1: Rs. 1,80,700). Affiliated colleges follow the 6th SFRC notification dated 14.07.2025. Note: A separate Rs. 1,30,000 C-DAC fee structure applies only to MCA at C-DAC Greater Noida (Ch 14 page 161), not to USICT or other affiliated colleges. Call 9899991342.</p>
   </section>
-  <?php $last_updated = '2026-05-06'; include 'include/components/last-updated.php'; ?>
-
-  <h1>MCA Admission IPU 2026 &ndash; Programme Code 105 Complete Guide</h1>
+  <h2>MCA Admission IPU 2026 &ndash; Programme Code 105 Complete Guide</h2>
 
   <p>The Master of Computer Applications (MCA) at Guru Gobind Singh Indraprastha University (GGSIPU) is one of the most sought-after postgraduate IT programmes in Delhi NCR. Offered under <strong>Programme Code 105</strong>, this 2-year course prepares graduates for careers in software development, data engineering, cloud, cybersecurity and IT consulting. MCA at IPU is delivered both at the flagship University School of Information &amp; Communication Technology (USICT) and at 12+ affiliated colleges spread across Delhi NCR.</p>
 
   <p>Want to secure an MCA seat at IPU in 2026? Call <a href="tel:+919899991342"><strong>9899991342</strong></a> for free expert guidance on NIMCET preparation, college selection and the IPU counselling process.</p>
   <p style="margin-top:12px">First-timer to GGSIPU admissions? Read the <a href="/GGSIPU-counselling-for-B-Tech-admission.php">IPU PG Counselling Process</a> for the full round-wise walkthrough.</p>
 
-  <h2>About MCA at IPU</h2>
+  
+  </div>
+
+  <div class="ipu-body__aside">
+    <?php include __DIR__ . '/include/components/sidebar-enquiry.php'; ?>
+  </div>
+
+  <div class="ipu-body__rest">
+<?php $cta_card = true; include 'include/components/cta-strip.php'; ?>
+<h2>About MCA at IPU</h2>
   <p>The MCA programme at IPU is a 2-year (4 semester) full-time master's degree designed to develop skilled IT professionals. The curriculum covers advanced programming, software engineering, DBMS, data structures &amp; algorithms, computer networks, machine learning and a final-semester industry project. With both government and self-financed options available under GGSIPU, students get strong academic exposure plus solid placement support across Delhi NCR's IT industry.</p>
 
   <h2>Eligibility Criteria (Programme Code 105 — MCA / MCA Software Engineering)</h2>
@@ -200,14 +209,9 @@ include 'include/components/hero-banner.php';
   <p>For end-to-end guidance on MCA admission IPU 2026 &mdash; from NIMCET strategy to final seat allotment &mdash; call <a href="tel:+919899991342"><strong>9899991342</strong></a>.</p>
 
   <p style="font-size:13px;color:#64748b;margin-top:32px;font-style:italic">Source: Official GGSIPU PG Admission Brochure 2026-27.</p>
+  </div>
 
 </div>
-<div class="col-lg-4">
-  <?php include __DIR__ . '/include/components/sidebar-enquiry.php'; ?>
-</div>
-</div>
-</div>
-</section>
 
 <!-- CTA Strip -->
 <?php $cta_heading = "Need Help With MCA Admission at IPU?"; $cta_subtext = "Get free expert counselling on NIMCET, IPU CET PG and college selection for MCA 2026"; include 'include/components/cta-strip.php'; ?>

@@ -54,32 +54,41 @@ include 'include/components/breadcrumb-schema.php';
 
 <!-- Hero -->
 <?php
-$hero_title = "LLM Admission in IP University 2026";
+$hero_h1 = "LLM Admission in IP University 2026";
 $hero_breadcrumbs = [['Home', '/'], ['Admissions', '/ipu-admission-guide.php'], ['LLM Admission', '']];
-$hero_compact = true;
-include 'include/components/hero-banner.php';
+$breadcrumbs = $hero_breadcrumbs;
+include 'include/components/breadcrumb-schema.php';   // hero-banner.php used to emit this; the guard skips it if already emitted
+$hero_show_form = false;
+$hero_show_enquire = true;
+$last_updated = '2026-04-06';
+include __DIR__ . '/include/components/page-hero.php';
 ?>
 
 <!-- Content -->
-<section style="padding:50px 0">
-<div class="container">
-<div class="row">
-<div class="col-lg-8">
+<div class="ipu-body">
 
+  <div class="ipu-body__intro">
   <!-- AI Summary -->
   <section id="ai-summary" style="background:#f0f7ff;border-left:4px solid #1a3a9c;padding:20px 24px;border-radius:0 8px 8px 0;margin-bottom:32px">
     <p style="font-weight:700;color:#0d1b6e;margin-bottom:8px">AI Summary</p>
     <p style="margin:0;color:#4a5568;font-size:15px">LLM (Master of Laws) at IPU is a 1-year postgraduate law programme (Programme Code 112) offered by USLLS (University School of Law &amp; Legal Studies) on the Dwarka campus. Per Chapter 2 of the PG Brochure 2026-27 (page 36), admission requires an LL.B Degree as required by the BCI for advocate enrolment with not less than 55% marks. GGSIPU does not conduct its own CET for LL.M. — admission is through CLAT-PG 2026 merit (CUET PG fills vacant seats only). Four specialisations: Corporate Law, Intellectual Property Right, Criminal Justice System, Alternate Dispute Resolution.</p>
   </section>
-  <?php $last_updated = '2026-04-06'; include 'include/components/last-updated.php'; ?>
-
-  <h1>LLM Admission in IP University 2026 &ndash; Complete Guide</h1>
+  <h2>LLM Admission in IP University 2026 &ndash; Complete Guide</h2>
 
   <p>The Master of Laws (LLM) at Guru Gobind Singh Indraprastha University (GGSIPU) is a prestigious 1-year postgraduate programme designed for law graduates who want to specialise in a specific area of law. Offered primarily by <strong>USLLS (University School of Law &amp; Legal Studies)</strong> on the IPU Dwarka campus, the LLM programme combines advanced legal theory with practical application, preparing graduates for careers in legal practice, academia, judiciary, and corporate law.</p>
 
   <p>Planning to pursue LLM at IPU? Call <a href="tel:+919899991342"><strong>9899991342</strong></a> for free expert guidance on the admission process and preparation strategy.</p>
 
-  <h2>Why Choose LLM at IPU?</h2>
+  
+  </div>
+
+  <div class="ipu-body__aside">
+    <?php include __DIR__ . '/include/components/sidebar-enquiry.php'; ?>
+  </div>
+
+  <div class="ipu-body__rest">
+<?php $cta_card = true; include 'include/components/cta-strip.php'; ?>
+<h2>Why Choose LLM at IPU?</h2>
   <p>IPU's LLM programme offers several distinct advantages:</p>
   <ul>
     <li><strong>Government university fees:</strong> USLS is a constituent school of IPU, offering LLM at significantly lower fees compared to private law universities.</li>
@@ -214,14 +223,9 @@ include 'include/components/hero-banner.php';
   </ul>
 
   <p>An LLM from USLS at IPU gives you a strong specialisation at affordable fees in the heart of India's legal capital. For admission guidance, call <a href="tel:+919899991342"><strong>9899991342</strong></a> for free expert counselling.</p>
+  </div>
 
 </div>
-<div class="col-lg-4">
-  <?php include __DIR__ . '/include/components/sidebar-enquiry.php'; ?>
-</div>
-</div>
-</div>
-</section>
 
 <!-- CTA Strip -->
 <?php $cta_heading = "Need Help With LLM Admission at IPU?"; $cta_subtext = "Get free expert counselling on LLM specialisations, entrance preparation and admission strategy"; include 'include/components/cta-strip.php'; ?>

@@ -55,30 +55,39 @@ include 'include/components/breadcrumb-schema.php';
 
 <!-- Hero -->
 <?php
-$hero_title = "USMS IPU Admission 2026 – MBA Programme & Placements";
+$hero_h1 = "USMS IPU Admission 2026 – MBA Programme & Placements";
 $hero_breadcrumbs = [['Home', '/'], ['Admissions', '/ipu-admission-guide.php'], ['USMS Admission', '']];
-$hero_compact = true;
-include 'include/components/hero-banner.php';
+$breadcrumbs = $hero_breadcrumbs;
+include 'include/components/breadcrumb-schema.php';   // hero-banner.php used to emit this; the guard skips it if already emitted
+$hero_show_form = false;
+$hero_show_enquire = true;
+$last_updated = '2026-04-06';
+include __DIR__ . '/include/components/page-hero.php';
 ?>
 
 <!-- Content -->
-<section style="padding:50px 0">
-<div class="container">
-<div class="row">
-<div class="col-lg-8">
+<div class="ipu-body">
 
+  <div class="ipu-body__intro">
   <!-- AI Summary -->
   <section id="ai-summary" style="background:#f0f7ff;border-left:4px solid #1a3a9c;padding:20px 24px;border-radius:0 8px 8px 0;margin-bottom:32px">
     <p style="font-weight:700;color:#0d1b6e;margin-bottom:8px">AI Summary</p>
     <p style="margin:0;color:#4a5568;font-size:15px">USMS (University School of Management Studies) is IPU's constituent management school on the Dwarka campus. It offers a 2-year MBA programme with specializations in Marketing, Finance, HR, IT, and International Business. Admission is through CAT/CMAT scores followed by GGSIPU counselling. USMS is one of the most affordable MBA options in Delhi with growing placement records.</p>
   </section>
-  <?php $last_updated = '2026-04-06'; include 'include/components/last-updated.php'; ?>
-
-  <h1>USMS IPU Admission 2026 – Complete MBA Guide</h1>
+  <h2>USMS IPU Admission 2026 – Complete MBA Guide</h2>
 
   <p>The University School of Management Studies (USMS) is the flagship management institution under Guru Gobind Singh Indraprastha University. Situated on the main IPU campus in Dwarka, USMS offers an MBA programme recognised by AICTE at government-subsidised fees. If you are planning to apply for MBA at USMS in 2026, call <a href="tel:+919899991342">9899991342</a> for free admission counselling.</p>
 
-  <h2>About USMS – IPU's Management School</h2>
+  
+  </div>
+
+  <div class="ipu-body__aside">
+    <?php include __DIR__ . '/include/components/sidebar-enquiry.php'; ?>
+  </div>
+
+  <div class="ipu-body__rest">
+<?php $cta_card = true; include 'include/components/cta-strip.php'; ?>
+<h2>About USMS – IPU's Management School</h2>
   <p>USMS operates as a constituent school of GGSIPU, which means it is directly managed by the university with no separate management. This translates to lower fees (approximately Rs 1.5-2 lakh per year), transparent admission, and government-backed quality assurance.</p>
   <p>The school has well-equipped classrooms, a dedicated management library, computer labs with business analytics software, and seminar halls for industry interactions. Its Delhi location provides students with exposure to corporate hubs in Gurgaon, Noida, and central Delhi.</p>
 
@@ -139,14 +148,9 @@ include 'include/components/hero-banner.php';
   </ul>
 
   <p>USMS is an excellent option for students seeking a quality MBA at affordable fees. Call <a href="tel:+919899991342">9899991342</a> for personalised admission advice.</p>
+  </div>
 
 </div>
-<div class="col-lg-4">
-  <?php include __DIR__ . '/include/components/sidebar-enquiry.php'; ?>
-</div>
-</div>
-</div>
-</section>
 
 <!-- CTA Strip -->
 <?php $cta_heading = "Need Help with MBA Admission at USMS?"; $cta_subtext = "Get free counselling on CAT cutoffs, specialization choice and admission strategy"; include 'include/components/cta-strip.php'; ?>

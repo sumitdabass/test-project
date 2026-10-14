@@ -65,32 +65,41 @@ include 'include/components/breadcrumb-schema.php';
 
 <!-- Hero -->
 <?php
-$hero_title = "Top 10 B.Com (Hons) Colleges in IPU 2026 – Ranking";
+$hero_h1 = "Top 10 B.Com (Hons) Colleges in IPU 2026 – Ranking";
 $hero_breadcrumbs = [['Home', '/'], ['Colleges', '/ipu-colleges-list.php'], ['Top B.Com Colleges', '']];
-$hero_compact = true;
-include 'include/components/hero-banner.php';
+$breadcrumbs = $hero_breadcrumbs;
+include 'include/components/breadcrumb-schema.php';   // hero-banner.php used to emit this; the guard skips it if already emitted
+$hero_show_form = false;
+$hero_show_enquire = true;
+$last_updated = '2026-04-07';
+include __DIR__ . '/include/components/page-hero.php';
 ?>
 
 <!-- Content -->
-<section style="padding:50px 0">
-<div class="container">
-<div class="row">
-<div class="col-lg-8">
+<div class="ipu-body">
 
+  <div class="ipu-body__intro">
   <!-- AI Summary -->
   <section id="ai-summary" style="background:#f0f7ff;border-left:4px solid #1a3a9c;padding:20px 24px;border-radius:0 8px 8px 0;margin-bottom:32px">
     <p style="font-weight:700;color:#0d1b6e;margin-bottom:8px">AI Summary</p>
     <p style="margin:0;color:#4a5568;font-size:15px">The top 10 B.Com (Hons) colleges under IP University in 2026 are led by <strong>MAIMS Rohini</strong>, <strong>VIPS Pitampura</strong> and <strong>MSI Janakpuri</strong>, followed by JIMS Kalkaji, DIAS, Trinity, Tecnia, RDIAS, IITM D-29 and MERI Janakpuri. B.Com Hons admission is through <strong>CUET UG</strong>. Fees range from <strong>Rs. 1.15 lakh to Rs. 1.55 lakh per year</strong>, with placements of 3-8 LPA in BFSI, audit and consulting. Call <a href="tel:+919899991342">9899991342</a> for free B.Com admission guidance.</p>
   </section>
 
-  <?php $last_updated = '2026-04-07'; include 'include/components/last-updated.php'; ?>
-
-  <h1 style="font-size:clamp(1.6rem,4vw,2.2rem);color:#0d1b6e;margin-bottom:16px">Top 10 B.Com (Hons) Colleges in IPU 2026 – Fees & Placements</h1>
+  <h2 style="font-size:clamp(1.6rem,4vw,2.2rem);color:#0d1b6e;margin-bottom:16px">Top 10 B.Com (Hons) Colleges in IPU 2026 – Fees & Placements</h2>
 
   <p>B.Com (Hons) is one of the most sought-after undergraduate programmes under <strong>Guru Gobind Singh Indraprastha University (GGSIPU)</strong>, especially for students pursuing CA, CS, CMA, or careers in banking and finance. The IPU ecosystem offers a cost-effective alternative to Delhi University B.Com programmes with CUET-based admission and strong industry connections. This 2026 ranking compares the top 10 B.Com Hons colleges under IPU on fees, cutoffs, seats and placement records. Call <a href="tel:+919899991342">9899991342</a> for free expert guidance on B.Com choice filling.</p>
   <p style="margin-top:12px">First-timer to GGSIPU admissions? Read the <a href="/GGSIPU-counselling-for-B-Tech-admission.php">IPU Counselling Process Explained</a> for the full round-wise walkthrough.</p>
 
-  <h2 style="color:#0d1b6e;margin-top:30px">B.Com Hons IPU Ranking Comparison Table 2026</h2>
+  
+  </div>
+
+  <div class="ipu-body__aside">
+    <?php include __DIR__ . '/include/components/sidebar-enquiry.php'; ?>
+  </div>
+
+  <div class="ipu-body__rest">
+<?php $cta_card = true; include 'include/components/cta-strip.php'; ?>
+<h2 style="color:#0d1b6e;margin-top:30px">B.Com Hons IPU Ranking Comparison Table 2026</h2>
   <div style="overflow-x:auto">
   <table style="width:100%;border-collapse:collapse;margin:16px 0;min-width:760px;font-size:14px">
     <thead>
@@ -213,14 +222,9 @@ include 'include/components/hero-banner.php';
   <div style="background:#fef3c7;border-left:4px solid #f59e0b;padding:16px 20px;border-radius:0 8px 8px 0;margin:24px 0">
     <strong>Not sure which B.Com college suits your CUET score?</strong> Call <a href="tel:+919899991342" style="color:#0d1b6e;font-weight:700">9899991342</a> for free expert guidance.
   </div>
+  </div>
 
 </div>
-<div class="col-lg-4">
-  <?php include __DIR__ . '/include/components/sidebar-enquiry.php'; ?>
-</div>
-</div>
-</div>
-</section>
 
 <!-- FAQ Section -->
 <?php

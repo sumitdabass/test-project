@@ -74,30 +74,39 @@ include 'include/components/college-schema.php';
 
 <!-- Hero -->
 <?php
-$hero_title = "MSIT Admission 2026 – Courses, Cutoff & Placements";
+$hero_h1 = "MSIT Admission 2026 – Courses, Cutoff & Placements";
 $hero_breadcrumbs = [['Home', '/'], ['Admissions', '/ipu-admission-guide.php'], ['MSIT Admission', '']];
-$hero_compact = true;
-include 'include/components/hero-banner.php';
+$breadcrumbs = $hero_breadcrumbs;
+include 'include/components/breadcrumb-schema.php';   // hero-banner.php used to emit this; the guard skips it if already emitted
+$hero_show_form = false;
+$hero_show_enquire = true;
+$last_updated = '2026-04-06';
+include __DIR__ . '/include/components/page-hero.php';
 ?>
 
 <!-- Content -->
-<section style="padding:50px 0">
-<div class="container">
-<div class="row">
-<div class="col-lg-8">
+<div class="ipu-body">
 
+  <div class="ipu-body__intro">
   <!-- AI Summary -->
   <section id="ai-summary" style="background:#f0f7ff;border-left:4px solid #1a3a9c;padding:20px 24px;border-radius:0 8px 8px 0;margin-bottom:32px">
     <p style="font-weight:700;color:#0d1b6e;margin-bottom:8px">AI Summary</p>
     <p style="margin:0;color:#4a5568;font-size:15px">MSIT (Maharaja Surajmal Institute of Technology) is a top-ranked engineering college under IPU located in Janakpuri, West Delhi. It offers B.Tech in CSE, IT, and ECE through JEE Main counselling. Average placements range from 7-12 LPA with strong recruiter participation. MSIT is known for its experienced faculty and consistent academic results.</p>
   </section>
-  <?php $last_updated = '2026-04-06'; include 'include/components/last-updated.php'; ?>
-
-  <h1>MSIT Admission 2026 – Complete Guide</h1>
+  <h2>MSIT Admission 2026 – Complete Guide</h2>
 
   <p>Maharaja Surajmal Institute of Technology (MSIT) is one of the top engineering colleges in Delhi affiliated to GGSIPU. Located in Janakpuri, West Delhi, MSIT has earned a strong reputation for quality engineering education, experienced faculty, and reliable placement outcomes over more than two decades. Call <a href="tel:+919899991342">9899991342</a> for free expert guidance on MSIT admission and choice filling strategy.</p>
 
-  <h2>About MSIT – Top Engineering College in Janakpuri</h2>
+  
+  </div>
+
+  <div class="ipu-body__aside">
+    <?php include __DIR__ . '/include/components/sidebar-enquiry.php'; ?>
+  </div>
+
+  <div class="ipu-body__rest">
+<?php $cta_card = true; include 'include/components/cta-strip.php'; ?>
+<h2>About MSIT – Top Engineering College in Janakpuri</h2>
   <p>Established in 2001 under the Maharaja Surajmal Trust, MSIT is an AICTE-approved and NAAC-accredited engineering college affiliated to GGSIPU. The college is situated in Janakpuri's C-4 area, near the Janakpuri West Metro Station, making it easily accessible from across Delhi and NCR.</p>
   <p>MSIT is part of the same trust that runs MSI (Maharaja Surajmal Institute), which offers BBA, B.Com, and humanities programmes. Together, they form a comprehensive educational hub in West Delhi.</p>
 
@@ -201,14 +210,9 @@ include 'include/components/hero-banner.php';
     </table>
     <p style="font-size:12px;color:#94a3b8;margin:12px 0 0">Source: GGSIPU Official Notification. Additional charges: University fee Rs. 20,000/yr + Exam fee Rs. 3,000/yr + Innovation fee Rs. 500/yr. Alumni contribution Rs. 2,000 (one-time). Total B.Tech seats at MSIT: ~600.</p>
   </div>
+  </div>
 
 </div>
-<div class="col-lg-4">
-  <?php include __DIR__ . '/include/components/sidebar-enquiry.php'; ?>
-</div>
-</div>
-</div>
-</section>
 
 <!-- CTA Strip -->
 <?php $cta_heading = "Need Help with MSIT Admission?"; $cta_subtext = "Get free expert counselling on JEE Main cutoffs, choice filling and admission strategy"; include 'include/components/cta-strip.php'; ?>

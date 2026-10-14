@@ -55,32 +55,41 @@ include 'include/components/breadcrumb-schema.php';
 
 <!-- Hero -->
 <?php
-$hero_title = "M.Ed Admission IPU 2026 (Programme Code 120)";
+$hero_h1 = "M.Ed Admission IPU 2026 (Programme Code 120)";
 $hero_breadcrumbs = [['Home', '/'], ['Admissions', '/ipu-admission-guide.php'], ['M.Ed Admission', '']];
-$hero_compact = true;
-include 'include/components/hero-banner.php';
+$breadcrumbs = $hero_breadcrumbs;
+include 'include/components/breadcrumb-schema.php';   // hero-banner.php used to emit this; the guard skips it if already emitted
+$hero_show_form = false;
+$hero_show_enquire = true;
+$last_updated = '2026-04-07';
+include __DIR__ . '/include/components/page-hero.php';
 ?>
 
 <!-- Content -->
-<section style="padding:50px 0">
-<div class="container">
-<div class="row">
-<div class="col-lg-8">
+<div class="ipu-body">
 
+  <div class="ipu-body__intro">
   <!-- AI Summary -->
   <section id="ai-summary" style="background:#f0f7ff;border-left:4px solid #1a3a9c;padding:20px 24px;border-radius:0 8px 8px 0;margin-bottom:32px">
     <p style="font-weight:700;color:#0d1b6e;margin-bottom:8px">AI Summary</p>
     <p style="margin:0;color:#4a5568;font-size:15px">M.Ed admission IPU 2026 is offered under Programme Code 120 as a 2-year PG programme at the University School of Education (USE) and several affiliated B.Ed colleges. Eligibility requires a B.Ed degree with 50% aggregate (45% SC/ST). Admission is via IPU CET PG 2026 or CUET PG. M.Ed fees at USE range Rs 65,000 to Rs 80,000 per year, while B.Ed at affiliated colleges is Rs 60,000 to Rs 1,20,000 per year. Call 9899991342 for free counselling.</p>
   </section>
-  <?php $last_updated = '2026-04-07'; include 'include/components/last-updated.php'; ?>
-
-  <h1>M.Ed Admission IPU 2026 &ndash; Programme Code 120 Complete Guide</h1>
+  <h2>M.Ed Admission IPU 2026 &ndash; Programme Code 120 Complete Guide</h2>
 
   <p>The Master of Education (M.Ed) at Guru Gobind Singh Indraprastha University is a 2-year postgraduate programme designed for B.Ed graduates aspiring to teach at higher levels, take up leadership roles in schools or pursue education research. Offered through <strong>Programme Code 120</strong> at the University School of Education (USE) and several affiliated colleges, M.Ed admission IPU 2026 is one of the most respected teacher-training PG pathways in Delhi NCR.</p>
 
   <p>Want a seat in M.Ed at IPU 2026? Call <a href="tel:+919899991342"><strong>9899991342</strong></a> for free expert guidance on eligibility, IPU CET PG preparation and college selection.</p>
 
-  <h2>About M.Ed at GGSIPU</h2>
+  
+  </div>
+
+  <div class="ipu-body__aside">
+    <?php include __DIR__ . '/include/components/sidebar-enquiry.php'; ?>
+  </div>
+
+  <div class="ipu-body__rest">
+<?php $cta_card = true; include 'include/components/cta-strip.php'; ?>
+<h2>About M.Ed at GGSIPU</h2>
   <p>The M.Ed programme at IPU is a full-time 2-year (4 semester) postgraduate degree that focuses on advanced pedagogy, educational psychology, curriculum design, research methodology and education policy. It is the ideal next step for B.Ed graduates aiming for senior teaching positions, teacher educator roles, M.Phil/PhD in Education, NET/SET clearance and leadership careers in schools, NGOs and education ministries.</p>
 
   <h2>Eligibility Criteria (Programme Code 120)</h2>
@@ -168,14 +177,9 @@ include 'include/components/hero-banner.php';
   <p>For complete M.Ed admission guidance &mdash; from CET PG strategy to choice filling at USE and other affiliated colleges &mdash; call <a href="tel:+919899991342"><strong>9899991342</strong></a>.</p>
 
   <p style="font-size:13px;color:#64748b;margin-top:32px;font-style:italic">Source: Official GGSIPU PG Admission Brochure 2026-27.</p>
+  </div>
 
 </div>
-<div class="col-lg-4">
-  <?php include __DIR__ . '/include/components/sidebar-enquiry.php'; ?>
-</div>
-</div>
-</div>
-</section>
 
 <!-- CTA Strip -->
 <?php $cta_heading = "Need Help With M.Ed Admission at IPU?"; $cta_subtext = "Get free expert counselling on IPU CET PG, B.Ed/M.Ed colleges and the admission process at GGSIPU"; include 'include/components/cta-strip.php'; ?>

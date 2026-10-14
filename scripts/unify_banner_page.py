@@ -20,6 +20,9 @@ SIDE = re.compile(r"\s*<div class=\"col-lg-4\">\s*(<\?php include __DIR__ \. '/i
 LAST = r"<\?php\s*\$last_updated\s*=\s*'([0-9-]+)';\s*include\s*'include/components/last-updated\.php';\s*\?>"
 
 
+DEMOTE = False
+
+
 def convert(src):
     if "ipu-body" in src:
         raise ConvertError("already converted")
@@ -56,8 +59,16 @@ def convert(src):
         raise ConvertError("sidebar column is not exactly the sidebar-enquiry include")
     sidebar_include = sm.group(1)
 
-    if re.search(r"<h1[\s>]", content):
-        raise ConvertError("body <h1> (double-H1): owner decision")
+    h1s = re.findall(r"<h1[\s>]", content)
+    if h1s:
+        # Double-H1 page (owner-approved 2026-10-14): the hero keeps the page H1; the single body <h1> becomes an <h2>.
+        if not DEMOTE or len(h1s) != 1:
+            raise ConvertError("body <h1> (double-H1): rerun with --demote-h1")
+        css = "".join(re.findall(r"<style[^>]*>.*?</style>", src, re.S))
+        if re.search(r"(?<![\w-])h1\s*[{,]", css):
+            raise ConvertError("page CSS targets h1: demotion would restyle it")
+        content, k = re.subn(r"<h1(\b[^>]*)>(.*?)</h1>", r"<h2\1>\2</h2>", content, count=1, flags=re.S)
+        if k != 1: raise ConvertError("could not demote body h1")
     if "blog-details" in content:
         raise ConvertError("blog-details class inside content")
 
@@ -67,6 +78,10 @@ def convert(src):
     last_updated = lu[0] if lu else None
     if lu:
         content = re.sub(LAST + r"\s*", "", content, count=1)
+
+    # emoji removal in text (links keep their text), as in Phase 4
+    content = content.replace("&#128073;", "").replace(L.EMOJI, "")
+    content = re.sub(r"(<p>)[ \t]*", r"\1", content)
 
     # hero block -> page-hero
     hero = hm.group(0)
@@ -109,7 +124,9 @@ def convert(src):
 
 
 def main(argv):
+    global DEMOTE
     apply = "--apply" in argv
+    DEMOTE = "--demote-h1" in argv
     rc = 0
     for name in [a for a in argv if not a.startswith("--")]:
         p = Path(name)

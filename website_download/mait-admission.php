@@ -83,30 +83,39 @@ include 'include/components/college-schema.php';
 
 <!-- Hero -->
 <?php
-$hero_title = "MAIT Admission 2026 – Courses, Cutoff & Placements";
+$hero_h1 = "MAIT Admission 2026 – Courses, Cutoff & Placements";
 $hero_breadcrumbs = [['Home', '/'], ['Admissions', '/ipu-admission-guide.php'], ['MAIT Admission', '']];
-$hero_compact = true;
-include 'include/components/hero-banner.php';
+$breadcrumbs = $hero_breadcrumbs;
+include 'include/components/breadcrumb-schema.php';   // hero-banner.php used to emit this; the guard skips it if already emitted
+$hero_show_form = false;
+$hero_show_enquire = true;
+$last_updated = '2026-04-06';
+include __DIR__ . '/include/components/page-hero.php';
 ?>
 
 <!-- Content -->
-<section style="padding:50px 0">
-<div class="container">
-<div class="row">
-<div class="col-lg-8">
+<div class="ipu-body">
 
+  <div class="ipu-body__intro">
   <!-- AI Summary -->
   <section id="ai-summary" style="background:#f0f7ff;border-left:4px solid #1a3a9c;padding:20px 24px;border-radius:0 8px 8px 0;margin-bottom:32px">
     <p style="font-weight:700;color:#0d1b6e;margin-bottom:8px">AI Summary</p>
     <p style="margin:0;color:#4a5568;font-size:15px">MAIT (Maharaja Agrasen Institute of Technology) is the top-ranked affiliated engineering college under IPU, located in Rohini, Delhi. It offers B.Tech in CSE, IT, ECE, EEE, AI/ML alongside BBA and BJMC. Admission is through JEE Main via GGSIPU counselling. Average placements range from 7-15 LPA with top companies like Microsoft, Amazon, and Infosys recruiting regularly.</p>
   </section>
-  <?php $last_updated = '2026-04-06'; include 'include/components/last-updated.php'; ?>
-
-  <h1>MAIT IPU Admission 2026 – Complete Guide</h1>
+  <h2>MAIT IPU Admission 2026 – Complete Guide</h2>
 
   <p>Maharaja Agrasen Institute of Technology (MAIT) is consistently ranked as the top affiliated engineering college under GGSIPU. Located in Sector 22, Rohini, Delhi, MAIT is known for its strong placement record, vibrant campus culture, and diverse course offerings. If you are planning to apply to MAIT for 2026, call <a href="tel:+919899991342">9899991342</a> for free expert guidance on cutoffs and choice filling.</p>
 
-  <h2>About MAIT – Top IPU Affiliated College</h2>
+  
+  </div>
+
+  <div class="ipu-body__aside">
+    <?php include __DIR__ . '/include/components/sidebar-enquiry.php'; ?>
+  </div>
+
+  <div class="ipu-body__rest">
+<?php $cta_card = true; include 'include/components/cta-strip.php'; ?>
+<h2>About MAIT – Top IPU Affiliated College</h2>
   <p>Established in 1999, MAIT is run by the Maharaja Agrasen Technical Education Society and affiliated to GGSIPU. The college is NAAC-accredited and AICTE-approved. Over two decades, MAIT has built a strong reputation for academic excellence, industry-aligned curriculum, and consistent placement outcomes.</p>
   <p>The college campus spans a well-maintained complex with modern labs, a central library, auditorium, sports facilities, and dedicated placement cells. MAIT's Rohini location provides easy access via Delhi Metro (Rithala station nearby).</p>
 
@@ -212,14 +221,9 @@ include 'include/components/hero-banner.php';
     </table>
     <p style="font-size:12px;color:#94a3b8;margin:12px 0 0">Source: UG Brochure 2026-27 Ch 13 SN 47 (MAIT) + 6th SFRC Notification dated 14.07.2025. Additional charges: University fee Rs. 20,000/yr + Exam fee Rs. 3,000/yr + Innovation fee Rs. 500/yr. Alumni contribution Rs. 2,000 (one-time). Note: this fee table shows 7 of MAIT's 12+ B.Tech streams; for the complete brochure-listed programmes (incl. ME, CST, AI, CSE-AI, VLSI, Adv Comm) see the courses table above. MAIT also offers BBA 120 + MBA 180.</p>
   </div>
+  </div>
 
 </div>
-<div class="col-lg-4">
-<?php include __DIR__ . '/include/components/sidebar-enquiry.php'; ?>
-</div>
-</div>
-</div>
-</section>
 
 <!-- CTA Strip -->
 <?php $cta_heading = "Need Help with MAIT Admission?"; $cta_subtext = "Get free expert counselling on JEE Main cutoffs, choice filling and management quota"; include 'include/components/cta-strip.php'; ?>

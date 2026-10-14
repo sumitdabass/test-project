@@ -55,30 +55,39 @@ include 'include/components/breadcrumb-schema.php';
 
 <!-- Hero -->
 <?php
-$hero_title = "USLS IPU Admission 2026 – Law Courses, Cutoff & Career";
+$hero_h1 = "USLS IPU Admission 2026 – Law Courses, Cutoff & Career";
 $hero_breadcrumbs = [['Home', '/'], ['Admissions', '/ipu-admission-guide.php'], ['USLS Admission', '']];
-$hero_compact = true;
-include 'include/components/hero-banner.php';
+$breadcrumbs = $hero_breadcrumbs;
+include 'include/components/breadcrumb-schema.php';   // hero-banner.php used to emit this; the guard skips it if already emitted
+$hero_show_form = false;
+$hero_show_enquire = true;
+$last_updated = '2026-04-06';
+include __DIR__ . '/include/components/page-hero.php';
 ?>
 
 <!-- Content -->
-<section style="padding:50px 0">
-<div class="container">
-<div class="row">
-<div class="col-lg-8">
+<div class="ipu-body">
 
+  <div class="ipu-body__intro">
   <!-- AI Summary -->
   <section id="ai-summary" style="background:#f0f7ff;border-left:4px solid #1a3a9c;padding:20px 24px;border-radius:0 8px 8px 0;margin-bottom:32px">
     <p style="font-weight:700;color:#0d1b6e;margin-bottom:8px">AI Summary</p>
     <p style="margin:0;color:#4a5568;font-size:15px">USLS (University School of Law & Legal Studies) is IPU's own law school located on the Dwarka campus. It offers BA LLB (5-year integrated) and LLM programmes. Admission is primarily through CLAT scores via IPU counselling. USLS features moot court halls, a legal aid clinic, and strong internship networks with Delhi High Court and Supreme Court chambers.</p>
   </section>
-  <?php $last_updated = '2026-04-06'; include 'include/components/last-updated.php'; ?>
-
-  <h1>USLS IPU Admission 2026 – Complete Guide</h1>
+  <h2>USLS IPU Admission 2026 – Complete Guide</h2>
 
   <p>The University School of Law & Legal Studies (USLS) is the constituent law school of Guru Gobind Singh Indraprastha University, located on the main campus in Dwarka, New Delhi. Recognised by the Bar Council of India (BCI), USLS offers integrated law programmes that combine academic rigour with practical legal training. For personalised admission guidance, call <a href="tel:+919899991342">9899991342</a> for free expert help.</p>
 
-  <h2>About USLS – IPU's Premier Law School</h2>
+  
+  </div>
+
+  <div class="ipu-body__aside">
+    <?php include __DIR__ . '/include/components/sidebar-enquiry.php'; ?>
+  </div>
+
+  <div class="ipu-body__rest">
+<?php $cta_card = true; include 'include/components/cta-strip.php'; ?>
+<h2>About USLS – IPU's Premier Law School</h2>
   <p>Established as a constituent school of GGSIPU, USLS is directly managed by the university. This ensures affordable fees (government college rates), experienced faculty drawn from legal academia and practice, and access to the full IPU campus infrastructure. USLS is approved by the Bar Council of India and is one of the most affordable law schools in Delhi.</p>
   <p>The school's location in Delhi — the seat of the Supreme Court, Delhi High Court, and numerous tribunals — gives students unmatched access to the legal ecosystem for internships, moot court exposure, and courtroom visits.</p>
 
@@ -133,14 +142,9 @@ include 'include/components/hero-banner.php';
   </ul>
 
   <p>USLS is one of the most affordable and well-connected law schools in Delhi. For expert admission guidance, call <a href="tel:+919899991342">9899991342</a> today.</p>
+  </div>
 
 </div>
-<div class="col-lg-4">
-  <?php include __DIR__ . '/include/components/sidebar-enquiry.php'; ?>
-</div>
-</div>
-</div>
-</section>
 
 <!-- CTA Strip -->
 <?php $cta_heading = "Need Help with USLS Law Admission?"; $cta_subtext = "Get free counselling on CLAT cutoffs, college comparison and admission strategy"; include 'include/components/cta-strip.php'; ?>
