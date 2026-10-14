@@ -18,22 +18,23 @@ include 'include/components/breadcrumb-schema.php';
 <?php include_once("include/base-nav.php"); ?>
 
 <?php
-$hero_title = "DSPSR Rohini Admission 2026 &ndash; BBA, BCom (Hons.) &amp; BCA at IPU";
+$hero_h1 = "DSPSR Rohini Admission 2026 &ndash; BBA, BCom (Hons.) &amp; BCA at IPU";
 $hero_breadcrumbs = [['Home', '/'], ['Colleges', '/ipu-colleges-list.php'], ['DSPSR', '']];
-$hero_compact = true;
-include 'include/components/hero-banner.php';
+$breadcrumbs = $hero_breadcrumbs;
+include 'include/components/breadcrumb-schema.php';   // hero-banner.php used to emit this; the guard skips it if already emitted
+$hero_show_form = false;
+$hero_show_enquire = true;
+$last_updated = '2026-05-05';
+include __DIR__ . '/include/components/page-hero.php';
 ?>
 
-<section style="padding:50px 0">
-<div class="container"><div class="row">
-<div class="col-lg-8">
+<div class="ipu-body">
 
+  <div class="ipu-body__intro">
 <!-- AI Summary -->
 <section id="ai-summary" style="display:none">
 <p>Delhi School of Professional Studies and Research (DSPSR) is an IPU-affiliated college located at 9, Institutional Area, Sector-25, Rohini Phase-III, Delhi-110085. Per the GGSIPU UG Admission Brochure 2026-27 (Chapter 13, Sl. No. 15), DSPSR offers BBA (105+35), B.Com (Hons.) (35+18) and BCA (50). Admission is through CUET (UG) merit followed by centralised IPU online counselling. Fee per the 6th SFRC Delhi Gazette Notification dated 14.07.2025. Call 9899991342 for free admission counselling.</p>
 </section>
-<?php $last_updated = '2026-05-05'; include 'include/components/last-updated.php'; ?>
-
 <h2>About DSPSR &ndash; Delhi School of Professional Studies and Research</h2>
 
 <p>Delhi School of Professional Studies and Research (DSPSR) is an IPU-affiliated college located in the educational hub of Sector-25, Rohini Phase-III. The institute focuses on undergraduate professional programmes in management, commerce and computer applications, and is positioned as an affordable, well-located alternative for students who want a focused UG experience under GGSIPU.</p>
@@ -43,7 +44,14 @@ include 'include/components/hero-banner.php';
 <p>For step-by-step DSPSR admission guidance, call <a href="tel:+919899991342"><strong>9899991342</strong></a>.</p>
 
 <hr>
+  </div>
 
+  <div class="ipu-body__aside">
+    <?php include __DIR__ . '/include/components/sidebar-enquiry.php'; ?>
+  </div>
+
+  <div class="ipu-body__rest">
+<?php $cta_card = true; include 'include/components/cta-strip.php'; ?>
 <h2>DSPSR Location &amp; Campus</h2>
 
 <p>DSPSR is at 9, Institutional Area, Sector-25, Rohini Phase-III, Delhi-110085. Rohini Sector-25 is one of Delhi's largest planned institutional zones &mdash; the same neighbourhood as DIAS, Rukmini Devi (RDIAS), Sirifort Institute and Jagan Institute (JIMS Rohini). The campus is well-connected via the Rohini East and Rithala metro stations on the Red Line and benefits from a strong cluster of commerce and management institutes nearby.</p>
@@ -103,13 +111,9 @@ include 'include/components/hero-banner.php';
   </table>
   <p style="font-size:12px;color:#94a3b8;margin:12px 0 0">Other charges: University fee Rs. 20,000/yr + Exam fee Rs. 3,000/yr + Innovation &amp; Incubation Rs. 500/yr + Alumni Contribution Rs. 2,000 (one-time) + Student Welfare Rs. 1,000/yr (non-refundable). Exact 2026-27 fee will be the SFRC-notified fee for affiliated colleges in Delhi.</p>
 </div>
+  </div>
 
 </div>
-<div class="col-lg-4">
-<?php include __DIR__ . '/include/components/sidebar-enquiry.php'; ?>
-</div>
-</div></div>
-</section>
 
 <?php $cta_heading = "Need Help with DSPSR Rohini Admission?"; include 'include/components/cta-strip.php'; ?>
 

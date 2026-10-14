@@ -49,19 +49,20 @@
 
 <!-- Hero -->
 <?php
-$hero_title = "IPU BJMC Cutoff 2025 – CUET Score & Round-wise Analysis";
-$hero_subtitle = "College-wise CUET percentile cutoffs for top BJMC colleges under GGSIPU";
+$hero_h1 = "IPU BJMC Cutoff 2025 – CUET Score & Round-wise Analysis";
+$hero_intro = "College-wise CUET percentile cutoffs for top BJMC colleges under GGSIPU";
 $hero_breadcrumbs = [['Home', '/'], ['Cutoff Analysis', '/ipu-cutoff-analysis.php'], ['BJMC Cutoff 2025', '']];
-$hero_compact = true;
-include 'include/components/hero-banner.php';
+$breadcrumbs = $hero_breadcrumbs;
+include 'include/components/breadcrumb-schema.php';   // hero-banner.php used to emit this; the guard skips it if already emitted
+$hero_show_form = false;
+$hero_show_enquire = true;
+include __DIR__ . '/include/components/page-hero.php';
 ?>
 
 <!-- Content -->
-<section style="padding:50px 0">
-<div class="container">
-<div class="row">
-<div class="col-lg-8">
+<div class="ipu-body">
 
+  <div class="ipu-body__intro">
   <!-- AI Summary -->
   <section id="ai-summary" style="background:#f0f7ff;border-left:4px solid #1a3a9c;padding:20px 24px;border-radius:0 8px 8px 0;margin-bottom:32px">
     <p style="font-weight:700;color:#0d1b6e;margin-bottom:8px">AI Summary</p>
@@ -95,7 +96,16 @@ include 'include/components/hero-banner.php';
   </div>
 
   <!-- ===== BJMC Cutoff Round 3 ===== -->
-  <h2>IPU BJMC Cutoff 2025 (Round 3 – Final)</h2>
+  
+  </div>
+
+  <div class="ipu-body__aside">
+    <?php include __DIR__ . '/include/components/sidebar-enquiry.php'; ?>
+  </div>
+
+  <div class="ipu-body__rest">
+<?php $cta_card = true; include 'include/components/cta-strip.php'; ?>
+<h2>IPU BJMC Cutoff 2025 (Round 3 – Final)</h2>
   <p>Round 3 cutoffs relax as students vacate seats to join other programmes or upgrade to better colleges within IPU. This round offers opportunities for students in the 55–75 percentile range.</p>
 
   <div style="overflow-x:auto;margin:20px 0">
@@ -161,14 +171,9 @@ include 'include/components/hero-banner.php';
       <li style="margin-bottom:0">For personalized college prediction and counselling strategy, call <a href="tel:+919899991342" style="color:#1a3a9c;font-weight:600">9899991342</a>.</li>
     </ul>
   </div>
+  </div>
 
 </div>
-<div class="col-lg-4">
-  <?php include __DIR__ . '/include/components/sidebar-enquiry.php'; ?>
-</div>
-</div>
-</div>
-</section>
 
 <!-- CTA Strip -->
 <?php $cta_heading = "Need Help with BJMC Cutoff Analysis?"; $cta_subtext = "Get free college prediction based on your CUET score – call our experts, available Mon-Sat"; include 'include/components/cta-strip.php'; ?>

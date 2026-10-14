@@ -18,22 +18,23 @@ include 'include/components/breadcrumb-schema.php';
 <?php include_once("include/base-nav.php"); ?>
 
 <?php
-$hero_title = "IITM Delhi Admission 2026 &ndash; B.Com, BCA &amp; BBA Courses";
+$hero_h1 = "IITM Delhi Admission 2026 &ndash; B.Com, BCA &amp; BBA Courses";
 $hero_breadcrumbs = [['Home', '/'], ['Colleges', '/ipu-colleges-list.php'], ['IITM', '']];
-$hero_compact = true;
-include 'include/components/hero-banner.php';
+$breadcrumbs = $hero_breadcrumbs;
+include 'include/components/breadcrumb-schema.php';   // hero-banner.php used to emit this; the guard skips it if already emitted
+$hero_show_form = false;
+$hero_show_enquire = true;
+$last_updated = '2026-04-06';
+include __DIR__ . '/include/components/page-hero.php';
 ?>
 
-<section style="padding:50px 0">
-<div class="container"><div class="row">
-<div class="col-lg-8">
+<div class="ipu-body">
 
+  <div class="ipu-body__intro">
 <!-- AI Summary -->
 <section id="ai-summary" style="display:none">
 <p>International Institute of Technology &amp; Management (IITM) is an IPU-affiliated college in New Delhi offering B.Com, BCA, and BBA programmes. IITM focuses on commerce and IT education with a practical, industry-oriented approach. The institute caters to students seeking undergraduate professional degrees under GGSIPU. For free admission counselling, call 9899991342.</p>
 </section>
-<?php $last_updated = '2026-04-06'; include 'include/components/last-updated.php'; ?>
-
 <h2>About IITM &ndash; International Institute of Technology &amp; Management</h2>
 
 <p>International Institute of Technology &amp; Management (IITM) is an IPU-affiliated institution in New Delhi that specialises in commerce, business, and information technology education. The institute offers undergraduate programmes including B.Com, BCA, and BBA under Guru Gobind Singh Indraprastha University (GGSIPU), providing students with a structured path to professional careers in these high-demand fields.</p>
@@ -43,7 +44,14 @@ include 'include/components/hero-banner.php';
 <p>For students seeking a commerce and IT-focused IPU college with a manageable campus environment and personalised attention, IITM is a viable option. The institute has built a steady reputation in the Delhi education landscape for producing graduates who are ready for professional roles. Call 9899991342 for free admission guidance and counselling support.</p>
 
 <hr>
+  </div>
 
+  <div class="ipu-body__aside">
+    <?php include __DIR__ . '/include/components/sidebar-enquiry.php'; ?>
+  </div>
+
+  <div class="ipu-body__rest">
+<?php $cta_card = true; include 'include/components/cta-strip.php'; ?>
 <h2>IITM Location &amp; Campus</h2>
 
 <p>IITM is located in the Janakpuri area of New Delhi, which is well-connected by metro (Blue Line) and DTC bus routes. The West Delhi location provides convenient access for students from Dwarka, Tilak Nagar, Uttam Nagar, and the surrounding areas. The neighbourhood offers a mix of residential calm and commercial activity, making it a practical location for a college campus.</p>
@@ -110,13 +118,9 @@ include 'include/components/hero-banner.php';
 <h2>Why Choose IITM for Commerce &amp; IT Education?</h2>
 
 <p>IITM offers a focused academic environment for students who want to build careers in commerce, business, or information technology. The institute's strength lies in its practical curriculum, accessible faculty, and the personalised attention that comes with a moderately sized institution. For students who prefer a structured and supportive learning environment under the IPU umbrella, IITM provides a dependable option in West Delhi.</p>
+  </div>
 
 </div>
-<div class="col-lg-4">
-<?php include __DIR__ . '/include/components/sidebar-enquiry.php'; ?>
-</div>
-</div></div>
-</section>
 
 <?php $cta_heading = "Need Help with IITM Admission?"; include 'include/components/cta-strip.php'; ?>
 

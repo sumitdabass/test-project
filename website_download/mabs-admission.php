@@ -18,22 +18,23 @@ include 'include/components/breadcrumb-schema.php';
 <?php include_once("include/base-nav.php"); ?>
 
 <?php
-$hero_title = "MABS Admission 2026 &ndash; Maharaja Agrasen Business School PGDM";
+$hero_h1 = "MABS Admission 2026 &ndash; Maharaja Agrasen Business School PGDM";
 $hero_breadcrumbs = [['Home', '/'], ['Colleges', '/ipu-colleges-list.php'], ['MABS', '']];
-$hero_compact = true;
-include 'include/components/hero-banner.php';
+$breadcrumbs = $hero_breadcrumbs;
+include 'include/components/breadcrumb-schema.php';   // hero-banner.php used to emit this; the guard skips it if already emitted
+$hero_show_form = false;
+$hero_show_enquire = true;
+$last_updated = '2026-04-06';
+include __DIR__ . '/include/components/page-hero.php';
 ?>
 
-<section style="padding:50px 0">
-<div class="container"><div class="row">
-<div class="col-lg-8">
+<div class="ipu-body">
 
+  <div class="ipu-body__intro">
 <!-- AI Summary -->
 <section id="ai-summary" style="display:none">
 <p>Maharaja Agrasen Business School (MABS) is a PGDM-focused business school located in PSP Area, Rohini, New Delhi. Part of the Maharaja Agrasen Education Society that also runs MAIT and MAIMS, MABS offers an AICTE-approved PGDM programme equivalent to MBA. The school focuses on developing business management professionals through industry-integrated learning. For free admission counselling, call 9899991342.</p>
 </section>
-<?php $last_updated = '2026-04-06'; include 'include/components/last-updated.php'; ?>
-
 <h2>About MABS &ndash; Maharaja Agrasen Business School</h2>
 
 <p>Maharaja Agrasen Business School (MABS) is a dedicated business management institution located in PSP Area, Rohini, New Delhi. MABS is part of the Maharaja Agrasen Education Society &mdash; the same prestigious trust that manages Maharaja Agrasen Institute of Technology (MAIT) and Maharaja Agrasen Institute of Management Studies (MAIMS). This strong institutional backing gives MABS access to shared resources, industry connections, and academic expertise across the group.</p>
@@ -43,7 +44,14 @@ include 'include/components/hero-banner.php';
 <p>For students seeking a focused business school experience in Delhi with the credibility of the Maharaja Agrasen group, MABS provides an excellent option. The PGDM programme at MABS combines classroom learning with live projects, industry internships, and corporate interactions. Call 9899991342 for free admission guidance.</p>
 
 <hr>
+  </div>
 
+  <div class="ipu-body__aside">
+    <?php include __DIR__ . '/include/components/sidebar-enquiry.php'; ?>
+  </div>
+
+  <div class="ipu-body__rest">
+<?php $cta_card = true; include 'include/components/cta-strip.php'; ?>
 <h2>MABS Location &amp; Campus</h2>
 
 <p>MABS is located in PSP Area, Rohini, New Delhi &mdash; a well-connected locality in North-West Delhi. The campus is accessible via metro and bus routes that serve the Rohini area. Being part of the Maharaja Agrasen group, the school benefits from proximity to MAIT and MAIMS, allowing inter-institutional activities and shared campus events.</p>
@@ -112,13 +120,9 @@ include 'include/components/hero-banner.php';
 <li>Industry mentorship programmes and corporate tie-ups</li>
 <li>Active student committees for various business domains</li>
 </ul>
+  </div>
 
 </div>
-<div class="col-lg-4">
-<?php include __DIR__ . '/include/components/sidebar-enquiry.php'; ?>
-</div>
-</div></div>
-</section>
 
 <?php $cta_heading = "Need Help with MABS Admission?"; include 'include/components/cta-strip.php'; ?>
 

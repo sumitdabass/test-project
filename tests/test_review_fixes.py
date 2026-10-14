@@ -64,7 +64,7 @@ def test_dwarka_hub_lists_tips():
 def test_mbs_title_and_h1_do_not_promise_fees_or_seats():
     t = read("mbs-college-admission.php")
     title = re.search(r"<title>([^<]*)</title>", t).group(1)
-    h1 = re.search(r'\$hero_title = "([^"]*)"', t).group(1)
+    h1 = re.search(r'\$hero_(?:title|h1) = "([^"]*)"', t).group(1)
     facts = json.loads(read("include/data/college-facts-2026.json"))
     has_fees = bool(facts.get("mbs", {}).get("fees"))
     if not has_fees:

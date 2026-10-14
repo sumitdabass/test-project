@@ -60,10 +60,14 @@ _MOVED = [
 _UI = {"Enquire", "Need Admission Guidance?", "Talk to our expert counsellors for free guidance on IPU admissions", "Call: 9899991342"}
 
 
-def core_view(html):
+HERO_ACTIONS = r'<div class="ipu-page-hero__actions">.*?</div>'   # Call + Enquire buttons (new on hero-banner pages)
+TRUST_BAR = r'<section style="background:#0d1b6e;padding:40px 0">.*?</section>'   # stats strip (new on hero-banner pages)
+
+
+def core_view(html, drop_trust=False):
     """(ordered visible texts, ordered hrefs/srcs) of the page body with moved/added blocks removed."""
     body = html.split("</head>")[-1]
-    for pat in _MOVED:
+    for pat in _MOVED + ([TRUST_BAR, HERO_ACTIONS] if drop_trust else []):
         body = re.sub(pat, "", body, flags=re.S)
     texts = [t for t in visible_texts("<body>" + body) if t not in _UI]
     links = re.findall(r'(?:href|src)="([^"#][^"]*)"', body)

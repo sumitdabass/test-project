@@ -102,7 +102,10 @@ def test_converted_page_invariants(server, page):
     # DOM balanced
     bal = _Balance(); bal.feed(body); assert bal.errors == [] and bal.stack == []
     # ordered comparison of everything except the blocks the conversion may move or add
-    texts, links = core_view(html)
+    new_strip = "100,000+" not in b["core"]["texts"]      # hero-banner pages gained the stats strip; the P4 pages already had it
+    if new_strip:
+        assert "100,000+" in html and "Est. 1998" in html
+    texts, links = core_view(html, drop_trust=new_strip)
     assert texts == b["core"]["texts"], _first_diff(b["core"]["texts"], texts)
     assert links == b["core"]["links"], _first_diff(b["core"]["links"], links)
     # structure the design promises: CTA card present once; the form comes after the first section's heading
@@ -114,10 +117,12 @@ def test_converted_page_invariants(server, page):
     drop = {"Need Admission Guidance?", "Get Free Admission Guidance"}
     got = [re.sub(r"<[^>]+>", "", m).strip() for m in re.findall(r"<h[23][^>]*>(.*?)</h[23]>", body, re.S)]
     assert [h for h in got if h not in drop] == [h for h in b["headings"] if h not in drop]
-    known = {"top-btech-colleges-ipu-comparison.php": {"canonical count 0 != 1"}}   # pre-existing on live, not fixed by this phase
+    known = {"top-btech-colleges-ipu-comparison.php": {"canonical count 0 != 1"},
+             **{p: {"BreadcrumbList count 2 > 1"} for p in ("ipu-ba-economics-cutoff-2025.php", "ipu-bcom-cutoff-2025.php", "ipu-bjmc-cutoff-2025.php",
+                                                           "ipu-cet-cutoff-2025.php", "ipu-mba-cutoff-2025.php")}}   # pre-existing on live, not fixed by this phase
     assert [p for p in check_html(html) if not p.startswith("FAQPage has") and p not in known.get(page, set())] == []
 
 
 def test_baseline_covers_in_scope_pages_and_all_are_converted():
-    assert len(BASE) == 31
+    assert len(BASE) == 52
     assert CONVERTED == sorted(BASE), [p for p in sorted(BASE) if p not in CONVERTED]

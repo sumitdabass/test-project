@@ -18,22 +18,23 @@ include 'include/components/breadcrumb-schema.php';
 <?php include_once("include/base-nav.php"); ?>
 
 <?php
-$hero_title = "MAIMS Admission 2026 &ndash; Management, Law &amp; Media Courses";
+$hero_h1 = "MAIMS Admission 2026 &ndash; Management, Law &amp; Media Courses";
 $hero_breadcrumbs = [['Home', '/'], ['Colleges', '/ipu-colleges-list.php'], ['MAIMS', '']];
-$hero_compact = true;
-include 'include/components/hero-banner.php';
+$breadcrumbs = $hero_breadcrumbs;
+include 'include/components/breadcrumb-schema.php';   // hero-banner.php used to emit this; the guard skips it if already emitted
+$hero_show_form = false;
+$hero_show_enquire = true;
+$last_updated = '2026-04-06';
+include __DIR__ . '/include/components/page-hero.php';
 ?>
 
-<section style="padding:50px 0">
-<div class="container"><div class="row">
-<div class="col-lg-8">
+<div class="ipu-body">
 
+  <div class="ipu-body__intro">
 <!-- AI Summary -->
 <section id="ai-summary" style="display:none">
 <p>Maharaja Agrasen Institute of Management Studies (MAIMS) is a leading management and professional studies college in Rohini, Sector-22, New Delhi, affiliated to GGSIPU. Part of the Maharaja Agrasen group (same trust as MAIT and MABS), MAIMS offers BBA, MBA (via the integrated MAIT cell), B.Com, BA LLB, BJMC, BCA, BA Economics, and a full LLM portfolio (Corporate Law, IPR, ADR). Known for strong management and law programmes. For free admission counselling, call 9899991342.</p>
 </section>
-<?php $last_updated = '2026-04-06'; include 'include/components/last-updated.php'; ?>
-
 <h2>About MAIMS &ndash; Maharaja Agrasen Institute of Management Studies</h2>
 
 <p>Maharaja Agrasen Institute of Management Studies (MAIMS) is one of the premier professional studies institutions in Delhi, located in Sector-22, Rohini. Affiliated to Guru Gobind Singh Indraprastha University (GGSIPU), MAIMS is part of the prestigious Maharaja Agrasen Education Society &mdash; the same trust that runs Maharaja Agrasen Institute of Technology (MAIT) and Maharaja Agrasen Business School (MABS).</p>
@@ -43,7 +44,14 @@ include 'include/components/hero-banner.php';
 <p>Whether you are interested in BBA, MBA, BA LLB, BJMC, or B.Com, MAIMS offers a comprehensive range of programmes that cater to diverse career aspirations. The college consistently ranks among the top IPU-affiliated institutions for management and law studies. Call 9899991342 for free admission guidance and counselling support.</p>
 
 <hr>
+  </div>
 
+  <div class="ipu-body__aside">
+    <?php include __DIR__ . '/include/components/sidebar-enquiry.php'; ?>
+  </div>
+
+  <div class="ipu-body__rest">
+<?php $cta_card = true; include 'include/components/cta-strip.php'; ?>
 <h2>MAIMS Location &amp; Campus</h2>
 
 <p>MAIMS is located in Sector-22, Rohini, New Delhi &mdash; one of the most well-developed residential and commercial areas in North-West Delhi. The campus is accessible via the Rohini Sector 18-19 Metro Station on the Red Line, and multiple bus routes connect the area to all parts of Delhi.</p>
@@ -138,13 +146,9 @@ include 'include/components/hero-banner.php';
   </table>
   <p style="font-size:12px;color:#94a3b8;margin:12px 0 0">Source: GGSIPU Official Notification. Additional charges: University fee Rs. 20,000/yr + Exam fee Rs. 3,000/yr + Innovation fee Rs. 500/yr. Alumni contribution Rs. 2,000 (one-time). Seat numbers marked '-' are to be confirmed from official counselling brochure.</p>
 </div>
+  </div>
 
 </div>
-<div class="col-lg-4">
-<?php include __DIR__ . '/include/components/sidebar-enquiry.php'; ?>
-</div>
-</div></div>
-</section>
 
 <?php $cta_heading = "Need Help with MAIMS Admission?"; include 'include/components/cta-strip.php'; ?>
 

@@ -18,22 +18,23 @@ include 'include/components/breadcrumb-schema.php';
 <?php include_once("include/base-nav.php"); ?>
 
 <?php
-$hero_title = "HMR Institute Admission 2026 &ndash; B.Tech Courses &amp; Placements";
+$hero_h1 = "HMR Institute Admission 2026 &ndash; B.Tech Courses &amp; Placements";
 $hero_breadcrumbs = [['Home', '/'], ['Colleges', '/ipu-colleges-list.php'], ['HMR Institute', '']];
-$hero_compact = true;
-include 'include/components/hero-banner.php';
+$breadcrumbs = $hero_breadcrumbs;
+include 'include/components/breadcrumb-schema.php';   // hero-banner.php used to emit this; the guard skips it if already emitted
+$hero_show_form = false;
+$hero_show_enquire = true;
+$last_updated = '2026-04-06';
+include __DIR__ . '/include/components/page-hero.php';
 ?>
 
-<section style="padding:50px 0">
-<div class="container"><div class="row">
-<div class="col-lg-8">
+<div class="ipu-body">
 
+  <div class="ipu-body__intro">
 <!-- AI Summary -->
 <section id="ai-summary" style="display:none">
 <p>HMR Institute of Technology &amp; Management (also known as Hindustan Institute of Technology) is an IPU-affiliated engineering college in the Delhi-NCR region offering B.Tech programmes in CSE, IT, ECE, and ME. The college is approved by AICTE and focuses on practical engineering education. For free admission counselling, call 9899991342.</p>
 </section>
-<?php $last_updated = '2026-04-06'; include 'include/components/last-updated.php'; ?>
-
 <h2>About HMR Institute of Technology &amp; Management</h2>
 
 <p>HMR Institute of Technology &amp; Management, commonly referred to as Hindustan Institute of Technology (HIT), is an engineering college affiliated to Guru Gobind Singh Indraprastha University (GGSIPU) and approved by the All India Council for Technical Education (AICTE). The institute provides undergraduate technical education with a focus on building industry-ready skills among students.</p>
@@ -43,7 +44,14 @@ include 'include/components/hero-banner.php';
 <p>For students seeking B.Tech admission under IP University, HMR Institute offers a solid option with reasonable fees and a campus environment conducive to focused learning. Call 9899991342 for free admission guidance and to understand the counselling process better.</p>
 
 <hr>
+  </div>
 
+  <div class="ipu-body__aside">
+    <?php include __DIR__ . '/include/components/sidebar-enquiry.php'; ?>
+  </div>
+
+  <div class="ipu-body__rest">
+<?php $cta_card = true; include 'include/components/cta-strip.php'; ?>
 <h2>HMR Institute Location &amp; Campus</h2>
 
 <p>HMR Institute is located in the Delhi-NCR region, providing accessibility to students from both Delhi and surrounding areas like Noida and Ghaziabad. The campus features well-maintained academic blocks, dedicated laboratories for each engineering department, and common facilities for student activities.</p>
@@ -112,13 +120,9 @@ include 'include/components/hero-banner.php';
 <h2>Why Consider HMR Institute for B.Tech?</h2>
 
 <p>HMR Institute offers a straightforward path to an IPU-affiliated engineering degree with a structured curriculum and dedicated placement support. The college is particularly suitable for students who prefer a focused academic environment without the distractions of an overly large campus. With AICTE approval and GGSIPU affiliation, the degree holds full recognition across India for higher studies and employment.</p>
+  </div>
 
 </div>
-<div class="col-lg-4">
-<?php include __DIR__ . '/include/components/sidebar-enquiry.php'; ?>
-</div>
-</div></div>
-</section>
 
 <?php $cta_heading = "Need Help with HMR Institute Admission?"; include 'include/components/cta-strip.php'; ?>
 

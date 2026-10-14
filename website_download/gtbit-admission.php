@@ -18,22 +18,23 @@ include 'include/components/breadcrumb-schema.php';
 <?php include_once("include/base-nav.php"); ?>
 
 <?php
-$hero_title = "GTBIT Admission 2026 &ndash; Government-Aided IPU College";
+$hero_h1 = "GTBIT Admission 2026 &ndash; Government-Aided IPU College";
 $hero_breadcrumbs = [['Home', '/'], ['Colleges', '/ipu-colleges-list.php'], ['GTBIT', '']];
-$hero_compact = true;
-include 'include/components/hero-banner.php';
+$breadcrumbs = $hero_breadcrumbs;
+include 'include/components/breadcrumb-schema.php';   // hero-banner.php used to emit this; the guard skips it if already emitted
+$hero_show_form = false;
+$hero_show_enquire = true;
+$last_updated = '2026-04-06';
+include __DIR__ . '/include/components/page-hero.php';
 ?>
 
-<section style="padding:50px 0">
-<div class="container"><div class="row">
-<div class="col-lg-8">
+<div class="ipu-body">
 
+  <div class="ipu-body__intro">
 <!-- AI Summary -->
 <section id="ai-summary" style="display:none">
 <p>Guru Tegh Bahadur Institute of Technology (GTBIT) is a government-aided engineering college in Rajouri Garden, New Delhi, affiliated to GGSIPU. It offers B.Tech in five branches and MCA at significantly lower fees compared to private IPU colleges. GTBIT is a top choice for students seeking affordable, quality technical education. For admission guidance, call 9899991342.</p>
 </section>
-<?php $last_updated = '2026-04-06'; include 'include/components/last-updated.php'; ?>
-
 <h2>About GTBIT &ndash; Guru Tegh Bahadur Institute of Technology</h2>
 
 <p>Guru Tegh Bahadur Institute of Technology (GTBIT) is one of the most sought-after government-aided engineering colleges under Guru Gobind Singh Indraprastha University (GGSIPU). Located in Rajouri Garden, New Delhi, GTBIT has earned a strong reputation for providing quality technical education at highly affordable fees compared to private colleges affiliated with IPU.</p>
@@ -43,7 +44,14 @@ include 'include/components/hero-banner.php';
 <p>The government-aided status of GTBIT means tuition fees are substantially lower than those at private IPU colleges, making it an excellent choice for meritorious students from all financial backgrounds. If you are aiming for an affordable yet reputable B.Tech or MCA seat under IPU, GTBIT should be high on your preference list. Call 9899991342 for free admission guidance.</p>
 
 <hr>
+  </div>
 
+  <div class="ipu-body__aside">
+    <?php include __DIR__ . '/include/components/sidebar-enquiry.php'; ?>
+  </div>
+
+  <div class="ipu-body__rest">
+<?php $cta_card = true; include 'include/components/cta-strip.php'; ?>
 <h2>GTBIT Location &amp; Connectivity</h2>
 
 <p>GTBIT is located in Rajouri Garden, one of the most well-connected localities in West Delhi. The Rajouri Garden Metro Station on the Blue Line is easily accessible, and the area is well-served by DTC buses and auto-rickshaws. The campus provides a comfortable learning environment within a prime urban setting, allowing students easy access to libraries, coaching centres, and commercial facilities in the neighbourhood.</p>
@@ -130,13 +138,9 @@ include 'include/components/hero-banner.php';
   </table>
   <p style="font-size:12px;color:#94a3b8;margin:12px 0 0">Source: GGSIPU Official Notification. Additional charges: University fee Rs. 20,000/yr + Exam fee Rs. 3,000/yr + Innovation fee Rs. 500/yr. Alumni contribution Rs. 2,000 (one-time). Total B.Tech seats at GTBIT: ~230. Note: GTBIT is government-aided, so actual fees may be lower than private colleges.</p>
 </div>
+  </div>
 
 </div>
-<div class="col-lg-4">
-<?php include __DIR__ . '/include/components/sidebar-enquiry.php'; ?>
-</div>
-</div></div>
-</section>
 
 <?php $cta_heading = "Need Help with GTBIT Admission?"; include 'include/components/cta-strip.php'; ?>
 

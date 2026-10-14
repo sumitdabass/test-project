@@ -36,19 +36,20 @@
 
 <!-- Hero -->
 <?php
-$hero_title = "IPU Cutoff 2025 – Course-wise GGSIPU Cutoff Analysis";
-$hero_subtitle = "B.Tech, BBA & Law cutoff data for all major IPU colleges – Round 1 & Round 3";
+$hero_h1 = "IPU Cutoff 2025 – Course-wise GGSIPU Cutoff Analysis";
+$hero_intro = "B.Tech, BBA & Law cutoff data for all major IPU colleges – Round 1 & Round 3";
 $hero_breadcrumbs = [['Home', '/'], ['Admissions', '/ipu-admission-guide.php'], ['IPU Cutoff 2025', '']];
-$hero_compact = true;
-include 'include/components/hero-banner.php';
+$breadcrumbs = $hero_breadcrumbs;
+include 'include/components/breadcrumb-schema.php';   // hero-banner.php used to emit this; the guard skips it if already emitted
+$hero_show_form = false;
+$hero_show_enquire = true;
+include __DIR__ . '/include/components/page-hero.php';
 ?>
 
 <!-- Content -->
-<section style="padding:50px 0">
-<div class="container">
-<div class="row">
-<div class="col-lg-8">
+<div class="ipu-body">
 
+  <div class="ipu-body__intro">
   <!-- AI Summary -->
   <section id="ai-summary" style="background:#f0f7ff;border-left:4px solid #1a3a9c;padding:20px 24px;border-radius:0 8px 8px 0;margin-bottom:32px">
     <p style="font-weight:700;color:#0d1b6e;margin-bottom:8px">AI Summary</p>
@@ -82,7 +83,16 @@ include 'include/components/hero-banner.php';
   </div>
 
   <!-- ===== B.Tech Quick Summary ===== -->
-  <h2>B.Tech Cutoff 2025 – Quick Summary</h2>
+  
+  </div>
+
+  <div class="ipu-body__aside">
+    <?php include __DIR__ . '/include/components/sidebar-enquiry.php'; ?>
+  </div>
+
+  <div class="ipu-body__rest">
+<?php $cta_card = true; include 'include/components/cta-strip.php'; ?>
+<h2>B.Tech Cutoff 2025 – Quick Summary</h2>
   <p>B.Tech admission at IPU is based on <strong>JEE Main All India Rank</strong>. CSE is the most competitive branch.</p>
 
   <div style="overflow-x:auto;margin:20px 0">
@@ -187,14 +197,9 @@ include 'include/components/hero-banner.php';
       <li style="margin-bottom:0">For personalized rank analysis and college prediction, call <a href="tel:+919899991342" style="color:#1a3a9c;font-weight:600">9899991342</a> (Mon–Sat, 9 AM – 7 PM).</li>
     </ul>
   </div>
+  </div>
 
 </div>
-<div class="col-lg-4">
-  <?php include __DIR__ . '/include/components/sidebar-enquiry.php'; ?>
-</div>
-</div>
-</div>
-</section>
 
 <!-- CTA Strip -->
 <?php $cta_heading = "Need Free Rank Analysis & College Prediction?"; $cta_subtext = "Our experts analyze your entrance exam score and predict your best IPU college options"; include 'include/components/cta-strip.php'; ?>

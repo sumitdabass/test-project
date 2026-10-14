@@ -18,22 +18,23 @@ include 'include/components/breadcrumb-schema.php';
 <?php include_once("include/base-nav.php"); ?>
 
 <?php
-$hero_title = "JIMS Rohini Admission 2026 &ndash; BBA, BCA, MBA &amp; PGDM";
+$hero_h1 = "JIMS Rohini Admission 2026 &ndash; BBA, BCA, MBA &amp; PGDM";
 $hero_breadcrumbs = [['Home', '/'], ['Colleges', '/ipu-colleges-list.php'], ['JIMS', '']];
-$hero_compact = true;
-include 'include/components/hero-banner.php';
+$breadcrumbs = $hero_breadcrumbs;
+include 'include/components/breadcrumb-schema.php';   // hero-banner.php used to emit this; the guard skips it if already emitted
+$hero_show_form = false;
+$hero_show_enquire = true;
+$last_updated = '2026-04-06';
+include __DIR__ . '/include/components/page-hero.php';
 ?>
 
-<section style="padding:50px 0">
-<div class="container"><div class="row">
-<div class="col-lg-8">
+<div class="ipu-body">
 
+  <div class="ipu-body__intro">
 <!-- AI Summary -->
 <section id="ai-summary" style="display:none">
 <p>Jagan Institute of Management Studies (JIMS) is a NAAC-accredited management college with its main campus in Rohini Sector-5, New Delhi, affiliated to GGSIPU. JIMS offers BBA, BCA, MBA, and PGDM across multiple campuses including Rohini and Vasant Kunj. Known for strong management education and corporate placements. For free admission counselling, call 9899991342.</p>
 </section>
-<?php $last_updated = '2026-04-06'; include 'include/components/last-updated.php'; ?>
-
 <h2>About JIMS &ndash; Jagan Institute of Management Studies</h2>
 
 <p>Jagan Institute of Management Studies (JIMS) is one of the most prominent management education institutions in Delhi, with its flagship campus in Sector-5, Rohini. Affiliated to Guru Gobind Singh Indraprastha University (GGSIPU) and accredited by NAAC, JIMS has been delivering quality management and IT education for over two decades.</p>
@@ -43,7 +44,14 @@ include 'include/components/hero-banner.php';
 <p>The institute is recognised for its industry-focused curriculum, strong placement network, and commitment to developing well-rounded professionals. JIMS regularly ranks among the top management colleges in Delhi and is a preferred choice for students seeking BBA, BCA, MBA, or PGDM programmes. Call 9899991342 for free admission guidance and counselling support.</p>
 
 <hr>
+  </div>
 
+  <div class="ipu-body__aside">
+    <?php include __DIR__ . '/include/components/sidebar-enquiry.php'; ?>
+  </div>
+
+  <div class="ipu-body__rest">
+<?php $cta_card = true; include 'include/components/cta-strip.php'; ?>
 <h2>JIMS Campuses &amp; Locations</h2>
 
 <h3>JIMS Rohini (Sector-5)</h3>
@@ -131,13 +139,9 @@ include 'include/components/hero-banner.php';
   </table>
   <p style="font-size:12px;color:#94a3b8;margin:12px 0 0">Source: GGSIPU Official Notification. Additional charges: University fee Rs. 20,000/yr + Exam fee Rs. 3,000/yr + Innovation fee Rs. 500/yr. Alumni contribution Rs. 2,000 (one-time). PGDM fees are separate (AICTE-approved, not under SFRC). Seat numbers marked '-' are to be confirmed from official counselling brochure.</p>
 </div>
+  </div>
 
 </div>
-<div class="col-lg-4">
-<?php include __DIR__ . '/include/components/sidebar-enquiry.php'; ?>
-</div>
-</div></div>
-</section>
 
 <?php $cta_heading = "Need Help with JIMS Admission?"; include 'include/components/cta-strip.php'; ?>
 
