@@ -67,7 +67,7 @@ if [ "$MODE" = "--verify" ]; then verify; exit $?; fi
 
 echo "== 1. drift check: live files must equal the last-deployed git state (6b8955b) =="
 for f in "${FILES_SHARED[@]}" "${FILES_TEMPLATE[@]}" "${FILES_PAGES[@]}"; do
-  if ! git -C "$REPO" show "6b8955b:website_download/$f" | cmp -s - <($SSH $HOST "cat public_html/$f" 2> >(q >&2)); then
+  if ! git -C "$REPO" show "6b8955b:website_download/$f" | cmp -s - <($SSH -n $HOST "cat public_html/$f" 2> >(q >&2)); then
     echo "DRIFT in $f - live differs from git. STOP and investigate."; exit 2
   fi
 done
