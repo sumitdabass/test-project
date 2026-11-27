@@ -209,7 +209,7 @@ def test_top_mba_is_exactly_the_codemod_output_of_base():
 
 CUTOFF = "ipu-mba-cutoff-2025.php"
 QUOTA = "mba-management-quota-ipu.php"
-VACANCY_H2 = "2026: vacancies (closing ranks not published)"
+VACANCY_H2 = "2026: vacancies (no closing-rank list located)"
 
 
 def _inbound(target):
@@ -327,3 +327,21 @@ def test_mabs_is_the_codemod_output_plus_two_additions():
     start = cur.index("\n\n<h2>What a PGDM is")
     end = cur.index("\n  </div>\n\n</div>", start)
     assert m.convert(_mabs_base()) == cur[:start] + cur[end:]
+
+
+def test_no_new_page_claims_ggsipu_has_not_published_2026_closing_ranks():
+    """Research says 'none located', not 'not published': the wording must match the evidence."""
+    for f in ("ipu-mba-cutoff-2025.php", "usms-vs-mait-vs-msi-mba.php"):
+        t = (WEB / f).read_text(encoding="utf-8")
+        assert "has not published MBA closing ranks" not in t and "closing ranks not published" not in t, f
+        assert "2026 closing ranks have been published" not in t and "not published for any IPU MBA college" not in t, f
+        assert "could not locate published" in t, f
+
+
+def test_mba_vs_pgdm_has_no_stale_pgdm_last_date_and_round2_is_one_window():
+    t = (WEB / "mba-vs-pgdm.php").read_text(encoding="utf-8")
+    assert "19 Dec 2026" not in t and "PGDM deadlines typically fall between December and March" in t
+    assert "$src['imi_c360']" in t
+    r = (WEB / "ipu-mba-counselling-rounds-explained.php").read_text(encoding="utf-8")
+    assert "20.07.2026" not in r and "brought forward" not in r
+    assert "Round 2 fresh registration and choice filling ran 21-22.07.2026" in r and "Notification 125/2026" in r

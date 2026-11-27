@@ -128,7 +128,7 @@ include __DIR__ . '/include/components/page-hero.php';
       <h3>After an allotment: fee, then Freeze or Float</h3>
       <p>The Round 1 result came on 10.07.2026. To keep the seat, candidates paid the part academic fee of Rs 96,000 (2026-27 cycle) by 14.07.2026 and chose Freeze or Float; withdrawal was allowed till 16.07.2026 (<?= $a($u['round1_result_2026'], 'Notification 89/2026') ?>). Freeze keeps your seat and takes you out of later rounds; Float keeps the seat while you stay in line for a higher choice. See the <a href="/ipu-choice-filling-strategy.php">choice filling strategy guide</a>.</p>
       <h3>Round 2: fresh registration, very short window</h3>
-      <p>Round 2 was first announced for 20.07.2026 and then brought forward: fresh registration and choice filling ran 21-22.07.2026 and the result came on 23.07.2026 (<?= $a($u['round2_2026'], 'Notification 125/2026') ?>). The online registration fee, non-refundable, was Rs 2,500 in the 2026-27 cycle (<?= $a($u['round2_2026'], 'Notification 125/2026') ?>).</p>
+      <p>In 2026, Round 2 fresh registration and choice filling ran 21-22.07.2026 and the result came on 23.07.2026 (<?= $a($u['round2_2026'], 'Notification 125/2026') ?>). The online registration fee, non-refundable, was Rs 2,500 in the 2026-27 cycle (<?= $a($u['round2_2026'], 'Notification 125/2026') ?>).</p>
       <h3>Round 3 and sliding</h3>
       <p>Round 3 ran 29-30.07.2026 with the result by 31.07.2026, followed by sliding and physical reporting (<?= $a($u['notices'], 'GGSIPU notices') ?>).</p>
       <h3>Online spot round</h3>

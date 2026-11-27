@@ -16,12 +16,12 @@ $inr = static function (int $n): string {
 $seat_fee = 0;
 foreach ($mba['charges_2026'] as $c) { if (strpos($c['label'], 'confirm an allotted seat') !== false) { $seat_fee = $c['amount']; $seat_src = $c['source']; } }
 
-// Institutes with the fewest MBA seats left on 12.09.2026 (all programmes of an institute summed).
+// Institutes with fewer than 10 MBA seats vacant on 12.09.2026 (all programmes of an institute summed).
 $by_inst = [];
 foreach ($mba['vacancy_2026_09_12'] as $r) { $by_inst[$r['institute']] = ($by_inst[$r['institute']] ?? 0) + $r['vacant']; }
 asort($by_inst);
 $rows = [];
-foreach (array_slice($by_inst, 0, 8, true) as $inst => $v) { $rows[] = [$inst, (string) $v]; }
+foreach ($by_inst as $inst => $v) { if ($v < 10) { $rows[] = [$inst, (string) $v]; } }
 
 $lp = [
     'slug'        => 'mba-admission',
@@ -37,8 +37,8 @@ $lp = [
         ['label' => 'Seats left after online rounds', 'value' => $vacant_total . ' MBA seats vacant on 12.09.2026', 'source' => $mba_u['vacancy_2026'], 'source_label' => 'GGSIPU vacancy list, 12.09.2026'],
     ],
     'colleges'    => [
-        'heading' => 'MBA colleges with the fewest seats left in 2026',
-        'intro'   => 'Most IPU MBA seats were still open after the online rounds. These institutes had the fewest seats left, so they are the ones where your rank and choice order matter most.',
+        'heading' => 'MBA institutes with fewer than 10 seats vacant on 12.09.2026',
+        'intro'   => 'Most IPU MBA seats were still open after the online rounds. These institutes had fewer than 10 seats vacant (0 means every seat was filled), so at these colleges seats ran out or nearly did in 2026.',
         'columns' => ['Institute', 'MBA seats vacant on 12.09.2026'],
         'rows'    => $rows,
         'note'    => 'All MBA programmes of an institute added together; ' . $vacant_total . ' seats were vacant across all institutes.',

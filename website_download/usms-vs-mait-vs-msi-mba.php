@@ -39,7 +39,7 @@ $faqs = [
     ['question' => 'Which is better for MBA: USMS, MAIT or MSI?',
      'answer'   => 'All three fill almost completely, which is the clearest sign of demand: on GGSIPU\'s vacancy list of 12.09.2026, USMS had 1 MBA seat left, MAIT 2 and MSI none (' . $a($u['vacancy_2026'], 'vacancy list') . '). USMS is the university\'s own school; MAIT and MSI are affiliated institutes. Compare fees, location and verified placement data for your own goal rather than a ranking.'],
     ['question' => 'What CAT or CMAT rank do I need for USMS or MAIT MBA?',
-     'answer'   => 'GGSIPU\'s 2025 list gave closing ranks of CAT 371 for USMS MBA and CMAT 18,019 for MAIT MBA (' . $a($u['cutoff_2025'], 'GGSIPU list, 01.09.2025') . '). It published no closing rank for MSI that year, and no 2026 closing ranks have been published. Ranks change every year.'],
+     'answer'   => 'GGSIPU\'s 2025 list gave closing ranks of CAT 371 for USMS MBA and CMAT 18,019 for MAIT MBA (' . $a($u['cutoff_2025'], 'GGSIPU list, 01.09.2025') . '). It published no closing rank for MSI that year, and we could not locate published 2026 closing ranks in GGSIPU\'s notices. Ranks change every year.'],
     ['question' => 'What is the MBA fee at USMS?',
      'answer'   => 'For the batch admitted in 2026-27, USMS tuition was Rs ' . mba_inr($usms_fee['tuition_yr1']) . ' in year 1, Rs ' . mba_inr($usms_fee['total_yr1']) . ' with university and other charges (' . $a($usms_fee['source'], 'PG brochure 2026-27, Ch 14') . '). Fees for the 2027-28 batch are to be notified.'],
     ['question' => 'What is the MBA fee at MAIT and MSI?',
@@ -111,7 +111,7 @@ include __DIR__ . '/include/components/page-hero.php';
   <div class="ipu-body__intro">
     <h2>Why these three</h2>
     <p>Most IPU MBA colleges still had vacant seats after all online rounds in 2026. <strong>USMS</strong> (University School of Management Studies), <strong>MAIT</strong> (Maharaja Agrasen Institute of Technology) and <strong>MSI</strong> (Maharaja Surajmal Institute) were among the few that were full or nearly full, with 1, 2 and 0 general MBA seats left on GGSIPU's list of 12.09.2026 (<?= $a($u['vacancy_2026'], 'official vacancy list') ?>).</p>
-    <p>This page compares them only on figures GGSIPU has published. Where a number is not published (MBA placements, 2026 closing ranks, the MAIT and MSI fee figures), we say so instead of guessing.</p>
+    <p>This page compares them only on figures GGSIPU has published. Where a number is not published (MBA placements, the MAIT and MSI fee figures) or we could not locate it (2026 closing ranks), we say so instead of guessing.</p>
   </div>
 
   <div class="ipu-body__aside">
@@ -164,7 +164,7 @@ include __DIR__ . '/include/components/page-hero.php';
     <section>
       <h2>What is not published (and how to find out)</h2>
       <ul>
-        <li><strong>2026 closing ranks:</strong> not published for any IPU MBA college; only the vacancy list is available. Our <a href="/ipu-mba-cutoff-2025.php">IPU MBA cutoff page</a> will add them if GGSIPU releases them.</li>
+        <li><strong>2026 closing ranks:</strong> we could not locate published 2026 closing ranks in GGSIPU's notices for any IPU MBA college; only the vacancy list is available. Our <a href="/ipu-mba-cutoff-2025.php">IPU MBA cutoff page</a> will add them if GGSIPU releases them.</li>
         <li><strong>MAIT and MSI MBA fees:</strong> fixed in the SFRC notification, which is a scanned document we have not transcribed. Ask the institute for its fee for your batch in writing, or read it in the <?= $a($u['sfrc_2025'], 'notification') ?>.</li>
         <li><strong>MBA placements:</strong> GGSIPU does not publish college-wise MBA placement figures. Ask each college for its latest MBA placement report and check how many students it covers.</li>
         <li><strong>Seat intake:</strong> the number of MBA seats per college is in GGSIPU's seat matrix for the year; check it when the 2027-28 brochure is released.</li>

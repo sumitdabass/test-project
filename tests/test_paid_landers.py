@@ -282,3 +282,13 @@ def test_callback_button_css_is_navy_and_call_css_orange():
     assert "--ink:#0d1b6e" in css and "--action:#ff7a1a" in css
     call = re.search(r"a\.lp-call\{([^}]*)\}", css).group(1)
     assert "background:var(--action)" in call
+
+
+def test_mba_lander_vacancy_table_lists_only_institutes_under_10_vacant(open_srv):
+    _, page = _get(open_srv, LANDERS["mba-admission"])
+    assert "MBA institutes with fewer than 10 seats vacant on 12.09.2026" in page
+    assert "matter most" not in page and "fewest seats left" not in page
+    tbl = page[page.index("MBA institutes with fewer than 10 seats vacant"):]
+    tbl = tbl[:tbl.index("</table>")]
+    vac = [int(x) for x in re.findall(r"<td[^>]*>\s*(\d+)\s*</td>", tbl)]
+    assert len(vac) == 7 and all(v < 10 for v in vac), vac

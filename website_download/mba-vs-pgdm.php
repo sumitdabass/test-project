@@ -153,7 +153,7 @@ include __DIR__ . '/include/components/page-hero.php';
       <h2>The calendars are different, and that helps you</h2>
       <p>PGDM applications usually run from about September to March, with GD/PI from December to April. IPU MBA registration opens early in the year and counselling runs from June to September. So a PGDM decision, and often a seat deposit, can come months before you know your IPU allotment.</p>
       <ul>
-        <li>PGDM examples for the 2027-29 batch: IMI Delhi lists a last date of 19 Dec 2026 (<?= $a($src['imi_c360'], 'Careers360') ?>); JIMS Rohini lists a final last date in March 2027 (<?= $a($src['jims_c360'], 'Careers360') ?>).</li>
+        <li>PGDM deadlines typically fall between December and March, and each institute sets its own (see, for example, the Careers360 listings for <?= $a($src['imi_c360'], 'IMI Delhi') ?> and <?= $a($src['jims_c360'], 'JIMS Rohini') ?>); check each institute's admissions page for the current last date.</li>
         <li>IPU in 2026: brochure files dated 28.01.2026, Round 1 result on 10.07.2026, final offline round on 14.09.2026 (<?= $a($u['pg_brochure_ch14'], 'PG brochure') ?>, <?= $a($u['round1_result_2026'], 'Round 1 notice') ?>, <?= $a($u['final_offline_2026'], 'final round notice') ?>). The 2027-28 schedule is not published yet; expect a similar pattern (tentative, based on the 2025 and 2026 cycles).</li>
       </ul>
       <p>What this means in practice: you can keep both doors open. Apply to the PGDMs you would genuinely join in winter, register for IPU when the brochure opens, and read each PGDM's refund rules before you pay a deposit.</p>
