@@ -47,7 +47,7 @@ Key facts: JEE Main top 2,50,000 rank needed. Counselling May-July 2026. 2000+ s
 
 ## MBA ADMISSION
 URL: https://ipu.co.in/mba-admission-ip-university.php
-Summary: MBA admission at IP University through CAT or CMAT score followed by centralized counselling. 2-year program with specializations in Finance, Marketing, HR, Operations. 600+ seats across affiliated colleges. Average placement: 15-20 LPA.
+Summary: MBA admission at IP University through CAT or CMAT score followed by centralized counselling. 2-year program with specializations in Finance, Marketing, HR, Operations. 600+ seats across affiliated colleges. Placements vary widely by college; see the top MBA colleges page for college-wise figures.
 
 ## LAW ADMISSION (BA LLB / BBA LLB)
 URL: https://ipu.co.in/IPU-Law-Admission-2026.php
@@ -218,8 +218,8 @@ Summary: HMR Hamidpur - IPU engineering and management college. B.Tech, BBA, BCA
 ### MABS (Maharaja Agrasen Business School)
 URL: https://ipu.co.in/mabs-admission.php
 Location: Rohini, New Delhi
-Courses: MBA | Seats: 120
-Summary: MABS Rohini - IPU MBA college. Specializations in Finance, Marketing, HR.
+Courses: PGDM | Seats: 120
+Summary: MABS Rohini — PGDM (AICTE-approved) institute, not a GGSIPU MBA programme. Specializations in Finance, Marketing, HR.
 
 ### DIAS (Delhi Institute of Advanced Studies)
 URL: https://ipu.co.in/dias-admission.php

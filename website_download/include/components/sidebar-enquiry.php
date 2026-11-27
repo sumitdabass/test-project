@@ -61,6 +61,7 @@ $enquiry_error = ipu_page_form_error($form_error ?? null);
         <option value="">Select Course</option>
         <option value="B.Tech">B.Tech</option>
         <option value="MBA">MBA</option>
+        <option value="PGDM">PGDM</option>
         <option value="BBA">BBA</option>
         <option value="BA LLB">BA LLB (Law)</option>
         <option value="BBA LLB">BBA LLB (Law)</option>

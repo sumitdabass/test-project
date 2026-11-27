@@ -320,3 +320,28 @@ def test_listener_reports_untagged_tel_taps():
     # one push per click, straight to dataLayer (GTM reads dataLayer; no gtag double-count)
     assert js.count("dataLayer.push(") == 1
     assert "gtag(" not in js
+
+
+# --- Task 7: PGDM course option + homepage BPIT card --------------------------------
+
+def test_every_course_select_offers_pgdm_after_mba():
+    selects_seen = 0
+    for rel in PHONE_FILES:
+        src = (WEB / rel).read_text(encoding="utf-8")
+        for sel in re.findall(r'<select\b[^>]*\bname="course"[^>]*>(.*?)</select>', src, re.S):
+            selects_seen += 1
+            labels = re.findall(r'<option\b[^>]*>\s*([^<]*?)\s*</option>', sel)
+            assert "PGDM" in labels, f"{rel}: course select lacks PGDM"
+            assert labels.index("PGDM") == labels.index("MBA") + 1, f"{rel}: PGDM not right after MBA"
+    assert selects_seen == 4          # course/index.php uses a free-text course input
+
+
+def test_homepage_bpit_card_has_no_stock_photo():
+    src = (WEB / "index.php").read_text(encoding="utf-8")
+    row = re.search(r"\['name' => 'BPIT'.*?\],\n", src).group(0)
+    assert "breadcrumbs.jpg" not in row
+    html = subprocess.run(["php", "index.php"], cwd=WEB, capture_output=True, text=True).stdout
+    card = html[html.index('href="/BPIT.php"'):]
+    card = card[:card.index("</a>")]
+    assert "<img" not in card and "<picture" not in card
+    assert "Bhagwan Parshuram Institute of Technology" in card

@@ -79,3 +79,30 @@ def test_served_faq_is_well_formed_and_msit_answer_is_the_corrected_one():
         assert f"{n:,}" in msit
     assert "5,000-8,000" not in msit and "msit-cutoff.php" in msit
     assert by_q["What is management quota admission in IPU?"].startswith("Management quota allows")
+
+
+# --- Task 7: MBA placement + MABS PGDM fact clean-up ---------------------------------
+
+def test_no_unsourced_mba_placement_range_in_ai_facing_files():
+    for name in FILES:
+        text = (WEB / name).read_text(encoding="utf-8")
+        assert "15-20 LPA" not in text, f"{name}: unsourced MBA placement range still present"
+
+
+def test_llms_txt_mba_block_points_to_college_wise_figures():
+    text = (WEB / "llms.txt").read_text(encoding="utf-8")
+    block = text[text.index("## MBA ADMISSION"):text.index("## LAW ADMISSION")]
+    assert "Placements vary widely by college; see the top MBA colleges page for college-wise figures." in block
+
+
+def test_mabs_is_described_as_pgdm_not_ipu_mba():
+    text = (WEB / "llms.txt").read_text(encoding="utf-8")
+    block = text[text.index("### MABS (Maharaja Agrasen Business School)"):]
+    block = block[:block.index("\n### ", 5)]
+    assert "IPU MBA college" not in block
+    assert "MABS Rohini — PGDM (AICTE-approved) institute, not a GGSIPU MBA programme." in block
+    assert "Courses: PGDM" in block
+    src = (WEB / "api" / "agent-data.php").read_text(encoding="utf-8")
+    mabs = src[src.index("'code' => 'MABS'"):]
+    mabs = mabs[:mabs.index("]", mabs.index("'courses'"))]
+    assert "'PGDM'" in mabs and "'MBA'" not in mabs

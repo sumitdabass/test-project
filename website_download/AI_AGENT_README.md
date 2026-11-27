@@ -175,7 +175,7 @@ All pages include:
 
 ### Average Packages (2025 Data)
 - B.Tech: ₹8-12 LPA (up to ₹25 LPA for top students)
-- MBA: ₹15-20 LPA
+- MBA: varies widely by college; see https://ipu.co.in/top-mba-colleges-ipu.php for college-wise figures
 - BBA: ₹6-10 LPA
 - Law: ₹8-15 LPA
 - BCA: ₹5-8 LPA

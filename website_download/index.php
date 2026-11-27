@@ -193,6 +193,7 @@ include_once("include/form-handler.php");
                 <option value="">Select Course</option>
                 <option value="B.Tech">B.Tech</option>
                 <option value="MBA">MBA</option>
+                <option value="PGDM">PGDM</option>
                 <option value="BBA">BBA</option>
                 <option value="BA LLB">BA LLB (Law)</option>
                 <option value="BBA LLB">BBA LLB (Law)</option>
@@ -259,7 +260,7 @@ include_once("include/components/cta-strip.php");
 $colleges = [
     ['name' => 'MAIT', 'full_name' => 'Maharaja Agrasen Institute of Technology', 'location' => 'Rohini, Delhi', 'url' => '/exploring-MAIT-and-MAIMS.php', 'img' => 'assets/images/exploring-MAIT-and-MAIMS.jpg'],
     ['name' => 'MSIT', 'full_name' => 'Maharaja Surajmal Institute of Technology', 'location' => 'Janakpuri, Delhi', 'url' => '/explore-MSIT-and-MSI-janakpuri.php', 'img' => 'assets/images/explore-MSIT-and-MSI-janakpuri.jpg'],
-    ['name' => 'BPIT', 'full_name' => 'Bhagwan Parshuram Institute of Technology', 'location' => 'Rohini, Delhi', 'url' => '/BPIT.php', 'img' => 'assets/images/breadcrumbs.jpg'],
+    ['name' => 'BPIT', 'full_name' => 'Bhagwan Parshuram Institute of Technology', 'location' => 'Rohini, Delhi', 'url' => '/BPIT.php'],
     ['name' => 'BVP', 'full_name' => 'Bharatiya Vidya Bhavan Engineering College', 'location' => 'Paschim Vihar, Delhi', 'url' => '/BVP.php', 'img' => 'assets/images/blog-1.jpg'],
     ['name' => 'VIPS', 'full_name' => 'Vivekananda Institute of Professional Studies', 'location' => 'Pitampura, Delhi', 'url' => '/vips-admission.php', 'img' => 'assets/images/vips-pitampura-courses.jpg'],
     ['name' => 'USICT', 'full_name' => 'University School of ICT', 'location' => 'Dwarka, Delhi', 'url' => '/usict-admission.php', 'img' => 'assets/images/IP-University-b-tech-admission.jpg'],

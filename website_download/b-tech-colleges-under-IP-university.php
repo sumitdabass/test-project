@@ -353,6 +353,7 @@ Choosing the right B.Tech college under <strong>Guru Gobind Singh Indraprastha U
 <option value="btech">B.Tech</option>
 <option value="bca">BCA</option>
 <option value="mba">MBA</option>
+<option value="pgdm">PGDM</option>
 <option value="mca">MCA</option>
 <option value="bba">BBA</option>
 </select></div>

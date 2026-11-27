@@ -70,7 +70,7 @@ $knowledge_base = [
             'specializations' => ['Finance', 'Marketing', 'Operations', 'HR', 'General Management'],
             'admission_process' => 'CAT/CMAT followed by GGSIPU Counselling',
             'colleges' => ['IPU Business School', 'IITM Janakpuri', 'MDI'],
-            'avg_placement_salary' => '₹15-20 LPA'
+            'avg_placement_salary' => 'Varies widely by college; see /top-mba-colleges-ipu.php for college-wise figures'
         ],
         [
             'id' => 'law',
@@ -315,7 +315,7 @@ $knowledge_base = [
             'name' => 'Maharaja Agrasen Business School (MABS)',
             'short_name' => 'MABS',
             'location' => 'Rohini, New Delhi',
-            'courses' => ['MBA'],
+            'courses' => ['PGDM'],
             'total_seats' => 120,
             'page' => '/mabs-admission.php'
         ],
@@ -621,7 +621,7 @@ $knowledge_base = [
         'top_courses' => ['B.Tech', 'MBA', 'Law', 'BBA', 'BCA', 'BJMC', 'B.Com', 'B.Ed', 'LLB', 'LLM'],
         'placement_average' => '90%+',
         'average_salary_btech' => '₹8-12 LPA',
-        'average_salary_mba' => '₹15-20 LPA'
+        'average_salary_mba' => 'Varies widely by college; see /top-mba-colleges-ipu.php'
     ]
 ];
 
