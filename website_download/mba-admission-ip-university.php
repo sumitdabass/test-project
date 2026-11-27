@@ -495,6 +495,13 @@ $related_pages = [
     ['title' => 'IPU Management Quota Admission', 'url' => '/IP-University-management-quota-admission-eligibility-criteria.php', 'desc' => 'Direct admission to B.Tech, BBA, Law & MBA at IPU colleges'],
     ['title' => 'All IPU Colleges List 2026', 'url' => '/ipu-colleges-list.php', 'desc' => 'Complete list of 60+ IPU affiliated colleges in Delhi'],
     ['title' => 'IPU Helpline – Call 9899991342', 'url' => '/ipu-helpline-contact-number.php', 'desc' => 'Free admission guidance from our expert team. Mon-Sat 9AM-7PM'],
+    ['title' => 'MBA vs PGDM', 'url' => '/mba-vs-pgdm.php', 'desc' => 'IPU MBA degree or AICTE-approved PGDM diploma: routes, calendars, fees'],
+    ['title' => 'Low CAT Score? MBA Options in Delhi', 'url' => '/low-cat-score-mba-options-delhi.php', 'desc' => 'CMAT and CET routes, spot rounds and vacant seats'],
+    ['title' => 'Is CAT Compulsory for IPU MBA?', 'url' => '/is-cat-compulsory-for-ipu-mba.php', 'desc' => 'CAT, CMAT, IPU CET and CUET PG routes explained'],
+    ['title' => 'IPU MBA through CUET PG', 'url' => '/ipu-mba-through-cuet-pg.php', 'desc' => 'The final-round route for CUET PG candidates'],
+    ['title' => 'IPU MBA Counselling Rounds Explained', 'url' => '/ipu-mba-counselling-rounds-explained.php', 'desc' => 'Round 1 to the final offline round, with official dates'],
+    ['title' => 'IPU MBA Application Form Guide', 'url' => '/ipu-mba-application-form-guide.php', 'desc' => 'Steps, registration fee and past deadlines'],
+    ['title' => 'USMS vs MAIT vs MSI for MBA', 'url' => '/usms-vs-mait-vs-msi-mba.php', 'desc' => 'Three IPU MBA colleges that fill, compared on official data'],
 ];
 include 'include/components/related-pages.php';
 ?>

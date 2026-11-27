@@ -283,3 +283,10 @@ def test_comparison_post_uses_only_sourced_facts(server):
     for link in ("/usms-admission.php", "/mait-admission.php", "/msi-admission.php"):
         assert f'href="{link}"' in _get(server, page), link
 
+
+
+def test_hub_links_new_posts(server):
+    src = (WEB / "mba-admission-ip-university.php").read_text(encoding="utf-8")
+    rp = re.search(r"\$related_pages = \[(.*?)\];", src, re.S).group(1)
+    for url in ["/mba-vs-pgdm.php", "/low-cat-score-mba-options-delhi.php"] + [f"/{p}" for p in PAGES]:
+        assert f"'url' => '{url}'" in rp, url
