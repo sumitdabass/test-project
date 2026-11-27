@@ -102,7 +102,7 @@ if ($_SERVER['REQUEST_METHOD'] === 'POST') {
         $utm_source   = htmlspecialchars($_POST['utm_source']   ?? $_GET['utm_source']   ?? '', ENT_QUOTES, 'UTF-8');
         $utm_medium   = htmlspecialchars($_POST['utm_medium']   ?? $_GET['utm_medium']   ?? '', ENT_QUOTES, 'UTF-8');
         $utm_campaign = htmlspecialchars($_POST['utm_campaign'] ?? $_GET['utm_campaign'] ?? '', ENT_QUOTES, 'UTF-8');
-        $page_url     = htmlspecialchars($_POST['page_url']     ?? $_SERVER['HTTP_REFERER'] ?? '', ENT_QUOTES, 'UTF-8');
+        $page_url     = htmlspecialchars(ipu_strip_form_error((string)($_POST['page_url'] ?? $_SERVER['HTTP_REFERER'] ?? '')), ENT_QUOTES, 'UTF-8');
 
         // Build email — strip CR/LF from header-bound fields to prevent header injection
         $subject_name   = str_replace(["\r", "\n"], ' ', $name);

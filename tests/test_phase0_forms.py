@@ -497,3 +497,16 @@ def test_app_js_reference_is_cache_busted():
     assert refs, "no app.js reference found"
     for rel, m in refs:
         assert "app.js?v=20261127" in m, (rel, m)
+
+
+# --- Final-review minor 13: lead Source has no leftover form_error ------------------
+
+def test_strip_form_error_from_source():
+    f = lambda u: _php("require 'include/helpers/form-gates.php'; echo ipu_strip_form_error($argv[1]);", u)
+    assert f("/BPIT.php?form_error=phone") == "/BPIT.php"
+    assert f("/BPIT.php?form_error=phone#enquiry-form") == "/BPIT.php"
+    assert f("/x.php?utm_source=g&form_error=fields&gclid=1") == "/x.php?utm_source=g&gclid=1"
+    assert f("/x.php?utm_source=g") == "/x.php?utm_source=g"
+    assert f("/x.php") == "/x.php"
+    for rel in ("sendemail.php", "include/form-handler.php"):
+        assert "ipu_strip_form_error(" in (WEB / rel).read_text(encoding="utf-8"), rel

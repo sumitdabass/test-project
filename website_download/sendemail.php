@@ -128,7 +128,7 @@ if ($_SERVER["REQUEST_METHOD"] == "POST") {
     }
 
     // Capture UTM & page source
-    $page_url = htmlspecialchars($_POST['page_url'] ?? $_SERVER['HTTP_REFERER'] ?? '', ENT_QUOTES, 'UTF-8');
+    $page_url = htmlspecialchars(ipu_strip_form_error((string)($_POST['page_url'] ?? $_SERVER['HTTP_REFERER'] ?? '')), ENT_QUOTES, 'UTF-8');
 
     // Send email — strip CR/LF from header-bound fields to prevent header injection
     $subject_name   = str_replace(["\r", "\n"], ' ', $name);

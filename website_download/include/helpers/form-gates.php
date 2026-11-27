@@ -124,6 +124,25 @@ if (!function_exists('ipu_form_error_redirect')) {
     }
 }
 
+if (!function_exists('ipu_strip_form_error')) {
+    /** The lead's source URL without any form_error param left by a failed first attempt. */
+    function ipu_strip_form_error(string $url): string {
+        $hash = '';
+        if (($h = strpos($url, '#')) !== false) { $hash = substr($url, $h); $url = substr($url, 0, $h); }
+        if (strpos($url, '?') === false) { return $url . $hash; }
+        [$base, $query] = explode('?', $url, 2);
+        $kept = [];
+        foreach (explode('&', $query) as $pair) {
+            if ($pair === '') { continue; }
+            $key = urldecode(explode('=', $pair, 2)[0]);
+            if ($key === 'form_error' || strpos($key, 'form_error[') === 0) { continue; }
+            $kept[] = $pair;
+        }
+        if ($hash === '#enquiry-form') { $hash = ''; }
+        return $base . ($kept ? '?' . implode('&', $kept) : '') . $hash;
+    }
+}
+
 if (!function_exists('ipu_page_form_error')) {
     /**
      * Message for a form's error slot: the page-level $form_error from

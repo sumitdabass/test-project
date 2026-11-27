@@ -223,3 +223,16 @@ def test_llms_patch_is_idempotent_and_stops_on_unexpected_shape(tmp_path):
     odd = tmp_path / "odd.txt"; odd.write_text("# IPU.co.in\nnothing relevant\n")
     r = bash(LLMS_PATCH, env={"LIVE_SRC": str(odd)})
     assert r.returncode != 0 and "STOP" in (r.stdout + r.stderr)
+
+
+def test_rollback_restores_thank_you_first(tmp_path):
+    bk = tmp_path / "bk"; (bk / "include").mkdir(parents=True)
+    for f in ("a.php", "include/form-handler.php", "thank-you.php", "sendemail.php"):
+        (bk / f).write_text("x")
+    fake = tmp_path / "bin"; fake.mkdir()
+    log = tmp_path / "rsync.log"
+    (fake / "rsync").write_text(f'#!/bin/sh\necho "$@" >> {log}\n'); (fake / "rsync").chmod(0o755)
+    r = bash(OPS / "rollback-stage1.sh", str(bk), env={"PATH": f"{fake}:{os.environ['PATH']}"})
+    assert r.returncode == 0, r.stdout + r.stderr
+    sent = [l.split()[-2] for l in log.read_text().splitlines()]
+    assert sent[0] == "thank-you.php" and sorted(sent) == sorted(["a.php", "include/form-handler.php", "thank-you.php", "sendemail.php"])
