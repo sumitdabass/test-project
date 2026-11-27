@@ -53,3 +53,41 @@ def test_app_js_no_ten_digit_truncation():
     js = (WEB / "assets/js/app.js").read_text(encoding="utf-8")
     assert ".slice(0, 10)" not in js
     assert "window.ipuNormalizePhone" in js
+
+
+# ── Task 2: time gate tolerates clock skew ────────────────────────────────────
+
+def _loaded_at(posted_off, session_off):
+    """Offsets relative to a fixed `now`; None means 0 (absent)."""
+    code = ("require 'include/helpers/form-gates.php'; $now = 1800000000; "
+            "$p = $argv[1] === 'x' ? 0 : $now + (int)$argv[1]; "
+            "$s = $argv[2] === 'x' ? 0 : $now + (int)$argv[2]; "
+            "$r = ipu_effective_loaded_at($p, $s, $now); "
+            "echo $r === 0 ? 'x' : (string)($r - $now);")
+    args = ["x" if v is None else str(v) for v in (posted_off, session_off)]
+    out = subprocess.run(["php", "-r", code, "--", *args], cwd=WEB,
+                         capture_output=True, text=True, check=True).stdout
+    return None if out == "x" else int(out)
+
+
+def test_loaded_at_future_falls_back_to_session():
+    assert _loaded_at(120, -60) == -60
+
+
+def test_loaded_at_future_no_session_skips_gate():
+    assert _loaded_at(120, None) is None
+
+
+def test_loaded_at_normal():
+    assert _loaded_at(-10, None) == -10
+
+
+def test_loaded_at_ancient_ignored():
+    assert _loaded_at(-200000, None) is None
+
+
+def test_time_gate_uses_helper_and_logs_fallback():
+    for rel in ("sendemail.php", "include/form-handler.php"):
+        src = (WEB / rel).read_text(encoding="utf-8")
+        assert "ipu_effective_loaded_at(" in src, f"{rel}: helper not used"
+        assert "'time_gate'" in src, f"{rel}: gated submit not logged to fallback"

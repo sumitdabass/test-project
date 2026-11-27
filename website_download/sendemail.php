@@ -12,6 +12,7 @@
 require_once __DIR__ . '/include/helpers/phone-dedup.php';
 require_once __DIR__ . '/include/helpers/phone.php';
 require_once __DIR__ . '/include/helpers/lead-fallback.php';
+require_once __DIR__ . '/include/helpers/form-gates.php';
 ob_start();
 if (session_status() === PHP_SESSION_NONE) { session_cache_limiter('public'); session_cache_expire(30); session_start(); }
 
@@ -24,9 +25,22 @@ if ($_SERVER["REQUEST_METHOD"] == "POST") {
     }
 
     // ── Layer 2: Time-based check — reject submissions faster than 3 seconds ─
-    $form_loaded = (int)($_POST['form_loaded_at'] ?? 0);
-    if ($form_loaded <= 0) { $form_loaded = $_SESSION['form_loaded_at'] ?? 0; }
+    // A future (clock-skewed) or >24h-old client timestamp is ignored in favour
+    // of the session value; a gated submit is still logged so a false positive
+    // is recoverable (no mail / Sheet row on this path).
+    $form_loaded = ipu_effective_loaded_at(
+        (int)($_POST['form_loaded_at'] ?? 0),
+        (int)($_SESSION['form_loaded_at'] ?? 0),
+        time()
+    );
     if ($form_loaded > 0 && (time() - $form_loaded) < 3) {
+        lead_fallback_save([
+            'name'   => trim((string)($_POST['name'] ?? '')),
+            'phone'  => trim((string)($_POST['phone'] ?? '')),
+            'email'  => trim((string)($_POST['email'] ?? '')),
+            'course' => trim((string)($_POST['course'] ?? '')),
+            'source' => (string)($_POST['page_url'] ?? $_SERVER['HTTP_REFERER'] ?? ''),
+        ], 'time_gate');
         header("Location: /thank-you.php");
         exit();
     }

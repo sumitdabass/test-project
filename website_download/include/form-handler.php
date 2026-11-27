@@ -12,12 +12,19 @@
 
 require_once __DIR__ . '/helpers/phone-dedup.php';
 require_once __DIR__ . '/helpers/phone.php';
+require_once __DIR__ . '/helpers/lead-fallback.php';
+require_once __DIR__ . '/helpers/form-gates.php';
 // Ensure webp_img()/responsive_img() are defined for pages that call them.
 // Bridge until the Phase-2 base-head.php (which also include_once's this) ships; include_once dedupes.
 require_once __DIR__ . '/image-helper.php';
 
 if (session_status() === PHP_SESSION_NONE) {
     session_start();
+}
+
+// Seed the time-gate timestamp on GET render when absent (Layer 2 reads it on POST).
+if (($_SERVER['REQUEST_METHOD'] ?? 'GET') !== 'POST' && empty($_SESSION['form_loaded_at'])) {
+    $_SESSION['form_loaded_at'] = time();
 }
 
 $form_error = '';
@@ -32,8 +39,17 @@ if ($_SERVER['REQUEST_METHOD'] === 'POST') {
     }
 
     // ── Layer 2: Time-based check — reject submissions faster than 3 seconds ─
-    $form_loaded = $_SESSION['form_loaded_at'] ?? 0;
+    // Session value only (set on GET render below); a gated submit is logged
+    // so a false positive is recoverable (no mail / Sheet row on this path).
+    $form_loaded = ipu_effective_loaded_at(0, (int)($_SESSION['form_loaded_at'] ?? 0), time());
     if ($form_loaded > 0 && (time() - $form_loaded) < 3) {
+        lead_fallback_save([
+            'name'   => trim((string)($_POST['name'] ?? '')),
+            'phone'  => trim((string)($_POST['phone'] ?? '')),
+            'email'  => trim((string)($_POST['email'] ?? '')),
+            'course' => trim((string)($_POST['course'] ?? '')),
+            'source' => (string)($_POST['page_url'] ?? $_SERVER['HTTP_REFERER'] ?? ''),
+        ], 'time_gate');
         header("Location: /thank-you.php");
         exit();
     }
