@@ -245,6 +245,7 @@ def test_rollback_restores_thank_you_first(tmp_path):
 FAKE_SSH = r"""#!/usr/bin/env python3
 import os, subprocess, sys
 open(os.environ["FAKE_LOG"], "a").write("SSH " + sys.argv[-1] + "\n")
+if os.environ.get("FAKE_SSH_FAIL"): sys.exit(255)
 sys.exit(subprocess.run(["sh", "-c", sys.argv[-1]], cwd=os.environ["FAKE_LIVE"]).returncode)
 """
 FAKE_RSYNC = r"""#!/usr/bin/env python3
@@ -267,6 +268,7 @@ import os, sys
 args = sys.argv[1:]
 url = next((a for a in args if a.startswith("http")), "")
 open(os.environ["FAKE_LOG"], "a").write("CURL " + url + "\n")
+if os.environ.get("FAKE_CURL_FAIL"): sys.exit(7)
 body = ""
 if url.rstrip("/").endswith("fake.invalid") and os.environ.get("FAKE_HOME"):
     body = open(os.environ["FAKE_HOME"]).read()
@@ -317,7 +319,7 @@ def test_scripts_pin_a_reviewed_ancestor_ref():
 def test_unknown_or_extra_modes_exit_64_without_touching_the_server(tmp_path):
     env, _, log = fake_env(tmp_path, {})
     for script, args in ((PHASE0, ["--verfy"]), (PHASE0, ["deploy"]), (PHASE0, ["--apply", "--now"]),
-                         (PHASE0, ["--homepage", "--yes"]), (STAGE5, ["B1", "--deploy"]), (STAGE5, ["B1", "deploy"]),
+                         (PHASE0, ["--homepage", "--yes"]), (PHASE0, ["--homepage", "--apply", "junk"]), (STAGE5, ["B1", "--deploy"]), (STAGE5, ["B1", "deploy"]),
                          (STAGE5, ["B9", "--apply"]), (STAGE5, [])):
         r = bash(script, *args, env=env)
         assert r.returncode == 64, (script.name, args, r.stdout, r.stderr)
@@ -440,3 +442,15 @@ def test_runbook_mandatory_real_submit_and_safe_call_switch_order():
     assert g3.index("phone_clicks` (plural)? If it is **Primary**") < g3.index("**Pause**")
     g5 = rb[rb.index("### Option 1"):rb.index("### Option 2")]
     assert g5.index("set it to **Secondary**") < g5.index("**Unpause**")
+
+
+
+def test_unreachable_live_is_refused_loudly(tmp_path):
+    env, live, log = fake_env(tmp_path, _phase0_live_at_base(), home_html=f"<title>{HOME_TITLE}</title>")
+    for script, args, extra in ((PHASE0, ["--dry-run"], {"FAKE_SSH_FAIL": "1"}),
+                                (PHASE0, ["--homepage"], {"FAKE_CURL_FAIL": "1"}),
+                                (PHASE0, ["--homepage"], {"FAKE_SSH_FAIL": "1"}),
+                                (STAGE5, ["B2", "--dry-run"], {"FAKE_SSH_FAIL": "1"})):
+        r = bash(script, *args, env={**env, **extra})
+        assert r.returncode != 0 and "REFUSED: could not reach live" in r.stdout, (script.name, args, r.stdout, r.stderr)
+    assert log_lines(log, "RSYNC") == []

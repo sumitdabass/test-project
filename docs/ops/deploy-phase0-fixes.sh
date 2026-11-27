@@ -60,7 +60,7 @@ SSH="ssh -i $KEY -o BatchMode=yes"
 BACKUPS="$HOME/ipu-prod-backups"; SITE="${SITE:-https://ipu.co.in}"   # SITE override = local smoke test of --verify only
 BASE_REF="916168b"
 # Reviewed commit everything is uploaded from. Bump ONLY after a review of the new range.
-PHASE0_REF="64afce7325a9675b8c53a7297483227b63bd415b"
+PHASE0_REF="e3056b1f72747f4e386eebcd6257fd648b33e2a2"
 HOME_TITLE='IPU (IP University) Admission 2026 – Colleges, Cutoff, Fees & Counselling'   # 1 Dec title (decision.md)
 UA="Mozilla/5.0 (compatible; ipu-deploy-verify)"
 MODE="${1:---dry-run}"; SUB="${2:-}"
@@ -70,6 +70,7 @@ usage() {
   echo "       (no argument = --dry-run; nothing uploads without --apply)" >&2
   exit 64
 }
+[ $# -le 2 ] || usage
 case "$MODE" in
   --dry-run|--apply|--verify|--drift|--list) [ -z "$SUB" ] || usage ;;
   --homepage) case "$SUB" in ""|--apply) ;; *) usage ;; esac ;;
@@ -99,6 +100,10 @@ stage_from_ref() {
   echo "$dir/website_download"
 }
 live_cat() { $SSH -n $HOST "cat public_html/$1" 2> >(q >&2); }
+# Refuse loudly (instead of a silent set -e exit) when the server cannot be reached.
+require_ssh() {
+  $SSH -n $HOST true 2> >(q >&2) || { echo "REFUSED: could not reach live (ssh $HOST failed). Nothing was uploaded."; exit 4; }
+}
 same_as() { git -C "$REPO" show "$1:website_download/$2" | cmp -s - <(live_cat "$2"); }   # same_as <ref> <file>
 title_of() {
   python3 -c 'import sys, re, html; m = re.search(r"<title>(.*?)</title>", sys.stdin.read(), re.S); print(html.unescape(m.group(1)).strip() if m else "")'
@@ -165,6 +170,7 @@ EOF
 drift_check() {
   echo "== 1. drift check: live must equal git $BASE_REF (or already $PHASE0_REF); new helpers absent or at $PHASE0_REF =="
   local f
+  require_ssh
   for f in "${ALL[@]}"; do
     if [[ " ${NEW[*]} " == *" $f "* ]]; then
       if $SSH -n $HOST "test -e public_html/$f" 2> >(q >&2); then
@@ -186,13 +192,17 @@ homepage() {
   local ref_title live_title f
   ref_title="$(git -C "$REPO" show "$PHASE0_REF:website_download/index.php" | title_of)"
   [ "$ref_title" = "$HOME_TITLE" ] || { echo "REFUSED: index.php at $PHASE0_REF has title '$ref_title', expected '$HOME_TITLE'."; exit 3; }
-  live_title="$(curl -s -A "$UA" "$SITE/" | title_of)"
+  local live_html
+  live_html="$(curl -sS -f -A "$UA" "$SITE/")" \
+    || { echo "REFUSED: could not reach live ($SITE/ via curl failed). Nothing was uploaded."; exit 4; }
+  live_title="$(printf '%s' "$live_html" | title_of)"
   if [ "$live_title" != "$HOME_TITLE" ]; then
     echo "REFUSED: live homepage title is '$live_title'."
     echo "  The 1 Dec title batch is not live yet. Ship it first (title-only file: git show $BASE_REF:website_download/index.php),"
     echo "  then re-run this step."; exit 3
   fi
   echo "  ok   live homepage title is the 1 Dec title"
+  require_ssh
   for f in include/helpers/form-gates.php include/helpers/phone.php include/form-handler.php sendemail.php assets/js/app.js include/base-footer.php; do
     if ! $SSH -n $HOST "test -e public_html/$f" 2> >(q >&2) || ! same_as "$PHASE0_REF" "$f"; then
       echo "REFUSED: $f is not live at $PHASE0_REF. Run  bash docs/ops/deploy-phase0-fixes.sh --apply  first."; exit 3

@@ -24,7 +24,7 @@ SSH="ssh -i $KEY -o BatchMode=yes"
 BACKUPS="$HOME/ipu-prod-backups"; SITE="${SITE:-https://ipu.co.in}"   # SITE override = local smoke test of --verify only
 UA="Mozilla/5.0 (compatible; ipu-deploy-verify)"
 # Reviewed commit every page is uploaded from (Phase 0 final review + fix wave). Bump ONLY after a review.
-STAGE5_REF="64afce7325a9675b8c53a7297483227b63bd415b"
+STAGE5_REF="e3056b1f72747f4e386eebcd6257fd648b33e2a2"
 
 B1=(IPU-Law-Admission ballb-management-quota-ipu btech-management-quota-ipu comprehensive-guide-to-bballb-admission-in-ip-university
     cuet-ba-economics-admission-ipu cuet-ba-english-admission-ipu cuet-bba-admission-ipu cuet-bca-admission-ipu cuet-bcom-admission-ipu
@@ -89,12 +89,15 @@ if [ "$MODE" = "--verify" ]; then verify; exit $?; fi
 
 drift_check() {
   echo "== 1. drift check: live must equal git $BASE_REF (or already $STAGE5_REF) =="
+  $SSH -n $HOST true 2> >(q >&2) || { echo "REFUSED: could not reach live (ssh $HOST failed). Nothing was uploaded."; exit 4; }
   for f in "${PAGES[@]}"; do
     if git -C "$REPO" show "$STAGE5_REF:website_download/$f" | cmp -s - <($SSH -n $HOST "cat public_html/$f" 2> >(q >&2)); then
       echo "  $f already live at STAGE5_REF (re-run after a partial upload)"; continue
     fi
     if ! git -C "$REPO" show "$BASE_REF:website_download/$f" | cmp -s - <($SSH -n $HOST "cat public_html/$f" 2> >(q >&2)); then
-      live="$(mktemp)"; $SSH -n $HOST "cat public_html/$f" > "$live" 2> >(q >&2)
+      live="$(mktemp)"
+      $SSH -n $HOST "cat public_html/$f" > "$live" 2> >(q >&2) \
+        || { rm -f "$live"; echo "REFUSED: could not reach live (ssh cat public_html/$f failed). Nothing was uploaded."; exit 4; }
       sum="$( { diff <(git -C "$REPO" show "$BASE_REF:website_download/$f") "$live" || true; } | md5)"; rm -f "$live"
       case "$f:$sum" in
         mba-admission-ip-university.php:04536f9696dd841513056757d4051836|best-btech-colleges-ipu.php:affcd5542da9e0766512bfc22fc917ed|BVP.php:40758b5694f791f431d29f81e5ef4270|explore-MSIT-and-MSI-janakpuri.php:982676faafb4ea1a97b2d5475b9d1642)
