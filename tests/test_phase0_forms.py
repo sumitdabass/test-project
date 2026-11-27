@@ -483,3 +483,17 @@ def test_rate_limited_submit_without_phone_is_not_saved(tmp_path):
 
 def test_loaded_at_session_wins_over_posted():
     assert _loaded_at(-1, -60) == -60
+
+
+# --- Final-review I3: app.js is cached 30 days; its URL must carry a version -------
+
+def test_app_js_reference_is_cache_busted():
+    refs = []
+    for p in WEB.rglob("*.php"):
+        if "/.private/" in str(p):
+            continue
+        refs += [(p.relative_to(WEB).as_posix(), m) for m in
+                 re.findall(r'src="[^"]*assets/js/app\.js[^"]*"', p.read_text(encoding="utf-8", errors="ignore"))]
+    assert refs, "no app.js reference found"
+    for rel, m in refs:
+        assert "app.js?v=20261127" in m, (rel, m)
