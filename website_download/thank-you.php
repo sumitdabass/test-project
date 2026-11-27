@@ -341,7 +341,7 @@ unset($_SESSION['enh_email'], $_SESSION['enh_phone']);
 <!-- ===== URGENT CALL BOX ===== -->
 <div class="container">
   <div class="ty-call-box">
-    <span class="ty-call-badge">&#9679; Lines Open Now</span>
+    <span class="ty-call-badge">&#9679; Free Helpline · Mon–Sat 9 AM–7 PM</span>
     <h2>Don't Wait — Call Us Right Now</h2>
     <p>Get <strong>instant answers</strong> on seat availability, cutoffs &amp; counselling steps. Our experts are available <strong>Mon–Sat, 9AM–7PM</strong>.</p>
     <a href="tel:+919899991342" class="ty-call-btn">
