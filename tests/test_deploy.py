@@ -169,9 +169,10 @@ def test_sitemap_patch_adds_only_missing_urls_offline(tmp_path):
     live = tmp_path / "sitemap.xml"; live.write_text(SITEMAP_FIXTURE)
     r = bash(SITEMAP_PATCH, env={"LIVE_SRC": str(live)})
     assert r.returncode == 0, r.stdout + r.stderr
-    assert "adding 10 of 11" in r.stdout
+    assert "adding 9 of 10" in r.stdout
     assert "DRY RUN" in r.stdout
-    assert r.stdout.count("> <loc>https://ipu.co.in/") == 10
+    assert r.stdout.count("> <loc>https://ipu.co.in/") == 9
+    assert "top-btech-colleges-ipu-comparison" not in r.stdout
     assert "> <loc>https://ipu.co.in/cuet-bba-admission-ipu.php" not in r.stdout
     assert live.read_text() == SITEMAP_FIXTURE      # source untouched
 
