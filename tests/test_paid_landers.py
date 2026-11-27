@@ -198,18 +198,22 @@ def test_no_organic_page_links_to_lp():
 
 def test_in_hours_primary_is_call_button(open_srv):
     _, page = _get(open_srv, LANDERS["mba-admission"])
-    primary = re.search(r'<a class="lp-call lp-primary"[^>]*>.*?</a>', page, re.S).group(0)
+    primary = re.search(r'<a class="[^"]*\blp-primary\b[^"]*"[^>]*>.*?</a>', page, re.S).group(0)
     assert 'href="tel:+919899991342"' in primary and 'data-cta-src="lp-hero"' in primary
     assert "Call Now: 9899991342" in _text(primary)
+    assert "lp-call" in re.search(r'class="([^"]*)"', primary).group(1).split()
     assert "Lines open 9 AM" not in page
 
 
 def test_out_of_hours_primary_is_request_callback(closed_srv):
     for path in LANDERS.values():
         _, page = _get(closed_srv, path)
-        primary = re.search(r'<a class="lp-call lp-primary"[^>]*>.*?</a>', page, re.S).group(0)
+        primary = re.search(r'<a class="[^"]*\blp-primary\b[^"]*"[^>]*>.*?</a>', page, re.S).group(0)
         assert "Request a Callback" in _text(primary)
         assert 'href="#enquiry-form"' in primary and 'data-cta-src="lp-hero-enquire"' in primary
+        # navy fill, not the orange call style (orange is reserved for call buttons)
+        cls = re.search(r'class="([^"]*)"', primary).group(1).split()
+        assert "lp-callback" in cls and "lp-call" not in cls, cls
         assert "Lines open 9 AM Monday" in page
         # the number stays visible as a secondary hero call link
         first_tel = _tel_links(page)[0]
@@ -225,7 +229,7 @@ def test_clock_cannot_be_set_by_a_request(real_srv):
     fake = SUNDAY_11 if open_now else MONDAY_10
     _, page = _get(real_srv, f"lp/mba-admission.php?IPU_LP_NOW={fake}&lp_now={fake}",
                    headers={"IPU_LP_NOW": fake, "X-IPU-LP-NOW": fake, "Cookie": f"IPU_LP_NOW={fake}"})
-    primary = re.search(r'<a class="lp-call lp-primary"[^>]*>.*?</a>', page, re.S).group(0)
+    primary = re.search(r'<a class="[^"]*\blp-primary\b[^"]*"[^>]*>.*?</a>', page, re.S).group(0)
     assert ("tel:" in primary) == open_now
 
 
@@ -269,3 +273,12 @@ def test_base_nav_shares_sticky_bar_and_listener_partials():
     tpl = (WEB / "include" / "templates" / "paid-lander.php").read_text(encoding="utf-8")
     for part in ("sticky-cta-css.php", "sticky-cta.php", "cta-listener.php"):
         assert part in nav and part in tpl
+
+
+def test_callback_button_css_is_navy_and_call_css_orange():
+    css = (WEB / "include" / "templates" / "paid-lander.php").read_text(encoding="utf-8")
+    cb = re.search(r"a\.lp-callback\{([^}]*)\}", css).group(1)
+    assert "background:var(--ink)" in cb and "--action" not in cb
+    assert "--ink:#0d1b6e" in css and "--action:#ff7a1a" in css
+    call = re.search(r"a\.lp-call\{([^}]*)\}", css).group(1)
+    assert "background:var(--action)" in call

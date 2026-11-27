@@ -139,6 +139,11 @@ include __DIR__ . '/../base-head.php';
   @media(min-width:900px){a.lp-call{max-width:420px}}
   a.lp-call--ghost{background:transparent;color:#fff;border:1.5px solid rgba(255,255,255,.6);box-shadow:none;min-height:48px;font-size:16px;margin-top:10px}
   a.lp-call--ghost:hover{background:rgba(255,255,255,.08);color:#fff}
+  /* out-of-hours primary: navy fill (orange is reserved for call buttons) */
+  a.lp-callback{display:flex;align-items:center;justify-content:center;width:100%;min-height:56px;padding:14px 18px;border-radius:10px;
+    background:var(--ink);color:#fff;border:2px solid #fff;font-weight:800;font-size:18px;text-decoration:none;box-shadow:var(--ipu-cta-shadow)}
+  a.lp-callback:hover{background:#1a2a8a;color:#fff}
+  @media(min-width:900px){a.lp-callback{max-width:420px}}
   .lp-hours{font-size:14px;color:rgba(255,255,255,.8);margin:8px 0 0}
   .lp-hours strong{color:var(--ipu-amber)}
   .lp-disclosure{font-size:13px;line-height:1.5;color:rgba(255,255,255,.78);margin:10px 0 0;padding-top:10px;border-top:1px solid rgba(255,255,255,.18)}
@@ -205,7 +210,7 @@ include __DIR__ . '/../base-head.php';
       <a class="lp-call lp-primary" href="tel:<?= IPU_LP_PHONE_TEL ?>" data-cta-src="lp-hero"><?= lp_phone_svg(22) ?> Call Now: <?= IPU_LP_PHONE_SHOW ?></a>
       <p class="lp-hours">Mon&ndash;Sat, 9 AM&ndash;7 PM</p>
 <?php else: ?>
-      <a class="lp-call lp-primary" href="#enquiry-form" data-cta-src="lp-hero-enquire">Request a Callback</a>
+      <a class="lp-callback lp-primary" href="#enquiry-form" data-cta-src="lp-hero-enquire">Request a Callback</a>
       <p class="lp-hours"><strong>Lines open 9 AM <?= lp_e($lp_hours['reopens']) ?>.</strong> Leave your number and we will call you then. Mon&ndash;Sat, 9 AM&ndash;7 PM</p>
       <a class="lp-call lp-call--ghost" href="tel:<?= IPU_LP_PHONE_TEL ?>" data-cta-src="lp-hero"><?= lp_phone_svg(18) ?> <?= IPU_LP_PHONE_SHOW ?></a>
 <?php endif; ?>
