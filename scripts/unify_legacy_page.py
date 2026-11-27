@@ -144,7 +144,7 @@ def convert(src):
     row_start = rm.end() - len(re.search(r'<div class="row[^"]*">$', container[:rm.end()]).group(0))
     row_end = _find_balanced(container, row_start, "div")
     row_inner = container[rm.end():row_end - len("</div>")]
-    c8 = re.match(r'\s*<div class="col-lg-8">', row_inner)
+    c8 = re.match(COMMENTS + r'\s*<div class="col-lg-8">', row_inner, re.S)
     if not c8:
         raise ConvertError("no col-lg-8 content column")
     c8_end = _find_balanced(row_inner, row_inner.index("<div", c8.start()), "div")
@@ -219,7 +219,7 @@ def _unwrap_blog_details(content):
     """Replace every top-level <div|article class="blog-details"> node by its inner HTML (siblings stay in place)."""
     out = []
     for kind, raw in top_level_nodes(content):
-        m = re.match(r'<(div|article) class="blog-details">(.*)</\1>\s*$', raw, re.S)
+        m = re.match(r'<(div|article) class="blog-details(?: blog-content)?">(.*)</\1>\s*$', raw, re.S)
         out.append(m.group(2) if (kind == "el" and m) else raw)
     return "".join(out)
 

@@ -1,0 +1,80 @@
+# Decision memo: two MABS pages (consolidate or keep both)
+
+Prepared 2026-11-27 for the owner (Phase 1, Task 4). **Nothing in this memo has been carried out.** The 301 and the title change on `mabs-admission.php` are owner-gated (class C in `docs/seo/audits/2026-11-27/mba-pgdm-seo.md` §5).
+
+## The two pages
+
+| | Legacy PGDM page | `mabs-admission.php` |
+|---|---|---|
+| URL | `/maharaja-agrasen-business-school-one-of-the-best-PGDM-colleges-in-delhi.php` | `/mabs-admission.php` |
+| GSC, 16 months to 2026-09-30 | **16 clicks, 3,247 impr, CTR 0.49%, pos 9.56** | 2 clicks, 607 impr, CTR 0.33%, pos 11.78 |
+| Size | ~454 body words (615 in the crawl) | ~1,115 words |
+| In sitemap | no (Task 8 adds it through the live-patch list) | yes |
+| JSON-LD | none | CollegeOrUniversity, FAQ 5/5, BreadcrumbList |
+| Inbound links (files on disk today) | `ipu-colleges-list.php`, `maims-delhi-fees-courses.php` | `don-bosco-admission.php`, `ndim-admission.php`, `sgtbimit-admission.php`, `llms.txt` (2 entries) |
+| State after Task 4 | unified shell, no IPU trust bar, sourced "What a PGDM is" section, link to `/mba-vs-pgdm.php` | unchanged |
+
+Metrics: `docs/seo/audits/2026-11-27/mba-pgdm-seo.md` (§2 page map, §0 finding 3), from the GSC export to 2026-09-30. They are measured, not estimated.
+
+## What each page actually says
+
+The plan assumed `mabs-admission.php` might cover MABS's IPU-affiliated programmes. **It does not.** It describes the same thing as the legacy page, the institute's own PGDM:
+- H1: "MABS Admission 2026 – Maharaja Agrasen Business School PGDM".
+- Body: "AICTE-approved PGDM programme", with admission "independent of the IPU counselling system" (CAT / MAT / XAT / CMAT / ATMA).
+- There is no IPU programme on it anywhere.
+
+MABS also does not appear on GGSIPU's official 2026 MBA (code 101) vacancy list (24 rows, 12.09.2026, held in `website_download/include/data/mba-2026-official.php`). **[INFERENCE]** MABS runs PGDM only, so there is no separate IPU-programme intent for a second page to serve.
+
+So the two URLs compete for one intent: "MABS" / "MABS PGDM" / "MABS admission".
+
+Problems on `mabs-admission.php` that need fixing whatever is decided:
+- The title says "IPU PGDM Business School". PGDM is an AICTE diploma, not an IPU programme.
+- The page states "recognised by the Association of Indian Universities (AIU)" in its body and in its FAQ JSON-LD. The research says this needs checking on aiu.ac.in, and it has not been checked.
+- The address is given as "PSP Area, Rohini". The research (Careers360) gives "Rohini Sec-22". The institute should confirm which is right.
+
+## Options
+
+**A. Keep both and cross-link (no redirect).**
+- The legacy page stays the main MABS page.
+- `mabs-admission.php` gets a link to the legacy page, and its 3 inbound links plus llms.txt are pointed at the legacy URL.
+- The title of `mabs-admission.php` is corrected.
+- Risk: lowest. Cost: the two pages keep splitting impressions, and the weaker one keeps a misleading title until it is fixed.
+
+**B. Give each page its own intent (legacy = PGDM, `mabs-admission.php` = IPU-affiliated programmes).**
+- Not viable. MABS has no IPU programme to describe (see above). Rewriting the page around something that does not exist would be inaccurate.
+
+**C. Merge, then 301 `mabs-admission.php` to the legacy URL. (recommended)**
+1. Move the useful content of `mabs-admission.php` into the legacy page, **below** the existing content, only after checking each fact against a source: specialisations, the admission process, facilities, and the FAQ. Drop the AIU claim unless it is verified on aiu.ac.in.
+2. Add BreadcrumbList and FAQPage JSON-LD to the legacy page. It has none today, so this is new schema and does not change any existing schema.
+3. Repoint the 3 internal links and both llms.txt entries to the legacy URL.
+4. In the sitemap, swap `mabs-admission.php` out for the legacy URL. The legacy URL itself goes in with Task 8.
+5. Add **one** 301 line to `.htaccess`, an additive edit (never a wholesale replacement): `mabs-admission.php` to the legacy URL.
+- Risk: low.
+  - The redirect source has 2 clicks in 16 months.
+  - The target keeps its URL, title and H1, and has 5x the impressions and the better position.
+  - Rollback is to delete the one `.htaccess` line.
+
+## Recommendation
+
+**Option C, done after the Phase 1 deploy (Task 8) is live and before mid-December.**
+
+Why:
+- The research puts PGDM enquiries at their peak from December to March (`mba-pgdm-market.md` §2.4). One strong MABS page should be in place for that window rather than two half-pages splitting it.
+- The page that is kept is the one with the impressions (3,247 at 9.56 against 607 at 11.78).
+- Nothing on the ranking page changes except additions below its existing content.
+
+If you do not want a redirect, use Option A, but still fix the "IPU PGDM" title on `mabs-admission.php`. That title change is also owner-gated.
+
+Before step 1 of Option C, measure: take a GSC snapshot of both URLs (queries + pages, last 3 months) and save it to `seo/baselines/2026-12-wave1/`. Then compare again 4 weeks after the redirect.
+
+## Not decided here (open facts)
+
+- **MABS fee.** Careers360's 2027 page says Rs 8.9 lakh, another snippet says Rs 12.98 lakh. Neither is official, so neither page quotes a fee. The institute needs to confirm it.
+- **Existing unsourced claims on the legacy page.** These were left untouched under the SEO-safety rule: the first-batch packages (Rs 5 / 8 / 15 / 22 LPA), the "Rs 1.2 Crore" group package, and "Google, Amazon, Meta" in the FAQ. They should be verified or removed in the merge pass. Removing them is an owner decision.
+
+## Owner sign-off
+
+- [ ] Option C approved (merge + 301 `mabs-admission.php` -> legacy URL) / [ ] Option A instead (keep both, cross-link, fix title)
+- [ ] Title fix on `mabs-admission.php` approved (remove "IPU")
+
+Signed: ______________________ (Sumit)   Date: ____________

@@ -19,17 +19,16 @@ include_once("include/form-handler.php");
 <?php
 $hero_h1 = 'Maharaja Agrasen Business School (MABS): One of the Best PGDM Colleges in Delhi';
 $hero_show_form = false;
+$hero_show_enquire = true;
+$show_trust_bar = false; // PGDM is not a GGSIPU programme: no IPU trust bar on this page
 include __DIR__ . '/include/components/page-hero.php';
 ?>
 
 <!-- ================= Blog Content ================= -->
-<section class="blog-wrapper pt-100 pb-100">
-    <div class="container">
-        <div class="row justify-content-center">
+<div class="ipu-body">
 
-            <!-- Main Content -->
-            <div class="col-lg-8">
-                <article class="blog-details blog-content">
+  <div class="ipu-body__intro">
+                
 
                     <?php webp_img('assets/images/blog7.jpg', 'MABS Campus', 'img-fluid rounded mb-40', true); ?>
 
@@ -173,17 +172,29 @@ include __DIR__ . '/include/components/page-hero.php';
                         </a>
                     </div>
 
-                </article>
-            </div>
+                
+            
+  </div>
 
-            <!-- Sidebar -->
-            <div class="col-lg-4">
-                <?php include __DIR__ . '/include/components/sidebar-enquiry.php'; ?>
-            </div>
+  <div class="ipu-body__aside">
+    <?php include __DIR__ . '/include/components/sidebar-enquiry.php'; ?>
+  </div>
 
-        </div>
-    </div>
-</section>
+  <div class="ipu-body__rest">
+<?php $cta_card = true; include 'include/components/cta-strip.php'; ?>
+
+<h2>What a PGDM is (and how it differs from IPU MBA)</h2>
+
+<p>A PGDM (Post Graduate Diploma in Management) is a diploma awarded by an AICTE-approved autonomous institute. It is not a GGSIPU programme: MABS runs its own PGDM admissions, and the seats are not filled through GGSIPU (IP University) counselling. Sources: <a href="https://gim.ac.in/blog/pgdm-vs-mba-in-india-differences-salary-recognition-career-scope/" target="_blank" rel="noopener">GIM, PGDM vs MBA</a>; <a href="https://www.collegedekho.com/articles/is-pgdm-equal-to-mba/" target="_blank" rel="noopener">CollegeDekho, Is PGDM equal to MBA?</a></p>
+
+<p>For the 2027-29 batch, MABS lists CAT, XAT, CMAT, ATMA, MAT and GMAT as accepted exams, with selection through WAT, GD and PI (source: <a href="https://www.careers360.com/mba/articles/mabs-pgdm-admission-2027-open" target="_blank" rel="noopener">Careers360, MABS PGDM admission 2027</a>, updated 13 Oct 2026). Exams, cut-offs and fees are set by each institute, so confirm them with MABS before you apply.</p>
+
+<p>The calendars are different too. PGDM applications usually run from about September to March, with GD/PI rounds from December to April, while IPU MBA counselling runs from June to September. Whether a PGDM is treated as equal to an MBA for a PhD or a government post depends on AIU equivalence, which you should check on <a href="https://www.aiu.ac.in/" target="_blank" rel="noopener">aiu.ac.in</a> for the specific institute.</p>
+
+<p>Not sure which route suits your score? Read our <a href="/mba-vs-pgdm.php">MBA vs PGDM comparison</a>, or see the <a href="/mba-admission-ip-university.php">IPU MBA admission guide</a> for the GGSIPU route.</p>
+  </div>
+
+</div>
 
 <?php
 $related_pages = [

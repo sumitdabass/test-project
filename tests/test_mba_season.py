@@ -262,3 +262,61 @@ def test_quota_body_usms_has_no_mq_after_first_200_words():
         pat = rf"<{tag}\b[^>]*>(.*?)</{tag}>"
         assert re.findall(pat, src, re.S) == re.findall(pat, _base(QUOTA), re.S), tag
     assert re.search(r'<meta name="description" content="(.*?)"', src)[1] == re.search(r'<meta name="description" content="(.*?)"', _base(QUOTA))[1]
+
+
+# ---------- Task 4: MABS PGDM page on the unified shell ----------
+
+MABS = "maharaja-agrasen-business-school-one-of-the-best-PGDM-colleges-in-delhi.php"
+MABS_BASE = "5193239"  # HEAD at the start of Task 4
+MABS_TRUST_LINE = "$show_trust_bar = false; // PGDM is not a GGSIPU programme: no IPU trust bar on this page\n"
+
+
+def _mabs_base():
+    return subprocess.run(["git", "show", f"{MABS_BASE}:website_download/{MABS}"], cwd=ROOT,
+                          capture_output=True, text=True, check=True).stdout
+
+
+def test_mabs_unified_shell_one_h1_one_form_no_trust_bar(server):
+    html = _get(server, MABS)
+    body = html.split("</head>")[-1]
+    assert 'class="ipu-body"' in body and "ipu-page-hero" in body
+    assert len(re.findall(r"<h1\b", body)) == 1
+    assert "Maharaja Agrasen Business School (MABS): One of the Best PGDM Colleges in Delhi" in body
+    assert len(re.findall(r'<form\b[^>]*action="[^"]*sendemail\.php"', html)) == 1
+    assert len(re.findall(r"<form\b", html)) == 1
+    assert "Students Graduated" not in body and "trust-bar" not in body      # trust-bar.php markup absent
+
+
+def test_mabs_pgdm_statement_below_first_200_words(server):
+    html = _get(server, MABS)
+    rest = html[html.index('<div class="ipu-body__rest">'):]
+    assert "What a PGDM is (and how it differs from IPU MBA)" in rest
+    assert "AICTE-approved" in rest and "not a GGSIPU programme" in rest
+    assert 'href="/mba-vs-pgdm.php"' in rest
+    for src in ("https://www.careers360.com/mba/articles/mabs-pgdm-admission-2027-open",
+                "https://gim.ac.in/blog/pgdm-vs-mba-in-india-differences-salary-recognition-career-scope/"):
+        assert src in rest
+
+
+def test_mabs_no_unsourced_fee_and_no_counsellor():
+    t = (WEB / MABS).read_text(encoding="utf-8")
+    for fee in ("8.9 lakh", "12.98", "8,90,000", "12,98,000"):
+        assert fee not in t
+    assert "counsellor" not in t.lower() and "counselor" not in t.lower()
+
+
+def test_mabs_head_and_first_200_words_unchanged():
+    cur, base = (WEB / MABS).read_text(encoding="utf-8"), _mabs_base()
+    assert cur.split("</head>")[0] == base.split("</head>")[0]          # title, meta, canonical byte-identical
+    assert _words(cur) == _words(base)
+
+
+def test_mabs_is_the_codemod_output_plus_two_additions():
+    """Shell conversion = unify_legacy_page.convert(base); the only hand edits are the trust-bar opt-out and the PGDM section."""
+    import importlib.util
+    spec = importlib.util.spec_from_file_location("unify_legacy_page", ROOT / "scripts" / "unify_legacy_page.py")
+    m = importlib.util.module_from_spec(spec); spec.loader.exec_module(m)
+    cur = (WEB / MABS).read_text(encoding="utf-8").replace(MABS_TRUST_LINE, "", 1)
+    start = cur.index("\n\n<h2>What a PGDM is")
+    end = cur.index("\n  </div>\n\n</div>", start)
+    assert m.convert(_mabs_base()) == cur[:start] + cur[end:]

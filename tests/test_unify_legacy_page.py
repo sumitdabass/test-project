@@ -189,3 +189,16 @@ def test_cta_card_is_emitted_even_when_there_is_only_one_section():
     out = convert(page)
     ib = out[out.index('<div class="ipu-body">'):]
     assert ib.count("cta-strip.php") == 1 and ib.index("sidebar-enquiry.php") < ib.index("cta-strip.php")
+
+
+def test_comment_before_content_column_and_blog_content_class_are_tolerated():
+    page = ARTICLE_PAGE.replace('<div class="col-lg-8">', '<!-- Main Content -->\n<div class="col-lg-8">', 1).replace(
+        '<article class="blog-details">', '<article class="blog-details blog-content">', 1)
+    out = convert(page)
+    assert "Main Content -->" not in out and "blog-content" not in out and "<article" not in out
+    assert out == convert(ARTICLE_PAGE)
+
+
+def test_unknown_extra_blog_details_class_is_not_unwrapped():
+    page = PAGE.replace('<div class="blog-details">', '<div class="blog-details other">', 1)
+    assert 'class="blog-details other"' in convert(page)
