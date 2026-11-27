@@ -22,7 +22,7 @@ q() { grep -v 'post-quantum\|store now\|server may need' || true; }
 
 URLS=(ipu-ba-llb-cutoff.php cuet-admission-ipu.php cuet-btech-admission-ipu.php cuet-bba-admission-ipu.php
       cuet-bcom-admission-ipu.php cuet-law-admission-ipu.php cuet-bjmc-admission-ipu.php cuet-ba-economics-admission-ipu.php
-      economics-admission-ip-university.php bvicam-admission.php top-btech-colleges-ipu-comparison.php)
+      economics-admission-ip-university.php bvicam-admission.php)  # top-btech-colleges-ipu-comparison.php excluded: no canonical, competes with B.Tech pages (spec §6 Phase 2 decision)
 LASTMOD="$(date +%Y-%m-%d)"
 
 WORK="$(mktemp -d)"; trap 'rm -rf "$WORK"' EXIT
