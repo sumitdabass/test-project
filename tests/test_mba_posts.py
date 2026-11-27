@@ -27,6 +27,7 @@ PAGES = [
     "is-cat-compulsory-for-ipu-mba.php",
     "ipu-mba-through-cuet-pg.php",
     "ipu-mba-counselling-rounds-explained.php",
+    "ipu-mba-application-form-guide.php",
 ]
 
 MONTHS = r"(?:Jan|Feb|Mar|Apr|May|Jun|Jul|Aug|Sep|Oct|Nov|Dec)[a-z]*\.?"
