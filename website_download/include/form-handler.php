@@ -14,6 +14,7 @@ require_once __DIR__ . '/helpers/phone-dedup.php';
 require_once __DIR__ . '/helpers/phone.php';
 require_once __DIR__ . '/helpers/lead-fallback.php';
 require_once __DIR__ . '/helpers/form-gates.php';
+require_once __DIR__ . '/helpers/tracking.php';
 // Ensure webp_img()/responsive_img() are defined for pages that call them.
 // Bridge until the Phase-2 base-head.php (which also include_once's this) ships; include_once dedupes.
 require_once __DIR__ . '/image-helper.php';
@@ -98,11 +99,16 @@ if ($_SERVER['REQUEST_METHOD'] === 'POST') {
             exit();
         }
 
-        // Capture UTM parameters if present
-        $utm_source   = htmlspecialchars($_POST['utm_source']   ?? $_GET['utm_source']   ?? '', ENT_QUOTES, 'UTF-8');
-        $utm_medium   = htmlspecialchars($_POST['utm_medium']   ?? $_GET['utm_medium']   ?? '', ENT_QUOTES, 'UTF-8');
-        $utm_campaign = htmlspecialchars($_POST['utm_campaign'] ?? $_GET['utm_campaign'] ?? '', ENT_QUOTES, 'UTF-8');
+        // gclid + utm_* (filled by app.js; falls back to this request's / the referring page's
+        // query). Control chars stripped, <= 200 chars, HTML-escaped.
         $page_url     = htmlspecialchars(ipu_strip_form_error((string)($_POST['page_url'] ?? $_SERVER['HTTP_REFERER'] ?? '')), ENT_QUOTES, 'UTF-8');
+        $tracking     = ipu_tracking_fields($_POST, (string)($_SERVER['REQUEST_URI'] ?? ''));
+        if ($tracking['gclid'] === '' && $tracking['utm_source'] === '') {
+            $tracking = ipu_tracking_fields($_POST, (string)($_POST['page_url'] ?? $_SERVER['HTTP_REFERER'] ?? ''));
+        }
+        $utm_source   = $tracking['utm_source'];
+        $utm_medium   = $tracking['utm_medium'];
+        $utm_campaign = $tracking['utm_campaign'];
 
         // Build email — strip CR/LF from header-bound fields to prevent header injection
         $subject_name   = str_replace(["\r", "\n"], ' ', $name);
@@ -115,9 +121,7 @@ if ($_SERVER['REQUEST_METHOD'] === 'POST') {
         $body .= "Email: $email\r\n";
         $body .= "Course: $course\r\n";
         $body .= "Source Page: $page_url\r\n";
-        if ($utm_source)   $body .= "UTM Source: $utm_source\r\n";
-        if ($utm_medium)   $body .= "UTM Medium: $utm_medium\r\n";
-        if ($utm_campaign) $body .= "UTM Campaign: $utm_campaign\r\n";
+        $body .= ipu_tracking_mail_lines($tracking);
         $body .= "Time: " . date('Y-m-d H:i:s') . "\r\n";
 
         $headers  = "From: noreply@ipu.co.in\r\n";
@@ -139,7 +143,7 @@ if ($_SERVER['REQUEST_METHOD'] === 'POST') {
             'medium'   => $utm_medium,
             'campaign' => $utm_campaign,
             'page'     => $page_url,
-        ]);
+        ] + $tracking);
 
         $ch = curl_init('https://script.google.com/macros/s/AKfycbz_8geQQfgTGW5FT6kVahb7KeVGh0EGyIBzKvwcISjqA0ZN7GhALp9jXqTGN0iqiQaQvw/exec');
         curl_setopt_array($ch, [

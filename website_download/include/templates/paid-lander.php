@@ -83,6 +83,7 @@ if (!function_exists('lp_e')) {
     </div>
     <input type="hidden" name="page_url" value="<?= lp_e($_SERVER['REQUEST_URI'] ?? '') ?>">
     <input type="hidden" name="form_loaded_at" value="">
+    <?php require_once __DIR__ . '/../helpers/tracking.php'; ipu_tracking_inputs(); ?>
     <input type="hidden" name="course" value="<?= lp_e($course) ?>">
     <label class="lp-sr" for="<?= lp_e($id) ?>-name">Full name</label>
     <input class="ipu-input lp-input" id="<?= lp_e($id) ?>-name" type="text" name="name" placeholder="Full Name" required autocomplete="name">
@@ -319,6 +320,6 @@ include __DIR__ . '/../base-head.php';
 
 <?php include __DIR__ . '/../components/sticky-cta.php'; ?>
 <?php include __DIR__ . '/../components/cta-listener.php'; ?>
-<script src="/assets/js/app.js?v=20261127" defer></script>
+<script src="/assets/js/app.js?v=20261128" defer></script>
 </body>
 </html>

@@ -372,3 +372,54 @@ window.ipuNormalizePhone = function (str) {
 document.querySelectorAll('form.enquiry-form input[name="form_loaded_at"]').forEach(function (el) {
   el.value = Math.floor(Date.now() / 1000);
 });
+
+// ===== Lead attribution (gclid / UTM) =====
+// Fill the hidden gclid + utm_* inputs on every enquiry form. Source order: the
+// first-touch copy kept in sessionStorage (so a visitor who lands with ?gclid= and
+// then browses still submits it), else this URL's query; gclid falls back to the
+// _gcl_aw cookie (GCL.<timestamp>.<gclid>). A form that lacks the inputs (e.g. the
+// index.php hero form) gets them added here. Storage access can throw: guarded.
+(function () {
+  var KEYS = ['gclid', 'utm_source', 'utm_medium', 'utm_campaign', 'utm_term'];
+  var STORE = 'ipu_attr';
+  var vals = {};
+  var stored = null;
+  try { stored = JSON.parse(sessionStorage.getItem(STORE) || 'null'); } catch (e) { stored = null; }
+  if (stored && typeof stored === 'object') {
+    KEYS.forEach(function (k) { vals[k] = typeof stored[k] === 'string' ? stored[k].slice(0, 200) : ''; });
+  } else {
+    var q = null;
+    try { q = new URLSearchParams(window.location.search); } catch (e) { q = null; }
+    var any = false;
+    KEYS.forEach(function (k) {
+      var v = q && q.get(k) ? String(q.get(k)).slice(0, 200) : '';
+      vals[k] = v;
+      if (v) any = true;
+    });
+    if (any) {
+      try { sessionStorage.setItem(STORE, JSON.stringify(vals)); } catch (e) { /* storage blocked */ }
+    }
+  }
+  if (!vals.gclid) {
+    var m = String(document.cookie || '').match(/(?:^|;\s*)_gcl_aw=([^;]*)/);
+    if (m) {
+      var raw = m[1];
+      try { raw = decodeURIComponent(raw); } catch (e) { /* keep raw */ }
+      var parts = raw.split('.');
+      if (parts.length >= 3) vals.gclid = parts.slice(2).join('.').slice(0, 200);
+    }
+  }
+  document.querySelectorAll('form.enquiry-form').forEach(function (form) {
+    KEYS.forEach(function (k) {
+      var el = form.querySelector('input[name="' + k + '"]');
+      if (!el) {
+        el = document.createElement('input');
+        el.type = 'hidden';
+        el.name = k;
+        form.appendChild(el);
+      }
+      if (vals[k]) el.value = vals[k];
+    });
+  });
+})();
+// ===== end lead attribution =====

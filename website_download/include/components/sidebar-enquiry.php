@@ -52,6 +52,7 @@ $enquiry_error = ipu_page_form_error($form_error ?? null);
       </div>
       <input type="hidden" name="page_url" value="<?= htmlspecialchars($_SERVER['REQUEST_URI'] ?? '') ?>">
       <input type="hidden" name="form_loaded_at" value="">
+      <?php require_once __DIR__ . '/../helpers/tracking.php'; ipu_tracking_inputs(); ?>
 
       <input class="ipu-input" type="text"  name="name"  placeholder="Full Name"           required autocomplete="name">
       <input class="ipu-input" type="tel"   name="phone" placeholder="Phone Number"        required inputmode="tel" autocomplete="tel" maxlength="20">

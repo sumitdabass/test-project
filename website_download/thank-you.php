@@ -16,6 +16,13 @@ $email = $ty_real_lead ? ($_SESSION['enh_email'] ?? '') : '';
 $phone = $ty_real_lead ? ($_SESSION['enh_phone'] ?? '') : '';
 
 unset($_SESSION['enh_email'], $_SESSION['enh_phone']);
+
+// Enhanced conversions (spec G6): hashed server-side, phone as E.164 (+91XXXXXXXXXX), email
+// trimmed + lower-cased. Hashing here (not in the browser) puts the data on the same
+// form_submission push the Ads form tag fires on, and keeps plaintext PII out of the page.
+require_once __DIR__ . '/include/helpers/tracking.php';
+$ty_user_data = $ty_real_lead ? ipu_enhanced_user_data((string)$email, (string)$phone) : [];
+$ty_user_data_json = $ty_user_data ? json_encode($ty_user_data, JSON_HEX_TAG | JSON_HEX_APOS | JSON_HEX_QUOT | JSON_HEX_AMP) : '';
 ?>
 
 <title>Thank You – Enquiry Received | IPU Admission 2026 Helpline</title>
@@ -324,7 +331,7 @@ unset($_SESSION['enh_email'], $_SESSION['enh_phone']);
 
 <!-- Conversion tracked via GTM on thank-you pageview — gated on src=submit + one-shot session flag so honeypot/dedup redirects and reloads don't inflate counts -->
 <?php if ($ty_real_lead): ?>
-<script>window.dataLayer = window.dataLayer || []; dataLayer.push({'event': 'form_submission', 'page_type': 'thank-you'});</script>
+<script>window.dataLayer = window.dataLayer || []; dataLayer.push({'event': 'form_submission', 'page_type': 'thank-you'<?php if ($ty_user_data_json !== ''): ?>, 'enhanced_conversion_user_data': <?= $ty_user_data_json ?><?php endif; ?>});</script>
 <?php endif; ?>
 </head>
 <body>
@@ -462,34 +469,16 @@ unset($_SESSION['enh_email'], $_SESSION['enh_phone']);
 
 <?php include_once("include/base-footer.php"); ?>
 
-<!-- Enhanced Conversion Tracking -->
-<?php if($ty_real_lead && ($email || $phone)): ?>
+<!-- Enhanced Conversion Tracking: same hashed user data as on form_submission, kept as its own
+     event for the (paused) user-provided-data tag. No plaintext email/phone in the page. -->
+<?php if ($ty_user_data_json !== ''): ?>
 <script>
-const hashSHA256 = async (data) => {
-  const encoder = new TextEncoder();
-  const buffer = await crypto.subtle.digest('SHA-256', encoder.encode(data.trim().toLowerCase()));
-  return Array.from(new Uint8Array(buffer)).map(b => b.toString(16).padStart(2,'0')).join('');
-};
-(async function () {
-  const email = "<?php echo htmlspecialchars($email); ?>";
-  const phone = "<?php echo htmlspecialchars($phone); ?>";
-  const userData = {};
-  if(email) userData.email = await hashSHA256(email);
-  if(phone) userData.phone_number = await hashSHA256(phone);
-  if(Object.keys(userData).length){
-    // GTM dataLayer push for enhanced conversions — GTM tag listens for this
-    // event and forwards to Google Ads (AW-10900888879/IVcxCLiB87IbEK-6-c0o)
-    // with user_data attached. Replaces direct gtag() calls (gtag.js is not
-    // loaded — only GTM is — so the prior code threw ReferenceError and every
-    // enhanced conversion since the GTM-only migration was lost).
-    window.dataLayer = window.dataLayer || [];
-    dataLayer.push({
-      'event': 'enhanced_conversion',
-      'enhanced_conversion_user_data': userData,
-      'send_to': 'AW-10900888879/IVcxCLiB87IbEK-6-c0o'
-    });
-  }
-})();
+window.dataLayer = window.dataLayer || [];
+dataLayer.push({
+  'event': 'enhanced_conversion',
+  'enhanced_conversion_user_data': <?= $ty_user_data_json ?>,
+  'send_to': 'AW-10900888879/IVcxCLiB87IbEK-6-c0o'
+});
 </script>
 <?php endif; ?>
 

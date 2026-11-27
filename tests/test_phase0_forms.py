@@ -499,7 +499,7 @@ def test_app_js_reference_is_cache_busted():
                  re.findall(r'src="[^"]*assets/js/app\.js[^"]*"', p.read_text(encoding="utf-8", errors="ignore"))]
     assert refs, "no app.js reference found"
     for rel, m in refs:
-        assert "app.js?v=20261127" in m, (rel, m)
+        assert "app.js?v=20261128" in m, (rel, m)
 
 
 # --- Final-review minor 13: lead Source has no leftover form_error ------------------

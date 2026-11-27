@@ -192,6 +192,8 @@ The site's earlier setup used Google "website call metrics" (WCM, label `LvVmCJe
 
 Leave "Include user-provided data" **off** on the Ads tags and keep the user-data tag paused. It needs a code change first (phone in `+91…` format before hashing). A later phase will ask you to switch it on.
 
+That code change is Phase 1 Task 7b. Once it is deployed, follow **"G6 enhanced conversions (after Task 7b is live)"** at the end of this runbook.
+
 ## G7. Google Ads account hygiene (do now)
 
 1. **Auto-tagging:** Ads → **Admin** (gear) → **Account settings** → **Auto-tagging** → tick **Tag the URL that people click through from my ad** → Save.
@@ -233,3 +235,47 @@ If leads stop being counted, tags break or anything looks wrong after publishing
 - [ ] (right after Phase 0 deploy) G1 real-submit check with a number not used in 7 days: one `form_submission`, Ads form tag once
 - [ ] G3 checked whether Ads imports `phone_clicks` as Primary before pausing
 - [ ] G5 call option chosen: 1 / 2 / 3; tel-tap set to Secondary BEFORE the call tag is un-paused
+
+## G6 enhanced conversions (after Task 7b is live)
+
+**When:** only after the Phase 1 deploy that ships Task 7b is live. Check first: open `https://ipu.co.in/assets/js/app.js?v=20261128` and search the page for `Lead attribution`. If it is not there, stop.
+
+**What the website now sends.** On `/thank-you.php`, after a real lead only, the `form_submission` push carries one extra value, `enhanced_conversion_user_data`, an object with up to two keys:
+
+| Key | Value |
+|---|---|
+| `sha256_phone_number` | SHA-256 of the phone in E.164 format, `+91` + 10 digits (for example `+919876543210`) |
+| `sha256_email_address` | SHA-256 of the email, trimmed and lower-cased (only when the visitor gave one) |
+
+The hashing is done on the server, so the page never contains the plain phone or email. The same object is also sent in a separate `enhanced_conversion` event right after, for the paused user-provided-data tag. You do not need that event.
+
+**Steps (GTM):**
+1. **Variables → New → Data Layer Variable.** Name: `DLV - enhanced_conversion_user_data`. Data Layer Variable Name: `enhanced_conversion_user_data`. Version 2. Save.
+2. **Variables → New → User-Provided Data.** Name: `UPD - lead`. Type: **Code**. In the Code field, pick a **Custom JavaScript** variable you create with this content (name it `CJS - UPD lead`):
+   ```
+   function () { return {{DLV - enhanced_conversion_user_data}} || undefined; }
+   ```
+   Save. (Use **Code**, not "Manual configuration": the values are already hashed, and the keys `sha256_phone_number` / `sha256_email_address` are the names Google expects for pre-hashed data.)
+3. **Tags →** the Google Ads Conversion Tracking tag with label `IVcxCLiB87IbEK-6-c0o` (the form conversion, firing on `CE - form_submission` since G1) → tick **Include user-provided data from your website** → choose `UPD - lead` → Save.
+4. Leave the old paused "user-provided data" tag paused. Do not un-pause it.
+5. **Google Ads → Goals → Settings → Enhanced conversions for web**: turn it **on**, method **Google Tag Manager**, accept the customer data terms.
+6. Publish (see G8). Version name: `Phase 1: enhanced conversions on form lead`.
+
+**Verify:**
+1. GTM **Preview** on `https://ipu.co.in/BPIT.php`, submit the form with a real number that has not been used in the last 7 days (the site blocks repeats).
+2. On the thank-you page, click the `form_submission` event in Tag Assistant → **Variables**: `DLV - enhanced_conversion_user_data` shows an object with `sha256_phone_number` (64 hex characters). No plain phone number anywhere.
+3. Same event → **Tags Fired**: the form conversion tag fired once. Click it: "User-provided data" is listed.
+4. Optional cross-check on your laptop: `printf '+91XXXXXXXXXX' | shasum -a 256` (your test number) gives the same 64 characters.
+5. Google Ads → Goals → Conversions → the form action → **Diagnostics** tab: within 2–3 days it should say enhanced conversions are recording. "No user data" means step 3 is wrong; "Formatting issues" means tell me.
+
+**Rollback:** untick "Include user-provided data" on the tag and publish. Leads keep counting as before.
+
+### Lead Sheet: new columns (owner check)
+
+Every lead posted to the Google Sheet (the Apps Script web app that `sendemail.php` and `include/form-handler.php` call) now carries five extra keys: `gclid`, `utm_source`, `utm_medium`, `utm_campaign`, `utm_term` (empty when unknown). The lead email shows them as `GCLID:` and `UTM:` lines when present.
+
+Please open the Apps Script (Sheet → **Extensions → Apps Script**) and check how it writes a row:
+- If it writes fixed keys (for example `data.name`, `data.phone`, …), the new keys are **ignored**: nothing breaks, but you will not see them in the Sheet. Add five columns with those headers and add `data.gclid`, `data.utm_source`, `data.utm_medium`, `data.utm_campaign`, `data.utm_term` to the row it appends, then **Deploy → Manage deployments → Edit → New version** (keep the same URL).
+- If it loops over all keys, they will be **appended** as new columns automatically; just check the header row.
+
+Either way, leads keep arriving; this only decides whether the attribution columns are visible. With `gclid` in the Sheet you can later compare lander leads with organic leads, and upload offline conversions if you want to.

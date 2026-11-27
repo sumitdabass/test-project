@@ -79,6 +79,7 @@
     </div>
     <input type="hidden" name="page_url" value="<?= htmlspecialchars($_SERVER['REQUEST_URI'] ?? '') ?>">
     <input type="hidden" name="form_loaded_at" value="">
+    <?php require_once __DIR__ . '/../include/helpers/tracking.php'; ipu_tracking_inputs(); ?>
     <h3 class="title">Enquire now</h3>
     <div class="input-box mt-10">
         <input type="text" name="name" required placeholder="Your Name" autocomplete="name" />

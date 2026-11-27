@@ -13,6 +13,7 @@ require_once __DIR__ . '/include/helpers/phone-dedup.php';
 require_once __DIR__ . '/include/helpers/phone.php';
 require_once __DIR__ . '/include/helpers/lead-fallback.php';
 require_once __DIR__ . '/include/helpers/form-gates.php';
+require_once __DIR__ . '/include/helpers/tracking.php';
 ob_start();
 if (session_status() === PHP_SESSION_NONE) { session_cache_limiter('public'); session_cache_expire(30); session_start(); }
 
@@ -119,6 +120,9 @@ if ($_SERVER["REQUEST_METHOD"] == "POST") {
 
     // Capture UTM & page source
     $page_url = htmlspecialchars(ipu_strip_form_error((string)($_POST['page_url'] ?? $_SERVER['HTTP_REFERER'] ?? '')), ENT_QUOTES, 'UTF-8');
+    // gclid + utm_* (filled by app.js; falls back to the page_url query). Control chars
+    // stripped, <= 200 chars, HTML-escaped. Only non-empty values reach the mail body.
+    $tracking = ipu_tracking_fields($_POST, (string)($_POST['page_url'] ?? ''));
 
     // Send email — strip CR/LF from header-bound fields to prevent header injection
     $subject_name   = str_replace(["\r", "\n"], ' ', $name);
@@ -131,6 +135,7 @@ if ($_SERVER["REQUEST_METHOD"] == "POST") {
     $message .= "Email: $email\r\n";
     $message .= "Course: $course\r\n";
     $message .= "Source: $page_url\r\n";
+    $message .= ipu_tracking_mail_lines($tracking);
     $message .= "Time: " . date('Y-m-d H:i:s') . "\r\n";
 
     $headers  = "From: noreply@ipu.co.in\r\n";
@@ -151,7 +156,7 @@ if ($_SERVER["REQUEST_METHOD"] == "POST") {
         'city'    => 'Website',
         'message' => $page_url,
         'source'  => 'ipu.co.in',
-    ]);
+    ] + $tracking);
 
     $ch = curl_init($url);
     curl_setopt_array($ch, [
@@ -173,6 +178,7 @@ if ($_SERVER["REQUEST_METHOD"] == "POST") {
         lead_fallback_save([
             'name' => $name, 'phone' => $phone, 'email' => $email,
             'course' => $course, 'source' => $page_url,
+        ] + $tracking + [
             'mail_ok' => (bool)$mail_ok, 'sheet_ok' => $sheet_ok, 'sheet_code' => $sheet_code,
         ], 'delivery_failure');
     }
