@@ -33,6 +33,13 @@ Watch: `ggsipu bba llb fees`, `ipu bba llb admission`; recheck 29 Jan and 12 Feb
 
 
 ## USAR + homepage (approved by Sumit 2026-09-30; go-live with the 1 Dec batch)
+
+**Homepage file ordering (added 2026-11-27, Phase 0 final review C1):** on 1 Dec upload the title-only homepage,
+`git show 916168b:website_download/index.php` (it has the title/meta below and nothing else new). Do **not** upload the
+working-tree `index.php` on 1 Dec: it carries Phase 0 form changes (error slot, maxlength 20, PGDM option, BPIT card)
+that need the Phase 0 helpers and handlers live first. That version ships later with its own step,
+`bash docs/ops/deploy-phase0-fixes.sh --homepage` then `--homepage --apply`, which refuses unless the live homepage
+title already equals the "Homepage after" title below and Phase 0 (`deploy-phase0-fixes.sh --apply`) is live.
 USAR: title/meta only (URL, canonical, H1, hero unchanged). Deviation from plan: "Fees" dropped from the title and meta because usar-admission.php has no sourced fee figure (same rule as the MBS page).
 
 USAR before (revert target):

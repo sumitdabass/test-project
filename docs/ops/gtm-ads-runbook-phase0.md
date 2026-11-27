@@ -32,7 +32,7 @@
 
 | dataLayer event | When | Extra values | Live? |
 |---|---|---|---|
-| `form_submission` | Only on `/thank-you.php?src=submit`, i.e. after a real lead was accepted. A direct visit to `/thank-you.php`, a spam/duplicate rejection or a reload does **not** send it (the "only once" reload guard arrives with the Phase 0 deploy). | `page_type` = `thank-you` | **Yes, live now** |
+| `form_submission` | On `/thank-you.php` after a real lead was accepted (today: `?src=submit`). A direct visit, a spam/duplicate rejection or a reload does **not** send it. After the Phase 0 deploy the page sends it exactly once per accepted lead, from a one-shot server flag, even when a double tap lands on `/thank-you.php` without `?src=submit`. | `page_type` = `thank-you` | **Yes, live now** |
 | `phone_click` | Every tap on a phone link | – | Yes, live now |
 | `cta_call` | Tap on a call button | `cta_src`, `page_path` | Fully tagged only **after the Phase 0 deploy** |
 | `cta_enquire` | Tap on an "Enquire" button | `cta_src`, `page_path` | Fully tagged only **after the Phase 0 deploy** |
@@ -43,7 +43,8 @@
 
 1. **G1, G2, G3: do now.** No website deploy needed, because `form_submission` is already live.
 2. **G7: do now** (Google Ads settings only).
-3. **G4: only after the Phase 0 deploy** (`docs/ops/deploy-phase0-fixes.sh` has run and you have checked the live site).
+3. **G4: only after the Phase 0 deploy** (`docs/ops/deploy-phase0-fixes.sh --apply` has run and you have checked the live site).
+3a. **Right after the Phase 0 deploy: the real-submit check in G1 ("After the Phase 0 deploy, mandatory").** Not optional.
 4. **G5: start the check now.** Switch over only when a duration-based call conversion is actually recording.
 5. **G8: publish** after each batch (you can publish G1–G3 the same day, and G4 later as a separate version).
 6. G6 (enhanced conversions) is **not part of Phase 0**. Do not switch it on yet: the phone number has to be in `+91…` format before it is hashed, and that code change has not been made.
@@ -76,7 +77,14 @@ Today the form conversion fires on **any** view of `/thank-you.php`: reloads, bo
 **Verify (GTM Preview):**
 - Visit `https://ipu.co.in/thank-you.php` directly (no `?src=`). Click the "DOM Ready" event, then "Window Loaded": the form conversion tag (`IVcxCLiB87IbEK-6-c0o`) must be under **Tags Not Fired**. There must be **no** `form_submission` event in the left list.
 - Visit `https://ipu.co.in/thank-you.php?src=submit`. A `form_submission` event appears on the left; click it: the form conversion tag is under **Tags Fired**, exactly **once**. (After the Phase 0 deploy, typing this address by hand may show no `form_submission`, because the page then only sends it once after a real form submit. That is correct; use the real-form test below instead.)
-- Best test: submit the real form on a course page with your own details. You land on `?src=submit`, the tag fires once, and the lead reaches the email and the Sheet. (Delete that test row from the Sheet afterwards. Using the same phone number again within 7 days is treated as a duplicate and will not fire, which is correct.)
+- Best test (before the deploy): submit the real form on a course page with your own details. You land on `?src=submit`, the tag fires once, and the lead reaches the email and the Sheet. (Delete that test row from the Sheet afterwards.) **Your number is now blocked as a duplicate for 7 days**: a second test with it shows no `form_submission`, which is correct and not a breakage. Keep a second number for the next check.
+
+**After the Phase 0 deploy, mandatory (the deploy script prints this too):** the script's own checks only prove that a direct visit fires nothing; only a real submit proves a real lead still fires.
+1. GTM → **Preview** → `https://ipu.co.in/BPIT.php` (any course page) → **Connect**.
+2. Submit the enquiry form with a valid mobile number **not used on the site in the last 7 days** (for example a family member's). Not your own number if you tested with it this week.
+3. Expect: you land on `/thank-you.php?src=submit`; Tag Assistant shows **one** `form_submission` event, and on it the Ads form tag (`IVcxCLiB87IbEK-6-c0o`) is under **Tags Fired**, exactly **once**; the lead email arrives.
+4. Reload the thank-you page: **no** new `form_submission`.
+5. Delete the test row from the Sheet. If step 3 shows no `form_submission`, roll back with the command the deploy script printed and tell me.
 
 **Verify (GA4 DebugView):** the `form_submission` event (or your GA4 form event) shows up once for the `?src=submit` visit and not for the direct visit.
 
@@ -97,6 +105,7 @@ Today the form conversion fires on **any** view of `/thank-you.php`: reloads, bo
 
 Each tap on a phone link fires **two** GA4 events: `phone_click` (correct) and `phone_clicks` (plural, fires on any link whose address contains "tel", including unrelated links such as "hotel"). Turn off the plural one.
 
+0. **Check first:** Google Ads → **Goals** → **Conversions** → **Summary**. Is there an action with source **Google Analytics (GA4)** that imports `phone_clicks` (plural)? If it is **Primary** (campaigns bid on it), first make sure the GTM phone-tap action (label `rtNZCIPY8rIbEK-6-c0o`) is **Primary** (open it → **Edit settings**), then set the `phone_clicks` import to **Secondary**. Only then pause the tag below; otherwise the campaigns lose their call signal overnight.
 1. GTM → **Tags** → open the **GA4 Event** tag with Event Name `phone_clicks` (plural).
 2. Three-dot menu (top right of the tag, or right-click in the tag list) → **Pause**. Pausing (not deleting) means you can undo it.
 3. Do **not** touch the GA4 Event tag `phone_click` (singular) or the Ads tag `rtNZCIPY8rIbEK-6-c0o`.
@@ -152,17 +161,18 @@ A tap on the phone number is not a call: people tap by accident, tap twice, or h
    - **Call length**: **30 seconds**.
    - Count: **One**. Attribution: Data-driven (default). Save.
    - Phone number on the site: `98999 91342`, country India.
-5. In GTM, there are already three **paused** "Google Ads Calls from Website Conversion" tags. Open each and compare its Conversion ID/label with the new action's tag details (Tag setup → Use Google Tag Manager). Update **one** of them to the new label and phone number (`9899991342`, country `IN`), un-pause it (three-dot menu → **Unpause**), trigger **All Pages**. Leave the other two paused.
-6. Also check **Ads → Assets → Calls**: a call asset in your Search ads can use **call reporting** with the same 30 s minimum ("Calls from ads"). That is allowed (it is Search, not Display).
-7. **Only once this action shows "Recording conversions"** (usually within a few days): open the phone-tap action (label `rtNZCIPY8rIbEK-6-c0o`) → **Edit settings** → set it to **Secondary**. It keeps reporting but stops steering bids.
+5. **Before un-pausing anything:** open the phone-tap action (label `rtNZCIPY8rIbEK-6-c0o`) → **Edit settings** → set it to **Secondary**, and make sure the new `Website call 30s+` action is **Primary**. Doing it in this order means there is never a moment when one call counts twice as Primary (tap + 30 s call). The tap action keeps reporting but stops steering bids. Expect fewer Primary conversions for the few days until the call action records; that is expected.
+6. In GTM, there are already three **paused** "Google Ads Calls from Website Conversion" tags. Open each and compare its Conversion ID/label with the new action's tag details (Tag setup → Use Google Tag Manager). Update **one** of them to the new label and phone number (`9899991342`, country `IN`), un-pause it (three-dot menu → **Unpause**), trigger **All Pages**. Leave the other two paused.
+7. Also check **Ads → Assets → Calls**: a call asset in your Search ads can use **call reporting** with the same 30 s minimum ("Calls from ads"). That is allowed (it is Search, not Display).
+8. Watch the action until it shows **"Recording conversions"** (usually within a few days). If it has not recorded anything after 7 days, set the phone-tap action back to **Primary** and go to Option 2.
 
-**Verify:** GTM Preview, the un-paused call tag fires on page load. On the live site (outside Preview) on a phone you arrived at through an ad click, the phone number on the page should show a Google forwarding number (that only happens for ad visitors). In Ads, the action status moves from "Unverified" to "Recording conversions".
+**Verify:** GTM Preview, the un-paused call tag fires on page load. On the live site (outside Preview) on a phone you arrived at through an ad click, the phone number on the page should show a Google forwarding number (that only happens for ad visitors). Check that **every** format on the page is replaced (`9899991342`, `98999 91342`, `+91-9899991342`); a format left unreplaced sends calls that are never counted. In Ads, the action status moves from "Unverified" to "Recording conversions".
 
 ### Option 2: the existing WCM call tracking
 
 The site's earlier setup used Google "website call metrics" (WCM, label `LvVmCJeut7IaEK-6-c0o`), which is exactly the paused call tags in GTM.
 1. Google Ads → **Goals → Conversions → Summary**: is there an action with source **Calls from website** (or label `LvVmCJeut7IaEK-6-c0o`)? Open it.
-2. Does it show call **duration** and the page the call came from (Ads → Campaigns → **Reports** → predefined reports → **Call details**)? If yes, set its call length to **30 seconds**, Count **One**, un-pause the matching GTM tag as in Option 1 step 5, then do Option 1 step 7.
+2. Does it show call **duration** and the page the call came from (Ads → Campaigns → **Reports** → predefined reports → **Call details**)? If yes, set its call length to **30 seconds**, Count **One**, do Option 1 step 5 (tap action to Secondary) first, then un-pause the matching GTM tag as in Option 1 step 6.
 3. If the account has no such reports, or it is the same forwarding-number feature that is not available in India, go to Option 3.
 
 ### Option 3 (fallback): count taps once and check them against your phone weekly
@@ -220,4 +230,6 @@ If leads stop being counted, tags break or anything looks wrong after publishing
 - [ ] G7 auto-tagging, URL suffix, Search Partners + Display off, Presence India
 - [ ] G8 publish v23 with note
 - [ ] (after Phase 0 deploy) G4 `cta_src` variable, `cta_call` / `cta_enquire` triggers and GA4 tags, custom dimension; publish
-- [ ] G5 call option chosen: 1 / 2 / 3; tel-tap set to Secondary once a 30 s call action records
+- [ ] (right after Phase 0 deploy) G1 real-submit check with a number not used in 7 days: one `form_submission`, Ads form tag once
+- [ ] G3 checked whether Ads imports `phone_clicks` as Primary before pausing
+- [ ] G5 call option chosen: 1 / 2 / 3; tel-tap set to Secondary BEFORE the call tag is un-paused

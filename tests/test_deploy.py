@@ -130,6 +130,7 @@ def test_phase0_uploads_helpers_before_handlers_before_thank_you_and_includes():
 
 def test_phase0_header_records_owner_deploy_order():
     head = PHASE0.read_text().split("set -euo pipefail")[0]
+    head = head[head.index("OWNER DEPLOY ORDER"):]
     order = ["deploy-stage3-banner-pages.sh", "deploy-stage4-double-h1-pages.sh", "deploy-stage5-backlog-pages.sh",
              "deploy-phase0-fixes.sh", "patch-live-sitemap-phase0.sh", "patch-live-llms-phase0.sh"]
     idx = [head.index(s) for s in order]
@@ -236,3 +237,206 @@ def test_rollback_restores_thank_you_first(tmp_path):
     assert r.returncode == 0, r.stdout + r.stderr
     sent = [l.split()[-2] for l in log.read_text().splitlines()]
     assert sent[0] == "thank-you.php" and sorted(sent) == sorted(["a.php", "include/form-handler.php", "thank-you.php", "sendemail.php"])
+
+
+
+# --- Final-review I1/I2/C1/I4: deploy scripts upload only with --apply, only from the pinned ref ---------
+
+FAKE_SSH = r"""#!/usr/bin/env python3
+import os, subprocess, sys
+open(os.environ["FAKE_LOG"], "a").write("SSH " + sys.argv[-1] + "\n")
+sys.exit(subprocess.run(["sh", "-c", sys.argv[-1]], cwd=os.environ["FAKE_LIVE"]).returncode)
+"""
+FAKE_RSYNC = r"""#!/usr/bin/env python3
+import os, shutil, sys
+args = sys.argv[1:]
+open(os.environ["FAKE_LOG"], "a").write("RSYNC cwd=" + os.getcwd() + " " + " ".join(args) + "\n")
+files, i = [], 0
+while i < len(args):
+    a = args[i]
+    if a == "-e": i += 2; continue
+    if not a.startswith("-"): files.append(a)
+    i += 1
+dest = os.path.join(os.environ["FAKE_LIVE"], files.pop().split(":", 1)[1])
+for f in files:
+    os.makedirs(os.path.dirname(os.path.join(dest, f)), exist_ok=True)
+    shutil.copy(f, os.path.join(dest, f))
+"""
+FAKE_CURL = r"""#!/usr/bin/env python3
+import os, sys
+args = sys.argv[1:]
+url = next((a for a in args if a.startswith("http")), "")
+open(os.environ["FAKE_LOG"], "a").write("CURL " + url + "\n")
+body = ""
+if url.rstrip("/").endswith("fake.invalid") and os.environ.get("FAKE_HOME"):
+    body = open(os.environ["FAKE_HOME"]).read()
+sys.stdout.write(body)
+if "-w" in args: sys.stdout.write("\n200")
+"""
+
+
+def fake_env(tmp_path, live_files, home_html=None):
+    """live_files: {path: bytes} placed under FAKE_LIVE/public_html."""
+    bin_ = tmp_path / "bin"; bin_.mkdir()
+    for name, src in (("ssh", FAKE_SSH), ("rsync", FAKE_RSYNC), ("curl", FAKE_CURL)):
+        (bin_ / name).write_text(src); (bin_ / name).chmod(0o755)
+    live = tmp_path / "live"; (live / "public_html").mkdir(parents=True)
+    for f, data in live_files.items():
+        (live / "public_html" / f).parent.mkdir(parents=True, exist_ok=True)
+        (live / "public_html" / f).write_bytes(data)
+    env = {"PATH": f"{bin_}:{os.environ['PATH']}", "HOME": str(tmp_path / "home"), "FAKE_LIVE": str(live),
+           "FAKE_LOG": str(tmp_path / "log"), "SITE": "https://fake.invalid", "TMPDIR": str(tmp_path)}
+    if home_html is not None:
+        (tmp_path / "home.html").write_text(home_html); env["FAKE_HOME"] = str(tmp_path / "home.html")
+    (tmp_path / "home").mkdir()
+    return env, live / "public_html", tmp_path / "log"
+
+
+def git_show(ref, f):
+    return subprocess.run(["git", "show", f"{ref}:website_download/{f}"], capture_output=True, cwd=ROOT, check=True).stdout
+
+
+def pinned(script, var):
+    return re.search(rf'^{var}="([0-9a-f]{{40}})"', script.read_text(), re.M).group(1)
+
+
+def log_lines(log, kind):
+    return [l for l in (log.read_text().splitlines() if log.exists() else []) if l.startswith(kind)]
+
+
+def test_scripts_pin_a_reviewed_ancestor_ref():
+    for script, var in ((PHASE0, "PHASE0_REF"), (STAGE5, "STAGE5_REF")):
+        ref = pinned(script, var)
+        r = subprocess.run(["git", "merge-base", "--is-ancestor", ref, "HEAD"], cwd=ROOT)
+        assert r.returncode == 0, f"{script.name}: {var} {ref} is not an ancestor of HEAD"
+        text = script.read_text()
+        assert "git -C \"$REPO\" archive" in text, script.name
+        assert 'cd "$WEB"' not in text, f"{script.name} still uploads from the working tree"
+
+
+def test_unknown_or_extra_modes_exit_64_without_touching_the_server(tmp_path):
+    env, _, log = fake_env(tmp_path, {})
+    for script, args in ((PHASE0, ["--verfy"]), (PHASE0, ["deploy"]), (PHASE0, ["--apply", "--now"]),
+                         (PHASE0, ["--homepage", "--yes"]), (STAGE5, ["B1", "--deploy"]), (STAGE5, ["B1", "deploy"]),
+                         (STAGE5, ["B9", "--apply"]), (STAGE5, [])):
+        r = bash(script, *args, env=env)
+        assert r.returncode == 64, (script.name, args, r.stdout, r.stderr)
+    assert not log.exists() or log.read_text() == ""
+
+
+def _phase0_live_at_base():
+    files = listed(PHASE0)
+    new = {"include/helpers/phone.php", "include/helpers/form-gates.php"}
+    return {f: git_show("916168b", f) for f in files if f not in new}
+
+
+def test_phase0_dry_run_is_default_and_uploads_nothing(tmp_path):
+    env, live, log = fake_env(tmp_path, _phase0_live_at_base())
+    for args in ([], ["--dry-run"]):
+        r = bash(PHASE0, *args, env=env)
+        assert r.returncode == 0, r.stdout + r.stderr
+        assert "DRY RUN" in r.stdout and "drift check passed" in r.stdout
+        assert "include/helpers/form-gates.php" in r.stdout
+    assert log_lines(log, "RSYNC") == []
+    assert not (live / "include/helpers/form-gates.php").exists()
+
+
+def test_phase0_apply_uploads_the_pinned_ref_not_the_working_tree(tmp_path):
+    ref = pinned(PHASE0, "PHASE0_REF")
+    env, live, log = fake_env(tmp_path, _phase0_live_at_base())
+    r = bash(PHASE0, "--apply", env=env)
+    rs = log_lines(log, "RSYNC")
+    assert len(rs) == 6, r.stdout + r.stderr               # G1..G6
+    for line in rs:
+        cwd = line.split()[1][len("cwd="):]
+        assert not cwd.startswith(str(WEB)), cwd             # staged from git archive, not website_download/
+    for f in listed(PHASE0):
+        assert (live / f).read_bytes() == git_show(ref, f), f
+    assert "ROLLBACK" in r.stdout
+    # a re-run after a (partial or full) upload is not stopped as drift
+    r2 = bash(PHASE0, "--dry-run", env=env)
+    assert r2.returncode == 0 and "already live at PHASE0_REF" in r2.stdout, r2.stdout + r2.stderr
+
+
+def test_phase0_apply_prints_real_submit_check_on_success():
+    text = PHASE0.read_text()
+    block = text[text.index("post_deploy_manual_checks() {"):]
+    block = block[:block.index("\nEOF")]
+    for must in ("in the last 7 days", "family member", "ONE form_submission", "fired ONCE", "Reload"):
+        assert must in block, must
+    assert text.rindex("post_deploy_manual_checks") > text.index('if verify; then')
+
+
+HOME_TITLE = "IPU (IP University) Admission 2026 – Colleges, Cutoff, Fees & Counselling"
+
+
+def test_homepage_title_matches_decision_and_ref():
+    decision = (ROOT / "seo/rechecks/2026-12-01/decision.md").read_text()
+    assert f"- title: `{HOME_TITLE}`" in decision
+    assert f"HOME_TITLE='{HOME_TITLE}'" in PHASE0.read_text()
+    for ref in ("916168b", pinned(PHASE0, "PHASE0_REF")):
+        assert f"<title>{HOME_TITLE}</title>" in git_show(ref, "index.php").decode()
+
+
+def _homepage_live(phase0_live):
+    ref = pinned(PHASE0, "PHASE0_REF")
+    files = {"index.php": git_show("916168b", "index.php")}
+    if phase0_live:
+        for f in ("include/helpers/form-gates.php", "include/helpers/phone.php", "include/form-handler.php",
+                  "sendemail.php", "assets/js/app.js", "include/base-footer.php"):
+            files[f] = git_show(ref, f)
+    return files
+
+
+def test_homepage_refuses_until_the_1_dec_title_is_live(tmp_path):
+    old = "<html><head><title>IPU Admission 2026 | IP University (GGSIPU) Counselling &amp; Management Seat Help</title>"
+    env, live, log = fake_env(tmp_path, _homepage_live(True), home_html=old)
+    r = bash(PHASE0, "--homepage", "--apply", env=env)
+    assert r.returncode == 3 and "REFUSED" in r.stdout, r.stdout + r.stderr
+    assert log_lines(log, "RSYNC") == []
+
+
+def test_homepage_refuses_until_phase0_is_live(tmp_path):
+    env, live, log = fake_env(tmp_path, _homepage_live(False), home_html=f"<title>{HOME_TITLE}</title>")
+    r = bash(PHASE0, "--homepage", "--apply", env=env)
+    assert r.returncode == 3 and "not live at" in r.stdout, r.stdout + r.stderr
+    assert log_lines(log, "RSYNC") == []
+
+
+def test_homepage_dry_run_then_apply_ships_ref_index(tmp_path):
+    ref = pinned(PHASE0, "PHASE0_REF")
+    env, live, log = fake_env(tmp_path, _homepage_live(True), home_html=f"<title>{HOME_TITLE.replace('&', '&amp;')}</title>")
+    r = bash(PHASE0, "--homepage", env=env)
+    assert r.returncode == 0 and "DRY RUN" in r.stdout, r.stdout + r.stderr
+    assert log_lines(log, "RSYNC") == []
+    bash(PHASE0, "--homepage", "--apply", env=env)       # post-upload checks fail against the fake site; upload happened
+    rs = log_lines(log, "RSYNC")
+    assert len(rs) == 1 and " index.php " in rs[0] and not rs[0].split()[1][4:].startswith(str(WEB))
+    assert (live / "index.php").read_bytes() == git_show(ref, "index.php")
+
+
+def test_stage5_dry_run_default_and_apply_from_ref(tmp_path):
+    ref = pinned(STAGE5, "STAGE5_REF")
+    pages = listed(STAGE5, "B2")
+    env, live, log = fake_env(tmp_path, {p: git_show("37c7b27~1", p) for p in pages})
+    r = bash(STAGE5, "B2", env=env)
+    assert r.returncode == 0 and "DRY RUN" in r.stdout, r.stdout + r.stderr
+    assert log_lines(log, "RSYNC") == []
+    bash(STAGE5, "B2", "--apply", env=env)
+    rs = log_lines(log, "RSYNC")
+    assert len(rs) == 1 and not rs[0].split()[1][4:].startswith(str(WEB))
+    for p in pages:
+        assert (live / p).read_bytes() == git_show(ref, p), p
+    r2 = bash(STAGE5, "B2", "--drift", env=env)
+    assert r2.returncode == 0 and "already live at STAGE5_REF" in r2.stdout
+
+
+def test_runbook_mandatory_real_submit_and_safe_call_switch_order():
+    rb = (OPS / "gtm-ads-runbook-phase0.md").read_text()
+    g1 = rb[rb.index("## G1."):rb.index("## G2.")]
+    assert "After the Phase 0 deploy, mandatory" in g1 and "not used on the site in the last 7 days" in g1
+    assert "blocked as a duplicate for 7 days" in g1
+    g3 = rb[rb.index("## G3."):rb.index("## G4.")]
+    assert g3.index("phone_clicks` (plural)? If it is **Primary**") < g3.index("**Pause**")
+    g5 = rb[rb.index("### Option 1"):rb.index("### Option 2")]
+    assert g5.index("set it to **Secondary**") < g5.index("**Unpause**")

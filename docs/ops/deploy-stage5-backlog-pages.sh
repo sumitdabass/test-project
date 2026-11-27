@@ -6,7 +6,10 @@
 #   BVP hero-image removal; already live as LIVE-COPY patches on BVP and explore-MSIT), 741255b (best-btech: 'USAR, East
 #   Campus' label), 80bae07 (mba-admission: one related-pages link). None of these pages is touched by Phase 0 or by
 #   stage 3/4. The unified shell they need (base-head CSS, page-hero, faq-details, cta-strip) has been live since stage 1.
-# Usage:  bash docs/ops/deploy-stage5-backlog-pages.sh B1             # deploy batch B1 + verify
+# Uploads are taken from git STAGE5_REF via `git archive`, never from the working tree, so later (Phase 1) commits
+# or uncommitted edits to these pages can never ride along. Nothing uploads without --apply; an unknown flag exits 64.
+# Usage:  bash docs/ops/deploy-stage5-backlog-pages.sh B1 --dry-run   # drift check + print what --apply would upload (default)
+#         bash docs/ops/deploy-stage5-backlog-pages.sh B1 --apply     # drift check, SEO capture, backup, upload B1, verify
 #         bash docs/ops/deploy-stage5-backlog-pages.sh B1 --verify    # verify only (read-only curl GETs)
 #         bash docs/ops/deploy-stage5-backlog-pages.sh B1 --drift     # drift check only (read-only ssh cat)
 #         bash docs/ops/deploy-stage5-backlog-pages.sh B1 --list      # print the files this batch uploads (offline)
@@ -16,11 +19,12 @@
 # BVP + explore-MSIT (live ahead: CTA wording / hero-image removal patched onto the LIVE copy; the repo carries the same text).
 set -euo pipefail
 REPO="$(cd "$(dirname "$0")/../.." && pwd)"
-WEB="$REPO/website_download"
 KEY="$HOME/.ssh/davyas-active"; HOST="ipuc@ipu.co.in"
 SSH="ssh -i $KEY -o BatchMode=yes"
 BACKUPS="$HOME/ipu-prod-backups"; SITE="${SITE:-https://ipu.co.in}"   # SITE override = local smoke test of --verify only
 UA="Mozilla/5.0 (compatible; ipu-deploy-verify)"
+# Reviewed commit every page is uploaded from (Phase 0 final review + fix wave). Bump ONLY after a review.
+STAGE5_REF="64afce7325a9675b8c53a7297483227b63bd415b"
 
 B1=(IPU-Law-Admission ballb-management-quota-ipu btech-management-quota-ipu comprehensive-guide-to-bballb-admission-in-ip-university
     cuet-ba-economics-admission-ipu cuet-ba-english-admission-ipu cuet-bba-admission-ipu cuet-bca-admission-ipu cuet-bcom-admission-ipu
@@ -32,16 +36,22 @@ B3=(BVP IP-University-management-quota-admission-eligibility-criteria IPU-B-Tech
     comprehensive-guide-to-bba-colleges-under-ip-university-top-10-institutions economics-admission-ip-university
     explore-MSIT-and-MSI-janakpuri exploring-MAIT-and-MAIMS guide-to-bjmc-colleges-under-ip-university ipu-btech-cutoff-analysis
     top-btech-colleges-ipu-comparison)
-BATCH="${1:-}"; MODE="${2:-deploy}"
+BATCH="${1:-}"; MODE="${2:---dry-run}"
+usage() { echo "usage: $0 B1|B2|B3 [--dry-run|--apply|--verify|--drift|--list]   (default --dry-run; only --apply uploads)" >&2; exit 64; }
+[ $# -le 2 ] || usage
+case "$MODE" in --dry-run|--apply|--verify|--drift|--list) ;; *) usage;; esac
 case "$BATCH" in
   B1) SLUGS=("${B1[@]}"); BASE_REF="c2ce933~1";;
   B2) SLUGS=("${B2[@]}"); BASE_REF="37c7b27~1";;
   B3) SLUGS=("${B3[@]}"); BASE_REF="c83f0ed~1";;
-  *) echo "usage: $0 B1|B2|B3 [--verify|--drift|--list]"; exit 64;;
+  *) usage;;
 esac
 PAGES=(); for s in "${SLUGS[@]}"; do PAGES+=("$s.php"); done
 if [ "$MODE" = "--list" ]; then printf '%s\n' "${PAGES[@]}"; exit 0; fi
 q() { grep -v 'post-quantum\|store now\|server may need' || true; }
+if ! git -C "$REPO" cat-file -e "$STAGE5_REF^{commit}" 2>/dev/null; then
+  echo "STAGE5_REF $STAGE5_REF is not in this repo (git fetch?). STOP."; exit 2
+fi
 
 # "title|description|canonical|md5 of normalised JSON-LD blocks (in order)"
 seo_sig() {
@@ -78,8 +88,11 @@ verify() {
 if [ "$MODE" = "--verify" ]; then verify; exit $?; fi
 
 drift_check() {
-  echo "== 1. drift check: live must equal git $BASE_REF =="
+  echo "== 1. drift check: live must equal git $BASE_REF (or already $STAGE5_REF) =="
   for f in "${PAGES[@]}"; do
+    if git -C "$REPO" show "$STAGE5_REF:website_download/$f" | cmp -s - <($SSH -n $HOST "cat public_html/$f" 2> >(q >&2)); then
+      echo "  $f already live at STAGE5_REF (re-run after a partial upload)"; continue
+    fi
     if ! git -C "$REPO" show "$BASE_REF:website_download/$f" | cmp -s - <($SSH -n $HOST "cat public_html/$f" 2> >(q >&2)); then
       live="$(mktemp)"; $SSH -n $HOST "cat public_html/$f" > "$live" 2> >(q >&2)
       sum="$( { diff <(git -C "$REPO" show "$BASE_REF:website_download/$f") "$live" || true; } | md5)"; rm -f "$live"
@@ -94,13 +107,22 @@ drift_check() {
 }
 drift_check
 if [ "$MODE" = "--drift" ]; then exit 0; fi
+if [ "$MODE" = "--dry-run" ]; then
+  echo "== DRY RUN: --apply would upload batch $BATCH from git $STAGE5_REF (not the working tree) =="
+  printf '  %s\n' "${PAGES[@]}"
+  echo "Nothing was uploaded. Re-run with: $0 $BATCH --apply"
+  exit 0
+fi
+# MODE is --apply from here on (anything else exited above).
 
 echo "== 2. capture SEO tags + JSON-LD, backup live files =="
 mkdir -p "$SIGS"; BK="$BACKUPS/stage5-$BATCH-$(date +%Y%m%d-%H%M%S)"; mkdir -p "$BK"
 for f in "${PAGES[@]}"; do seo_sig "$f" > "$SIGS/$f.sig"; $SSH -n $HOST "cat public_html/$f" > "$BK/$f" 2> >(q >&2); done
-echo "  backup in $BK"
-echo "== 3. upload =="
-cd "$WEB"; rsync -aR -e "$SSH" "${PAGES[@]}" "$HOST:public_html/" 2> >(q >&2)
+echo "  backup in $BK   ROLLBACK if anything below fails or stops: bash docs/ops/rollback-stage1.sh $BK"
+echo "== 3. upload from git $STAGE5_REF =="
+SHIP="$(mktemp -d "${TMPDIR:-/tmp}/stage5-ship.XXXXXX")"
+git -C "$REPO" archive "$STAGE5_REF" -- "${PAGES[@]/#/website_download/}" | tar -x -C "$SHIP"
+cd "$SHIP/website_download"; rsync -aR -e "$SSH" "${PAGES[@]}" "$HOST:public_html/" 2> >(q >&2)
 echo "== 4. verify =="
 verify && echo "ALL OK - batch $BATCH live. Rollback: bash docs/ops/rollback-stage1.sh $BK" \
        || { echo "VERIFY FAILED - roll back: bash docs/ops/rollback-stage1.sh $BK"; exit 1; }
