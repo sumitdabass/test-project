@@ -1,8 +1,10 @@
 #!/usr/bin/env bash
 # Stage 4 (Phase 5b): 25 double-H1 hero-banner pages onto the unified shell, body H1 demoted to H2 (owner-approved) - commits bcd0758 + 8e2c206.
 # Three batches, lowest traffic first; the last batch holds ipu-counselling (~4.0k clicks) and ipu-colleges-list (~8.8k).
-# Usage:  bash docs/ops/deploy-stage4-double-h1-pages.sh P            # deploy batch P + verify
-#         bash docs/ops/deploy-stage4-double-h1-pages.sh P --verify    # verify only (read-only)
+# Usage (nothing uploads without --apply; any other second argument, or a third one, exits 64 and touches nothing):
+#         bash docs/ops/deploy-stage4-double-h1-pages.sh P [--dry-run]  # drift check + list what --apply would upload (default)
+#         bash docs/ops/deploy-stage4-double-h1-pages.sh P --apply      # drift check, backup, upload batch P + verify
+#         bash docs/ops/deploy-stage4-double-h1-pages.sh P --verify     # verify only (read-only)
 # SEO guard: title, meta description, canonical AND a fingerprint of all JSON-LD blocks are captured BEFORE upload and must match AFTER.
 # Known drift is tolerated only if the live-vs-git diff matches a recorded checksum (ipu-colleges-list, usms: git ahead; mait, msit: live ahead, synced into the repo in 8e2c206).
 set -euo pipefail
@@ -22,8 +24,10 @@ if ! git -C "$REPO" cat-file -e "$STAGE4_REF^{commit}" 2>/dev/null; then echo "S
 P=(college-admission-delhi med-admission-ipu ba-english-admission-ipu usls-admission llm-admission-ipu mtech-admission-ipu usms-admission barch-admission-ipu)
 Q=(ba-economics-admission-ipu msit-admission bca-admission-ipu mait-admission maims-delhi-fees-courses mca-admission-ipu bcom-admission-ipu usict-admission)
 R=(top-bca-colleges-ipu top-bba-colleges-ipu mait-delhi-fees-courses-placements top-btech-colleges-delhi top-mca-colleges-ipu top-bcom-colleges-ipu ipu-fees-structure ipu-counselling ipu-colleges-list)
-BATCH="${1:-}"; MODE="${2:-deploy}"
-case "$BATCH" in P) SLUGS=("${P[@]}");; Q) SLUGS=("${Q[@]}");; R) SLUGS=("${R[@]}");; *) echo "usage: $0 P|Q|R [--verify]"; exit 64;; esac
+BATCH="${1:-}"; MODE="${2:---dry-run}"
+case "$BATCH" in P) SLUGS=("${P[@]}");; Q) SLUGS=("${Q[@]}");; R) SLUGS=("${R[@]}");; *) echo "usage: $0 P|Q|R [--dry-run|--apply|--verify]"; exit 64;; esac
+[ $# -le 2 ] || { echo "usage: $0 P|Q|R [--dry-run|--apply|--verify]   (only --apply uploads)"; exit 64; }
+case "$MODE" in --dry-run|--apply|--verify) ;; *) echo "usage: $0 P|Q|R [--dry-run|--apply|--verify]   (only --apply uploads)"; exit 64;; esac
 PAGES=(); for s in "${SLUGS[@]}"; do PAGES+=("$s.php"); done
 q() { grep -v 'post-quantum\|store now\|server may need' || true; }
 
@@ -74,6 +78,12 @@ for f in "${PAGES[@]}"; do
   fi
 done
 echo "  no drift (${#PAGES[@]} pages)"
+if [ "$MODE" = "--dry-run" ]; then
+  echo "== DRY RUN: --apply would upload batch $BATCH from git $STAGE4_REF (not the working tree): ${PAGES[*]}"
+  echo "Nothing was uploaded. Re-run with: $0 $BATCH --apply"
+  exit 0
+fi
+# MODE is --apply from here on.
 echo "== 2. capture SEO tags + JSON-LD, backup live files =="
 mkdir -p "$SIGS"; BK="$BACKUPS/stage4-$BATCH-$(date +%Y%m%d-%H%M%S)"; mkdir -p "$BK"
 for f in "${PAGES[@]}"; do seo_sig "$f" > "$SIGS/$f.sig"; $SSH -n $HOST "cat public_html/$f" > "$BK/$f" 2> >(q >&2); done

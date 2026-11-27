@@ -1,7 +1,9 @@
 #!/usr/bin/env bash
 # Stage 3 (Phase 5a): 21 hero-banner pages onto the unified shell (commit 4adbeac). Three batches, lowest traffic first.
-# Usage:  bash docs/ops/deploy-stage3-banner-pages.sh X            # deploy batch X + verify
-#         bash docs/ops/deploy-stage3-banner-pages.sh X --verify    # verify only (read-only)
+# Usage (nothing uploads without --apply; any other second argument, or a third one, exits 64 and touches nothing):
+#         bash docs/ops/deploy-stage3-banner-pages.sh X [--dry-run]  # drift check + list what --apply would upload (default)
+#         bash docs/ops/deploy-stage3-banner-pages.sh X --apply      # drift check, backup, upload batch X + verify
+#         bash docs/ops/deploy-stage3-banner-pages.sh X --verify     # verify only (read-only)
 # SEO guard: title, meta description, canonical AND a fingerprint of all JSON-LD blocks are captured BEFORE upload and must match AFTER.
 # Known drift tolerated (exactly one line): live ipu-btech-cutoff-2025.php says 'USAR Dwarka', git has the corrected 'USAR' label.
 set -euo pipefail
@@ -21,8 +23,10 @@ if ! git -C "$REPO" cat-file -e "$STAGE3_REF^{commit}" 2>/dev/null; then echo "S
 X=(ipu-colleges-in-dwarka mbs-college-admission mabs-admission hmr-admission iitm-admission trinity-law-admission dspsr-admission)
 Y=(gtbit-admission ipu-cet-cutoff-2025 ipu-mba-cutoff-2025 maims-admission bvicam-admission ipu-bjmc-cutoff-2025 jims-admission)
 Z=(msi-admission ipu-bcom-cutoff-2025 ipu-law-cutoff-2025 ipu-ba-economics-cutoff-2025 ipu-cutoff-analysis ipu-btech-cutoff-2025 vips-admission)
-BATCH="${1:-}"; MODE="${2:-deploy}"
-case "$BATCH" in X) SLUGS=("${X[@]}");; Y) SLUGS=("${Y[@]}");; Z) SLUGS=("${Z[@]}");; *) echo "usage: $0 X|Y|Z [--verify]"; exit 64;; esac
+BATCH="${1:-}"; MODE="${2:---dry-run}"
+case "$BATCH" in X) SLUGS=("${X[@]}");; Y) SLUGS=("${Y[@]}");; Z) SLUGS=("${Z[@]}");; *) echo "usage: $0 X|Y|Z [--dry-run|--apply|--verify]"; exit 64;; esac
+[ $# -le 2 ] || { echo "usage: $0 X|Y|Z [--dry-run|--apply|--verify]   (only --apply uploads)"; exit 64; }
+case "$MODE" in --dry-run|--apply|--verify) ;; *) echo "usage: $0 X|Y|Z [--dry-run|--apply|--verify]   (only --apply uploads)"; exit 64;; esac
 PAGES=(); for s in "${SLUGS[@]}"; do PAGES+=("$s.php"); done
 q() { grep -v 'post-quantum\|store now\|server may need' || true; }
 
@@ -68,6 +72,12 @@ for f in "${PAGES[@]}"; do
   fi
 done
 echo "  no drift (${#PAGES[@]} pages)"
+if [ "$MODE" = "--dry-run" ]; then
+  echo "== DRY RUN: --apply would upload batch $BATCH from git $STAGE3_REF (not the working tree): ${PAGES[*]}"
+  echo "Nothing was uploaded. Re-run with: $0 $BATCH --apply"
+  exit 0
+fi
+# MODE is --apply from here on.
 echo "== 2. capture SEO tags + JSON-LD, backup live files =="
 mkdir -p "$SIGS"; BK="$BACKUPS/stage3-$BATCH-$(date +%Y%m%d-%H%M%S)"; mkdir -p "$BK"
 for f in "${PAGES[@]}"; do seo_sig "$f" > "$SIGS/$f.sig"; $SSH -n $HOST "cat public_html/$f" > "$BK/$f" 2> >(q >&2); done

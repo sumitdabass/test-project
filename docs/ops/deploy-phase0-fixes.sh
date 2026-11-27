@@ -17,8 +17,8 @@
 #  0. GSC baseline: export Search results (Pages + Queries, last 28 days) BEFORE step 1; recheck at +7 and +14 days,
 #     comparing the deployed pages against untouched control pages (e.g. GGSIPU-counselling-for-B-Tech-admission.php,
 #     ipu-btech-via-cuet.php, ipu-bba-cutoff.php) so a site-wide swing is not mistaken for a deploy effect.
-#  1. Stage 3  bash docs/ops/deploy-stage3-banner-pages.sh   X -> Y -> Z
-#  2. Stage 4  bash docs/ops/deploy-stage4-double-h1-pages.sh P -> Q -> R
+#  1. Stage 3  bash docs/ops/deploy-stage3-banner-pages.sh   X --dry-run, then X --apply -> Y -> Z (same way)
+#  2. Stage 4  bash docs/ops/deploy-stage4-double-h1-pages.sh P --dry-run, then P --apply -> Q -> R (same way)
 #  3. Stage 5  bash docs/ops/deploy-stage5-backlog-pages.sh  B1 --dry-run, then B1 --apply -> B2 -> B3 (same way)
 #  4. Phase 0  bash docs/ops/deploy-phase0-fixes.sh          --dry-run, then --apply (this script)
 #  5. Sitemap  bash docs/ops/patch-live-sitemap-phase0.sh    (dry-run diff) then --apply

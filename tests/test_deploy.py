@@ -668,7 +668,7 @@ def test_stage3_and_stage4_upload_the_pinned_ref_not_phase1_working_tree(tmp_pat
     s3 = OPS / "deploy-stage3-banner-pages.sh"
     pages = sorted(shell_array_pages(s3, ["Y"]))
     env, live, log = fake_env(tmp_path, {p: git_show("4adbeac~1", p) for p in pages})
-    bash(s3, "Y", env=env)                              # verify fails against the fake site; the upload happened
+    bash(s3, "Y", "--apply", env=env)                   # verify fails against the fake site; the upload happened
     assert len(log_lines(log, "RSYNC")) == 1
     for p in pages:
         assert (live / p).read_bytes() == git_show("e3056b1", p), p
@@ -686,3 +686,29 @@ def test_phase1_accepts_only_the_recorded_top_mba_drift(tmp_path):
     (tmp_path / "b").mkdir(); env2, _, _ = fake_env(tmp_path / "b", live)
     r = bash(PHASE1, "W1", "--dry-run", env=env2)
     assert r.returncode == 2 and "DRIFT in top-mba-colleges-ipu.php" in r.stdout, r.stdout + r.stderr
+
+
+def test_stage3_and_stage4_default_to_dry_run_and_reject_unknown_args(tmp_path):
+    """Owner idiom is <batch> --dry-run then <batch> --apply: only --apply may upload."""
+    for script, batch, base_ref in ((OPS / "deploy-stage3-banner-pages.sh", "Y", "4adbeac~1"),
+                                    (OPS / "deploy-stage4-double-h1-pages.sh", "P", "bcd0758~1")):
+        pages = sorted(shell_array_pages(script, [batch]))
+        d = tmp_path / script.stem; d.mkdir()
+        env, live, log = fake_env(d, {p: git_show(base_ref, p) for p in pages})
+        for args in ([batch], [batch, "--dry-run"]):
+            r = bash(script, *args, env=env)
+            assert r.returncode == 0, (script.name, args, r.stdout + r.stderr)
+            assert "DRY RUN" in r.stdout and "Nothing was uploaded" in r.stdout, (script.name, args, r.stdout)
+        for args in ([batch, "deploy"], [batch, "--deploy"], [batch, "--aply"], [batch, "--apply", "--now"], []):
+            r = bash(script, *args, env=env)
+            assert r.returncode == 64, (script.name, args, r.stdout + r.stderr)
+        assert log_lines(log, "RSYNC") == [], script.name
+        for p in pages:
+            assert (live / p).read_bytes() == git_show(base_ref, p), (script.name, p)
+        assert "--verify" in script.read_text() and '"$MODE" = "--verify"' in script.read_text()
+
+
+def test_phase0_owner_order_uses_dry_run_then_apply_for_stage3_and_stage4():
+    head = PHASE0.read_text().split("set -euo pipefail")[0]
+    assert "deploy-stage3-banner-pages.sh   X --dry-run, then X --apply" in head
+    assert "deploy-stage4-double-h1-pages.sh P --dry-run, then P --apply" in head
