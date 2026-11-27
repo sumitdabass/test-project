@@ -1,3 +1,12 @@
+// Normalise a typed Indian mobile to its bare 10 digits, or null if it cannot
+// be one. Mirrors ipu_normalize_phone() in include/helpers/phone.php.
+window.ipuNormalizePhone = function (str) {
+  var digits = String(str == null ? '' : str).replace(/\D+/g, '');
+  if (digits.length === 12 && digits.indexOf('91') === 0) digits = digits.slice(2);
+  else if (digits.length === 11 && digits.charAt(0) === '0') digits = digits.slice(1);
+  return /^[6-9]\d{9}$/.test(digits) ? digits : null;
+};
+
 /**
  * ipu.co.in - Main Application JavaScript (Vanilla JS)
  * Replaces jQuery-based main.js + all jQuery plugins
@@ -231,19 +240,32 @@
   }
 
   // ===== Form Validation =====
+  // Accept +91 / 91 / 0-prefixed and spaced numbers; normalise to 10 digits on
+  // blur and submit (server re-normalises in include/helpers/phone.php).
+  function setPhoneState(input, ok) {
+    input.classList.toggle('is-valid', ok);
+    input.classList.toggle('is-invalid', !ok);
+  }
+  function normalizePhoneInput(input) {
+    if (!input.value) {
+      input.classList.remove('is-valid', 'is-invalid');
+      return;
+    }
+    var normalized = window.ipuNormalizePhone(input.value);
+    if (normalized !== null) input.value = normalized;
+    setPhoneState(input, normalized !== null);
+  }
   document.querySelectorAll('.enquiry-form').forEach(function (form) {
     var phoneInput = form.querySelector('input[name="phone"]');
     if (phoneInput) {
       phoneInput.addEventListener('input', function () {
-        this.value = this.value.replace(/[^0-9]/g, '').slice(0, 10);
-        if (this.value.length === 10 && /^[6-9]/.test(this.value)) {
-          this.classList.remove('is-invalid');
-          this.classList.add('is-valid');
-        } else if (this.value.length > 0) {
-          this.classList.remove('is-valid');
-          this.classList.add('is-invalid');
-        }
+        var cleaned = this.value.replace(/[^0-9+\- ]/g, '');
+        if (cleaned !== this.value) this.value = cleaned;
+        if (window.ipuNormalizePhone(this.value) !== null) setPhoneState(this, true);
+        else this.classList.remove('is-valid');
       });
+      phoneInput.addEventListener('blur', function () { normalizePhoneInput(this); });
+      form.addEventListener('submit', function () { normalizePhoneInput(phoneInput); });
     }
   });
 

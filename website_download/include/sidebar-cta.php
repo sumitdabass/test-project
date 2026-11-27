@@ -41,7 +41,7 @@ $_SESSION['form_loaded_at'] = time();
 
     <div style="margin-bottom:12px">
       <input type="tel" name="phone" placeholder="Phone Number" required inputmode="tel" autocomplete="tel"
-             pattern="[6-9][0-9]{9}" maxlength="10"
+             maxlength="16"
              style="width:100%;padding:10px 14px;border:1px solid #e2e8f0;border-radius:8px;font-size:14px;transition:border-color .2s"
              onfocus="this.style.borderColor='#1a3a9c'" onblur="this.style.borderColor='#e2e8f0'">
     </div>

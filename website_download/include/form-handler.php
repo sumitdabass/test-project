@@ -11,6 +11,7 @@
  */
 
 require_once __DIR__ . '/helpers/phone-dedup.php';
+require_once __DIR__ . '/helpers/phone.php';
 // Ensure webp_img()/responsive_img() are defined for pages that call them.
 // Bridge until the Phase-2 base-head.php (which also include_once's this) ships; include_once dedupes.
 require_once __DIR__ . '/image-helper.php';
@@ -47,7 +48,11 @@ if ($_SERVER['REQUEST_METHOD'] === 'POST') {
     // Sanitize inputs
     $name   = htmlspecialchars(trim($_POST['name'] ?? ''), ENT_QUOTES, 'UTF-8');
     $email  = htmlspecialchars(trim($_POST['email'] ?? ''), ENT_QUOTES, 'UTF-8');
-    $phone  = htmlspecialchars(trim($_POST['phone'] ?? ''), ENT_QUOTES, 'UTF-8');
+    // Normalise +91 / 91 / 0-prefixed and spaced numbers to 10 digits before
+    // validation + dedup hashing; if it cannot be normalised the raw value is kept so
+    // it fails the 10-digit check below (existing invalid-phone path).
+    $phone_raw = trim((string)($_POST['phone'] ?? ''));
+    $phone  = htmlspecialchars(ipu_normalize_phone($phone_raw) ?? $phone_raw, ENT_QUOTES, 'UTF-8');
     $course = htmlspecialchars(trim($_POST['course'] ?? ''), ENT_QUOTES, 'UTF-8');
 
     // Validate required fields (phone is primary, email is optional)

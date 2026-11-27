@@ -56,7 +56,7 @@ $form_error = $form_error ?? null;
       <input type="hidden" name="form_loaded_at" value="">
 
       <input class="ipu-input" type="text"  name="name"  placeholder="Full Name"           required autocomplete="name">
-      <input class="ipu-input" type="tel"   name="phone" placeholder="Phone Number"        required inputmode="tel" autocomplete="tel" pattern="[6-9][0-9]{9}" maxlength="10">
+      <input class="ipu-input" type="tel"   name="phone" placeholder="Phone Number"        required inputmode="tel" autocomplete="tel" maxlength="16">
       <input class="ipu-input" type="email" name="email" placeholder="Email (optional)"    autocomplete="email">
 
       <select class="ipu-input" name="course" required>
