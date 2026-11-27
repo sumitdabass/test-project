@@ -74,7 +74,7 @@ def test_cta_strip_button_is_orange_pill_not_gold_gradient():
     html = render("cta-strip")
     assert "FFD700" not in html and "f59e0b,#FFD700" not in html
     assert 'class="ipu-cta-call"' in html
-    assert 'href="tel:+919899991342"' in html and 'data-cta-src="hero"' in html
+    assert 'href="tel:+919899991342"' in html and 'data-cta-src="strip"' in html
     assert "Call Now: 9899991342" in html
 
 

@@ -269,3 +269,54 @@ def test_success_paths_set_lead_ok():
         i = src.index('header("Location: /thank-you.php?src=submit");')
         assert "$_SESSION['lead_ok'] = 1;" in src[max(0, i - 300):i], rel
         assert src.count("$_SESSION['lead_ok']") == 1, rel
+
+
+# --- Task 5: CTA attribution completeness ---
+
+def _tel_tags(html):
+    return re.findall(r'<a\b[^>]*href="tel:[^"]*"[^>]*>', html)
+
+
+def test_cta_strip_tagged_strip_not_hero():
+    for card in ("false", "true"):
+        html = _php("$cta_card = " + card + "; include 'include/components/cta-strip.php';")
+        tags = _tel_tags(html)
+        assert tags and all('data-cta-src="strip"' in t for t in tags)
+        assert 'data-cta-src="hero"' not in html
+
+
+def test_sidebar_enquiry_tel_tagged_sidebar():
+    html = _render_with_query("include/components/sidebar-enquiry.php", "")
+    tags = _tel_tags(html)
+    assert tags and all('data-cta-src="sidebar"' in t for t in tags)
+
+
+def test_sidebar_cta_tel_tagged_sidebar():
+    html = _render_with_query("include/sidebar-cta.php", "")
+    tags = _tel_tags(html)
+    assert tags and all('data-cta-src="sidebar"' in t for t in tags)
+
+
+def test_footer_tel_tagged_footer():
+    html = _php("include 'include/base-footer.php';")
+    tags = _tel_tags(html)
+    assert tags and all('data-cta-src="footer"' in t for t in tags)
+    assert "+91-9899991342" in html  # visible text unchanged
+
+
+def _cta_listener_src():
+    src = (WEB / "include/base-nav.php").read_text()
+    m = re.search(r"<script>\s*\(function\(\)\{\s*document\.addEventListener\('click'.*?</script>",
+                  src, re.S)
+    assert m, "delegated CTA listener not found"
+    return m.group(0)
+
+
+def test_listener_reports_untagged_tel_taps():
+    js = _cta_listener_src()
+    assert "closest('[data-cta-src]')" in js
+    assert "closest('a[href^=\"tel:\"]')" in js
+    assert "'untagged'" in js
+    # one push per click, straight to dataLayer (GTM reads dataLayer; no gtag double-count)
+    assert js.count("dataLayer.push(") == 1
+    assert "gtag(" not in js

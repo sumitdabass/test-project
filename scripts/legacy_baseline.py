@@ -70,7 +70,7 @@ def core_view(html, drop_trust=False):
     for pat in _MOVED + ([TRUST_BAR, HERO_ACTIONS] if drop_trust else []):
         body = re.sub(pat, "", body, flags=re.S)
     texts = [t for t in visible_texts("<body>" + body) if t not in _UI]
-    links = re.findall(r'(?:href|src)="([^"#][^"]*)"', body)
+    links = re.findall(r'(?<![\w-])(?:href|src)="([^"#][^"]*)"', body)  # not data-cta-src tracking tags
     return texts, links
 
 

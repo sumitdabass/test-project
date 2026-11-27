@@ -16,7 +16,7 @@ $sidebar_cta_error = ipu_page_form_error($form_error ?? null);
 <!-- Phone CTA Card -->
 <div style="background:linear-gradient(135deg,#0d1b6e 0%,#1a3a9c 100%);border-radius:12px;padding:24px;text-align:center;margin-bottom:20px">
   <p style="color:rgba(255,255,255,.8);font-size:14px;margin-bottom:4px">Talk to Our Expert Team</p>
-  <a href="tel:+919899991342" style="display:inline-flex;align-items:center;gap:8px;color:#f59e0b;font-size:22px;font-weight:700;text-decoration:none;margin-bottom:8px">
+  <a href="tel:+919899991342" data-cta-src="sidebar" style="display:inline-flex;align-items:center;gap:8px;color:#f59e0b;font-size:22px;font-weight:700;text-decoration:none;margin-bottom:8px">
     <svg width="22" height="22" viewBox="0 0 24 24" fill="#f59e0b"><path d="M6.62 10.79a15.05 15.05 0 006.59 6.59l2.2-2.2a1 1 0 011.01-.24 11.36 11.36 0 003.58.57 1 1 0 011 1V20a1 1 0 01-1 1A17 17 0 013 4a1 1 0 011-1h3.5a1 1 0 011 1 11.36 11.36 0 00.57 3.58 1 1 0 01-.25 1.01l-2.2 2.2z"/></svg>
     9899991342
   </a>
