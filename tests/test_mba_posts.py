@@ -28,6 +28,7 @@ PAGES = [
     "ipu-mba-through-cuet-pg.php",
     "ipu-mba-counselling-rounds-explained.php",
     "ipu-mba-application-form-guide.php",
+    "usms-vs-mait-vs-msi-mba.php",
 ]
 
 MONTHS = r"(?:Jan|Feb|Mar|Apr|May|Jun|Jul|Aug|Sep|Oct|Nov|Dec)[a-z]*\.?"
