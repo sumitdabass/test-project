@@ -26,20 +26,7 @@
     color:var(--action-label);font-weight:800;font-size:14px;text-decoration:none;padding:9px 16px;border-radius:999px}
   .cb-call-btn svg{fill:var(--action-label)}
 
-  /* Mobile sticky bar — Call(7) + Enquire(3), mobile only */
-  @media(max-width:768px){
-    .mobile-call-cta{background:#fff !important;padding:10px 12px calc(10px + env(safe-area-inset-bottom)) !important;
-      border-top:1px solid var(--border-strong);box-shadow:0 -2px 10px rgba(5,0,56,.08) !important;
-      display:flex !important;gap:8px;align-items:stretch}
-    .mobile-call-btn{flex:7 1 0;width:auto !important;background:var(--action) !important;color:var(--action-label) !important;
-      border-radius:999px !important;min-height:50px;font-size:16px;font-weight:800;box-shadow:none !important;margin:0}
-    .mobile-call-btn svg{fill:var(--action-label)}
-    .mobile-enquire-btn{flex:3 1 0;display:flex;align-items:center;justify-content:center;min-height:50px;
-      background:#fff;border:1.5px solid var(--ink);border-radius:999px;color:var(--ink);font-weight:800;
-      font-size:15px;text-decoration:none;white-space:nowrap}
-    body{padding-bottom:74px}
-  }
-  @media(min-width:769px){ .mobile-call-cta{display:none !important} }
+<?php include __DIR__ . '/components/sticky-cta-css.php'; ?>
 </style>
 
 <!-- GTM noscript fallback -->
@@ -124,15 +111,7 @@
   </div>
 </header>
 
-<!-- Mobile Sticky Call CTA — Call (7) + Enquire (3) -->
-<div class="mobile-call-cta" id="mobileCallCTA">
-  <a href="tel:+919899991342" class="mobile-call-btn" data-cta-src="sticky">
-    <svg width="18" height="18" viewBox="0 0 24 24"><path d="M6.62 10.79a15.05 15.05 0 006.59 6.59l2.2-2.2a1 1 0 011.01-.24 11.36 11.36 0 003.58.57 1 1 0 011 1V20a1 1 0 01-1 1A17 17 0 013 4a1 1 0 011-1h3.5a1 1 0 011 1 11.36 11.36 0 00.57 3.58 1 1 0 01-.25 1.01l-2.2 2.2z"/></svg>
-    Call Now
-  </a>
-  <a href="#enquiry-form" class="mobile-enquire-btn" data-cta-src="sticky-enquire">Enquire</a>
-</div>
-
+<?php include __DIR__ . '/components/sticky-cta.php'; ?>
 <!-- Mobile Menu Toggle Script -->
 <script>
 (function(){
@@ -164,21 +143,7 @@
   }
 })();
 </script>
-<script>
-(function(){
-  document.addEventListener('click', function(e){
-    if(!e.target.closest) return;
-    // Tagged CTA wins; any other tel: tap still counts, as 'untagged'. One push per click.
-    var el = e.target.closest('[data-cta-src]') || e.target.closest('a[href^="tel:"]');
-    if(!el) return;
-    var src = el.getAttribute('data-cta-src') || 'untagged';
-    var evt = src.indexOf('enquire') > -1 ? 'cta_enquire' : 'cta_call';
-    // dataLayer only: GTM reads it; calling gtag too would double-count when both exist.
-    window.dataLayer = window.dataLayer || [];
-    window.dataLayer.push({ event: evt, cta_src: src, page_path: location.pathname });
-  }, true);
-})();
-</script>
+<?php include __DIR__ . '/components/cta-listener.php'; ?>
 <script>
 document.addEventListener('DOMContentLoaded', function(){
   var blocks = document.querySelectorAll('.college-block');

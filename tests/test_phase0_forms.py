@@ -330,6 +330,9 @@ def test_footer_tel_tagged_footer():
 
 def _cta_listener_src():
     src = (WEB / "include/base-nav.php").read_text()
+    # Phase 1 Task 7 moved the listener into a partial (output unchanged); inline it back.
+    src = src.replace("<?php include __DIR__ . '/components/cta-listener.php'; ?>",
+                      (WEB / "include/components/cta-listener.php").read_text())
     m = re.search(r"<script>\s*\(function\(\)\{\s*document\.addEventListener\('click'.*?</script>",
                   src, re.S)
     assert m, "delegated CTA listener not found"

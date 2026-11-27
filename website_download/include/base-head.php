@@ -7,6 +7,14 @@
 <meta name="theme-color" content="#0d1b6e">
 <link rel="icon" href="/assets/images/favicon.ico" type="image/x-icon">
 <link rel="apple-touch-icon" href="/assets/images/favicon.ico">
+<?php
+// Optional head tags, emitted only when the page sets them before including this file
+// (the /lp/ paid landers do). Pages that leave them unset get byte-identical output.
+if (isset($head_title))       { echo '<title>' . htmlspecialchars($head_title, ENT_QUOTES) . "</title>\n"; }
+if (isset($head_description)) { echo '<meta name="description" content="' . htmlspecialchars($head_description, ENT_QUOTES) . "\">\n"; }
+if (isset($head_robots))      { echo '<meta name="robots" content="' . htmlspecialchars($head_robots, ENT_QUOTES) . "\">\n"; }
+if (isset($head_canonical))   { echo '<link rel="canonical" href="' . htmlspecialchars($head_canonical, ENT_QUOTES) . "\">\n"; }
+?>
 
 <!-- Open Graph fallback — pages with their own og:image take precedence -->
 <meta property="og:image" content="<?= htmlspecialchars($og_image ?? 'https://ipu.co.in/assets/images/IP-University-b-tech-admission.jpg', ENT_QUOTES) ?>">

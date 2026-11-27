@@ -15,6 +15,9 @@ import { join } from 'node:path';
 const args = process.argv.slice(2);
 let base = 'http://127.0.0.1:8023', width = 375, height = 812, shots = null, label = '';
 let verbose = false;
+// --first-screen 'SEL1,SEL2': every selector must match a visible element whose bottom edge sits inside
+// the first screen (viewport height minus a fixed bottom bar such as .mobile-call-cta, if shown).
+let firstScreen = [];
 let chrome = '/Applications/Google Chrome.app/Contents/MacOS/Google Chrome';
 const paths = [];
 for (let i = 0; i < args.length; i++) {
@@ -26,6 +29,7 @@ for (let i = 0; i < args.length; i++) {
   else if (a === '--label') label = args[++i];
   else if (a === '--chrome') chrome = args[++i];
   else if (a === '--verbose') verbose = true;
+  else if (a === '--first-screen') firstScreen = args[++i].split(',').map((x) => x.trim()).filter(Boolean);
   else paths.push(a);
 }
 if (!paths.length) { console.error('usage: check_mobile_layout.mjs [--base URL] [--shots DIR] [--label L] page.php ...'); process.exit(2); }
@@ -129,6 +133,24 @@ try {
     await sleep(1200); // let the deferred bundle.min.css swap media=print -> all
     await send('Runtime.evaluate', { expression: 'window.scrollTo(0,0)' });
     const r = JSON.parse((await send('Runtime.evaluate', { expression: MEASURE, returnByValue: true })).result.value);
+    let fsBad = [];
+    if (firstScreen.length) {
+      const expr = `(() => { const sels = ${JSON.stringify(firstScreen)};
+        const vh = window.innerHeight; let limit = vh;
+        const bar = document.querySelector('.mobile-call-cta');
+        if (bar && getComputedStyle(bar).position === 'fixed' && getComputedStyle(bar).display !== 'none') {
+          const t = bar.getBoundingClientRect().top; if (t > 0 && t < limit) limit = t; }
+        return JSON.stringify(sels.map((s) => { const el = document.querySelector(s);
+          if (!el || !el.getClientRects().length) return { s, bottom: null, limit };
+          return { s, bottom: el.getBoundingClientRect().bottom, limit }; })); })()`;
+      const fs = JSON.parse((await send('Runtime.evaluate', { expression: expr, returnByValue: true })).result.value);
+      for (const x of fs) {
+        const ok = x.bottom !== null && x.bottom <= x.limit + 0.5;
+        if (!ok) fsBad.push(x.s);
+        console.log(`   first-screen ${x.s}: bottom ${x.bottom === null ? 'MISSING' : Math.round(x.bottom)} / limit ${Math.round(x.limit)} ${ok ? 'ok' : 'FAIL'}`);
+      }
+      if (fsBad.length) failed = true;
+    }
     const overlap = r.hb !== null && r.contentTop !== null && r.hb > r.contentTop + 0.5;
     const bad = overlap || r.wide.length > 0 || r.docOverflow;
     if (bad) failed = true;
@@ -148,5 +170,5 @@ try { ws.close(); } catch {}
 proc.kill();
 await sleep(300);
 rmSync(profile, { recursive: true, force: true });
-console.log(failed ? 'RESULT: FAIL (header overlap, forced/uncontained over-wide table, or page h-overflow)' : 'RESULT: PASS');
+console.log(failed ? 'RESULT: FAIL (header overlap, forced/uncontained over-wide table, page h-overflow, or a --first-screen element below the fold)' : 'RESULT: PASS');
 process.exit(failed ? 1 : 0);

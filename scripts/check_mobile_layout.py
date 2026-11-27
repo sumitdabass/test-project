@@ -6,7 +6,7 @@ check_mobile_layout.mjs (Node >= 22, built-in WebSocket; no pip deps).
 
 Usage:
   python3 scripts/check_mobile_layout.py --base http://127.0.0.1:8023 \
-      [--shots DIR --label before|after] BPIT.php top-mba-colleges-ipu.php ...
+      [--shots DIR --label before|after] [--first-screen "SEL,SEL"] BPIT.php ...
 
 Per URL prints header bottom, H1 top, overlap yes/no and the number of
 tables wider than the viewport. Exit 1 on any overlap/over-wide table,
