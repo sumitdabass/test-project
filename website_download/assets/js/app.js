@@ -269,6 +269,46 @@ window.ipuNormalizePhone = function (str) {
     }
   });
 
+  // Block submit of an un-normalisable phone and say why, inline, instead of
+  // round-tripping to the server. Capture phase on document so it runs before
+  // any inline submit handler on the form (e.g. sidebar-cta's button-disable).
+  var PHONE_ERROR = 'Please enter a valid 10-digit mobile number.';
+  function showPhoneError(form, input) {
+    var msg = form.querySelector('.ipu-phone-error');
+    if (!msg) {
+      msg = document.createElement('div');
+      msg.className = 'ipu-phone-error';
+      msg.setAttribute('role', 'alert');
+      msg.style.cssText = 'color:#dc2626;font-size:13px;margin:4px 0 10px';
+      input.insertAdjacentElement('afterend', msg);
+    }
+    msg.textContent = PHONE_ERROR;
+  }
+  function clearPhoneError(form) {
+    var msg = form.querySelector('.ipu-phone-error');
+    if (msg) msg.parentNode.removeChild(msg);
+  }
+  document.addEventListener('submit', function (e) {
+    var form = e.target;
+    if (!form || !form.classList || !form.classList.contains('enquiry-form')) return;
+    var input = form.querySelector('input[name="phone"]');
+    if (!input) return;
+    if (window.ipuNormalizePhone(input.value) === null) {
+      e.preventDefault();
+      e.stopPropagation();
+      setPhoneState(input, false);
+      showPhoneError(form, input);
+      input.focus();
+    } else {
+      clearPhoneError(form);
+    }
+  }, true);
+  document.querySelectorAll('.enquiry-form input[name="phone"]').forEach(function (input) {
+    input.addEventListener('input', function () {
+      if (window.ipuNormalizePhone(this.value) !== null && this.form) clearPhoneError(this.form);
+    });
+  });
+
 })();
 
 // Stamp enquiry forms with browser load time (seconds) so the server-side

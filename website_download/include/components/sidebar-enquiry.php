@@ -23,8 +23,10 @@ $enquiry_popular      = $enquiry_popular      ?? [
     ['Management Quota',      '/IP-University-management-quota-admission-eligibility-criteria.php'],
 ];
 
-// form-handler.php may set $form_error; tolerate it being unset.
-$form_error = $form_error ?? null;
+// Error slot: form-handler.php may set $form_error (tolerate it being unset);
+// otherwise a whitelisted ?form_error= code from sendemail.php's redirect-back.
+require_once __DIR__ . '/../helpers/form-gates.php';
+$enquiry_error = ipu_page_form_error($form_error ?? null);
 ?>
 <aside class="ipu-enquiry">
 
@@ -43,10 +45,6 @@ $form_error = $form_error ?? null;
   <div class="ipu-enquiry__form-wrap" id="enquiry-form">
     <h3 class="ipu-enquiry__heading"><?= htmlspecialchars($enquiry_heading) ?></h3>
     <p class="ipu-enquiry__subheading"><?= htmlspecialchars($enquiry_subheading) ?></p>
-
-    <?php if ($form_error): ?>
-      <div class="ipu-enquiry__error"><?= htmlspecialchars($form_error) ?></div>
-    <?php endif; ?>
 
     <form class="ipu-enquiry__form enquiry-form" method="POST" action="/sendemail.php" novalidate>
       <div style="position:absolute;left:-9999px" aria-hidden="true">
@@ -77,6 +75,9 @@ $form_error = $form_error ?? null;
         <option value="Other">Other</option>
       </select>
 
+      <?php if ($enquiry_error !== ''): ?>
+        <div class="ipu-enquiry__error" role="alert"><?= htmlspecialchars($enquiry_error) ?></div>
+      <?php endif; ?>
       <button class="ipu-btn-primary ipu-enquiry__submit" type="submit">Request a Callback</button>
       <p class="ipu-enquiry__fine">100% Free. No spam, ever.</p>
     </form>

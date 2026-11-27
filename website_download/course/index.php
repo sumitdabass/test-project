@@ -72,7 +72,8 @@
 				<div class="col-lg-5">
 					<div class="banner-form">
 						<div class="banner-form-inner white-bg">
-<form method="POST" action="/sendemail.php" class="enquiry-form" novalidate>
+<?php require_once __DIR__ . '/../include/helpers/form-gates.php'; $course_form_error = ipu_page_form_error(); ?>
+<form method="POST" action="/sendemail.php" class="enquiry-form" id="enquiry-form" novalidate>
     <div style="position:absolute;left:-9999px" aria-hidden="true">
         <input type="text" name="website" tabindex="-1" autocomplete="off">
     </div>
@@ -91,6 +92,9 @@
     <div class="input-box mt-10">
         <input type="text" name="course" required placeholder="Enter Course" />
     </div>
+    <?php if ($course_form_error !== ''): ?>
+    <div role="alert" style="background:#fef2f2;border:1px solid #fecaca;color:#dc2626;padding:8px 12px;border-radius:6px;font-size:13px;margin-top:10px"><?= htmlspecialchars($course_form_error, ENT_QUOTES, 'UTF-8') ?></div>
+    <?php endif; ?>
     <div class="input-box mt-10">
         <button type="submit" name="submit">Submit Now</button>
     </div>

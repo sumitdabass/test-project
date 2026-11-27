@@ -162,11 +162,8 @@ include_once("include/form-handler.php");
           <h3 style="font-size:1.15rem;color:#0d1b6e;margin-bottom:4px;text-align:center">Get Free Admission Guidance</h3>
           <p style="font-size:13px;color:#64748b;text-align:center;margin-bottom:16px">No charges. Our expert team will call you.</p>
 
-          <?php if ($form_error): ?>
-            <div style="background:#fef2f2;border:1px solid #fecaca;color:#dc2626;padding:8px 12px;border-radius:6px;font-size:13px;margin-bottom:12px"><?= $form_error ?></div>
-          <?php endif; ?>
-
-          <form method="POST" action="/sendemail.php" class="enquiry-form" novalidate>
+          <?php $hero_form_error = ipu_page_form_error($form_error ?? null); ?>
+          <form method="POST" action="/sendemail.php" class="enquiry-form" id="enquiry-form" novalidate>
             <!-- Honeypot -->
             <div style="position:absolute;left:-9999px" aria-hidden="true">
               <input type="text" name="website" tabindex="-1" autocomplete="off">
@@ -210,6 +207,9 @@ include_once("include/form-handler.php");
                 <option value="Other">Other</option>
               </select>
             </div>
+            <?php if ($hero_form_error !== ''): ?>
+              <div role="alert" style="background:#fef2f2;border:1px solid #fecaca;color:#dc2626;padding:8px 12px;border-radius:6px;font-size:13px;margin-bottom:12px"><?= htmlspecialchars($hero_form_error, ENT_QUOTES, 'UTF-8') ?></div>
+            <?php endif; ?>
             <button type="submit"
                     style="width:100%;padding:14px;background:#e65c00;color:#fff;border:none;border-radius:8px;font-size:16px;font-weight:700;cursor:pointer;transition:background .2s;box-shadow:0 3px 12px rgba(230,92,0,.3)"
                     onmouseover="this.style.background='#cc5200'" onmouseout="this.style.background='#e65c00'">

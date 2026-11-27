@@ -91,3 +91,105 @@ def test_time_gate_uses_helper_and_logs_fallback():
         src = (WEB / rel).read_text(encoding="utf-8")
         assert "ipu_effective_loaded_at(" in src, f"{rel}: helper not used"
         assert "'time_gate'" in src, f"{rel}: gated submit not logged to fallback"
+
+
+# ── Task 3: validation errors return to the submitting page ───────────────────
+
+PHONE_MSG = "Please enter a valid 10-digit mobile number."
+
+
+def _php(code, *args):
+    return subprocess.run(["php", "-r", code, "--", *args], cwd=WEB,
+                          capture_output=True, text=True, check=True).stdout
+
+
+def _safe_path(value):
+    return _php("require 'include/helpers/form-gates.php'; "
+                "echo ipu_safe_return_path($argv[1]);", value)
+
+
+def test_safe_return_path():
+    assert _safe_path("/BPIT.php") == "/BPIT.php"
+    assert _safe_path("/BPIT.php?utm_source=g") == "/BPIT.php?utm_source=g"
+    assert _safe_path("//evil.com") == "/"
+    assert _safe_path("/\\evil.com") == "/"
+    assert _safe_path("https://evil.com") == "/"
+    assert _safe_path("/a\r\nLocation: x") == "/"
+    assert _safe_path("") == "/"
+
+
+def _redirect(page_url, code):
+    return _php("require 'include/helpers/form-gates.php'; "
+                "echo ipu_form_error_redirect($argv[1], $argv[2]);", page_url, code)
+
+
+def test_form_error_redirect_target():
+    assert _redirect("/BPIT.php", "phone") == "/BPIT.php?form_error=phone#enquiry-form"
+    # existing form_error is replaced, not stacked; other params survive
+    assert (_redirect("/x.php?utm_source=g&form_error=fields#top", "phone")
+            == "/x.php?utm_source=g&form_error=phone#enquiry-form")
+    assert _redirect("//evil.com", "fields") == "/?form_error=fields#enquiry-form"
+    # unknown code never reaches the URL
+    assert _redirect("/x.php", "<script>") == "/x.php?form_error=fields#enquiry-form"
+
+
+def _message(value):
+    return _php("require 'include/helpers/form-gates.php'; "
+                "echo ipu_form_error_message($argv[1] === 'NULL' ? null : $argv[1]);", value)
+
+
+def test_form_error_whitelist():
+    assert _message("fields") == "Please fill in Name, Phone and Course."
+    assert _message("phone") == PHONE_MSG
+    assert _message("email") == "Please enter a valid email address."
+    assert _message("<script>") == ""
+    assert _message("NULL") == ""
+
+
+def _render_with_query(rel, query):
+    code = ("parse_str($argv[2], $_GET); $_SERVER['REQUEST_URI'] = '/BPIT.php'; "
+            "include $argv[1];")
+    return _php(code, rel, query)
+
+
+def test_sidebar_renders_error_from_query():
+    html = _render_with_query("include/components/sidebar-enquiry.php", "form_error=phone")
+    assert html.count(PHONE_MSG) == 1
+    assert 'role="alert"' in html
+    assert html.index(PHONE_MSG) < html.index('type="submit"')
+    bad = _render_with_query("include/components/sidebar-enquiry.php",
+                             "form_error=%3Cscript%3Ealert(1)%3C%2Fscript%3E")
+    assert "<script>alert(1)" not in bad
+    assert 'role="alert"' not in bad
+    arr = _render_with_query("include/components/sidebar-enquiry.php", "form_error[]=phone")
+    assert PHONE_MSG not in arr
+
+
+def test_sidebar_cta_renders_error_from_query():
+    html = _render_with_query("include/sidebar-cta.php", "form_error=fields")
+    assert html.count("Please fill in Name, Phone and Course.") == 1
+    assert 'role="alert"' in html
+
+
+def test_sendemail_redirects_back_not_home():
+    src = (WEB / "sendemail.php").read_text(encoding="utf-8")
+    assert "/?error=" not in src
+    assert "ipu_form_error_redirect(" in src
+
+
+def test_all_forms_have_error_slot_and_anchor():
+    for rel in ("index.php", "b-tech-colleges-under-IP-university.php", "course/index.php",
+                "include/sidebar-cta.php", "include/components/sidebar-enquiry.php"):
+        src = (WEB / rel).read_text(encoding="utf-8")
+        assert 'id="enquiry-form"' in src, f"{rel}: no #enquiry-form anchor"
+        assert "ipu_form_error_message(" in src or "ipu_page_form_error(" in src, f"{rel}: no error slot"
+        assert 'role="alert"' in src, f"{rel}: error slot lacks role=alert"
+    btech = (WEB / "b-tech-colleges-under-IP-university.php").read_text(encoding="utf-8")
+    assert len(re.findall(r"<form\b", btech)) == 1
+    assert re.search(r'<form\b[^>]*class="[^"]*\benquiry-form\b', btech)
+
+
+def test_app_js_blocks_invalid_phone_submit():
+    js = (WEB / "assets/js/app.js").read_text(encoding="utf-8")
+    assert "preventDefault()" in js
+    assert PHONE_MSG in js

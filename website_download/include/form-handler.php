@@ -73,11 +73,11 @@ if ($_SERVER['REQUEST_METHOD'] === 'POST') {
 
     // Validate required fields (phone is primary, email is optional)
     if (!$name || !$phone || !$course) {
-        $form_error = 'Please fill in Name, Phone, and Course.';
+        $form_error = ipu_form_error_message('fields');
     } elseif (!preg_match('/^[6-9]\d{9}$/', $phone)) {
-        $form_error = 'Please enter a valid 10-digit Indian phone number.';
+        $form_error = ipu_form_error_message('phone');
     } elseif ($email && !filter_var($email, FILTER_VALIDATE_EMAIL)) {
-        $form_error = 'Please enter a valid email address.';
+        $form_error = ipu_form_error_message('email');
     } else {
         // ── Layer 4: Phone session dedup — reject same phone in this session ─
         if (!isset($_SESSION['submitted_phones'])) {

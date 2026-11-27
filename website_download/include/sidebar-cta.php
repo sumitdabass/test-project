@@ -9,6 +9,8 @@
 // Generate form timestamp for anti-spam
 if (session_status() === PHP_SESSION_NONE) { session_cache_limiter('public'); session_cache_expire(30); session_start(); }
 $_SESSION['form_loaded_at'] = time();
+require_once __DIR__ . '/helpers/form-gates.php';
+$sidebar_cta_error = ipu_page_form_error($form_error ?? null);
 ?>
 
 <!-- Phone CTA Card -->
@@ -75,6 +77,9 @@ $_SESSION['form_loaded_at'] = time();
       </select>
     </div>
 
+    <?php if ($sidebar_cta_error !== ''): ?>
+      <div role="alert" style="background:#fef2f2;border:1px solid #fecaca;color:#dc2626;padding:8px 12px;border-radius:6px;font-size:13px;margin-bottom:12px"><?= htmlspecialchars($sidebar_cta_error, ENT_QUOTES, 'UTF-8') ?></div>
+    <?php endif; ?>
     <button type="submit"
             style="width:100%;padding:12px;background:#e65c00;color:#fff;border:none;border-radius:8px;font-size:15px;font-weight:700;cursor:pointer;transition:background .2s"
             onmouseover="this.style.background='#cc5200'" onmouseout="this.style.background='#e65c00'">
@@ -87,6 +92,7 @@ $_SESSION['form_loaded_at'] = time();
   </form>
   <script>
   document.querySelector('.enquiry-form').addEventListener('submit', function(e) {
+    if (e.defaultPrevented) return; // app.js blocked an invalid phone
     var btn = this.querySelector('button[type="submit"]');
     if (btn.disabled) { e.preventDefault(); return false; }
     btn.disabled = true;

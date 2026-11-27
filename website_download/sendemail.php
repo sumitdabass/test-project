@@ -78,13 +78,22 @@ if ($_SERVER["REQUEST_METHOD"] == "POST") {
     $phone  = htmlspecialchars(ipu_normalize_phone($phone_raw) ?? $phone_raw, ENT_QUOTES, 'UTF-8');
     $course = htmlspecialchars(trim($_POST['course'] ?? ''), ENT_QUOTES, 'UTF-8');
 
-    // Validate required fields + phone format
+    // Validate required fields + phone format. On failure, send the visitor back
+    // to the page they submitted from (not the homepage) with a whitelisted
+    // ?form_error= code that the form renders next to its submit button.
+    $return_from = (string)($_POST['page_url'] ?? '');
+    if ($return_from === '' && !empty($_SERVER['HTTP_REFERER'])) {
+        $ref = parse_url((string)$_SERVER['HTTP_REFERER']);
+        if (is_array($ref) && ($ref['host'] ?? '') === ($_SERVER['HTTP_HOST'] ?? '')) {
+            $return_from = ($ref['path'] ?? '/') . (isset($ref['query']) ? '?' . $ref['query'] : '');
+        }
+    }
     if (!$name || !$phone || !$course) {
-        header("Location: /?error=fields");
+        header("Location: " . ipu_form_error_redirect($return_from, 'fields'));
         exit();
     }
     if (!preg_match('/^[6-9]\d{9}$/', $phone)) {
-        header("Location: /?error=phone");
+        header("Location: " . ipu_form_error_redirect($return_from, 'phone'));
         exit();
     }
     // Reject email values containing CR/LF (header-injection guard on Reply-To)
