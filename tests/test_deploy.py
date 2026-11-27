@@ -469,9 +469,9 @@ def p1_batches():
     return {b: listed(PHASE1, b) for b in P1_BATCHES}
 
 
-def test_phase1_pins_37be488_and_website_unchanged_since():
+def test_phase1_pins_e36bc34_and_website_unchanged_since():
     ref = pinned(PHASE1, "PHASE1_REF")
-    assert ref.startswith("37be488")
+    assert ref.startswith("e36bc34")   # final-review fix wave
     assert subprocess.run(["git", "merge-base", "--is-ancestor", ref, "HEAD"], cwd=ROOT).returncode == 0
     # the pinned ref is the latest website_download/ state: nothing newer is silently left behind
     assert git_names("diff", "--name-only", ref, "HEAD", "--", "website_download/") == []
@@ -481,7 +481,7 @@ def test_phase1_batches_are_the_phase1_diff_minus_exclusions_each_file_once():
     got = p1_batches()
     flat = [f for b in P1_BATCHES for f in got[b]]
     assert len(flat) == len(set(flat)), "a file is in two Phase 1 batches"
-    diff = set(git_names("diff", "--name-only", "de87a83..37be488", "--", "website_download/"))
+    diff = set(git_names("diff", "--name-only", "de87a83.." + pinned(PHASE1, "PHASE1_REF"), "--", "website_download/"))
     assert set(flat) == diff - P1_EXCLUDED
     assert listed(PHASE1, "ALL") == got["I"] + got["N"] + got["W1"] + got["M"] + got["L"]
 
@@ -497,7 +497,8 @@ def test_phase1_files_exist_at_the_pinned_ref_and_no_excluded_file_is_listed():
 def test_phase1_batch_contents():
     got = p1_batches()
     assert len(got["W1"]) == 6 and set(got["W1"]) == set(git_names("show", "--name-only", "--format=", "2bbe1c4"))
-    assert set(got["M"]) == {"mait-admission.php", "msit-admission.php"}
+    assert set(got["M"]) == {"mait-admission.php"}   # msit-admission.php is back to e3056b1 (MBA cards removed)
+    assert "msit-admission.php" not in listed(PHASE1, "ALL")
     assert got["N"][-1] == "blog.php" and len(got["N"]) == 8
     assert all(f.startswith("lp/") or f == "include/templates/paid-lander.php" for f in got["L"])
     assert "lp/.htaccess" in got["L"]
@@ -535,6 +536,8 @@ def test_phase1_header_records_owner_order_and_verify_checks():
     for needle in ("noindex", "x-robots-tag", "app.js?v=$APPJS_V", "cta_src: src", 'name="gclid"', "<form[ >]", "<h1[ >]"):
         assert needle in text.lower() or needle in text, needle
     assert 'APPJS_V="20261129"' in text
+    lander = text[text.index("lander() {"):text.index("case \"$BATCH\" in", text.index("lander() {"))]
+    assert "^cache-control:" in lander and "private|no-store" in lander
     assert 'git -C "$REPO" archive' in text and 'cd "$WEB"' not in text
 
 

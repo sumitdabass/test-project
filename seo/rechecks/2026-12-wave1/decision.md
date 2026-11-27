@@ -28,7 +28,7 @@ low and noisy. Judge on position, not clicks, and always against the control pag
 ## Pages under test (W1) and watch terms
 
 Each W1 page also carries the Task 2-4 body changes (timeline, fee and vacancy tables, related links): the
-upload is one file per page from `PHASE1_REF` 37be488, so a revert reverts both.
+upload is one file per page from `PHASE1_REF` e36bc34 (final-review fix wave; meta descriptions of the hub and top-MBA now label the 2026-27 fee and 2026-cycle exam years), so a revert reverts both.
 
 | Page | Change | Watch terms (pos/impr to 2026-09-30) | Page-level baseline |
 |---|---|---|---|
@@ -82,7 +82,7 @@ batch (thank-you.php first). For one page only:
 git show e3056b1:website_download/<file> > /tmp/revert/<file>    # then upload that one file (rsync -aR from /tmp/revert)
 ```
 
-| Page (W1) | Before (revert target title) | After (37be488) |
+| Page (W1) | Before (revert target title) | After (e36bc34) |
 |---|---|---|
 | mba-admission-ip-university.php | `git show e3056b1:website_download/mba-admission-ip-university.php` - IPU MBA Admission 2026 \| Programme Code 101, CAT/CMAT/CET, USMS Fee Rs.1.93L/yr | IPU MBA Admission 2027 \| ... |
 | top-mba-colleges-ipu.php | `git show e3056b1:website_download/top-mba-colleges-ipu.php` - Top 10 MBA Colleges in IPU 2026 \| Fees, CAT Cutoff, Placements Ranking | ... IPU 2027 \| ... |

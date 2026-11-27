@@ -7,7 +7,7 @@
 #  * Phase 0 is live: include/helpers/phone.php and form-gates.php exist live and equal e3056b1 (PHASE0_REF; Phase 1
 #    does not change them). The drift baseline of every changed file is its content at e3056b1 (= de87a83 for
 #    website_download/), i.e. what is live once stages 3/4/5 and Phase 0 are live. ipu-mba-cutoff-2025 (stage 3 Y),
-#    usms/msit/mait-admission (stage 4 P/Q), mba-admission-ip-university + mba-management-quota-ipu (stage 5 B1) are
+#    usms/mait-admission (stage 4 P/Q), mba-admission-ip-university + mba-management-quota-ipu (stage 5 B1) are
 #    also stage pages: if those stages are not live yet the drift check STOPs on them (correct: ship the stage first).
 #  * Batch I (infrastructure) must be live (every I file at PHASE1_REF) before W1, M, N or L.
 #  * Batch N must be live before W1 and L: the MBA hub (mba-admission-ip-university) and the MABS page in W1 link to
@@ -20,7 +20,7 @@
 #         then do the MANDATORY real-submit check it prints (gclid/UTM now reach the mail + Sheet)
 #  2. N   bash docs/ops/deploy-phase1-mba.sh N  --dry-run, then N --apply   (7 new evergreen pages, then blog.php)
 #  3. W1  bash docs/ops/deploy-phase1-mba.sh W1 --dry-run, then W1 --apply  (wave-1 2027 labels; start the +7/+14 clock)
-#  4. M   bash docs/ops/deploy-phase1-mba.sh M  --dry-run, then M --apply   (mait/msit related links)
+#  4. M   bash docs/ops/deploy-phase1-mba.sh M  --dry-run, then M --apply   (mait related links)
 #  5. L   bash docs/ops/deploy-phase1-mba.sh L  --dry-run, then L --apply   (paid-lander template, lp/.htaccess, landers) - by 24 Dec
 #  6. Sitemap  bash docs/ops/patch-live-sitemap-phase1.sh (dry-run diff) then --apply   (after N and W1; never /lp/)
 #  7. Rechecks +7 / +14 days after step 3 per seo/rechecks/2026-12-wave1/decision.md
@@ -35,11 +35,12 @@
 #      I3 thank-you.php              after the handlers (rollback-stage1.sh restores it FIRST)
 #      I4 assets/js/app.js           gclid/UTM fill (also injects the inputs into the live index.php hero form:
 #                                    no index.php change in Phase 1; index.php stays on the Phase 0 --homepage flow)
-#      I5 shared includes            base-head, base-nav (includes the I1 partials), base-footer (app.js?v=20261128),
+#      I5 shared includes            base-head, base-nav (includes the I1 partials), base-footer (app.js?v=20261129),
 #                                    components/sidebar-enquiry, sidebar-cta (call ipu_tracking_inputs())
 #      I6 pages with inline forms    b-tech-colleges-under-IP-university.php, course/index.php (call ipu_tracking_inputs())
 #   W1 Task 1 wave-1 pages (they also carry the Task 2-4 body changes made to the same files after 2bbe1c4)
-#   M  Tasks 2-4 pages not in W1     mait-admission.php, msit-admission.php
+#   M  Tasks 2-4 pages not in W1     mait-admission.php (msit-admission.php: its MBA cards were removed in the final-review
+#                                    fix wave, MSIT is in neither official MBA list; it is unchanged vs e3056b1, so not shipped)
 #   N  Tasks 5-6                     N1 seven new pages, N2 blog.php (links them) last
 #   L  Task 7                        L1 include/templates/paid-lander.php, L2 lp/.htaccess (noindex header BEFORE any
 #                                    lander exists), L3 lp/*.php
@@ -66,8 +67,8 @@ UA="Mozilla/5.0 (compatible; ipu-deploy-verify)"
 BASE_REF="e3056b1"   # live after Phase 0 (website_download/ identical at de87a83)
 PHASE0_REF="e3056b1f72747f4e386eebcd6257fd648b33e2a2"
 # Reviewed commit everything is uploaded from. Bump ONLY after a review of the new range.
-PHASE1_REF="37be488833a1ed209fc59175adf32846e4cacdc8"
-APPJS_V="20261128"
+PHASE1_REF="e36bc34d38e91a2570b1e00cb96dd60591ddea6d"
+APPJS_V="20261129"
 
 I1=(include/helpers/tracking.php include/data/mba-2026-official.php include/components/mba-tables.php
     include/components/sticky-cta-css.php include/components/sticky-cta.php include/components/cta-listener.php)
@@ -78,7 +79,7 @@ I5=(include/base-head.php include/base-nav.php include/base-footer.php include/c
 I6=(b-tech-colleges-under-IP-university.php course/index.php)
 W1=(ipu-mba-cutoff-2025.php maharaja-agrasen-business-school-one-of-the-best-PGDM-colleges-in-delhi.php
     mba-admission-ip-university.php mba-management-quota-ipu.php top-mba-colleges-ipu.php usms-admission.php)
-M=(mait-admission.php msit-admission.php)
+M=(mait-admission.php)
 N1=(mba-vs-pgdm.php low-cat-score-mba-options-delhi.php is-cat-compulsory-for-ipu-mba.php ipu-mba-through-cuet-pg.php
     ipu-mba-counselling-rounds-explained.php ipu-mba-application-form-guide.php usms-vs-mait-vs-msi-mba.php)
 N2=(blog.php)
@@ -194,6 +195,9 @@ verify() {
     [ "$(echo "$html" | sed -n '/<\/head>/,$p' | grep -Eo '<h1[ >]' | wc -l | tr -d ' ')" = 1 ] && ok "$p one H1" || bad "$p H1 count != 1"
     echo "$html" | grep -q '<meta name="robots" content="noindex' && ok "$p meta robots noindex" || bad "$p meta robots noindex missing"
     echo "$hdr" | grep -qi '^x-robots-tag:.*noindex' && ok "$p X-Robots-Tag noindex header" || bad "$p X-Robots-Tag noindex header missing (lp/.htaccess)"
+    # the hero's open/closed state must never be served stale from a shared cache (lp/.htaccess)
+    echo "$hdr" | grep -i '^cache-control:' | grep -Eqi 'private|no-store' && ok "$p Cache-Control private/no-store" \
+      || bad "$p Cache-Control lacks private/no-store (lp/.htaccess not applied?)"
     echo "$html" | grep -q 'id="enquiry-form"' && ok "$p has the enquiry form" || bad "$p enquiry form missing"
     echo "$html" | grep -q "assets/js/app.js?v=$APPJS_V" && ok "$p loads app.js?v=$APPJS_V" || bad "$p does not load app.js?v=$APPJS_V"
     echo "$html" | grep -q 'cta_src: src' && ok "$p CTA listener present" || bad "$p CTA listener missing"
