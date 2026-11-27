@@ -291,6 +291,13 @@ window.ipuNormalizePhone = function (str) {
   document.addEventListener('submit', function (e) {
     var form = e.target;
     if (!form || !form.classList || !form.classList.contains('enquiry-form')) return;
+    // A second tap while the first POST is still in flight would hit the server
+    // cooldown and lose the conversion: swallow it.
+    if (form.getAttribute('data-ipu-submitting') === '1') {
+      e.preventDefault();
+      e.stopPropagation();
+      return;
+    }
     var input = form.querySelector('input[name="phone"]');
     if (!input) return;
     if (window.ipuNormalizePhone(input.value) === null) {
@@ -303,6 +310,32 @@ window.ipuNormalizePhone = function (str) {
       clearPhoneError(form);
     }
   }, true);
+  // Bubble phase, after every other submit handler: if nothing blocked this
+  // submit, mark the form as in flight and disable its submit button(s). The
+  // disable is deferred so it never affects the submission already under way
+  // (or an inline handler that checks btn.disabled, e.g. sidebar-cta).
+  function submitButtons(form) {
+    return form.querySelectorAll('button[type="submit"], input[type="submit"], button:not([type])');
+  }
+  document.addEventListener('submit', function (e) {
+    var form = e.target;
+    if (e.defaultPrevented || !form || !form.classList || !form.classList.contains('enquiry-form')) return;
+    form.setAttribute('data-ipu-submitting', '1');
+    setTimeout(function () {
+      submitButtons(form).forEach(function (btn) { btn.disabled = true; });
+    }, 0);
+  });
+  // Back/forward cache restores the page with the form still "in flight":
+  // re-enable it so the visitor can submit again.
+  window.addEventListener('pageshow', function () {
+    document.querySelectorAll('.enquiry-form').forEach(function (form) {
+      form.removeAttribute('data-ipu-submitting');
+      submitButtons(form).forEach(function (btn) {
+        btn.disabled = false;
+        if (btn.textContent === 'Submitting...') { btn.textContent = 'Request a Callback'; btn.style.opacity = ''; }
+      });
+    });
+  });
   document.querySelectorAll('.enquiry-form input[name="phone"]').forEach(function (input) {
     input.addEventListener('input', function () {
       if (window.ipuNormalizePhone(this.value) !== null && this.form) clearPhoneError(this.form);

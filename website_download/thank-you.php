@@ -1,12 +1,15 @@
 <?php
 ob_start();
-if (session_status() === PHP_SESSION_NONE) { session_cache_limiter('public'); session_cache_expire(30); session_start(); }
+// nocache: a cached copy must never re-fire (or swallow) the conversion, independent of .htaccess.
+if (session_status() === PHP_SESSION_NONE) { session_cache_limiter('nocache'); session_start(); }
 include_once("include/base-head.php");
 
-// Conversion fires only for a real lead: src=submit AND the one-shot session flag set by
-// sendemail.php / include/form-handler.php just before redirecting here. The flag is consumed
-// immediately so a reload, bookmark or shared ?src=submit link never re-fires the conversion.
-$ty_real_lead = (($_GET['src'] ?? '') === 'submit') && !empty($_SESSION['lead_ok']);
+// Conversion fires only for a real lead: the one-shot session flag set by sendemail.php /
+// include/form-handler.php just before redirecting here. src is NOT required: a double-tapped
+// submit lands the browser on the second POST's plain /thank-you.php redirect, and the lead must
+// still count once. The flag is consumed immediately so a reload, bookmark or shared
+// ?src=submit link never re-fires the conversion.
+$ty_real_lead = !empty($_SESSION['lead_ok']);
 unset($_SESSION['lead_ok']);
 
 $email = $ty_real_lead ? ($_SESSION['enh_email'] ?? '') : '';
@@ -344,7 +347,7 @@ unset($_SESSION['enh_email'], $_SESSION['enh_phone']);
     <span class="ty-call-badge">&#9679; Free Helpline · Mon–Sat 9 AM–7 PM</span>
     <h2>Don't Wait — Call Us Right Now</h2>
     <p>Get <strong>instant answers</strong> on seat availability, cutoffs &amp; counselling steps. Our experts are available <strong>Mon–Sat, 9AM–7PM</strong>.</p>
-    <a href="tel:+919899991342" class="ty-call-btn">
+    <a href="tel:+919899991342" class="ty-call-btn" data-cta-src="thankyou">
       <svg width="1em" height="1em" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true" style="vertical-align:-0.125em"><path d="M6.62 10.79a15.05 15.05 0 006.59 6.59l2.2-2.2a1 1 0 011.01-.24 11.36 11.36 0 003.58.57 1 1 0 011 1V20a1 1 0 01-1 1A17 17 0 013 4a1 1 0 011-1h3.5a1 1 0 011 1 11.36 11.36 0 00.57 3.58 1 1 0 01-.25 1.01l-2.2 2.2z"/></svg> 9899991342 — Call Free
     </a>
     <br>
@@ -452,7 +455,7 @@ unset($_SESSION['enh_email'], $_SESSION['enh_phone']);
     <div class="ty-trust-item"><svg width="1em" height="1em" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true" style="vertical-align:-0.125em"><circle cx="12" cy="12" r="9"/><path d="M8 12l3 3 5-6"/></svg> 100% Free Guidance</div>
     <div class="ty-trust-item"><svg width="1em" height="1em" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true" style="vertical-align:-0.125em"><path d="M12 2L2 7v2h20V7L12 2zM4 11v7H3v2h18v-2h-1v-7h-2v7h-3v-7h-2v7h-2v-7H9v7H6v-7H4z"/></svg> 50+ IPU Colleges Covered</div>
     <div class="ty-trust-item"><svg width="1em" height="1em" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true" style="vertical-align:-0.125em"><path d="M6.62 10.79a15.05 15.05 0 006.59 6.59l2.2-2.2a1 1 0 011.01-.24 11.36 11.36 0 003.58.57 1 1 0 011 1V20a1 1 0 01-1 1A17 17 0 013 4a1 1 0 011-1h3.5a1 1 0 011 1 11.36 11.36 0 00.57 3.58 1 1 0 01-.25 1.01l-2.2 2.2z"/></svg>
-      <a href="tel:+919899991342" style="color:#f9a825;font-weight:700;text-decoration:none;">Call: 9899991342</a>
+      <a href="tel:+919899991342" data-cta-src="thankyou" style="color:#f9a825;font-weight:700;text-decoration:none;">Call: 9899991342</a>
     </div>
   </div>
 </div>

@@ -230,9 +230,32 @@ def test_thank_you_no_push_without_session_flag(tmp_path):
     (html,), _ = _render_thank_you(tmp_path, "src=submit", lead_ok=False)
     assert FORM_SUB not in html
     assert "enhanced_conversion" not in html
-    # flag alone without src=submit is not enough either
-    (html,), still = _render_thank_you(tmp_path, "", lead_ok=True)
-    assert FORM_SUB not in html
+
+
+def test_thank_you_flag_without_src_still_fires_once(tmp_path):
+    """Final-review I5: a double-tapped submit lands on the plain /thank-you.php redirect of the
+    second POST; the one-shot flag from the first POST must still count the lead, once."""
+    (first, second), lead_ok_after = _render_thank_you(tmp_path, "", lead_ok=True, renders=2)
+    assert first.count(FORM_SUB) == 1
+    assert lead_ok_after is False
+    assert FORM_SUB not in second
+
+
+def test_thank_you_call_links_tagged(tmp_path):
+    (html,), _ = _render_thank_you(tmp_path, "", lead_ok=False)
+    tags = _tel_tags(html)
+    assert sum('data-cta-src="thankyou"' in t for t in tags) == 2
+    assert all("data-cta-src=" in t for t in tags), [t for t in tags if "data-cta-src=" not in t]
+
+
+def test_app_js_blocks_double_submit_and_reenables_on_pageshow():
+    js = (WEB / "assets/js/app.js").read_text(encoding="utf-8")
+    assert "data-ipu-submitting" in js
+    assert "btn.disabled = true" in js and "btn.disabled = false" in js
+    assert "addEventListener('pageshow'" in js
+    # the disable must not run in the capture phase before sidebar-cta's own btn.disabled check
+    i = js.index("form.setAttribute('data-ipu-submitting', '1')")
+    assert "e.defaultPrevented" in js[js.rindex("document.addEventListener('submit'", 0, i):i]
 
 
 def test_thank_you_pushes_once_per_real_lead(tmp_path):
