@@ -148,6 +148,23 @@ include __DIR__ . '/include/components/page-hero.php';
   </ul>
 
   <p>USMS is an excellent option for students seeking a quality MBA at affordable fees. Call <a href="tel:+919899991342">9899991342</a> for personalised admission advice.</p>
+
+<?php require_once __DIR__ . '/include/components/mba-tables.php'; ?>
+
+  <h2>USMS MBA seats in 2025 and 2026: official figures</h2>
+  <p>USMS is one of the few IPU MBA schools that filled in both 2025 and 2026. In 2025 it was one of only two MBA institutes on GGSIPU's list with a closing rank:</p>
+  <?php mba_closing_ranks_2025('USMS'); ?>
+  <p>In 2026, after all online rounds, GGSIPU's vacancy list showed almost no seats left at USMS:</p>
+  <?php mba_vacancy_table('University School of Management Studies'); ?>
+  <p>USMS has no management quota seats (<a href="https://www.ipu.ac.in/adm2026/adm2026br/br280126pgprg/ch12.pdf" target="_blank" rel="noopener">PG Brochure 2026-27, Ch 12</a>), so the only route in is GGSIPU counselling on entrance merit. With so few seats left after the online rounds, plan your CAT/CMAT score and choice list around the early rounds.</p>
+
+  <h3>More on IPU MBA admission</h3>
+  <ul>
+    <li><a href="/mba-admission-ip-university.php">IPU MBA admission guide</a> &mdash; 2027-28 timeline (tentative), college-wise fees and the full vacancy list</li>
+    <li><a href="/top-mba-colleges-ipu.php">Top MBA colleges in IPU</a> &mdash; how USMS compares with the affiliated colleges</li>
+    <li><a href="/ipu-mba-cutoff-2025.php">IPU MBA cutoff</a> &mdash; closing ranks from the official 2025 list</li>
+    <li><a href="/mba-management-quota-ipu.php">MBA management quota at IPU</a> &mdash; how the 10% quota works at affiliated colleges (not USMS)</li>
+  </ul>
   </div>
 
 </div>

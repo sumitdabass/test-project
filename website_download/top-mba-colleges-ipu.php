@@ -89,32 +89,41 @@ include 'include/components/breadcrumb-schema.php';
 
 <!-- Hero -->
 <?php
-$hero_title = "Top 10 MBA Colleges in IPU 2027 – Ranking & Fees";
+$hero_h1 = "Top 10 MBA Colleges in IPU 2027 – Ranking & Fees";
 $hero_breadcrumbs = [['Home', '/'], ['Admissions', '/ipu-admission-guide.php'], ['Top MBA Colleges IPU', '']];
-$hero_compact = true;
-include 'include/components/hero-banner.php';
+$breadcrumbs = $hero_breadcrumbs;
+include 'include/components/breadcrumb-schema.php';   // hero-banner.php used to emit this; the guard skips it if already emitted
+$hero_show_form = false;
+$hero_show_enquire = true;
+$last_updated = '2026-11-27';
+include __DIR__ . '/include/components/page-hero.php';
 ?>
 
 <!-- Content -->
-<section style="padding:50px 0;background:#fff">
-<div class="container">
-<div class="row">
-<div class="col-lg-8">
+<div class="ipu-body">
 
+  <div class="ipu-body__intro">
   <!-- AI Summary -->
   <section id="ai-summary" class="ai-summary-box">
     <p class="label">AI Summary</p>
     <p class="body">The top 10 MBA colleges under IP University (GGSIPU) in 2027 are led by <strong>USMS</strong> (the university's own management school in Dwarka), followed by <strong>MAIMS</strong>, <strong>RDIAS</strong>, <strong>JIMS Rohini</strong> and <strong>GIBS</strong>. Fees range from Rs 1.10 lakh (smaller affiliated colleges) to <strong>Rs 1.93 lakh at USMS</strong> per PG Brochure 2026-27 §14.1H — still roughly one-third of private B-schools. Admission priority per Table 1.1 (Code 101): <strong>1. CAT 2025 &rarr; 2. CMAT 2026 &rarr; 3. CET &rarr; 4. CUET#</strong>. Placements range from 4-18 LPA with USMS leading. Call <a href="tel:+919899991342">9899991342</a> for free MBA college selection guidance.</p>
   </section>
 
-  <?php $last_updated = '2026-11-27'; include 'include/components/last-updated.php'; ?>
-
-  <h1 style="color:#0d1b6e;font-size:32px;margin-bottom:16px">Top 10 MBA Colleges in IPU 2027</h1>
+  <h2 style="color:#0d1b6e;font-size:32px;margin-bottom:16px">Top 10 MBA Colleges in IPU 2027</h2>
 
   <p style="font-size:16px;line-height:1.8;color:#334155">Guru Gobind Singh Indraprastha University (GGSIPU) hosts some of the most affordable and career-focused MBA programmes in Delhi-NCR. With fees ranging from Rs 1.10 lakh/year at affiliated colleges to Rs 1.93 lakh/year at USMS (per PG Brochure 2026-27 §14.1H) and strong placement records at colleges like USMS, MAIMS and JIMS Rohini, an IPU MBA offers outstanding return on investment compared to private B-schools (Rs 10-20 lakh/year). This guide ranks the <strong>top 10 MBA colleges under IP University</strong> for 2026 admissions based on placements, faculty, alumni network and fees. Call <a href="tel:+919899991342" style="color:#0d1b6e;font-weight:700">9899991342</a> for free expert MBA counselling.</p>
   <p style="font-size:16px;line-height:1.8;color:#334155;margin-top:12px">First-timer to GGSIPU admissions? Read the <a href="/GGSIPU-counselling-for-B-Tech-admission.php">IPU PG Counselling &mdash; Round-by-Round Guide</a> for the full walkthrough.</p>
 
-  <h2 class="section-h2">Top 10 MBA Colleges Under IPU 2027 – Comparison Table</h2>
+  
+  </div>
+
+  <div class="ipu-body__aside">
+    <?php include __DIR__ . '/include/components/sidebar-enquiry.php'; ?>
+  </div>
+
+  <div class="ipu-body__rest">
+<?php $cta_card = true; include 'include/components/cta-strip.php'; ?>
+<h2 class="section-h2">Top 10 MBA Colleges Under IPU 2027 – Comparison Table</h2>
   <div style="overflow-x:auto">
   <table class="mba-table">
     <thead>
@@ -240,14 +249,9 @@ include 'include/components/hero-banner.php';
   <div class="mid-cta">
     Need help shortlisting the right IPU MBA college? <a href="tel:+919899991342">Call 9899991342</a> Now
   </div>
+  </div>
 
 </div>
-<div class="col-lg-4">
-  <?php include __DIR__ . '/include/components/sidebar-enquiry.php'; ?>
-</div>
-</div>
-</div>
-</section>
 
 <!-- FAQ Section -->
 <?php

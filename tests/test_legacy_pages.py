@@ -130,5 +130,5 @@ def test_converted_page_invariants(server, page):
 
 
 def test_baseline_covers_in_scope_pages_and_all_are_converted():
-    assert len(BASE) == 77
+    assert len(BASE) == 78   # + top-mba-colleges-ipu.php (Phase 1 Task 2)
     assert CONVERTED == sorted(BASE), [p for p in sorted(BASE) if p not in CONVERTED]

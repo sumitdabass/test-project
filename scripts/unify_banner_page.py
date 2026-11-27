@@ -14,7 +14,8 @@ _spec = importlib.util.spec_from_file_location("unify_legacy_page", Path(__file_
 L = importlib.util.module_from_spec(_spec); _spec.loader.exec_module(L)
 ConvertError = L.ConvertError
 
-WRAP = re.compile(r'<section style="padding:50px 0">\s*<div class="container">\s*<div class="row">\s*<div class="col-lg-8">')
+# The wrapper is dropped by the conversion; a white background on it is a no-op (the body is white) and is accepted.
+WRAP = re.compile(r'<section style="padding:50px 0(?:;background:#fff)?">\s*<div class="container">\s*<div class="row">\s*<div class="col-lg-8">')
 HERO = re.compile(r"<\?php(?:(?!\?>).)*?components/hero-banner\.php';(?:(?!\?>).)*?\?>", re.S)
 SIDE = re.compile(r"\s*<div class=\"col-lg-4\">\s*(<\?php include __DIR__ \. '/include/components/sidebar-enquiry\.php'; \?>)\s*</div>\s*", re.S)
 LAST = r"<\?php\s*\$last_updated\s*=\s*'([0-9-]+)';\s*include\s*'include/components/last-updated\.php';\s*\?>"

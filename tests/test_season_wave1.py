@@ -70,11 +70,24 @@ def jsonld(t):
     return re.findall(r'<script type="application/ld\+json">.*?</script>', t, re.S)
 
 
+# Pages later moved to the unified shell with their body H1 demoted to an H2 (owner-approved, Phase 1 Task 2):
+# the demoted heading keeps its text and is compared in the H1 slot it used to occupy.
+DEMOTED_H1 = {"top-mba-colleges-ipu.php"}
+
+
+def h1s_with_demoted(t):
+    out = re.findall(r'<h2 style="color:#0d1b6e;font-size:32px;margin-bottom:16px">(.*?)</h2>', t, re.S)
+    return out + [x[1] for x in re.findall(r"\$hero_(?:h1|title)\s*=\s*(['\"])(.*?)\1;", t)]
+
+
 def test_wave1_titles_say_2027():
     for f in FILES:
         b, c = base(f), cur(f)
         for getter in (titles, h1s):
             old, new = getter(b), getter(c)
+            if getter is h1s and f in DEMOTED_H1:
+                assert not re.findall(r"<h1[^>]*>", c), f
+                new = h1s_with_demoted(c)
             assert len(old) == len(new), (f, getter.__name__)
             for o, n in zip(old, new):
                 if "2026" in o:

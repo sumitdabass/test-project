@@ -446,6 +446,34 @@ Call <a href="tel:+919899991342">9899991342</a> for guidance on:
 <li>CAT-based admission strategy</li>
 <li>Counselling choice filling</li>
 </ul>
+
+<?php require_once __DIR__ . '/include/components/mba-tables.php'; ?>
+
+<hr>
+
+<h2>IPU MBA 2027-28 timeline (tentative)</h2>
+
+<p>GGSIPU has not yet published the 2027-28 MBA schedule. The calendar below projects it from the dates GGSIPU actually used in its 2025 and 2026 notices. January to May is registration season; mid-June to mid-September is counselling season, where rounds 2 and 3 have given candidates only 24 to 30 hours to fill choices.</p>
+
+<?php mba_timeline_2027(); ?>
+
+<h2>College-wise MBA fees</h2>
+
+<p>Fees below are labelled by the batch they apply to. USMS (the university's own school) publishes its fee in the PG brochure; every affiliated MBA college charges the fee fixed for it by the Delhi Government's 6th SFRC notification, which covers the batches admitted from 2025-26 to 2027-28.</p>
+
+<?php mba_fee_table(); ?>
+
+<h2>Which IPU MBA colleges actually fill</h2>
+
+<p>After all online rounds of the 2026-27 cycle, GGSIPU's official vacancy list showed seats still empty at most affiliated MBA colleges. Only a handful of institutes were full or nearly full: USMS, Maharaja Surajmal Institute, MAIT, Don Bosco Institute of Technology and Army Institute of Management &amp; Technology. The same pattern showed in 2025, when only USMS and MAIT had a closing rank at all:</p>
+
+<?php mba_closing_ranks_2025(); ?>
+
+<p>All 24 rows of the 12 September 2026 list, in GGSIPU's order:</p>
+
+<?php mba_vacancy_table(); ?>
+
+<p>What this means for you: outside the few colleges that fill, an eligible registered candidate has had a seat available through the spot rounds. The real decision is which college is worth the fee, and not missing the short round windows. For the 2025 closing ranks in detail, see the <a href="/ipu-mba-cutoff-2025.php">IPU MBA cutoff page</a>.</p>
   </div>
 
 </div>
