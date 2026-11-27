@@ -39,17 +39,14 @@ if ($_SERVER['REQUEST_METHOD'] === 'POST') {
     }
 
     // ── Layer 2: Time-based check — reject submissions faster than 3 seconds ─
-    // Session value only (set on GET render below); a gated submit is logged
-    // so a false positive is recoverable (no mail / Sheet row on this path).
+    // Session value only (set on GET render below); a gated submit is logged to
+    // the fallback file and mailed with a "[CHECK: time-gate]" subject so a false
+    // positive is seen the same day (no Sheet row, no conversion flag).
     $form_loaded = ipu_effective_loaded_at(0, (int)($_SESSION['form_loaded_at'] ?? 0), time());
     if ($form_loaded > 0 && (time() - $form_loaded) < 3) {
-        lead_fallback_save([
-            'name'   => trim((string)($_POST['name'] ?? '')),
-            'phone'  => trim((string)($_POST['phone'] ?? '')),
-            'email'  => trim((string)($_POST['email'] ?? '')),
-            'course' => trim((string)($_POST['course'] ?? '')),
-            'source' => (string)($_POST['page_url'] ?? $_SERVER['HTTP_REFERER'] ?? ''),
-        ], 'time_gate');
+        $gated_lead = ipu_gated_lead($_POST, $_SERVER);
+        lead_fallback_save($gated_lead, 'time_gate');
+        ipu_mail_gated_lead($gated_lead, 'time-gate');
         header("Location: /thank-you.php");
         exit();
     }

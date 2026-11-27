@@ -393,3 +393,93 @@ def test_index_renders_without_form_gates_loaded(tmp_path):
     assert r.returncode == 0
     assert 'id="enquiry-form"' in out and "</html>" in out
     assert PHONE_MSG not in out          # no message without the helper
+
+
+# --- Final-review I6: gated submits are never silently dropped ----------------------
+
+import shutil
+
+
+def _sendemail_sandbox(tmp_path):
+    """Copy sendemail.php + helpers into tmp so fallback/rate files never touch the repo."""
+    box = tmp_path / "site"
+    (box / "include").mkdir(parents=True)
+    shutil.copy(WEB / "sendemail.php", box / "sendemail.php")
+    shutil.copytree(WEB / "include/helpers", box / "include/helpers")
+    return box
+
+
+def _post_sendemail(box, post, session=None, remote_addr="203.0.113.7"):
+    mail_log = box / "mail.log"
+    sessdir = box / "sess"; sessdir.mkdir(exist_ok=True)
+    code = (
+        "ini_set('session.save_path', $argv[1]); ini_set('session.use_cookies', '0');"
+        "session_start(); foreach (json_decode($argv[3], true) as $k => $v) { $_SESSION[$k] = $v; }"
+        "$_SERVER['REQUEST_METHOD'] = 'POST'; $_SERVER['REMOTE_ADDR'] = $argv[4];"
+        "$_POST = json_decode($argv[2], true);"
+        "include 'sendemail.php';"
+    )
+    subprocess.run(["php", "-d", f"sendmail_path=cat >> {mail_log}", "-r", code, "--",
+                    str(sessdir), json.dumps(post), json.dumps(session or {}),
+                    remote_addr], cwd=box, capture_output=True, text=True, check=True)
+    fb = box / "include/.private/leads-fallback.jsonl"
+    lines = [json.loads(l) for l in fb.read_text().splitlines()] if fb.exists() else []
+    return lines, (mail_log.read_text() if mail_log.exists() else "")
+
+
+LEAD = {"name": "Test Lead", "phone": "+91 98765 43210", "course": "MBA", "page_url": "/BPIT.php"}
+
+
+def test_time_gate_saves_and_mails_check_copy(tmp_path):
+    import time
+    box = _sendemail_sandbox(tmp_path)
+    lines, mail = _post_sendemail(box, LEAD, session={"form_loaded_at": int(time.time())})
+    assert [l["_reason"] for l in lines] == ["time_gate"]
+    assert lines[0]["phone"] == "+91 98765 43210"
+    assert "Subject: [CHECK: time-gate] New Enquiry: Test Lead - MBA" in mail
+    assert "+91 98765 43210" in mail
+    assert mail.count("Subject:") == 1          # no normal lead mail on this path
+
+
+def test_time_gate_prefers_session_over_client_clock(tmp_path):
+    import time
+    box = _sendemail_sandbox(tmp_path)
+    # client clock 1 s "old" would gate; the session (server) says the page loaded 60 s ago
+    post = dict(LEAD, form_loaded_at=str(int(time.time()) - 1), phone="")
+    lines, _ = _post_sendemail(box, post, session={"form_loaded_at": int(time.time()) - 60})
+    assert all(l["_reason"] != "time_gate" for l in lines)
+
+
+def test_time_gate_without_phone_does_not_mail(tmp_path):
+    import time
+    box = _sendemail_sandbox(tmp_path)
+    lines, mail = _post_sendemail(box, dict(LEAD, phone=""), session={"form_loaded_at": int(time.time())})
+    assert [l["_reason"] for l in lines] == ["time_gate"]
+    assert mail == ""
+
+
+def _prime_rate_limit(box, ip):
+    import hashlib, time
+    d = box / "include/.private"; d.mkdir(parents=True, exist_ok=True)
+    now = int(time.time())
+    (d / f"rate-{hashlib.sha256(ip.encode()).hexdigest()}.txt").write_text(",".join(str(now - i) for i in range(5)))
+
+
+def test_rate_limited_submit_with_phone_is_saved(tmp_path):
+    box = _sendemail_sandbox(tmp_path)
+    _prime_rate_limit(box, "203.0.113.7")
+    lines, mail = _post_sendemail(box, LEAD)
+    assert [l["_reason"] for l in lines] == ["rate_limit"]
+    assert lines[0]["name"] == "Test Lead" and lines[0]["source"] == "/BPIT.php"
+    assert mail == ""
+
+
+def test_rate_limited_submit_without_phone_is_not_saved(tmp_path):
+    box = _sendemail_sandbox(tmp_path)
+    _prime_rate_limit(box, "203.0.113.7")
+    lines, _ = _post_sendemail(box, dict(LEAD, phone=""))
+    assert lines == []
+
+
+def test_loaded_at_session_wins_over_posted():
+    assert _loaded_at(-1, -60) == -60

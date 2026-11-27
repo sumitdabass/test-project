@@ -24,23 +24,22 @@ if ($_SERVER["REQUEST_METHOD"] == "POST") {
         exit();
     }
 
+    // Raw POST fields for the gated paths below (scalar-safe).
+    $gated_lead = ipu_gated_lead($_POST, $_SERVER);
+
     // ── Layer 2: Time-based check — reject submissions faster than 3 seconds ─
-    // A future (clock-skewed) or >24h-old client timestamp is ignored in favour
-    // of the session value; a gated submit is still logged so a false positive
-    // is recoverable (no mail / Sheet row on this path).
+    // The session value (server clock) wins over the client-posted one; a future
+    // or >24h-old client timestamp is ignored. A gated submit is logged to the
+    // fallback file AND mailed with a "[CHECK: time-gate]" subject so a false
+    // positive is seen the same day (no Sheet row, no conversion flag).
     $form_loaded = ipu_effective_loaded_at(
         (int)($_POST['form_loaded_at'] ?? 0),
         (int)($_SESSION['form_loaded_at'] ?? 0),
         time()
     );
     if ($form_loaded > 0 && (time() - $form_loaded) < 3) {
-        lead_fallback_save([
-            'name'   => trim((string)($_POST['name'] ?? '')),
-            'phone'  => trim((string)($_POST['phone'] ?? '')),
-            'email'  => trim((string)($_POST['email'] ?? '')),
-            'course' => trim((string)($_POST['course'] ?? '')),
-            'source' => (string)($_POST['page_url'] ?? $_SERVER['HTTP_REFERER'] ?? ''),
-        ], 'time_gate');
+        lead_fallback_save($gated_lead, 'time_gate');
+        ipu_mail_gated_lead($gated_lead, 'time-gate');
         header("Location: /thank-you.php");
         exit();
     }
@@ -53,6 +52,8 @@ if ($_SERVER["REQUEST_METHOD"] == "POST") {
     }
 
     // ── Layer 3b: per-IP rate limit — max 5 submissions / 10 min ─────────────
+    // Mobile carriers share IPs, so a limited submit that carries a phone is
+    // saved to the fallback file instead of being dropped.
     $ip = $_SERVER['REMOTE_ADDR'] ?? '';
     if ($ip !== '') {
         $rl_dir = __DIR__ . '/include/.private';
@@ -61,6 +62,9 @@ if ($_SERVER["REQUEST_METHOD"] == "POST") {
         $now = time();
         $hits = is_file($rl_file) ? array_filter(array_map('intval', explode(',', (string)@file_get_contents($rl_file))), fn($t) => $t > $now - 600) : [];
         if (count($hits) >= 5) {
+            if ($gated_lead['phone'] !== '') {
+                lead_fallback_save($gated_lead, 'rate_limit');
+            }
             header("Location: /thank-you.php");
             exit();
         }
