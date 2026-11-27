@@ -95,6 +95,6 @@ A full-file revert also removes the Task 2-4 tables and the links to the N pages
 problem, the smaller revert is a new commit putting the "before" title/meta/H1 back on the current file (owner
 approval, then ship that one file with a fresh pinned ref).
 
-Other batches: M (`mait-admission.php`, `msit-admission.php`) and `blog.php` revert to `git show e3056b1:website_download/<file>`.
+Other batches: M (`mait-admission.php` only; msit-admission.php is unchanged from e3056b1) and `blog.php` revert to `git show e3056b1:website_download/<file>`.
 New files (N pages, lp/, include partials) have no previous version; to withdraw one, delete it on the server with
 the `rm -f` command the deploy printed (after removing the links: blog.php and the hub via their e3056b1 versions).
