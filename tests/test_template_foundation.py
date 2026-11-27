@@ -136,3 +136,45 @@ def test_raw_content_rules_do_not_override_component_margins():
     css = HEAD.replace(" ", "").replace("\n", "")
     assert ".ipu-body__rest .ipu-card__foot{margin:0}".replace(" ", "") in css
     assert ".ipu-body__rest .ipu-tint p:last-child{margin-bottom:0}".replace(" ", "") in css
+
+
+def _media_block(css: str, query: str) -> str:
+    """Concatenate the bodies of every @media block whose query matches `query`."""
+    out = []
+    for m in re.finditer(r"@media\s*\(([^)]*)\)\s*\{", css):
+        if m.group(1).replace(" ", "") != query:
+            continue
+        depth, i = 1, m.end()
+        while depth and i < len(css):
+            depth += {"{": 1, "}": -1}.get(css[i], 0)
+            i += 1
+        out.append(css[m.end():i - 1])
+    return "\n".join(out)
+
+
+def test_mobile_header_static_beats_bundle():
+    # bundle.min.css (deferred, loads after the inline CSS) sets
+    # `.header-area{position:fixed!important}` at <=767px, which covered the
+    # hero breadcrumb/H1. Win on specificity, not source order.
+    block = _media_block(HEAD, "max-width:767px").replace(" ", "")
+    assert "htmlbody.header-area" in block
+    m = re.search(r"htmlbody\.header-area[^{]*\{([^}]*)\}", block)
+    assert m and "position:relative!important" in m.group(1)
+
+
+def test_wide_tables_collapse_on_mobile():
+    block = _media_block(HEAD, "max-width:575px").replace(" ", "")
+    m = re.search(r'([^{}]*table\[style\*="min-width"\][^{]*)\{([^}]*)\}', block)
+    assert m, "no <=575px rule for tables with inline min-width"
+    assert "min-width:0!important" in m.group(2)
+    assert "font-size:13px" in block
+    # Brief asked for word-break:break-word, but in Chrome that also shrinks
+    # min-content and split headers mid-word ("R/an/k", "Colleg/e"). Wrap long
+    # words only when they cannot fit, and let nowrap rank ranges wrap at spaces.
+    assert "overflow-wrap:break-word" in block
+    assert "white-space:normal!important" in block
+    assert "word-break:break-word" not in block
+    # page-CSS class tables that hard-code min-width, and bare body-column tables
+    for sel in ("table.mba-table", "table.law-table", "table.ipu-table"):
+        assert "htmlbody" + sel in block.replace(" ", "")
+    assert ".ipu-body__rest>tabletd{overflow-wrap:anywhere}" in block.replace("htmlbody", "")

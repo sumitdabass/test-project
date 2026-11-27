@@ -64,6 +64,22 @@ p{color:#4a5568;margin-bottom:1rem}
 
 /* Override ALL old theme nav/header styles */
 .header-area,.header-area.header-absolute{position:relative!important}
+/* Deferred bundle.min.css loads AFTER this block and sets .header-area{position:fixed!important}
+   at <=767px, so the header covered the hero breadcrumb/H1. Win on specificity, not order. */
+@media (max-width:767px){html body .header-area,html body .header-area.header-absolute{position:relative!important;top:auto!important}}
+/* Many pages hard-code min-width:500-820px on tables (inline, or .mba-table/.law-table/.ipu-table
+   page classes); let them shrink to their content on a phone. Tables sitting bare in the body
+   column (no overflow-x wrapper) also get cells that may break long tokens, so they never
+   push the page sideways. */
+@media (max-width:575px){
+  html body table[style*="min-width"],html body table.mba-table,html body table.law-table,html body table.ipu-table{min-width:0!important}
+  html body table[style*="min-width"] th,html body table[style*="min-width"] td,
+  html body table.mba-table th,html body table.mba-table td,html body table.law-table th,html body table.law-table td,
+  html body table.ipu-table th,html body table.ipu-table td,
+  html body .ipu-body__intro>table th,html body .ipu-body__intro>table td,
+  html body .ipu-body__rest>table th,html body .ipu-body__rest>table td{font-size:13px;word-break:normal;overflow-wrap:break-word;white-space:normal!important;padding-left:6px!important;padding-right:6px!important}
+  html body .ipu-body__intro>table td,html body .ipu-body__rest>table td{overflow-wrap:anywhere}
+}
 .header-nav{position:relative!important;top:0!important;padding:0!important;background:#fff!important}
 .header-nav .navbar{padding:8px 0!important}
 .header-nav .navbar .navbar-nav .nav-item a,
