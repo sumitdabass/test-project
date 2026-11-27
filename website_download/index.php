@@ -162,7 +162,8 @@ include_once("include/form-handler.php");
           <h3 style="font-size:1.15rem;color:#0d1b6e;margin-bottom:4px;text-align:center">Get Free Admission Guidance</h3>
           <p style="font-size:13px;color:#64748b;text-align:center;margin-bottom:16px">No charges. Our expert team will call you.</p>
 
-          <?php $hero_form_error = ipu_page_form_error($form_error ?? null); ?>
+          <?php // Guarded: index.php may go live before the Phase 0 form-handler.php (which loads form-gates.php).
+          $hero_form_error = function_exists('ipu_page_form_error') ? ipu_page_form_error($form_error ?? null) : ''; ?>
           <form method="POST" action="/sendemail.php" class="enquiry-form" id="enquiry-form" novalidate>
             <!-- Honeypot -->
             <div style="position:absolute;left:-9999px" aria-hidden="true">
@@ -178,7 +179,7 @@ include_once("include/form-handler.php");
             </div>
             <div style="margin-bottom:10px">
               <input type="tel" name="phone" placeholder="Phone Number" required inputmode="tel" autocomplete="tel"
-                     maxlength="16"
+                     maxlength="20"
                      style="width:100%;padding:12px 16px;border:1px solid #e2e8f0;border-radius:8px;font-size:14px;transition:border-color .2s"
                      onfocus="this.style.borderColor='#1a3a9c'" onblur="this.style.borderColor='#e2e8f0'">
             </div>

@@ -87,7 +87,7 @@
         <input type="email" name="email" placeholder="Your Email (optional)" autocomplete="email" />
     </div>
     <div class="input-box mt-10">
-        <input type="tel" name="phone" required placeholder="Phone Number" inputmode="tel" autocomplete="tel" maxlength="16" />
+        <input type="tel" name="phone" required placeholder="Phone Number" inputmode="tel" autocomplete="tel" maxlength="20" />
     </div>
     <div class="input-box mt-10">
         <input type="text" name="course" required placeholder="Enter Course" />

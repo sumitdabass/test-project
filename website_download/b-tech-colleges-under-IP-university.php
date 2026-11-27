@@ -346,7 +346,7 @@ Choosing the right B.Tech college under <strong>Guru Gobind Singh Indraprastha U
 <?php $_SESSION['form_loaded_at'] = time(); ?>
 <div style="position:absolute;left:-9999px" aria-hidden="true"><input type="text" name="website" tabindex="-1" autocomplete="off"></div>
 <div style="margin-bottom:12px;"><input type="text" name="name" placeholder="Your Name *" required autocomplete="name" style="width:100%;padding:10px;border:1px solid #ddd;border-radius:5px;font-size:14px;box-sizing:border-box;"></div>
-<div style="margin-bottom:12px;"><input type="tel" name="phone" placeholder="Mobile Number *" required maxlength="16" inputmode="tel" autocomplete="tel" style="width:100%;padding:10px;border:1px solid #ddd;border-radius:5px;font-size:14px;box-sizing:border-box;"></div>
+<div style="margin-bottom:12px;"><input type="tel" name="phone" placeholder="Mobile Number *" required maxlength="20" inputmode="tel" autocomplete="tel" style="width:100%;padding:10px;border:1px solid #ddd;border-radius:5px;font-size:14px;box-sizing:border-box;"></div>
 <div style="margin-bottom:12px;"><input type="email" name="email" placeholder="Email Address" autocomplete="email" style="width:100%;padding:10px;border:1px solid #ddd;border-radius:5px;font-size:14px;box-sizing:border-box;"></div>
 <div style="margin-bottom:15px;"><select name="course" required style="width:100%;padding:10px;border:1px solid #ddd;border-radius:5px;font-size:14px;background:#fff;box-sizing:border-box;">
 <option value="">Select Course *</option>

@@ -44,7 +44,8 @@ def test_phone_inputs_allow_prefix():
         assert inputs, f"no phone input found in {rel}"
         for tag in inputs:
             m = re.search(r'maxlength="(\d+)"', tag)
-            assert m and int(m.group(1)) >= 16, f"{rel}: maxlength < 16 in {tag}"
+            # 20 fits "+91 - 98999 91342" (17 chars) with room for stray spaces
+            assert m and int(m.group(1)) >= 20, f"{rel}: maxlength < 20 in {tag}"
             assert 'pattern="[6-9][0-9]{9}"' not in tag, f"{rel}: 10-digit pattern still present"
             assert 'inputmode="tel"' in tag, f"{rel}: inputmode=tel missing"
 
@@ -345,3 +346,27 @@ def test_homepage_bpit_card_has_no_stock_photo():
     card = card[:card.index("</a>")]
     assert "<img" not in card and "<picture" not in card
     assert "Bhagwan Parshuram Institute of Technology" in card
+
+
+# --- Final-review C1: index.php must not fatal before Phase 0 is live ---------------
+
+def test_index_renders_without_form_gates_loaded(tmp_path):
+    """Live form-handler.php (pre-Phase-0) does not load form-gates.php. A shim earlier on the
+    include_path stands in for it, so index.php's include_once("include/form-handler.php") gets the
+    stub and ipu_page_form_error() is never defined."""
+    shim = tmp_path / "include"; shim.mkdir()
+    (shim / "form-handler.php").write_text(
+        "<?php require_once " + repr(str(WEB / "include/image-helper.php")) + ";\n"
+        "if (session_status() === PHP_SESSION_NONE) { @session_start(); }\n"
+        "$form_error = ''; $form_success = '';\n")
+    r = subprocess.run(["php", "-d", f"include_path={tmp_path}:.", "-d", "display_errors=1",
+                        "-d", f"session.save_path={tmp_path}",
+                        "-r", "$_GET = ['form_error' => 'phone']; include 'index.php'; "
+                              "echo function_exists('ipu_page_form_error') ? 'GATES-LOADED' : 'GATES-ABSENT';"],
+                       cwd=WEB, capture_output=True, text=True)
+    out = r.stdout + r.stderr
+    assert "GATES-ABSENT" in out, "shim did not replace form-handler.php"
+    assert "Fatal error" not in out and "Uncaught" not in out, out[-2000:]
+    assert r.returncode == 0
+    assert 'id="enquiry-form"' in out and "</html>" in out
+    assert PHONE_MSG not in out          # no message without the helper
