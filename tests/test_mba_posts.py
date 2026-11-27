@@ -25,6 +25,7 @@ HUB = "/mba-admission-ip-university.php"
 
 PAGES = [
     "is-cat-compulsory-for-ipu-mba.php",
+    "ipu-mba-through-cuet-pg.php",
 ]
 
 MONTHS = r"(?:Jan|Feb|Mar|Apr|May|Jun|Jul|Aug|Sep|Oct|Nov|Dec)[a-z]*\.?"

@@ -110,7 +110,7 @@ include __DIR__ . '/include/components/page-hero.php';
           <tr style="border-bottom:1px solid #e2e8f0;background:#f8faff"><td style="padding:10px 12px"><strong>CUET PG</strong></td><td style="padding:10px 12px">Separate CUET merit list for MBA; seats offered only after CAT, CMAT and CET candidates at the final round</td><td style="padding:10px 12px"><?= $a($u['cuet_merit_2026'], 'CUET merit list') ?>, <?= $a($u['final_offline_2026'], 'Notification 248') ?></td></tr>
         </tbody>
       </table></div>
-      <p>The site's <a href="/mba-admission-ip-university.php">IPU MBA admission guide</a> sets out the order of priority given in the PG brochure (CAT, then CMAT, then IPU CET, then CUET PG), the eligibility rules and the fee structure.<!--cuetlink--></p>
+      <p>The site's <a href="/mba-admission-ip-university.php">IPU MBA admission guide</a> sets out the order of priority given in the PG brochure (CAT, then CMAT, then IPU CET, then CUET PG), the eligibility rules and the fee structure. If you only have a CUET PG score, read <a href="/ipu-mba-through-cuet-pg.php">IPU MBA through CUET PG</a>.</p>
     </section>
 
     <section>
