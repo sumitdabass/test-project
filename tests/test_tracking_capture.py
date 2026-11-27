@@ -123,7 +123,7 @@ def test_app_js_reference_bumped():
             continue
         refs += re.findall(r'src="[^"]*assets/js/app\.js[^"]*"', p.read_text(encoding="utf-8", errors="ignore"))
     assert len(refs) == 2, refs   # base-footer.php + paid-lander.php
-    assert all("app.js?v=20261128" in r for r in refs), refs
+    assert all("app.js?v=20261129" in r for r in refs), refs
 
 
 def _run_app_js_fill(url, cookie="", stored=None):
@@ -179,9 +179,15 @@ def test_app_js_first_touch_persists_across_pages():
     first = _run_app_js_fill("https://ipu.co.in/lp/mba-admission.php?gclid=FIRST&utm_source=google")
     second = _run_app_js_fill("https://ipu.co.in/BPIT.php", stored=first["__store"])
     assert second["gclid"] == "FIRST" and second["utm_source"] == "google"
-    # first touch wins over a later different click
-    third = _run_app_js_fill("https://ipu.co.in/x.php?gclid=SECOND", stored=first["__store"])
-    assert third["gclid"] == "FIRST"
+    # a NEW paid click (gclid in the current URL) overrides the stored gclid; UTMs stay first touch
+    third = _run_app_js_fill("https://ipu.co.in/x.php?gclid=SECOND&utm_source=bing", stored=first["__store"])
+    assert third["gclid"] == "SECOND" and third["utm_source"] == "google"
+    # ...and is what later pages in the session submit
+    fourth = _run_app_js_fill("https://ipu.co.in/BPIT.php", stored=third["__store"])
+    assert fourth["gclid"] == "SECOND" and fourth["utm_source"] == "google"
+    # a URL gclid also beats the _gcl_aw cookie
+    v = _run_app_js_fill("https://ipu.co.in/x.php?gclid=URL1", cookie="_gcl_aw=GCL.1.COOKIE1", stored=first["__store"])
+    assert v["gclid"] == "URL1"
 
 
 # ── server-side sanitising ─────────────────────────────────────────────────────
@@ -272,7 +278,8 @@ def test_sheet_payload_and_form_handler_wiring():
     for src, rel in ((send, "sendemail.php"), (fh, "form-handler.php")):
         assert "ipu_tracking_fields(" in src, rel
         assert "ipu_tracking_mail_lines(" in src, rel
-        payload = src[src.index("json_encode(["): src.index("]);", src.index("json_encode(["))]
+        start = src.index("json_encode(ipu_sheet_safe_row([")   # Sheet formula-injection guard on the whole row
+        payload = src[start: src.index("));", start)]
         assert "$tracking" in payload, rel       # + spread of gclid/utm_* keys
     # form-handler no longer reads raw, unstripped utm_* values
     assert "$_POST['utm_source']" not in fh
@@ -348,3 +355,83 @@ def test_e164_helper():
     out = _php("require 'include/helpers/tracking.php';"
                "echo json_encode(array_map('ipu_e164_phone', ['9876543210', '+91 98765 43210', '12345', '']));")
     assert json.loads(out) == ["+919876543210", "+919876543210", "", ""]
+
+
+def test_e164_and_gmail_email_normalised_before_hashing():
+    out = _php("require 'include/helpers/tracking.php';"
+               "echo json_encode([ipu_enhanced_user_data(' Foo.Bar@Gmail.com ', ''),"
+               " ipu_enhanced_user_data('foo.bar@googlemail.com', ''),"
+               " ipu_enhanced_user_data('foo.bar@example.com', '')]);")
+    g, gm, other = json.loads(out)
+    assert g["sha256_email_address"] == _sha("foobar@gmail.com")
+    assert gm["sha256_email_address"] == _sha("foobar@googlemail.com")
+    assert other["sha256_email_address"] == _sha("foo.bar@example.com")    # dots kept outside Gmail
+
+
+def test_sheet_safe_guard():
+    out = _php("require 'include/helpers/tracking.php';"
+               "echo json_encode(ipu_sheet_safe_row(['a' => '=HYPERLINK(\\\"x\\\")', 'b' => '+91', 'c' => '-1',"
+               " 'd' => '@x', 'e' => 'plain', 'f' => '', 'g' => 'a=b']));")
+    r = json.loads(out)
+    assert r["a"].startswith("'=") and r["b"] == "'+91" and r["c"] == "'-1" and r["d"] == "'@x"
+    assert r["e"] == "plain" and r["f"] == "" and r["g"] == "a=b"
+
+
+@pytest.fixture
+def sheet_capture():
+    """Local stand-in for the Apps Script URL: records each POST body."""
+    import http.server, threading
+    bodies = []
+
+    class H(http.server.BaseHTTPRequestHandler):
+        def do_POST(self):
+            bodies.append(self.rfile.read(int(self.headers.get("Content-Length", 0))).decode())
+            self.send_response(200); self.end_headers(); self.wfile.write(b"ok")
+
+        def log_message(self, *a):
+            pass
+
+    srv = http.server.HTTPServer(("127.0.0.1", 0), H)
+    th = threading.Thread(target=srv.serve_forever, daemon=True); th.start()
+    yield f"http://127.0.0.1:{srv.server_address[1]}/exec", bodies
+    srv.shutdown()
+
+
+def test_sendemail_sheet_payload_is_formula_guarded_but_mail_is_not(tmp_path, sheet_capture):
+    url, bodies = sheet_capture
+    box = tmp_path / "site"; (box / "include").mkdir(parents=True)
+    src = (WEB / "sendemail.php").read_text(encoding="utf-8")
+    (box / "sendemail.php").write_text(src.replace(SHEET_URL, url), encoding="utf-8")
+    shutil.copytree(WEB / "include/helpers", box / "include/helpers")
+    mail, _ = _post(box, dict(LEAD, phone="9876500014", name="=HYPERLINK(1)", course="+MBA",
+                              page_url="/lp/mba-admission.php", gclid="=evil", utm_source="@src"))
+    assert len(bodies) == 1, bodies
+    row = json.loads(bodies[0])
+    assert row["name"] == "'=HYPERLINK(1)" and row["course"] == "'+MBA"
+    assert row["gclid"] == "'=evil" and row["utm_source"] == "'@src"
+    assert row["phone"] == "9876500014" and row["message"] == "/lp/mba-admission.php"
+    assert "GCLID: =evil" in mail and "'=evil" not in mail and "'=HYPERLINK" not in mail
+
+
+def test_form_handler_sheet_payload_is_formula_guarded(tmp_path, sheet_capture):
+    url, bodies = sheet_capture
+    box = tmp_path / "site"; (box / "include").mkdir(parents=True)
+    src = (WEB / "include/form-handler.php").read_text(encoding="utf-8")
+    (box / "include/form-handler.php").write_text(src.replace(SHEET_URL, url))
+    shutil.copytree(WEB / "include/helpers", box / "include/helpers")
+    shutil.copy(WEB / "include/image-helper.php", box / "include/image-helper.php")
+    mail_log = box / "mail.log"; sess = box / "sess"; sess.mkdir()
+    code = (
+        "ini_set('session.save_path', $argv[1]); ini_set('session.use_cookies', '0');"
+        "session_start(); $_SESSION['form_loaded_at'] = time() - 60;"
+        "$_SERVER['REQUEST_METHOD'] = 'POST'; $_SERVER['REMOTE_ADDR'] = '203.0.113.9';"
+        "$_SERVER['REQUEST_URI'] = '/b-tech-colleges-under-IP-university.php';"
+        "$_POST = json_decode($argv[2], true); include 'include/form-handler.php';"
+    )
+    subprocess.run(["php", "-d", f"sendmail_path=cat >> {mail_log}", "-r", code, "--", str(sess),
+                    json.dumps(dict(LEAD, phone="9876500015", name="-1+2", page_url="=1", gclid="=g"))],
+                   cwd=box, capture_output=True, text=True, check=True)
+    assert len(bodies) == 1, bodies
+    row = json.loads(bodies[0])
+    assert row["name"] == "'-1+2" and row["page"] == "'=1" and row["gclid"] == "'=g" and row["phone"] == "9876500015"
+    assert "'-1+2" not in mail_log.read_text()

@@ -134,7 +134,7 @@ if ($_SERVER['REQUEST_METHOD'] === 'POST') {
         mail($to, $subject, $body, $headers);
 
         // Send to Google Sheets
-        $sheets_data = json_encode([
+        $sheets_data = json_encode(ipu_sheet_safe_row([
             'name'     => $name,
             'email'    => $email,
             'phone'    => $phone,
@@ -143,7 +143,7 @@ if ($_SERVER['REQUEST_METHOD'] === 'POST') {
             'medium'   => $utm_medium,
             'campaign' => $utm_campaign,
             'page'     => $page_url,
-        ] + $tracking);
+        ] + $tracking));   // formula-injection guard: Sheet only, the mail keeps the raw values
 
         $ch = curl_init('https://script.google.com/macros/s/AKfycbz_8geQQfgTGW5FT6kVahb7KeVGh0EGyIBzKvwcISjqA0ZN7GhALp9jXqTGN0iqiQaQvw/exec');
         curl_setopt_array($ch, [

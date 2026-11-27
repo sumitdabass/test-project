@@ -374,22 +374,28 @@ document.querySelectorAll('form.enquiry-form input[name="form_loaded_at"]').forE
 });
 
 // ===== Lead attribution (gclid / UTM) =====
-// Fill the hidden gclid + utm_* inputs on every enquiry form. Source order: the
-// first-touch copy kept in sessionStorage (so a visitor who lands with ?gclid= and
-// then browses still submits it), else this URL's query; gclid falls back to the
-// _gcl_aw cookie (GCL.<timestamp>.<gclid>). A form that lacks the inputs (e.g. the
-// index.php hero form) gets them added here. Storage access can throw: guarded.
+// Fill the hidden gclid + utm_* inputs on every enquiry form. UTMs are first touch: the
+// copy kept in sessionStorage (so a visitor who lands with ?utm_= and then browses still
+// submits it), else this URL's query. gclid is last paid click: a gclid in THIS URL
+// replaces the stored one (and is saved); otherwise the stored gclid, else the _gcl_aw
+// cookie (GCL.<timestamp>.<gclid>). A form that lacks the inputs (e.g. the index.php
+// hero form) gets them added here. Storage access can throw: guarded.
 (function () {
   var KEYS = ['gclid', 'utm_source', 'utm_medium', 'utm_campaign', 'utm_term'];
   var STORE = 'ipu_attr';
   var vals = {};
   var stored = null;
   try { stored = JSON.parse(sessionStorage.getItem(STORE) || 'null'); } catch (e) { stored = null; }
+  var q = null;
+  try { q = new URLSearchParams(window.location.search); } catch (e) { q = null; }
+  var urlGclid = q && q.get('gclid') ? String(q.get('gclid')).slice(0, 200) : '';
   if (stored && typeof stored === 'object') {
     KEYS.forEach(function (k) { vals[k] = typeof stored[k] === 'string' ? stored[k].slice(0, 200) : ''; });
+    if (urlGclid && urlGclid !== vals.gclid) {
+      vals.gclid = urlGclid;   // last paid click wins for gclid; UTMs stay first touch
+      try { sessionStorage.setItem(STORE, JSON.stringify(vals)); } catch (e) { /* storage blocked */ }
+    }
   } else {
-    var q = null;
-    try { q = new URLSearchParams(window.location.search); } catch (e) { q = null; }
     var any = false;
     KEYS.forEach(function (k) {
       var v = q && q.get(k) ? String(q.get(k)).slice(0, 200) : '';

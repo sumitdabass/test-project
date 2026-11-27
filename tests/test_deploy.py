@@ -534,7 +534,7 @@ def test_phase1_header_records_owner_order_and_verify_checks():
     assert "GSC" in head and "patch-live-sitemap-phase1.sh" in head and "24 Dec" in head
     for needle in ("noindex", "x-robots-tag", "app.js?v=$APPJS_V", "cta_src: src", 'name="gclid"', "<form[ >]", "<h1[ >]"):
         assert needle in text.lower() or needle in text, needle
-    assert 'APPJS_V="20261128"' in text
+    assert 'APPJS_V="20261129"' in text
     assert 'git -C "$REPO" archive' in text and 'cd "$WEB"' not in text
 
 

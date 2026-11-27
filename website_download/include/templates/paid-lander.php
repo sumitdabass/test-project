@@ -325,6 +325,6 @@ include __DIR__ . '/../base-head.php';
 
 <?php include __DIR__ . '/../components/sticky-cta.php'; ?>
 <?php include __DIR__ . '/../components/cta-listener.php'; ?>
-<script src="/assets/js/app.js?v=20261128" defer></script>
+<script src="/assets/js/app.js?v=20261129" defer></script>
 </body>
 </html>

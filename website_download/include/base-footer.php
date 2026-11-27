@@ -102,4 +102,4 @@
 
 <!-- JavaScript -->
 <script src="/assets/js/vendor/bootstrap.bundle.min.js" defer></script>
-<script src="/assets/js/app.js?v=20261128" defer></script>
+<script src="/assets/js/app.js?v=20261129" defer></script>

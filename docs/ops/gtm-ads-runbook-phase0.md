@@ -238,7 +238,7 @@ If leads stop being counted, tags break or anything looks wrong after publishing
 
 ## G6 enhanced conversions (after Task 7b is live)
 
-**When:** only after the Phase 1 deploy that ships Task 7b is live. Check first: open `https://ipu.co.in/assets/js/app.js?v=20261128` and search the page for `Lead attribution`. If it is not there, stop.
+**When:** only after the Phase 1 deploy that ships Task 7b is live. Check first: open `https://ipu.co.in/assets/js/app.js?v=20261129` and search the page for `Lead attribution`. If it is not there, stop.
 
 **What the website now sends.** On `/thank-you.php`, after a real lead only, the `form_submission` push carries one extra value, `enhanced_conversion_user_data`, an object with up to two keys:
 

@@ -52,6 +52,24 @@ if (!function_exists('ipu_tracking_fields')) {
     }
 }
 
+if (!function_exists('ipu_sheet_safe')) {
+    /**
+     * Spreadsheet formula-injection guard for values sent to the Google Sheet (not for mail):
+     * a value starting with = + - @ (or tab / CR) gets a leading single quote, so Sheets stores it as text.
+     */
+    function ipu_sheet_safe($v) {
+        if (!is_string($v) || $v === '') { return $v; }
+        return strpbrk($v[0], "=+-@\t\r") !== false ? "'" . $v : $v;
+    }
+}
+
+if (!function_exists('ipu_sheet_safe_row')) {
+    /** ipu_sheet_safe() on every value of a Sheet payload row. */
+    function ipu_sheet_safe_row(array $row): array {
+        return array_map('ipu_sheet_safe', $row);
+    }
+}
+
 if (!function_exists('ipu_tracking_mail_lines')) {
     /** "GCLID: …" and "UTM: source=… | medium=…" lines (CRLF-terminated), each only when non-empty. */
     function ipu_tracking_mail_lines(array $t): string {
@@ -79,13 +97,20 @@ if (!function_exists('ipu_e164_phone')) {
 if (!function_exists('ipu_enhanced_user_data')) {
     /**
      * SHA-256 hashed user data for Google Ads enhanced conversions, using Google's documented
-     * pre-hashed keys. Email is trimmed + lower-cased, phone is E.164 (+91…) before hashing.
+     * pre-hashed keys. Email is trimmed + lower-cased (and, for gmail.com / googlemail.com, loses the dots
+     * in its local part), phone is E.164 (+91…) before hashing.
      * $email may arrive HTML-escaped from the form handlers; it is decoded first.
      */
     function ipu_enhanced_user_data(string $email, string $phone): array {
         $data = [];
         $email = strtolower(trim(html_entity_decode($email, ENT_QUOTES, 'UTF-8')));
         if ($email !== '' && filter_var($email, FILTER_VALIDATE_EMAIL)) {
+            // Google's normalisation: for gmail.com / googlemail.com, dots in the local part are dropped
+            $at = strrpos($email, '@');
+            $domain = substr($email, $at + 1);
+            if ($domain === 'gmail.com' || $domain === 'googlemail.com') {
+                $email = str_replace('.', '', substr($email, 0, $at)) . '@' . $domain;
+            }
             $data['sha256_email_address'] = hash('sha256', $email);
         }
         $e164 = ipu_e164_phone($phone);

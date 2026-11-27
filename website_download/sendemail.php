@@ -148,7 +148,7 @@ if ($_SERVER["REQUEST_METHOD"] == "POST") {
 
     // Send to Google Sheet
     $url = "https://script.google.com/macros/s/AKfycbz_8geQQfgTGW5FT6kVahb7KeVGh0EGyIBzKvwcISjqA0ZN7GhALp9jXqTGN0iqiQaQvw/exec";
-    $data = json_encode([
+    $data = json_encode(ipu_sheet_safe_row([
         'name'    => $name,
         'email'   => $email,
         'phone'   => $phone,
@@ -156,7 +156,7 @@ if ($_SERVER["REQUEST_METHOD"] == "POST") {
         'city'    => 'Website',
         'message' => $page_url,
         'source'  => 'ipu.co.in',
-    ] + $tracking);
+    ] + $tracking));   // formula-injection guard: Sheet only, the mail keeps the raw values
 
     $ch = curl_init($url);
     curl_setopt_array($ch, [
