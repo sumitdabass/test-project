@@ -104,7 +104,7 @@ include __DIR__ . '/include/components/page-hero.php';
         <li><strong>Vacancy list:</strong> after the online rounds, GGSIPU published the MBA seats still vacant on 12.09.2026 (<?= $a($u['vacancy_2026'], 'vacancy list') ?>); a combined rank list followed on 13.09.2026 (<?= $a($u['notices'], 'GGSIPU notices') ?>).</li>
         <li><strong>Final offline counselling:</strong> held on 14.09.2026 at the Dwarka campus. CAT, CMAT and CET candidates were taken first; the remaining seats went to CUET candidates (<?= $a($u['final_offline_2026'], 'Notification 248') ?>).</li>
       </ol>
-      <p>The 2025 cycle followed the same shape: CUET merit lists on 25.08.2025 and 13.09.2025 and a CUET-based round on 11-12.09.2025 (<?= $a($u['notices'], 'GGSIPU notices') ?>).<!--roundslink--></p>
+      <p>The 2025 cycle followed the same shape: CUET merit lists on 25.08.2025 and 13.09.2025 and a CUET-based round on 11-12.09.2025 (<?= $a($u['notices'], 'GGSIPU notices') ?>). For the round-by-round calendar, see <a href="/ipu-mba-counselling-rounds-explained.php">IPU MBA counselling rounds explained</a>.</p>
     </section>
 
     <section>

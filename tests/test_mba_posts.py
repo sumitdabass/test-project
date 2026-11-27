@@ -26,6 +26,7 @@ HUB = "/mba-admission-ip-university.php"
 PAGES = [
     "is-cat-compulsory-for-ipu-mba.php",
     "ipu-mba-through-cuet-pg.php",
+    "ipu-mba-counselling-rounds-explained.php",
 ]
 
 MONTHS = r"(?:Jan|Feb|Mar|Apr|May|Jun|Jul|Aug|Sep|Oct|Nov|Dec)[a-z]*\.?"
@@ -149,9 +150,7 @@ def test_article_and_faq_schema_match_visible_faq(server, page):
 def test_every_fee_and_date_has_a_source_link(server, page):
     main = _main(_get(server, page))
     checked = 0
-    for _, inner in re.findall(r"<(p|li|td)\b[^>]*>(.*?)</\1>", main, re.S):
-        if "<table" in inner:
-            continue
+    for _, inner in re.findall(r"<(p|li)\b[^>]*>(.*?)</\1>", main, re.S):   # table rows: see _rows_ok
         text = _text(inner)
         if FACT_RE.search(text):
             checked += 1
