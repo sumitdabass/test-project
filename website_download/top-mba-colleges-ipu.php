@@ -1,13 +1,13 @@
 <?php session_cache_limiter('public'); session_cache_expire(30); session_start(); ob_start(); include_once("include/form-handler.php"); ?>
 <?php include_once("include/base-head.php"); ?>
-<title>Top 10 MBA Colleges in IPU 2026 | Fees, CAT Cutoff, Placements Ranking</title>
-<meta name="description" content="Top 10 MBA colleges under IP University 2026 ranked: USMS, MAIMS, RDIAS, JIMS, Tecnia. CAT/CMAT cutoff, fees Rs.1.3L, placements 6-12 LPA. Call 9899991342.">
-<meta name="keywords" content="top MBA colleges IPU, best MBA colleges GGSIPU, USMS MBA, IPU MBA fees, CAT cutoff IPU, MAIMS MBA, JIMS Rohini MBA, IPU MBA placements 2026">
+<title>Top 10 MBA Colleges in IPU 2027 | Fees, CAT Cutoff, Placements Ranking</title>
+<meta name="description" content="Top 10 MBA colleges under IP University 2027 ranked: USMS, MAIMS, RDIAS, JIMS, Tecnia. CAT/CMAT cutoff, fees Rs.1.3L, placements 6-12 LPA. Call 9899991342.">
+<meta name="keywords" content="top MBA colleges IPU, best MBA colleges GGSIPU, USMS MBA, IPU MBA fees, CAT cutoff IPU, MAIMS MBA, JIMS Rohini MBA, IPU MBA placements 2027">
 <link rel="canonical" href="https://ipu.co.in/top-mba-colleges-ipu.php">
 <meta name="robots" content="index, follow">
 
 <!-- Open Graph -->
-<meta property="og:title" content="Top 10 MBA Colleges in IPU 2026 – Fees, CAT Cutoff & Placements">
+<meta property="og:title" content="Top 10 MBA Colleges in IPU 2027 – Fees, CAT Cutoff & Placements">
 <meta property="og:description" content="Compare the top 10 MBA colleges under IP University. USMS, MAIMS, RDIAS, JIMS ranked by placements, fees and CAT cutoff.">
 <meta property="og:url" content="https://ipu.co.in/top-mba-colleges-ipu.php">
 <meta property="og:type" content="article">
@@ -15,7 +15,7 @@
 
 <!-- Twitter Card -->
 <meta name="twitter:card" content="summary_large_image">
-<meta name="twitter:title" content="Top 10 MBA Colleges in IPU 2026 – Fees, CAT Cutoff & Placements">
+<meta name="twitter:title" content="Top 10 MBA Colleges in IPU 2027 – Fees, CAT Cutoff & Placements">
 <meta name="twitter:description" content="Compare the top 10 MBA colleges under IP University. USMS, MAIMS, RDIAS, JIMS ranked by placements, fees and CAT cutoff.">
 
 <!-- Article Schema -->
@@ -23,12 +23,12 @@
 {
   "@context": "https://schema.org",
   "@type": "Article",
-  "headline": "Top 10 MBA Colleges in IPU 2026 – Ranking, Fees & Placements",
+  "headline": "Top 10 MBA Colleges in IPU 2027 – Ranking, Fees & Placements",
   "description": "Ranking and comparison of top 10 MBA colleges under Guru Gobind Singh Indraprastha University (GGSIPU) including USMS, MAIMS, RDIAS, JIMS Rohini and Tecnia Institute with CAT/CMAT cutoffs, fees and placement data.",
   "author": {"@type": "Organization", "name": "IPU Admission Guide"},
   "publisher": {"@type": "Organization", "name": "IPU Admission Guide", "url": "https://ipu.co.in"},
   "datePublished": "2026-04-07",
-  "dateModified": "2026-04-07",
+  "dateModified": "2026-11-27",
   "mainEntityOfPage": {"@type": "WebPage", "@id": "https://ipu.co.in/top-mba-colleges-ipu.php"}
 }
 </script>
@@ -38,7 +38,7 @@
 {
   "@context": "https://schema.org",
   "@type": "ItemList",
-  "name": "Top 10 MBA Colleges in IPU 2026",
+  "name": "Top 10 MBA Colleges in IPU 2027",
   "description": "Ranking of the top 10 MBA colleges under IP University (GGSIPU) for 2026 admissions.",
   "itemListOrder": "https://schema.org/ItemListOrderAscending",
   "numberOfItems": 10,
@@ -61,7 +61,7 @@
 $breadcrumbs = [
   ['Home', '/'],
   ['Admissions', '/ipu-admission-guide.php'],
-  ['Top MBA Colleges IPU 2026', '']
+  ['Top MBA Colleges IPU 2027', '']
 ];
 include 'include/components/breadcrumb-schema.php';
 ?>
@@ -89,7 +89,7 @@ include 'include/components/breadcrumb-schema.php';
 
 <!-- Hero -->
 <?php
-$hero_title = "Top 10 MBA Colleges in IPU 2026 – Ranking & Fees";
+$hero_title = "Top 10 MBA Colleges in IPU 2027 – Ranking & Fees";
 $hero_breadcrumbs = [['Home', '/'], ['Admissions', '/ipu-admission-guide.php'], ['Top MBA Colleges IPU', '']];
 $hero_compact = true;
 include 'include/components/hero-banner.php';
@@ -104,17 +104,17 @@ include 'include/components/hero-banner.php';
   <!-- AI Summary -->
   <section id="ai-summary" class="ai-summary-box">
     <p class="label">AI Summary</p>
-    <p class="body">The top 10 MBA colleges under IP University (GGSIPU) in 2026 are led by <strong>USMS</strong> (the university's own management school in Dwarka), followed by <strong>MAIMS</strong>, <strong>RDIAS</strong>, <strong>JIMS Rohini</strong> and <strong>GIBS</strong>. Fees range from Rs 1.10 lakh (smaller affiliated colleges) to <strong>Rs 1.93 lakh at USMS</strong> per PG Brochure 2026-27 §14.1H — still roughly one-third of private B-schools. Admission priority per Table 1.1 (Code 101): <strong>1. CAT 2025 &rarr; 2. CMAT 2026 &rarr; 3. CET &rarr; 4. CUET#</strong>. Placements range from 4-18 LPA with USMS leading. Call <a href="tel:+919899991342">9899991342</a> for free MBA college selection guidance.</p>
+    <p class="body">The top 10 MBA colleges under IP University (GGSIPU) in 2027 are led by <strong>USMS</strong> (the university's own management school in Dwarka), followed by <strong>MAIMS</strong>, <strong>RDIAS</strong>, <strong>JIMS Rohini</strong> and <strong>GIBS</strong>. Fees range from Rs 1.10 lakh (smaller affiliated colleges) to <strong>Rs 1.93 lakh at USMS</strong> per PG Brochure 2026-27 §14.1H — still roughly one-third of private B-schools. Admission priority per Table 1.1 (Code 101): <strong>1. CAT 2025 &rarr; 2. CMAT 2026 &rarr; 3. CET &rarr; 4. CUET#</strong>. Placements range from 4-18 LPA with USMS leading. Call <a href="tel:+919899991342">9899991342</a> for free MBA college selection guidance.</p>
   </section>
 
-  <?php $last_updated = '2026-04-07'; include 'include/components/last-updated.php'; ?>
+  <?php $last_updated = '2026-11-27'; include 'include/components/last-updated.php'; ?>
 
-  <h1 style="color:#0d1b6e;font-size:32px;margin-bottom:16px">Top 10 MBA Colleges in IPU 2026</h1>
+  <h1 style="color:#0d1b6e;font-size:32px;margin-bottom:16px">Top 10 MBA Colleges in IPU 2027</h1>
 
   <p style="font-size:16px;line-height:1.8;color:#334155">Guru Gobind Singh Indraprastha University (GGSIPU) hosts some of the most affordable and career-focused MBA programmes in Delhi-NCR. With fees ranging from Rs 1.10 lakh/year at affiliated colleges to Rs 1.93 lakh/year at USMS (per PG Brochure 2026-27 §14.1H) and strong placement records at colleges like USMS, MAIMS and JIMS Rohini, an IPU MBA offers outstanding return on investment compared to private B-schools (Rs 10-20 lakh/year). This guide ranks the <strong>top 10 MBA colleges under IP University</strong> for 2026 admissions based on placements, faculty, alumni network and fees. Call <a href="tel:+919899991342" style="color:#0d1b6e;font-weight:700">9899991342</a> for free expert MBA counselling.</p>
   <p style="font-size:16px;line-height:1.8;color:#334155;margin-top:12px">First-timer to GGSIPU admissions? Read the <a href="/GGSIPU-counselling-for-B-Tech-admission.php">IPU PG Counselling &mdash; Round-by-Round Guide</a> for the full walkthrough.</p>
 
-  <h2 class="section-h2">Top 10 MBA Colleges Under IPU 2026 – Comparison Table</h2>
+  <h2 class="section-h2">Top 10 MBA Colleges Under IPU 2027 – Comparison Table</h2>
   <div style="overflow-x:auto">
   <table class="mba-table">
     <thead>
@@ -218,7 +218,7 @@ include 'include/components/hero-banner.php';
     <p>Don Bosco Institute's MBA programme is affordable and offers a solid academic base. The college has industry tie-ups for internships and placements, and is conveniently located in South Delhi with excellent metro connectivity.</p>
   </div>
 
-  <h2 class="section-h2">Why Choose IPU for MBA in 2026?</h2>
+  <h2 class="section-h2">Why Choose IPU for MBA in 2027?</h2>
   <ul style="font-size:15px;line-height:1.9;color:#334155;padding-left:22px">
     <li><strong>Affordable fees:</strong> Rs 1.10-1.93 lakh/year (Rs 1.93L USMS, Rs 1.10-1.60L affiliated per 6th SFRC) vs Rs 10-20 lakh at private B-schools.</li>
     <li><strong>Multiple entry exams accepted:</strong> CAT, CMAT and IPU CET PG — giving students flexibility.</li>
@@ -227,13 +227,14 @@ include 'include/components/hero-banner.php';
     <li><strong>Diverse specialisations:</strong> Finance, Marketing, HR, International Business, Operations, Analytics.</li>
   </ul>
 
-  <h2 class="section-h2">IPU MBA Admission Process 2026</h2>
+  <h2 class="section-h2">IPU MBA Admission Process 2027</h2>
   <p style="font-size:15px;line-height:1.8;color:#334155">IPU follows a <strong>three-tier priority system</strong> for MBA admissions:</p>
   <ol style="font-size:15px;line-height:1.9;color:#334155;padding-left:22px">
     <li><strong>Priority 1 &mdash; CAT 2025:</strong> Students with valid CAT 2025 scores get first preference in seat allotment.</li>
     <li><strong>Priority 2 &mdash; CMAT 2026:</strong> After CAT-based allotment, vacant seats are filled through CMAT scores.</li>
     <li><strong>Priority 3 &mdash; IPU CET PG 2026:</strong> Remaining seats are filled through IPU's own MBA entrance test.</li>
   </ol>
+  <p style="font-size:13px;color:#64748b">Exam years above are from the PG Brochure 2026-27 (2027-28 to be notified by GGSIPU).</p>
   <p style="font-size:15px;line-height:1.8;color:#334155">All admissions happen through centralised online counselling conducted by GGSIPU. Candidates must register, complete document verification, participate in choice filling and accept allotted seats. Call <a href="tel:+919899991342" style="color:#0d1b6e;font-weight:700">9899991342</a> for free step-by-step counselling guidance.</p>
 
   <div class="mid-cta">
@@ -267,7 +268,7 @@ include 'include/components/faq-section.php';
 <?php
 $related_pages = [
     ['title' => 'MBA Management Quota at IPU', 'url' => '/mba-management-quota-ipu.php', 'desc' => 'Management-quota seats, entrance score rules and fees for MBA at IPU'],
-  ['title' => 'IPU MBA Admission 2026', 'url' => '/mba-admission-ip-university.php', 'desc' => 'Complete MBA admission guide with CAT/CMAT/CET eligibility'],
+  ['title' => 'IPU MBA Admission 2027', 'url' => '/mba-admission-ip-university.php', 'desc' => 'Complete MBA admission guide with CAT/CMAT/CET eligibility'],
   ['title' => 'USMS Dwarka Admission Guide', 'url' => '/usms-admission.php', 'desc' => 'Admission guide for University School of Management Studies'],
   ['title' => 'IPU CET PG 2026', 'url' => '/ipu-cet-admit-card-exam-date-examination-schedule-and-admit-card.php', 'desc' => 'IPU CET PG exam dates, eligibility and syllabus'],
   ['title' => 'Top Law Colleges in IPU 2026', 'url' => '/top-law-colleges-ipu.php', 'desc' => 'Top 10 law colleges under IP University ranking'],

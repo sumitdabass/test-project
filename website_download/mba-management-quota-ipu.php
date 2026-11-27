@@ -5,9 +5,9 @@ include_once("include/base-head.php");
 include_once("include/form-handler.php");
 ?>
 
-<title>MBA Management Quota Admission in IP University (GGSIPU) 2026 | USMS, MAIT, MSIT MBA Guide</title>
+<title>MBA Management Quota Admission in IP University (GGSIPU) 2027 | USMS, MAIT, MSIT MBA Guide</title>
 
-<meta name="description" content="Management Quota MBA IPU 2026: Complete guide to MBA management quota admission in IP University (GGSIPU). Check eligibility, CAT/CMAT requirements, top MBA colleges like USMS, fees, specialisations and placement details.">
+<meta name="description" content="Management Quota MBA IPU 2027: Complete guide to MBA management quota admission in IP University (GGSIPU). Check eligibility, CAT/CMAT requirements, top MBA colleges like USMS, fees, specialisations and placement details.">
 
 <meta name="keywords" content="mba management quota ipu, ip university mba admission, ggsipu mba colleges, usms mait msit mba admission">
 
@@ -263,7 +263,7 @@ Tuition at USMS (the university school, which is outside the management quota) i
 
 <?php
 $related_pages = [
-    ['title' => 'IPU MBA Admission 2026', 'url' => '/mba-admission-ip-university.php', 'desc' => 'CAT/CMAT requirements, top MBA colleges & placement details'],
+    ['title' => 'IPU MBA Admission 2027', 'url' => '/mba-admission-ip-university.php', 'desc' => 'CAT/CMAT requirements, top MBA colleges & placement details'],
     ['title' => 'IPU Helpline – Call 9899991342', 'url' => '/ipu-helpline-contact-number.php', 'desc' => 'Free admission guidance from our expert team. Mon-Sat 9AM-7PM'],
     ['title' => 'IPU Cutoff Analysis 2025', 'url' => '/ipu-cutoff-analysis.php', 'desc' => 'Course-wise GGSIPU cutoff data for B.Tech, BBA, Law, MBA & more'],
     ['title' => 'IPU Management Quota Hub', 'url' => '/IP-University-management-quota-admission-eligibility-criteria.php', 'desc' => 'Eligibility, fees, college list & process for management quota seats'],

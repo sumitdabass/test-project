@@ -30,6 +30,6 @@ def test_page_has_at_least_five_inbound_links():
 
 def test_protected_head_elements_unchanged():
     text = PAGE.read_text()
-    assert "<title>MBA Management Quota Admission in IP University (GGSIPU) 2026 | USMS, MAIT, MSIT MBA Guide</title>" in text
+    assert "<title>MBA Management Quota Admission in IP University (GGSIPU) 2027 | USMS, MAIT, MSIT MBA Guide</title>" in text  # wave-1 year switch (owner-approved)
     assert 'rel="canonical" href="https://ipu.co.in/mba-management-quota-ipu.php"' in text
     assert "$hero_h1 = 'MBA Management Quota Admission in IP University (GGSIPU)';" in text

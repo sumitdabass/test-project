@@ -27,7 +27,7 @@
   "author": {"@type": "Organization", "name": "IPU Admission Guide"},
   "publisher": {"@type": "Organization", "name": "IPU Admission Guide", "url": "https://ipu.co.in"},
   "datePublished": "2025-10-15",
-  "dateModified": "2026-03-25"
+  "dateModified": "2026-11-27"
 }
 </script>
 
@@ -170,7 +170,7 @@ include __DIR__ . '/include/components/page-hero.php';
   </div>
 
   <!-- ===== How to Use MBA Cutoff Data ===== -->
-  <h2>How to Use MBA Cutoff Data for 2026 Admission</h2>
+  <h2>How to Use MBA Cutoff Data for 2027 Admission</h2>
   <p>Understanding cutoff patterns helps you make smart choices during IPU MBA counselling:</p>
   <ul>
     <li><strong>Compare your CAT/CMAT score</strong> against the closing cutoff of each college. If your score is above the Round 1 closing cutoff, you are likely to get admission in the first round itself.</li>

@@ -6,9 +6,9 @@ include_once("include/form-handler.php");
 ?>
 
 <!-- SEO META -->
-<title>IPU MBA Admission 2026 | Programme Code 101, CAT/CMAT/CET, USMS Fee Rs.1.93L/yr</title>
+<title>IPU MBA Admission 2027 | Programme Code 101, CAT/CMAT/CET, USMS Fee Rs.1.93L/yr</title>
 
-<meta name="description" content="IPU MBA 2026 (Programme Code 101) — CAT 2025 → CMAT 2026 → CET → CUET#. USMS USS tuition Rs.1,93,600/yr per PG Brochure Ch 14. MAIMS/RDIAS/JIMS. Call 9899991342.">
+<meta name="description" content="IPU MBA 2027 (Programme Code 101) — CAT 2025 → CMAT 2026 → CET → CUET#. USMS USS tuition Rs.1,93,600/yr per PG Brochure Ch 14. MAIMS/RDIAS/JIMS. Call 9899991342.">
 
 <meta name="robots" content="index, follow">
 
@@ -86,11 +86,11 @@ include 'include/components/breadcrumb-schema.php';
 <!-- ===== Banner ===== -->
 
 <?php
-$hero_h1 = 'MBA Admission in IP University 2026 (Programme Code 101) — CAT/CMAT/CET Guide';
+$hero_h1 = 'MBA Admission in IP University 2027 (Programme Code 101) — CAT/CMAT/CET Guide';
 $hero_intro = 'CAT • CMAT • Counselling • Fees • Placements • Top MBA Colleges';
 $hero_show_form = false;
 $hero_show_enquire = true;
-$last_updated = '2026-05-06';
+$last_updated = '2026-11-27';
 include __DIR__ . '/include/components/page-hero.php';
 ?>
 
@@ -171,6 +171,8 @@ Per Section 1.1 of the GGSIPU PG Admission Brochure 2026-27, MBA (Programme Code
 <li><strong>CUET PG 2026 #</strong> &mdash; Used to fill any seats still vacant after CET counselling.</li>
 </ol>
 
+<p><em>Exam years above are from the PG Brochure 2026-27 (2027-28 to be notified by GGSIPU).</em></p>
+
 <p>
 GGSIPU <strong>does</strong> conduct its own CET for Programme Code 101 (after CAT and CMAT merit is exhausted). MAT is not in the brochure's accept-list for Code 101.
 </p>
@@ -249,6 +251,8 @@ GGSIPU <strong>does</strong> conduct its own CET for Programme Code 101 (after C
 
 <h2>Important Dates 2026-27</h2>
 
+<p><em>The dates below are from the 2026-27 cycle (2027-28 to be notified by GGSIPU).</em></p>
+
 <div style="overflow-x:auto">
 <table style="width:100%;border-collapse:collapse;margin:16px 0;min-width:500px">
 <thead>
@@ -274,6 +278,8 @@ GGSIPU <strong>does</strong> conduct its own CET for Programme Code 101 (after C
 <h2>Fee Structure 2026-27 (USMS &mdash; University School of Management Studies)</h2>
 
 <p>Per <strong>Chapter 14, Section 14.1(H)</strong> of the GGSIPU PG Admission Brochure 2026-27 (page 164):</p>
+
+<p><em>These fees are for the batch admitted in 2026-27; the A.Y. 2027-28 column is that batch's second year. Fees for students admitted in 2027-28: 2027-28 to be notified by GGSIPU.</em></p>
 
 <div style="overflow-x:auto">
 <table style="width:100%;border-collapse:collapse;margin:16px 0;min-width:500px">

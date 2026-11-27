@@ -1,11 +1,11 @@
 <?php session_cache_limiter('public'); session_cache_expire(30); session_start(); ob_start(); include_once("include/form-handler.php"); ?>
 <?php include_once("include/base-head.php"); ?>
-<title>USMS IPU Admission 2026 – MBA Programme & Placements</title>
-<meta name="description" content="USMS IPU admission 2026. MBA programme, CAT cutoff, specializations, placements & fees at IPU management school. Call 9899991342 for free guidance.">
+<title>USMS IPU Admission 2027 – MBA Programme & Placements</title>
+<meta name="description" content="USMS IPU admission 2027. MBA programme, CAT cutoff, specializations, placements & fees at IPU management school. Call 9899991342 for free guidance.">
 <link rel="canonical" href="https://ipu.co.in/usms-admission.php">
 
 <!-- Open Graph -->
-<meta property="og:title" content="USMS IPU Admission 2026 – MBA Programme & Placements">
+<meta property="og:title" content="USMS IPU Admission 2027 – MBA Programme & Placements">
 <meta property="og:description" content="Complete guide to USMS IPU admission. MBA specializations, CAT cutoff and placement details.">
 <meta property="og:url" content="https://ipu.co.in/usms-admission.php">
 <meta property="og:type" content="article">
@@ -13,7 +13,7 @@
 
 <!-- Twitter Card -->
 <meta name="twitter:card" content="summary_large_image">
-<meta name="twitter:title" content="USMS IPU Admission 2026 – MBA Programme & Placements">
+<meta name="twitter:title" content="USMS IPU Admission 2027 – MBA Programme & Placements">
 <meta name="twitter:description" content="Complete guide to USMS IPU admission. MBA specializations, CAT cutoff and placement details.">
 
 <!-- Article Schema -->
@@ -21,12 +21,12 @@
 {
   "@context": "https://schema.org",
   "@type": "Article",
-  "headline": "USMS IPU Admission 2026 – MBA Programme & Placements",
+  "headline": "USMS IPU Admission 2027 – MBA Programme & Placements",
   "description": "Complete guide to USMS admission under IPU including MBA programme, CAT cutoff, specializations and placements.",
   "author": {"@type": "Organization", "name": "IPU Admission Guide"},
   "publisher": {"@type": "Organization", "name": "IPU Admission Guide", "url": "https://ipu.co.in"},
   "datePublished": "2026-03-24",
-  "dateModified": "2026-03-24"
+  "dateModified": "2026-11-27"
 }
 </script>
 
@@ -55,13 +55,13 @@ include 'include/components/breadcrumb-schema.php';
 
 <!-- Hero -->
 <?php
-$hero_h1 = "USMS IPU Admission 2026 – MBA Programme & Placements";
+$hero_h1 = "USMS IPU Admission 2027 – MBA Programme & Placements";
 $hero_breadcrumbs = [['Home', '/'], ['Admissions', '/ipu-admission-guide.php'], ['USMS Admission', '']];
 $breadcrumbs = $hero_breadcrumbs;
 include 'include/components/breadcrumb-schema.php';   // hero-banner.php used to emit this; the guard skips it if already emitted
 $hero_show_form = false;
 $hero_show_enquire = true;
-$last_updated = '2026-04-06';
+$last_updated = '2026-11-27';
 include __DIR__ . '/include/components/page-hero.php';
 ?>
 
@@ -74,9 +74,9 @@ include __DIR__ . '/include/components/page-hero.php';
     <p style="font-weight:700;color:#0d1b6e;margin-bottom:8px">AI Summary</p>
     <p style="margin:0;color:#4a5568;font-size:15px">USMS (University School of Management Studies) is IPU's constituent management school on the Dwarka campus. It offers a 2-year MBA programme with specializations in Marketing, Finance, HR, IT, and International Business. Admission is through CAT/CMAT scores followed by GGSIPU counselling. USMS is one of the most affordable MBA options in Delhi with growing placement records.</p>
   </section>
-  <h2>USMS IPU Admission 2026 – Complete MBA Guide</h2>
+  <h2>USMS IPU Admission 2027 – Complete MBA Guide</h2>
 
-  <p>The University School of Management Studies (USMS) is the flagship management institution under Guru Gobind Singh Indraprastha University. Situated on the main IPU campus in Dwarka, USMS offers an MBA programme recognised by AICTE at government-subsidised fees. If you are planning to apply for MBA at USMS in 2026, call <a href="tel:+919899991342">9899991342</a> for free admission counselling.</p>
+  <p>The University School of Management Studies (USMS) is the flagship management institution under Guru Gobind Singh Indraprastha University. Situated on the main IPU campus in Dwarka, USMS offers an MBA programme recognised by AICTE at government-subsidised fees. If you are planning to apply for MBA at USMS in 2027, call <a href="tel:+919899991342">9899991342</a> for free admission counselling.</p>
 
   
   </div>
@@ -122,10 +122,10 @@ include __DIR__ . '/include/components/page-hero.php';
     <li>Operations Management</li>
   </ul>
 
-  <h2>USMS Admission Process 2026</h2>
+  <h2>USMS Admission Process 2027</h2>
   <p>MBA admission at USMS is based on <strong>CAT or CMAT scores</strong>, followed by GGSIPU counselling. The step-by-step process is:</p>
   <ol>
-    <li><strong>Appear for CAT or CMAT 2026</strong> – CAT is conducted by IIMs; CMAT is conducted by NTA.</li>
+    <li><strong>Appear for CAT or CMAT 2026</strong> – CAT is conducted by IIMs; CMAT is conducted by NTA. Exam years follow the PG Brochure 2026-27 (2027-28 to be notified by GGSIPU).</li>
     <li><strong>Register on IPU Portal</strong> – Complete registration at ipu.ac.in with your CAT/CMAT scorecard.</li>
     <li><strong>Choice Filling</strong> – Select USMS MBA programme in your preference list.</li>
     <li><strong>GD/PI (if applicable)</strong> – Some years include group discussion and personal interview rounds.</li>
