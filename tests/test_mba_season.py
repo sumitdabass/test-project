@@ -183,6 +183,9 @@ def test_first_200_words_unchanged(page):
     assert _words(cur) == _words(_base(page))
 
 
+TASK3_TOP_MBA_RELATED = "  ['title' => 'IPU MBA Cutoff', 'url' => '/ipu-mba-cutoff-2025.php', 'desc' => 'Official 2025 MBA closing ranks and 2026 vacant seats, college by college'],\n"
+
+
 def test_top_mba_is_exactly_the_codemod_output_of_base():
     """The shell conversion is the banner codemod (with --demote-h1) applied to BASE, nothing hand-edited."""
     import importlib.util
@@ -190,6 +193,72 @@ def test_top_mba_is_exactly_the_codemod_output_of_base():
     m = importlib.util.module_from_spec(spec); spec.loader.exec_module(m)
     m.DEMOTE = True
     try:
-        assert m.convert(_base("top-mba-colleges-ipu.php")) == (WEB / "top-mba-colleges-ipu.php").read_text(encoding="utf-8")
+        cur = (WEB / "top-mba-colleges-ipu.php").read_text(encoding="utf-8")
+        cur = cur.replace(TASK3_TOP_MBA_RELATED, "", 1)       # Task 3's one added related-pages entry
+        assert m.convert(_base("top-mba-colleges-ipu.php")) == cur
     finally:
         m.DEMOTE = False
+
+
+# ---------- Task 3: internal links, cutoff 2026 section, quota body ----------
+
+CUTOFF = "ipu-mba-cutoff-2025.php"
+QUOTA = "mba-management-quota-ipu.php"
+VACANCY_H2 = "2026: vacancies (closing ranks not published)"
+
+
+def _inbound(target):
+    pat = re.compile(rf"""href="/{re.escape(target)}"|'url' => '/{re.escape(target)}'""")
+    return {p.name: len(pat.findall(p.read_text(encoding="utf-8", errors="replace")))
+            for p in WEB.glob("*.php") if p.name != target and pat.search(p.read_text(encoding="utf-8", errors="replace"))}
+
+
+@pytest.mark.parametrize("target", [CUTOFF, QUOTA])
+def test_mba_cutoff_and_quota_have_at_least_4_inbound_links(target):
+    links = _inbound(target)
+    assert sum(links.values()) >= 4, links
+    for src in ("mba-admission-ip-university.php", "top-mba-colleges-ipu.php", "usms-admission.php",
+                "mait-admission.php", "msit-admission.php"):
+        assert links.get(src), (target, src)
+
+
+def test_cutoff_and_quota_link_each_other():
+    assert _inbound(CUTOFF).get(QUOTA)
+    assert _inbound(QUOTA).get(CUTOFF)
+    assert "'url' => '/bba-management-quota-ipu.php'" not in (WEB / CUTOFF).read_text(encoding="utf-8")   # was mislabelled "MBA Management Quota"
+
+
+def test_cutoff_page_2026_vacancy_section(server):
+    html = _get(server, CUTOFF)
+    h2 = [re.sub(r"<[^>]+>", "", m).strip() for m in re.findall(r"<h2[^>]*>(.*?)</h2>", html, re.S)]
+    assert VACANCY_H2 in h2
+    assert h2.index(VACANCY_H2) > h2.index("Important Notes")          # below the existing content
+    rest = html[html.index('<div class="ipu-body__rest">'):]
+    sec = rest[rest.index(VACANCY_H2):]
+    sec = sec[:sec.index("</div>\n\n</div>")] if "</div>\n\n</div>" in sec else sec
+    assert VACANCY_NOTICE in sec and "632" in sec and "12.09.2026" in sec
+    assert len(re.findall(r"<tr\b", sec)) == 1 + 24 + 1               # header + 24 official rows + total
+    for bad in ("JIMS", "MAIMS", "counsellor", "9899991342", "2027-28 cutoff"):
+        assert bad not in sec, bad
+
+
+def test_cutoff_page_jsonld_unchanged():
+    pat = r'<script type="application/ld\+json">(.*?)</script>'
+    cur = re.findall(pat, (WEB / CUTOFF).read_text(encoding="utf-8"), re.S)
+    old = re.findall(pat, _base(CUTOFF), re.S)
+    assert cur == old
+
+
+def test_quota_body_usms_has_no_mq_after_first_200_words():
+    src = (WEB / QUOTA).read_text(encoding="utf-8")
+    assert _words(src) == _words(_base(QUOTA))
+    words = " ".join(_words(src, 5000))
+    i = words.index("USMS still appears on this page")
+    assert len(words[:i].split()) > 200
+    para = words[i:i + 900]
+    assert "no management quota" in para and "unaided affiliated" in para
+    assert "https://www.ipu.ac.in/adm2026/adm2026br/br280126pgprg/ch12.pdf" in src
+    for tag in ("title", "h1", "h2", "h3"):
+        pat = rf"<{tag}\b[^>]*>(.*?)</{tag}>"
+        assert re.findall(pat, src, re.S) == re.findall(pat, _base(QUOTA), re.S), tag
+    assert re.search(r'<meta name="description" content="(.*?)"', src)[1] == re.search(r'<meta name="description" content="(.*?)"', _base(QUOTA))[1]

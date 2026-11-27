@@ -185,6 +185,10 @@ These institutes are among the most preferred MBA colleges under IP University d
 Every unaided affiliated MBA college under IPU reserves 10 percent of its seats as management quota (PG Brochure 2026-27, Chapter 12). The MBA colleges listed on this site include MAIMS Rohini, RDIAS Pitampura, JIMS Rohini, JIMS Kalkaji, BVIMR Paschim Vihar, IINTM Janakpuri and Tecnia Institute; compare them in the <a href="/top-mba-colleges-ipu.php">top MBA colleges under IPU</a> guide. USMS is a university school, so it fills all its seats through GGSIPU centralised counselling and has no management quota. For the university route, see <a href="/usms-admission.php">USMS admission</a>.
 </p>
 
+<p>
+<strong>Why USMS still appears on this page:</strong> USMS (University School of Management Studies, Dwarka) is GGSIPU's own MBA school, which is why it is listed among the top colleges above. It has no management quota: as a university school, all its MBA seats are filled through GGSIPU centralised counselling on CAT, CMAT, CET or CUET PG scores. The 10% management quota applies only to unaided affiliated institutes (<a href="https://www.ipu.ac.in/adm2026/adm2026br/br280126pgprg/ch12.pdf" target="_blank" rel="noopener">PG Brochure 2026-27, Chapter 12</a>). To see which colleges filled and which had seats left in 2025 and 2026, check the <a href="/ipu-mba-cutoff-2025.php">IPU MBA cutoff and vacancy</a> page.
+</p>
+
 <hr>
 
 <h2>Entrance Scores Accepted for IPU MBA (Code 101)</h2>
@@ -264,6 +268,7 @@ Tuition at USMS (the university school, which is outside the management quota) i
 <?php
 $related_pages = [
     ['title' => 'IPU MBA Admission 2027', 'url' => '/mba-admission-ip-university.php', 'desc' => 'CAT/CMAT requirements, top MBA colleges & placement details'],
+    ['title' => 'IPU MBA Cutoff', 'url' => '/ipu-mba-cutoff-2025.php', 'desc' => 'Official 2025 MBA closing ranks and 2026 vacant seats, college by college'],
     ['title' => 'IPU Helpline – Call 9899991342', 'url' => '/ipu-helpline-contact-number.php', 'desc' => 'Free admission guidance from our expert team. Mon-Sat 9AM-7PM'],
     ['title' => 'IPU Cutoff Analysis 2025', 'url' => '/ipu-cutoff-analysis.php', 'desc' => 'Course-wise GGSIPU cutoff data for B.Tech, BBA, Law, MBA & more'],
     ['title' => 'IPU Management Quota Hub', 'url' => '/IP-University-management-quota-admission-eligibility-criteria.php', 'desc' => 'Eligibility, fees, college list & process for management quota seats'],

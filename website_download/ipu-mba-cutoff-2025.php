@@ -202,6 +202,13 @@ include __DIR__ . '/include/components/page-hero.php';
       <li style="margin-bottom:0">For personalized college prediction and counselling strategy, call <a href="tel:+919899991342" style="color:#1a3a9c;font-weight:600">9899991342</a>.</li>
     </ul>
   </div>
+
+  <!-- ===== 2026 vacancies (official, 12.09.2026) ===== -->
+<?php require_once __DIR__ . '/include/components/mba-tables.php'; ?>
+  <h2>2026: vacancies (closing ranks not published)</h2>
+  <p>For the 2026-27 admissions GGSIPU has not published MBA closing ranks. What it did publish is the list of MBA (CET Code-101) seats still vacant on 12.09.2026, after all the online rounds. The 24 rows below add up to <strong>632 vacant seats</strong>. A college with many vacant seats ran out of applicants before it ran out of seats, so it had no closing rank in practice; the colleges near zero are the ones that actually filled.</p>
+<?php mba_vacancy_table(); ?>
+  <p>In 2025 the official list gave a closing rank only for USMS and MAIT (every other MBA row was &ldquo;Not Applicable&rdquo;; <?= mba_src_link(mba_official()['source_urls']['cutoff_2025'], 'GGSIPU list of 01.09.2025') ?>). The 2026 figures above are official for the 2026-27 session; 2027-28 figures are to be notified by GGSIPU. See the <a href="/mba-admission-ip-university.php">IPU MBA admission guide</a> for the round dates, and the <a href="/mba-management-quota-ipu.php">MBA management quota</a> guide if you are looking at an affiliated college.</p>
   </div>
 
 </div>
@@ -225,7 +232,7 @@ include 'include/components/faq-section.php';
 <?php
 $related_pages = [
   ['title' => 'MBA Admission at IPU', 'url' => '/mba-admission-ip-university.php', 'desc' => 'Complete guide to MBA admission at IPU – eligibility, fees & process'],
-  ['title' => 'MBA Management Quota IPU', 'url' => '/bba-management-quota-ipu.php', 'desc' => 'Direct MBA admission without CAT/CMAT cutoff – process, fees & colleges'],
+  ['title' => 'MBA Management Quota IPU', 'url' => '/mba-management-quota-ipu.php', 'desc' => 'Direct MBA admission without CAT/CMAT cutoff – process, fees & colleges'],
   ['title' => 'IPU Cutoff Analysis Hub', 'url' => '/ipu-cutoff-analysis.php', 'desc' => 'Course-wise cutoff analysis for B.Tech, BBA, MBA, Law and more at IPU'],
   ['title' => 'IPU BBA Cutoff 2025', 'url' => '/ipu-bba-cutoff.php', 'desc' => 'Round-wise BBA cutoff for top IPU colleges with CUET percentile analysis'],
   ['title' => 'IPU Counselling Guide', 'url' => '/GGSIPU-counselling-for-B-Tech-admission.php', 'desc' => 'Step-by-step IPU counselling process – choice filling & seat allotment'],
