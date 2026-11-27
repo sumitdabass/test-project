@@ -3,16 +3,17 @@ ob_start();
 if (session_status() === PHP_SESSION_NONE) { session_cache_limiter('public'); session_cache_expire(30); session_start(); }
 include_once("include/base-head.php");
 
-$email = $_SESSION['enh_email'] ?? '';
-$phone = $_SESSION['enh_phone'] ?? '';
+// Conversion fires only for a real lead: src=submit AND the one-shot session flag set by
+// sendemail.php / include/form-handler.php just before redirecting here. The flag is consumed
+// immediately so a reload, bookmark or shared ?src=submit link never re-fires the conversion.
+$ty_real_lead = (($_GET['src'] ?? '') === 'submit') && !empty($_SESSION['lead_ok']);
+unset($_SESSION['lead_ok']);
+
+$email = $ty_real_lead ? ($_SESSION['enh_email'] ?? '') : '';
+$phone = $ty_real_lead ? ($_SESSION['enh_phone'] ?? '') : '';
 
 unset($_SESSION['enh_email'], $_SESSION['enh_phone']);
 ?>
-<!DOCTYPE html>
-<html lang="en">
-<head>
-<meta charset="UTF-8">
-<meta name="viewport" content="width=device-width, initial-scale=1.0">
 
 <title>Thank You – Enquiry Received | IPU Admission 2026 Helpline</title>
 <meta name="description" content="Your IPU admission enquiry has been received. Call 9899991342 now for instant guidance on B.Tech, MBA, Law, BBA & more under IP University 2026.">
@@ -318,8 +319,8 @@ unset($_SESSION['enh_email'], $_SESSION['enh_phone']);
 }
 </style>
 
-<!-- Conversion tracked via GTM on thank-you pageview — gated on success flag so honeypot/dedup redirects don't inflate counts -->
-<?php if (($_GET['src'] ?? '') === 'submit'): ?>
+<!-- Conversion tracked via GTM on thank-you pageview — gated on src=submit + one-shot session flag so honeypot/dedup redirects and reloads don't inflate counts -->
+<?php if ($ty_real_lead): ?>
 <script>window.dataLayer = window.dataLayer || []; dataLayer.push({'event': 'form_submission', 'page_type': 'thank-you'});</script>
 <?php endif; ?>
 </head>
@@ -334,7 +335,7 @@ unset($_SESSION['enh_email'], $_SESSION['enh_phone']);
 <section class="ty-hero">
   <div class="ty-check">&#10003;</div>
   <h1>Enquiry Received!</h1>
-  <p>We've got your details. Our expert will reach you within 2 hours.</p>
+  <p>We've got your details. Our team will call you back during office hours (Mon–Sat, 9 AM–7 PM).</p>
 </section>
 
 <!-- ===== URGENT CALL BOX ===== -->
@@ -362,7 +363,7 @@ unset($_SESSION['enh_email'], $_SESSION['enh_phone']);
       <div class="ty-step">
         <div class="ty-step-num">1</div>
         <h4>Expert Assigned</h4>
-        <p>A dedicated expert is assigned to your enquiry within minutes.</p>
+        <p>Your enquiry goes to an admission expert who knows your course.</p>
       </div>
       <div class="ty-step">
         <div class="ty-step-num">2</div>
@@ -376,8 +377,8 @@ unset($_SESSION['enh_email'], $_SESSION['enh_phone']);
       </div>
       <div class="ty-step">
         <div class="ty-step-num">4</div>
-        <h4>Seat Secured</h4>
-        <p>We guide you through counselling till your seat is confirmed.</p>
+        <h4>Clear next steps</h4>
+        <p>You know your eligibility and have a realistic college shortlist to work from.</p>
       </div>
     </div>
   </div>
@@ -459,7 +460,7 @@ unset($_SESSION['enh_email'], $_SESSION['enh_phone']);
 <?php include_once("include/base-footer.php"); ?>
 
 <!-- Enhanced Conversion Tracking -->
-<?php if($email || $phone): ?>
+<?php if($ty_real_lead && ($email || $phone)): ?>
 <script>
 const hashSHA256 = async (data) => {
   const encoder = new TextEncoder();

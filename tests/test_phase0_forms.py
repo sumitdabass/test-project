@@ -193,3 +193,79 @@ def test_app_js_blocks_invalid_phone_submit():
     js = (WEB / "assets/js/app.js").read_text(encoding="utf-8")
     assert "preventDefault()" in js
     assert PHONE_MSG in js
+
+
+# --- Task 4: thank-you guard + honest copy -------------------------------------------
+
+FORM_SUB = "'event': 'form_submission'"
+
+
+def _render_thank_you(tmp_path, query, lead_ok, renders=1):
+    """Render thank-you.php `renders` times in one session; returns (outputs, lead_ok_after)."""
+    code = (
+        "ini_set('session.save_path', $argv[1]); ini_set('session.use_cookies', '0');"
+        "ob_start(); session_start(); if ($argv[3] === '1') { $_SESSION['lead_ok'] = 1; }"
+        "$_SESSION['enh_email'] = 'a@b.co'; $_SESSION['enh_phone'] = '9876543210';"
+        "$outs = [];"
+        "for ($i = 0; $i < (int)$argv[4]; $i++) {"
+        "  $_GET = []; parse_str($argv[2], $_GET);"
+        "  ob_start(); include 'thank-you.php'; $outs[] = ob_get_clean();"
+        "}"
+        "$res = json_encode(['outs' => $outs, 'lead_ok' => isset($_SESSION['lead_ok'])]);"
+        "while (ob_get_level()) { ob_end_clean(); } echo $res;"
+    )
+    out = subprocess.run(["php", "-r", code, "--", str(tmp_path), query,
+                          "1" if lead_ok else "0", str(renders)],
+                         cwd=WEB, capture_output=True, text=True, check=True).stdout
+    data = json.loads(out)
+    return data["outs"], data["lead_ok"]
+
+
+def test_thank_you_no_push_without_session_flag(tmp_path):
+    (html,), _ = _render_thank_you(tmp_path, "", lead_ok=False)
+    assert FORM_SUB not in html
+    assert "enhanced_conversion" not in html
+    # src=submit alone (bookmark / shared link) is not enough
+    (html,), _ = _render_thank_you(tmp_path, "src=submit", lead_ok=False)
+    assert FORM_SUB not in html
+    assert "enhanced_conversion" not in html
+    # flag alone without src=submit is not enough either
+    (html,), still = _render_thank_you(tmp_path, "", lead_ok=True)
+    assert FORM_SUB not in html
+
+
+def test_thank_you_pushes_once_per_real_lead(tmp_path):
+    (first, second), lead_ok_after = _render_thank_you(tmp_path, "src=submit", lead_ok=True, renders=2)
+    assert first.count(FORM_SUB) == 1
+    assert first.count("'event': 'enhanced_conversion'") == 1
+    assert lead_ok_after is False
+    # reload of the same URL: flag consumed, nothing fires
+    assert FORM_SUB not in second
+    assert "enhanced_conversion" not in second
+
+
+def test_thank_you_honest_copy(tmp_path):
+    (html,), _ = _render_thank_you(tmp_path, "src=submit", lead_ok=True)
+    low = html.lower()
+    for bad in ("within 2 hours", "within minutes", "seat secured", "counsellor"):
+        assert bad not in low, bad
+    assert "Mon–Sat, 9 AM–7 PM" in html
+    assert "Our team will call you back during office hours (Mon–Sat, 9 AM–7 PM)." in html
+    assert "Your enquiry goes to an admission expert who knows your course." in html
+    assert "Clear next steps" in html
+    assert 'href="tel:+919899991342"' in html
+
+
+def test_thank_you_single_document(tmp_path):
+    (html,), _ = _render_thank_you(tmp_path, "", lead_ok=False)
+    assert len(re.findall(r"<html\b", html, re.I)) == 1
+    assert len(re.findall(r"<!doctype", html, re.I)) == 1
+    assert len(re.findall(r"<head\b", html, re.I)) == 1
+
+
+def test_success_paths_set_lead_ok():
+    for rel in ("sendemail.php", "include/form-handler.php"):
+        src = (WEB / rel).read_text(encoding="utf-8")
+        i = src.index('header("Location: /thank-you.php?src=submit");')
+        assert "$_SESSION['lead_ok'] = 1;" in src[max(0, i - 300):i], rel
+        assert src.count("$_SESSION['lead_ok']") == 1, rel

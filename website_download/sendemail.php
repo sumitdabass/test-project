@@ -195,6 +195,8 @@ if ($_SERVER["REQUEST_METHOD"] == "POST") {
     lead_record($phone, 'sendemail');
 
     // Redirect to thank-you with success flag (only genuine submissions get src=submit)
+    // One-shot flag: thank-you.php fires form_submission only when this is set (then unsets it)
+    $_SESSION['lead_ok'] = 1;
     header("Location: /thank-you.php?src=submit");
     exit();
 
