@@ -105,8 +105,9 @@ def test_wave1_sourced_figures_keep_year():
         b, c = base(f), cur(f)
         for fig in SOURCED_FIGURES:
             def near(t, label):
-                return sum(1 for m in re.finditer(re.escape(fig), t)
-                           if label in t[max(0, m.start() - 120): m.end() + 120])
+                # "2027-28 [fee] to be notified" is the honest caveat, not a relabel
+                win = lambda m: re.sub(r"2027-28 (?:fee )?to be notified", "", t[max(0, m.start() - 120): m.end() + 120])
+                return sum(1 for m in re.finditer(re.escape(fig), t) if label in win(m))
             assert c.count(fig) == b.count(fig), (f, fig)
             assert near(c, "2026-27") >= near(b, "2026-27"), (f, fig)
             assert near(c, "2027-28") <= near(b, "2027-28"), (f, fig)
@@ -144,3 +145,33 @@ def test_wave1_jsonld_unchanged():
 def test_wave1_last_updated_is_switch_date():
     for f in LAST_UPDATED_PAGES:
         assert f"$last_updated = '{SWITCH_DATE}'" in cur(f), f
+
+
+DATED_FIGURES = ["1,93,600", "1.93L", "CMAT 2026", "CAT 2025"]
+
+
+def meta_descriptions(t):
+    return re.findall(r'<meta (?:name|property)="(?:description|og:description|twitter:description)" content="(.*?)"', t, re.S)
+
+
+def test_wave1_meta_figures_carry_their_real_year():
+    """Under a 2027 label, a 2026-27 fee or a 2026-cycle exam year in a snippet must say which year it is."""
+    for f in FILES:
+        for desc in meta_descriptions(cur(f)):
+            for fig in DATED_FIGURES:
+                for m in re.finditer(re.escape(fig), desc):
+                    before = desc[max(0, m.start() - 40): m.start()]
+                    assert "2026-27" in before or "2026 cycle" in before, (f, fig, desc)
+    hub = meta_descriptions(cur("mba-admission-ip-university.php"))[0]
+    assert len(hub) <= 160 and "2026-27 tuition Rs 1,93,600" in hub and "2026 cycle accepted CAT 2025" in hub
+    # the title is an owner decision (listed for him): untouched by this fix
+    assert titles(cur("mba-admission-ip-university.php"))[0] == \
+        "IPU MBA Admission 2027 | Programme Code 101, CAT/CMAT/CET, USMS Fee Rs.1.93L/yr"
+    top = meta_descriptions(cur("top-mba-colleges-ipu.php"))[0]
+    assert "Rs.1.3L" not in top and "6-12 LPA" not in top and len(top) <= 160
+
+
+def test_usms_process_step_labels_exam_years_as_the_2026_cycle():
+    c = cur("usms-admission.php")
+    assert "Appear for CAT or CMAT 2026</strong>" not in c
+    assert "The 2026 cycle accepted CAT 2025 and CMAT 2026" in c

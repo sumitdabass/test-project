@@ -240,8 +240,6 @@ $related_pages = [
   ['title' => 'BPIT Rohini Admission', 'url' => '/BPIT.php', 'desc' => 'Peer engineering college — fees, cutoff, placements at IPU'],
   ['title' => 'MSIT Cutoff – Branch-wise Closing Ranks', 'url' => '/msit-cutoff.php', 'desc' => 'JEE Main closing ranks by branch and round at MSIT'],
   ['title' => 'B.Tech Management Quota in IPU', 'url' => '/btech-management-quota-ipu.php', 'desc' => 'Direct B.Tech admission process & eligibility for management seats'],
-  ['title' => 'IPU MBA Cutoff', 'url' => '/ipu-mba-cutoff-2025.php', 'desc' => 'Official 2025 MBA closing ranks and 2026 vacant seats, college by college'],
-  ['title' => 'MBA Management Quota at IPU', 'url' => '/mba-management-quota-ipu.php', 'desc' => 'How the 10% quota works at affiliated MBA colleges (not USMS)'],
 ];
 // B.Tech round-wise cutoff table (2025-26 GGSIPU counselling)
 

@@ -186,6 +186,10 @@ def test_first_200_words_unchanged(page):
 TASK3_TOP_MBA_RELATED = "  ['title' => 'IPU MBA Cutoff', 'url' => '/ipu-mba-cutoff-2025.php', 'desc' => 'Official 2025 MBA closing ranks and 2026 vacant seats, college by college'],\n"
 
 
+FIX_TOP_MBA_META = ("CAT/CMAT cutoffs, 2026-27 fees and placements compared.",
+                    "CAT/CMAT cutoff, fees Rs.1.3L, placements 6-12 LPA.")
+
+
 def test_top_mba_is_exactly_the_codemod_output_of_base():
     """The shell conversion is the banner codemod (with --demote-h1) applied to BASE, nothing hand-edited."""
     import importlib.util
@@ -195,6 +199,7 @@ def test_top_mba_is_exactly_the_codemod_output_of_base():
     try:
         cur = (WEB / "top-mba-colleges-ipu.php").read_text(encoding="utf-8")
         cur = cur.replace(TASK3_TOP_MBA_RELATED, "", 1)       # Task 3's one added related-pages entry
+        cur = cur.replace(*FIX_TOP_MBA_META, 1)               # final-review fix: meta no longer quotes unsourced figures
         assert m.convert(_base("top-mba-colleges-ipu.php")) == cur
     finally:
         m.DEMOTE = False
@@ -218,8 +223,10 @@ def test_mba_cutoff_and_quota_have_at_least_4_inbound_links(target):
     links = _inbound(target)
     assert sum(links.values()) >= 4, links
     for src in ("mba-admission-ip-university.php", "top-mba-colleges-ipu.php", "usms-admission.php",
-                "mait-admission.php", "msit-admission.php"):
+                "mait-admission.php"):
         assert links.get(src), (target, src)
+    # MSIT is in neither official MBA list (2025, 2026): no new MSIT -> MBA cards until the owner rules
+    assert not links.get("msit-admission.php"), target
 
 
 def test_cutoff_and_quota_link_each_other():

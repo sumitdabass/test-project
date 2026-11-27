@@ -1,7 +1,7 @@
 <?php session_cache_limiter('public'); session_cache_expire(30); session_start(); ob_start(); include_once("include/form-handler.php"); ?>
 <?php include_once("include/base-head.php"); ?>
 <title>Top 10 MBA Colleges in IPU 2027 | Fees, CAT Cutoff, Placements Ranking</title>
-<meta name="description" content="Top 10 MBA colleges under IP University 2027 ranked: USMS, MAIMS, RDIAS, JIMS, Tecnia. CAT/CMAT cutoff, fees Rs.1.3L, placements 6-12 LPA. Call 9899991342.">
+<meta name="description" content="Top 10 MBA colleges under IP University 2027 ranked: USMS, MAIMS, RDIAS, JIMS, Tecnia. CAT/CMAT cutoffs, 2026-27 fees and placements compared. Call 9899991342.">
 <meta name="keywords" content="top MBA colleges IPU, best MBA colleges GGSIPU, USMS MBA, IPU MBA fees, CAT cutoff IPU, MAIMS MBA, JIMS Rohini MBA, IPU MBA placements 2027">
 <link rel="canonical" href="https://ipu.co.in/top-mba-colleges-ipu.php">
 <meta name="robots" content="index, follow">

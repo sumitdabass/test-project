@@ -125,7 +125,7 @@ include __DIR__ . '/include/components/page-hero.php';
   <h2>USMS Admission Process 2027</h2>
   <p>MBA admission at USMS is based on <strong>CAT or CMAT scores</strong>, followed by GGSIPU counselling. The step-by-step process is:</p>
   <ol>
-    <li><strong>Appear for CAT or CMAT 2026</strong> – CAT is conducted by IIMs; CMAT is conducted by NTA. Exam years follow the PG Brochure 2026-27 (2027-28 to be notified by GGSIPU).</li>
+    <li><strong>Appear for CAT or CMAT</strong> – CAT is conducted by IIMs; CMAT is conducted by NTA. The 2026 cycle accepted CAT 2025 and CMAT 2026 (PG Brochure 2026-27); exam years for 2027-28 to be notified by GGSIPU.</li>
     <li><strong>Register on IPU Portal</strong> – Complete registration at ipu.ac.in with your CAT/CMAT scorecard.</li>
     <li><strong>Choice Filling</strong> – Select USMS MBA programme in your preference list.</li>
     <li><strong>GD/PI (if applicable)</strong> – Some years include group discussion and personal interview rounds.</li>
