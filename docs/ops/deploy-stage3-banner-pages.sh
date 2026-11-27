@@ -6,12 +6,17 @@
 # Known drift tolerated (exactly one line): live ipu-btech-cutoff-2025.php says 'USAR Dwarka', git has the corrected 'USAR' label.
 set -euo pipefail
 REPO="$(cd "$(dirname "$0")/../.." && pwd)"
-WEB="$REPO/website_download"
 KEY="$HOME/.ssh/davyas-active"; HOST="ipuc@ipu.co.in"
 SSH="ssh -i $KEY -o BatchMode=yes"
 BACKUPS="$HOME/ipu-prod-backups"; SITE="https://ipu.co.in"
 BASE_REF="4adbeac~1"      # git state of these pages before conversion (= live, except the one known line)
 UA="Mozilla/5.0 (compatible; ipu-deploy-verify)"
+# Upload source (added 2026-11-27 with Phase 1): pages are taken from git STAGE3_REF via `git archive`, never from the
+# working tree. Phase 1 (37be488) changed ipu-mba-cutoff-2025 / usms / mait / msit in the working tree and those
+# versions need Phase 1 includes; uploading them from here would break the live pages. e3056b1 = the reviewed state
+# these pages had in the working tree before Phase 1 (byte-identical to what this script uploaded until then).
+STAGE3_REF="e3056b1f72747f4e386eebcd6257fd648b33e2a2"
+if ! git -C "$REPO" cat-file -e "$STAGE3_REF^{commit}" 2>/dev/null; then echo "STAGE3_REF $STAGE3_REF is not in this repo (git fetch?). STOP."; exit 2; fi
 
 X=(ipu-colleges-in-dwarka mbs-college-admission mabs-admission hmr-admission iitm-admission trinity-law-admission dspsr-admission)
 Y=(gtbit-admission ipu-cet-cutoff-2025 ipu-mba-cutoff-2025 maims-admission bvicam-admission ipu-bjmc-cutoff-2025 jims-admission)
@@ -68,7 +73,9 @@ mkdir -p "$SIGS"; BK="$BACKUPS/stage3-$BATCH-$(date +%Y%m%d-%H%M%S)"; mkdir -p "
 for f in "${PAGES[@]}"; do seo_sig "$f" > "$SIGS/$f.sig"; $SSH -n $HOST "cat public_html/$f" > "$BK/$f" 2> >(q >&2); done
 echo "  backup in $BK"
 echo "== 3. upload =="
-cd "$WEB"; rsync -aR -e "$SSH" "${PAGES[@]}" "$HOST:public_html/" 2> >(q >&2)
+SHIP="$(mktemp -d "${TMPDIR:-/tmp}/stage3_ref-ship.XXXXXX")"
+git -C "$REPO" archive "$STAGE3_REF" -- "${PAGES[@]/#/website_download/}" | tar -x -C "$SHIP"
+cd "$SHIP/website_download"; rsync -aR -e "$SSH" "${PAGES[@]}" "$HOST:public_html/" 2> >(q >&2)
 echo "== 4. verify =="
 verify && echo "ALL OK - batch $BATCH live. Rollback: bash docs/ops/rollback-stage1.sh $BK" \
        || { echo "VERIFY FAILED - roll back: bash docs/ops/rollback-stage1.sh $BK"; exit 1; }

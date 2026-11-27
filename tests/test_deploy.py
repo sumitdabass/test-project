@@ -454,3 +454,235 @@ def test_unreachable_live_is_refused_loudly(tmp_path):
         r = bash(script, *args, env={**env, **extra})
         assert r.returncode != 0 and "REFUSED: could not reach live" in r.stdout, (script.name, args, r.stdout, r.stderr)
     assert log_lines(log, "RSYNC") == []
+
+
+# --- Season Phase 1 (MBA/PGDM): deploy-phase1-mba.sh + patch-live-sitemap-phase1.sh -------------------------------
+
+PHASE1 = OPS / "deploy-phase1-mba.sh"
+SITEMAP1 = OPS / "patch-live-sitemap-phase1.sh"
+P1_BATCHES = ("I", "W1", "M", "N", "L")
+P1_BASE = "e3056b1"
+P1_EXCLUDED = {"index.php", "sitemap.xml", "llms.txt", ".htaccess"}
+
+
+def p1_batches():
+    return {b: listed(PHASE1, b) for b in P1_BATCHES}
+
+
+def test_phase1_pins_37be488_and_website_unchanged_since():
+    ref = pinned(PHASE1, "PHASE1_REF")
+    assert ref.startswith("37be488")
+    assert subprocess.run(["git", "merge-base", "--is-ancestor", ref, "HEAD"], cwd=ROOT).returncode == 0
+    # the pinned ref is the latest website_download/ state: nothing newer is silently left behind
+    assert git_names("diff", "--name-only", ref, "HEAD", "--", "website_download/") == []
+
+
+def test_phase1_batches_are_the_phase1_diff_minus_exclusions_each_file_once():
+    got = p1_batches()
+    flat = [f for b in P1_BATCHES for f in got[b]]
+    assert len(flat) == len(set(flat)), "a file is in two Phase 1 batches"
+    diff = set(git_names("diff", "--name-only", "de87a83..37be488", "--", "website_download/"))
+    assert set(flat) == diff - P1_EXCLUDED
+    assert listed(PHASE1, "ALL") == got["I"] + got["N"] + got["W1"] + got["M"] + got["L"]
+
+
+def test_phase1_files_exist_at_the_pinned_ref_and_no_excluded_file_is_listed():
+    ref = pinned(PHASE1, "PHASE1_REF")
+    for f in listed(PHASE1, "ALL"):
+        assert subprocess.run(["git", "cat-file", "-e", f"{ref}:website_download/{f}"], cwd=ROOT).returncode == 0, f
+        assert f not in P1_EXCLUDED and f not in {"AI_AGENT_README.md"}, f
+        assert not (Path(f).name == ".htaccess" and f != "lp/.htaccess"), f
+
+
+def test_phase1_batch_contents():
+    got = p1_batches()
+    assert len(got["W1"]) == 6 and set(got["W1"]) == set(git_names("show", "--name-only", "--format=", "2bbe1c4"))
+    assert set(got["M"]) == {"mait-admission.php", "msit-admission.php"}
+    assert got["N"][-1] == "blog.php" and len(got["N"]) == 8
+    assert all(f.startswith("lp/") or f == "include/templates/paid-lander.php" for f in got["L"])
+    assert "lp/.htaccess" in got["L"]
+
+
+def test_phase1_dependency_order():
+    files = listed(PHASE1, "ALL")
+    pos = {f: i for i, f in enumerate(files)}
+    form_users = ["sendemail.php", "include/form-handler.php", "include/components/sidebar-enquiry.php",
+                  "include/sidebar-cta.php", "b-tech-colleges-under-IP-university.php", "course/index.php",
+                  "include/templates/paid-lander.php"] + [f for f in files if f.startswith("lp/")]
+    for u in form_users:
+        assert pos["include/helpers/tracking.php"] < pos[u], u
+    for h in ("sendemail.php", "include/form-handler.php"):
+        assert pos[h] < pos["thank-you.php"] < pos["assets/js/app.js"] < pos["include/base-footer.php"]
+    for partial in ("sticky-cta-css", "sticky-cta", "cta-listener"):
+        assert pos[f"include/components/{partial}.php"] < pos["include/base-nav.php"]
+    for data in ("include/data/mba-2026-official.php", "include/components/mba-tables.php"):
+        assert pos[data] < pos["mba-admission-ip-university.php"]
+    # new pages before the pages that link them (blog.php, the MBA hub, the MABS page)
+    for new in ("mba-vs-pgdm.php", "usms-vs-mait-vs-msi-mba.php"):
+        for linker in ("blog.php", "mba-admission-ip-university.php",
+                       "maharaja-agrasen-business-school-one-of-the-best-PGDM-colleges-in-delhi.php"):
+            assert pos[new] < pos[linker], (new, linker)
+    # lp/ last; template, then lp/.htaccess (noindex header), then the landers
+    lp = [f for f in files if f.startswith("lp/")]
+    assert files[-len(lp):] == lp and lp[0] == "lp/.htaccess"
+    assert pos["include/templates/paid-lander.php"] < pos["lp/.htaccess"]
+
+
+def test_phase1_header_records_owner_order_and_verify_checks():
+    text = PHASE1.read_text()
+    head = text.split("set -euo pipefail")[0]
+    assert "GSC" in head and "patch-live-sitemap-phase1.sh" in head and "24 Dec" in head
+    for needle in ("noindex", "x-robots-tag", "app.js?v=$APPJS_V", "cta_src: src", 'name="gclid"', "<form[ >]", "<h1[ >]"):
+        assert needle in text.lower() or needle in text, needle
+    assert 'APPJS_V="20261128"' in text
+    assert 'git -C "$REPO" archive' in text and 'cd "$WEB"' not in text
+
+
+def test_phase1_unknown_or_extra_args_exit_64_without_touching_the_server(tmp_path):
+    env, _, log = fake_env(tmp_path, {})
+    for args in ([], ["--apply"], ["B1"], ["W1", "--deploy"], ["W1", "deploy"], ["I", "--apply", "--now"],
+                 ["ALL", "--apply"], ["ALL"], ["L", "--verfy"]):
+        r = bash(PHASE1, *args, env=env)
+        assert r.returncode == 64, (args, r.stdout, r.stderr)
+    assert not log.exists() or log.read_text() == ""
+
+
+def _p1_live(*live_batches):
+    """Live after Phase 0 (P1_BASE); batches named are already at PHASE1_REF."""
+    ref = pinned(PHASE1, "PHASE1_REF")
+    live = {f: git_show(P1_BASE, f) for f in ("include/helpers/phone.php", "include/helpers/form-gates.php")}
+    for b in P1_BATCHES:
+        for f in listed(PHASE1, b):
+            if b in live_batches:
+                live[f] = git_show(ref, f)
+            elif subprocess.run(["git", "cat-file", "-e", f"{P1_BASE}:website_download/{f}"], cwd=ROOT).returncode == 0:
+                live[f] = git_show(P1_BASE, f)
+    return live
+
+
+def test_phase1_dry_run_is_default_and_uploads_nothing(tmp_path):
+    env, live, log = fake_env(tmp_path, _p1_live())
+    for args in (["I"], ["I", "--dry-run"]):
+        r = bash(PHASE1, *args, env=env)
+        assert r.returncode == 0, r.stdout + r.stderr
+        assert "DRY RUN" in r.stdout and "drift check passed" in r.stdout and "include/helpers/tracking.php" in r.stdout
+    assert log_lines(log, "RSYNC") == []
+    assert not (live / "include/helpers/tracking.php").exists()
+
+
+def test_phase1_refuses_without_phase0_or_batch_prerequisites(tmp_path):
+    no_p0 = _p1_live(); del no_p0["include/helpers/form-gates.php"]
+    env, _, log = fake_env(tmp_path, no_p0)
+    r = bash(PHASE1, "I", "--apply", env=env)
+    assert r.returncode == 3 and "Phase 0 is not live" in r.stdout, r.stdout + r.stderr
+    for batch, need in (("N", "batch I is not live"), ("M", "batch I is not live")):
+        r = bash(PHASE1, batch, "--apply", env=env)
+        assert r.returncode == 3, (batch, r.stdout)
+    assert log_lines(log, "RSYNC") == []
+
+
+def test_phase1_w1_and_l_require_n_live(tmp_path):
+    env, _, log = fake_env(tmp_path, _p1_live("I"))
+    for batch in ("W1", "L"):
+        r = bash(PHASE1, batch, "--apply", env=env)
+        assert r.returncode == 3 and "batch N is not live" in r.stdout, (batch, r.stdout + r.stderr)
+    r = bash(PHASE1, "M", "--dry-run", env=env)
+    assert r.returncode == 0 and "batch I live" in r.stdout, r.stdout + r.stderr
+    assert log_lines(log, "RSYNC") == []
+
+
+def test_phase1_drift_stops_on_unexpected_live_content(tmp_path):
+    live = _p1_live("I"); live["mait-admission.php"] = b"<?php // edited on the server\n"
+    env, _, log = fake_env(tmp_path, live)
+    r = bash(PHASE1, "M", "--apply", env=env)
+    assert r.returncode == 2 and "DRIFT in mait-admission.php" in r.stdout, r.stdout + r.stderr
+    assert log_lines(log, "RSYNC") == []
+
+
+def test_phase1_apply_uploads_the_pinned_ref_in_order_including_lp_htaccess(tmp_path):
+    ref = pinned(PHASE1, "PHASE1_REF")
+    env, live, log = fake_env(tmp_path, _p1_live("I", "N"))
+    r = bash(PHASE1, "L", "--apply", env=env)          # verify fails against the fake site; the upload happened
+    rs = log_lines(log, "RSYNC")
+    assert len(rs) == 3, r.stdout + r.stderr          # L1, L2, L3
+    assert "lp/.htaccess" in rs[1] and "lp/mba-admission.php" in rs[2]
+    for line in rs:
+        assert not line.split()[1][len("cwd="):].startswith(str(WEB))
+    for f in listed(PHASE1, "L"):
+        assert (live / f).read_bytes() == git_show(ref, f), f
+    assert "ROLLBACK" in r.stdout and "rm -f" in r.stdout
+    r2 = bash(PHASE1, "L", "--dry-run", env=env)       # re-runnable after a full or partial upload
+    assert r2.returncode == 0 and "already live at PHASE1_REF" in r2.stdout, r2.stdout + r2.stderr
+
+
+def test_phase1_unreachable_live_is_refused_loudly(tmp_path):
+    env, _, log = fake_env(tmp_path, _p1_live())
+    for batch in ("I", "W1"):
+        r = bash(PHASE1, batch, "--dry-run", env={**env, "FAKE_SSH_FAIL": "1"})
+        assert r.returncode == 4 and "REFUSED: could not reach live" in r.stdout, (batch, r.stdout, r.stderr)
+    r = bash(SITEMAP1, env={**env, "FAKE_SSH_FAIL": "1"})
+    assert r.returncode == 4 and "REFUSED: could not reach live" in r.stdout, r.stdout + r.stderr
+    assert log_lines(log, "RSYNC") == []
+
+
+def test_phase1_sitemap_patch_adds_only_missing_and_never_lp(tmp_path):
+    text = SITEMAP1.read_text()
+    urls = re.search(r"^URLS=\((.*?)\)", text, re.S | re.M).group(1).split()
+    assert sorted(urls) == sorted([
+        "maharaja-agrasen-business-school-one-of-the-best-PGDM-colleges-in-delhi.php", "mba-vs-pgdm.php",
+        "low-cat-score-mba-options-delhi.php", "is-cat-compulsory-for-ipu-mba.php", "ipu-mba-through-cuet-pg.php",
+        "ipu-mba-counselling-rounds-explained.php", "ipu-mba-application-form-guide.php", "usms-vs-mait-vs-msi-mba.php"])
+    assert not any("lp/" in u for u in urls)
+    assert "CI TRAP" in text.split("set -euo pipefail")[0]
+    fixture = SITEMAP_FIXTURE.replace("cuet-bba-admission-ipu.php", "mba-vs-pgdm.php")
+    live = tmp_path / "sitemap.xml"; live.write_text(fixture)
+    r = bash(SITEMAP1, env={"LIVE_SRC": str(live)})
+    assert r.returncode == 0, r.stdout + r.stderr
+    assert "adding 7 of 8" in r.stdout and "DRY RUN" in r.stdout
+    assert r.stdout.count("> <loc>https://ipu.co.in/") == 7 and "/lp/" not in r.stdout.replace("/lp/ ", "")
+    assert live.read_text() == fixture
+    assert bash(SITEMAP1, "--apply", env={"LIVE_SRC": str(live)}).returncode == 64
+    assert bash(SITEMAP1, "--go", env={"LIVE_SRC": str(live)}).returncode == 64
+    pull = text.index('"cat public_html/sitemap.xml"'); assert pull < text.index("rsync")
+    assert text.index('if [ "$MODE" != --apply ]') < text.index("rsync")
+
+
+def test_phase1_recheck_decision_records_terms_controls_dates_and_revert_refs():
+    d = (ROOT / "seo" / "rechecks" / "2026-12-wave1" / "decision.md").read_text()
+    for term in ("ipu mba counselling 2026", "ipu mba", "ipu mba fees", "usms ipu", "top 10 mba colleges of ip university"):
+        assert f"`{term}`" in d, term
+    assert "+7" in d and "+14" in d
+    for ctrl in ("GGSIPU-counselling-for-B-Tech-admission.php", "ipu-bba-cutoff.php"):
+        assert ctrl in d
+    for f in listed(PHASE1, "W1"):
+        assert f in d, f
+    assert "git show e3056b1:website_download/" in d
+
+
+def test_stage3_and_stage4_upload_the_pinned_ref_not_phase1_working_tree(tmp_path):
+    for script, var in ((OPS / "deploy-stage3-banner-pages.sh", "STAGE3_REF"), (OPS / "deploy-stage4-double-h1-pages.sh", "STAGE4_REF")):
+        text = script.read_text()
+        assert pinned(script, var) == "e3056b1f72747f4e386eebcd6257fd648b33e2a2", script.name
+        assert 'git -C "$REPO" archive' in text and 'cd "$WEB"' not in text, script.name
+    # stage 3 Y carries ipu-mba-cutoff-2025.php, whose Phase 1 version needs Phase 1 includes: it must ship at e3056b1
+    s3 = OPS / "deploy-stage3-banner-pages.sh"
+    pages = sorted(shell_array_pages(s3, ["Y"]))
+    env, live, log = fake_env(tmp_path, {p: git_show("4adbeac~1", p) for p in pages})
+    bash(s3, "Y", env=env)                              # verify fails against the fake site; the upload happened
+    assert len(log_lines(log, "RSYNC")) == 1
+    for p in pages:
+        assert (live / p).read_bytes() == git_show("e3056b1", p), p
+
+
+def test_phase1_accepts_only_the_recorded_top_mba_drift(tmp_path):
+    live = _p1_live("I", "N")
+    base = git_show(P1_BASE, "top-mba-colleges-ipu.php").decode()
+    line = next(l for l in base.splitlines(keepends=True) if "'url' => '/mba-management-quota-ipu.php'" in l)
+    live["top-mba-colleges-ipu.php"] = base.replace(line, "", 1).encode()
+    env, _, log = fake_env(tmp_path, live)
+    r = bash(PHASE1, "W1", "--dry-run", env=env)
+    assert r.returncode == 0 and "known drift accepted: top-mba-colleges-ipu.php" in r.stdout, r.stdout + r.stderr
+    live["top-mba-colleges-ipu.php"] = base.replace(line, "", 1).encode() + b"<!-- other -->\n"
+    (tmp_path / "b").mkdir(); env2, _, _ = fake_env(tmp_path / "b", live)
+    r = bash(PHASE1, "W1", "--dry-run", env=env2)
+    assert r.returncode == 2 and "DRIFT in top-mba-colleges-ipu.php" in r.stdout, r.stdout + r.stderr

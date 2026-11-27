@@ -7,12 +7,17 @@
 # Known drift is tolerated only if the live-vs-git diff matches a recorded checksum (ipu-colleges-list, usms: git ahead; mait, msit: live ahead, synced into the repo in 8e2c206).
 set -euo pipefail
 REPO="$(cd "$(dirname "$0")/../.." && pwd)"
-WEB="$REPO/website_download"
 KEY="$HOME/.ssh/davyas-active"; HOST="ipuc@ipu.co.in"
 SSH="ssh -i $KEY -o BatchMode=yes"
 BACKUPS="$HOME/ipu-prod-backups"; SITE="https://ipu.co.in"
 BASE_REF="bcd0758~1"      # git state of these pages before conversion (= live, except the recorded known drift)
 UA="Mozilla/5.0 (compatible; ipu-deploy-verify)"
+# Upload source (added 2026-11-27 with Phase 1): pages are taken from git STAGE4_REF via `git archive`, never from the
+# working tree. Phase 1 (37be488) changed ipu-mba-cutoff-2025 / usms / mait / msit in the working tree and those
+# versions need Phase 1 includes; uploading them from here would break the live pages. e3056b1 = the reviewed state
+# these pages had in the working tree before Phase 1 (byte-identical to what this script uploaded until then).
+STAGE4_REF="e3056b1f72747f4e386eebcd6257fd648b33e2a2"
+if ! git -C "$REPO" cat-file -e "$STAGE4_REF^{commit}" 2>/dev/null; then echo "STAGE4_REF $STAGE4_REF is not in this repo (git fetch?). STOP."; exit 2; fi
 
 P=(college-admission-delhi med-admission-ipu ba-english-admission-ipu usls-admission llm-admission-ipu mtech-admission-ipu usms-admission barch-admission-ipu)
 Q=(ba-economics-admission-ipu msit-admission bca-admission-ipu mait-admission maims-delhi-fees-courses mca-admission-ipu bcom-admission-ipu usict-admission)
@@ -74,7 +79,9 @@ mkdir -p "$SIGS"; BK="$BACKUPS/stage4-$BATCH-$(date +%Y%m%d-%H%M%S)"; mkdir -p "
 for f in "${PAGES[@]}"; do seo_sig "$f" > "$SIGS/$f.sig"; $SSH -n $HOST "cat public_html/$f" > "$BK/$f" 2> >(q >&2); done
 echo "  backup in $BK"
 echo "== 3. upload =="
-cd "$WEB"; rsync -aR -e "$SSH" "${PAGES[@]}" "$HOST:public_html/" 2> >(q >&2)
+SHIP="$(mktemp -d "${TMPDIR:-/tmp}/stage4_ref-ship.XXXXXX")"
+git -C "$REPO" archive "$STAGE4_REF" -- "${PAGES[@]/#/website_download/}" | tar -x -C "$SHIP"
+cd "$SHIP/website_download"; rsync -aR -e "$SSH" "${PAGES[@]}" "$HOST:public_html/" 2> >(q >&2)
 echo "== 4. verify =="
 verify && echo "ALL OK - batch $BATCH live. Rollback: bash docs/ops/rollback-stage1.sh $BK" \
        || { echo "VERIFY FAILED - roll back: bash docs/ops/rollback-stage1.sh $BK"; exit 1; }
