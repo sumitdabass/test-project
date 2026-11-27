@@ -5,35 +5,83 @@
  */
 
 if (!function_exists('ipu_gated_lead')) {
-    /** Scalar-safe raw lead fields from $_POST for the spam-gate paths (before validation). */
+    /**
+     * Scalar-safe raw lead fields from $_POST for the spam-gate paths (before validation).
+     * Each field is capped at 200 characters so a bot cannot bloat the fallback file.
+     */
     function ipu_gated_lead(array $post, array $server = []): array {
+        $cut = static fn(string $v): string => function_exists('mb_substr') ? mb_substr($v, 0, 200, 'UTF-8') : substr($v, 0, 200);
         $lead = [];
         foreach (['name', 'phone', 'email', 'course'] as $k) {
-            $lead[$k] = is_string($post[$k] ?? null) ? trim($post[$k]) : '';
+            $lead[$k] = $cut(is_string($post[$k] ?? null) ? trim($post[$k]) : '');
         }
-        $lead['source'] = is_string($post['page_url'] ?? null) ? $post['page_url'] : (string)($server['HTTP_REFERER'] ?? '');
+        $lead['source'] = $cut(is_string($post['page_url'] ?? null) ? $post['page_url'] : (string)($server['HTTP_REFERER'] ?? ''));
         return $lead;
+    }
+}
+
+if (!function_exists('ipu_ip_rate_limited')) {
+    /**
+     * Per-IP limiter shared by the form handlers: max 5 hits per 10 minutes.
+     * Returns true when the IP is already over the limit (nothing recorded);
+     * otherwise records this hit and returns false. An empty IP is never limited.
+     */
+    function ipu_ip_rate_limited(string $dir, string $ip, int $now): bool {
+        if ($ip === '') { return false; }
+        if (!is_dir($dir)) { @mkdir($dir, 0700, true); }
+        $file = $dir . '/rate-' . hash('sha256', $ip) . '.txt';
+        $hits = is_file($file) ? array_filter(array_map('intval', explode(',', (string)@file_get_contents($file))), fn($t) => $t > $now - 600) : [];
+        if (count($hits) >= 5) { return true; }
+        $hits[] = $now;
+        @file_put_contents($file, implode(',', $hits), LOCK_EX);
+        return false;
+    }
+}
+
+if (!function_exists('ipu_check_mail_allowed')) {
+    /** Site-wide cap on "[CHECK: ...]" mails: at most $cap per rolling hour. Records the send when allowed. */
+    function ipu_check_mail_allowed(string $dir, int $now, int $cap = 20): bool {
+        if (!is_dir($dir)) { @mkdir($dir, 0700, true); }
+        $fh = @fopen($dir . '/check-mails.txt', 'c+');
+        if ($fh === false) { return false; }
+        $ok = false;
+        if (flock($fh, LOCK_EX)) {
+            $raw = stream_get_contents($fh);
+            $hits = array_filter(array_map('intval', explode(',', (string)$raw)), fn($t) => $t > $now - 3600);
+            if (count($hits) < $cap) {
+                $hits[] = $now; $ok = true;
+                ftruncate($fh, 0); rewind($fh); fwrite($fh, implode(',', $hits)); fflush($fh);
+            }
+            flock($fh, LOCK_UN);
+        }
+        fclose($fh);
+        return $ok;
     }
 }
 
 if (!function_exists('ipu_mail_gated_lead')) {
     /**
      * Mail a lead that a spam gate held back, with a "[CHECK: <tag>]" subject, so a
-     * false positive is seen the same day. No Sheet row, no conversion flag. Skipped
-     * when the submit carries no phone (nothing to call back). Returns mail()'s result.
+     * false positive is seen the same day. No Sheet row, no conversion flag.
+     * Every call records a hit on the per-IP limiter (5 / 10 min). Mail goes out only
+     * when that limit is not exceeded, the phone normalises to a valid mobile, and the
+     * site-wide cap (20 / hour) allows it. Returns whether mail() was called and succeeded.
      */
-    function ipu_mail_gated_lead(array $lead, string $tag): bool {
+    function ipu_mail_gated_lead(array $lead, string $tag, string $private_dir, string $ip, ?int $now = null): bool {
+        $now = $now ?? time();
+        // Every gated submit counts as a hit on the per-IP limiter, mailed or not.
+        if (ipu_ip_rate_limited($private_dir, $ip, $now)) { return false; }
+        $phone = function_exists('ipu_normalize_phone') ? ipu_normalize_phone((string)($lead['phone'] ?? '')) : null;
+        if ($phone === null) { return false; }
+        if (!ipu_check_mail_allowed($private_dir, $now)) { return false; }
         $c = static fn($v) => str_replace(["\r", "\n"], ' ', (string)$v);
-        if ($c($lead['phone'] ?? '') === '') {
-            return false;
-        }
         $body = "Held by the spam gate '" . $c($tag) . "'. Check before calling; this lead is NOT in the Sheet.\r\n\r\n"
               . "Name: " . $c($lead['name'] ?? '') . "\r\n"
-              . "Phone: " . $c($lead['phone'] ?? '') . "\r\n"
+              . "Phone: " . $phone . "\r\n"
               . "Email: " . $c($lead['email'] ?? '') . "\r\n"
               . "Course: " . $c($lead['course'] ?? '') . "\r\n"
               . "Source: " . $c($lead['source'] ?? '') . "\r\n"
-              . "Time: " . date('Y-m-d H:i:s') . "\r\n";
+              . "Time: " . date('Y-m-d H:i:s', $now) . "\r\n";
         return @mail(
             "sumitdabass@gmail.com,sonamdabas222@gmail.com",
             "[CHECK: " . $c($tag) . "] New Enquiry: " . $c($lead['name'] ?? '') . " - " . $c($lead['course'] ?? ''),

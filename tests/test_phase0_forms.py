@@ -437,7 +437,7 @@ def test_time_gate_saves_and_mails_check_copy(tmp_path):
     assert [l["_reason"] for l in lines] == ["time_gate"]
     assert lines[0]["phone"] == "+91 98765 43210"
     assert "Subject: [CHECK: time-gate] New Enquiry: Test Lead - MBA" in mail
-    assert "+91 98765 43210" in mail
+    assert "Phone: 9876543210" in mail
     assert mail.count("Subject:") == 1          # no normal lead mail on this path
 
 
@@ -510,3 +510,52 @@ def test_strip_form_error_from_source():
     assert f("/x.php") == "/x.php"
     for rel in ("sendemail.php", "include/form-handler.php"):
         assert "ipu_strip_form_error(" in (WEB / rel).read_text(encoding="utf-8"), rel
+
+
+
+# --- Re-review N1/N6: the [CHECK] mail cannot be used as a mail cannon ---------------
+
+def _gated(box, post, ip):
+    import time
+    return _post_sendemail(box, post, session={"form_loaded_at": int(time.time())}, remote_addr=ip)
+
+
+def test_junk_phone_gated_posts_send_no_mail(tmp_path):
+    box = _sendemail_sandbox(tmp_path)
+    for i in range(12):
+        lines, mail = _gated(box, dict(LEAD, phone=f"junk{i}"), f"198.51.100.{i}")
+    assert mail.count("Subject:") == 0
+    assert len(lines) == 12 and all(l["_reason"] == "time_gate" for l in lines)
+
+
+def test_valid_phone_gated_posts_capped_per_ip(tmp_path):
+    box = _sendemail_sandbox(tmp_path)
+    for i in range(8):
+        _, mail = _gated(box, dict(LEAD, phone=f"98765432{i:02d}"), "203.0.113.50")
+    assert mail.count("Subject: [CHECK: time-gate]") == 5
+    # the gated submits used up this IP's limit: a normal submit now is rate-limited (saved, not mailed)
+    lines, mail2 = _post_sendemail(box, dict(LEAD, phone="9876500000"), remote_addr="203.0.113.50")
+    assert lines[-1]["_reason"] == "rate_limit" and mail2.count("Subject:") == 5
+
+
+def test_check_mails_capped_site_wide_per_hour(tmp_path):
+    box = _sendemail_sandbox(tmp_path)
+    for i in range(23):
+        _, mail = _gated(box, dict(LEAD, phone=f"98765432{i:02d}"), f"192.0.2.{i}")
+    assert mail.count("Subject: [CHECK: time-gate]") == 20
+
+
+def test_gated_fallback_fields_capped_at_200(tmp_path):
+    box = _sendemail_sandbox(tmp_path)
+    _prime_rate_limit(box, "203.0.113.7")
+    lines, _ = _post_sendemail(box, dict(LEAD, name="x" * 5000, page_url="/" + "y" * 5000))
+    assert lines[-1]["_reason"] == "rate_limit"
+    assert len(lines[-1]["name"]) == 200 and len(lines[-1]["source"]) == 200
+
+
+
+def test_app_js_lock_times_out_and_restores_own_label():
+    js = (WEB / "assets/js/app.js").read_text(encoding="utf-8")
+    assert "15000" in js and "unlockForm(form); }, 15000)" in js
+    assert "data-ipu-label" in js
+    assert "Request a Callback" not in js      # no hard-coded label

@@ -46,7 +46,7 @@ if ($_SERVER['REQUEST_METHOD'] === 'POST') {
     if ($form_loaded > 0 && (time() - $form_loaded) < 3) {
         $gated_lead = ipu_gated_lead($_POST, $_SERVER);
         lead_fallback_save($gated_lead, 'time_gate');
-        ipu_mail_gated_lead($gated_lead, 'time-gate');
+        ipu_mail_gated_lead($gated_lead, 'time-gate', __DIR__ . '/.private', (string)($_SERVER['REMOTE_ADDR'] ?? ''));
         header("Location: /thank-you.php");
         exit();
     }

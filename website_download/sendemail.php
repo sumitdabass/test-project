@@ -39,7 +39,7 @@ if ($_SERVER["REQUEST_METHOD"] == "POST") {
     );
     if ($form_loaded > 0 && (time() - $form_loaded) < 3) {
         lead_fallback_save($gated_lead, 'time_gate');
-        ipu_mail_gated_lead($gated_lead, 'time-gate');
+        ipu_mail_gated_lead($gated_lead, 'time-gate', __DIR__ . '/include/.private', (string)($_SERVER['REMOTE_ADDR'] ?? ''));
         header("Location: /thank-you.php");
         exit();
     }
@@ -54,22 +54,12 @@ if ($_SERVER["REQUEST_METHOD"] == "POST") {
     // ── Layer 3b: per-IP rate limit — max 5 submissions / 10 min ─────────────
     // Mobile carriers share IPs, so a limited submit that carries a phone is
     // saved to the fallback file instead of being dropped.
-    $ip = $_SERVER['REMOTE_ADDR'] ?? '';
-    if ($ip !== '') {
-        $rl_dir = __DIR__ . '/include/.private';
-        if (!is_dir($rl_dir)) { @mkdir($rl_dir, 0700, true); }
-        $rl_file = $rl_dir . '/rate-' . hash('sha256', $ip) . '.txt';
-        $now = time();
-        $hits = is_file($rl_file) ? array_filter(array_map('intval', explode(',', (string)@file_get_contents($rl_file))), fn($t) => $t > $now - 600) : [];
-        if (count($hits) >= 5) {
-            if ($gated_lead['phone'] !== '') {
-                lead_fallback_save($gated_lead, 'rate_limit');
-            }
-            header("Location: /thank-you.php");
-            exit();
+    if (ipu_ip_rate_limited(__DIR__ . '/include/.private', (string)($_SERVER['REMOTE_ADDR'] ?? ''), time())) {
+        if ($gated_lead['phone'] !== '') {
+            lead_fallback_save($gated_lead, 'rate_limit');
         }
-        $hits[] = $now;
-        @file_put_contents($rl_file, implode(',', $hits), LOCK_EX);
+        header("Location: /thank-you.php");
+        exit();
     }
 
     // Sanitize input

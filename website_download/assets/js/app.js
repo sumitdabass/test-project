@@ -317,6 +317,33 @@ window.ipuNormalizePhone = function (str) {
   function submitButtons(form) {
     return form.querySelectorAll('button[type="submit"], input[type="submit"], button:not([type])');
   }
+  // Unlock a form: clear the in-flight flag, re-enable its buttons and restore
+  // each button's own label (saved in data-ipu-label when the form was locked).
+  function unlockForm(form) {
+    if (form._ipuUnlockTimer) { clearTimeout(form._ipuUnlockTimer); form._ipuUnlockTimer = null; }
+    form.removeAttribute('data-ipu-submitting');
+    submitButtons(form).forEach(function (btn) {
+      btn.disabled = false;
+      var label = btn.getAttribute('data-ipu-label');
+      // Only touch a label an inline handler changed (keeps icon markup intact).
+      if (label !== null && (btn.tagName === 'INPUT' ? btn.value : btn.textContent) !== label) {
+        if (btn.tagName === 'INPUT') btn.value = label; else btn.textContent = label;
+        btn.style.opacity = '';
+      }
+    });
+  }
+  // Labels are recorded in the capture phase, before any inline handler (e.g.
+  // sidebar-cta's "Submitting...") changes them.
+  document.addEventListener('submit', function (e) {
+    var form = e.target;
+    if (!form || !form.classList || !form.classList.contains('enquiry-form')) return;
+    if (form.getAttribute('data-ipu-submitting') === '1') return;
+    submitButtons(form).forEach(function (btn) {
+      if (btn.getAttribute('data-ipu-label') === null) {
+        btn.setAttribute('data-ipu-label', btn.tagName === 'INPUT' ? btn.value : btn.textContent);
+      }
+    });
+  }, true);
   document.addEventListener('submit', function (e) {
     var form = e.target;
     if (e.defaultPrevented || !form || !form.classList || !form.classList.contains('enquiry-form')) return;
@@ -324,17 +351,13 @@ window.ipuNormalizePhone = function (str) {
     setTimeout(function () {
       submitButtons(form).forEach(function (btn) { btn.disabled = true; });
     }, 0);
+    // A stalled or stopped POST (browser Stop / Esc) must not lock the form for good.
+    form._ipuUnlockTimer = setTimeout(function () { unlockForm(form); }, 15000);
   });
   // Back/forward cache restores the page with the form still "in flight":
   // re-enable it so the visitor can submit again.
   window.addEventListener('pageshow', function () {
-    document.querySelectorAll('.enquiry-form').forEach(function (form) {
-      form.removeAttribute('data-ipu-submitting');
-      submitButtons(form).forEach(function (btn) {
-        btn.disabled = false;
-        if (btn.textContent === 'Submitting...') { btn.textContent = 'Request a Callback'; btn.style.opacity = ''; }
-      });
-    });
+    document.querySelectorAll('.enquiry-form').forEach(unlockForm);
   });
   document.querySelectorAll('.enquiry-form input[name="phone"]').forEach(function (input) {
     input.addEventListener('input', function () {
