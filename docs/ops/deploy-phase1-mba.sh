@@ -67,7 +67,7 @@ UA="Mozilla/5.0 (compatible; ipu-deploy-verify)"
 BASE_REF="e3056b1"   # live after Phase 0 (website_download/ identical at de87a83)
 PHASE0_REF="e3056b1f72747f4e386eebcd6257fd648b33e2a2"
 # Reviewed commit everything is uploaded from. Bump ONLY after a review of the new range.
-PHASE1_REF="e36bc34d38e91a2570b1e00cb96dd60591ddea6d"
+PHASE1_REF="a5a9f72a6994eac9c97afeca60915e0066770e4b"   # e36bc34 + owner-approved W1 content fixes (2026-11-28)
 APPJS_V="20261129"
 
 I1=(include/helpers/tracking.php include/data/mba-2026-official.php include/components/mba-tables.php

@@ -469,9 +469,13 @@ def p1_batches():
     return {b: listed(PHASE1, b) for b in P1_BATCHES}
 
 
-def test_phase1_pins_e36bc34_and_website_unchanged_since():
+def test_phase1_pins_a5a9f72_and_website_unchanged_since():
     ref = pinned(PHASE1, "PHASE1_REF")
-    assert ref.startswith("e36bc34")   # final-review fix wave
+    assert ref.startswith("a5a9f72")   # final-review fix wave e36bc34 + owner-approved W1 fixes 2026-11-28
+    # the bump from e36bc34 changes only the 3 owner-approved W1 pages
+    assert git_names("diff", "--name-only", "e36bc34", ref, "--", "website_download/") == [
+        "mba-admission-ip-university.php", "mba-management-quota-ipu.php",
+        "usms-admission.php"]
     assert subprocess.run(["git", "merge-base", "--is-ancestor", ref, "HEAD"], cwd=ROOT).returncode == 0
     # the pinned ref is the latest website_download/ state: nothing newer is silently left behind
     assert git_names("diff", "--name-only", ref, "HEAD", "--", "website_download/") == []
