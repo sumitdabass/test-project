@@ -51,7 +51,7 @@ UA="Mozilla/5.0 (compatible; ipu-deploy-verify)"
 PHASE1="$REPO/docs/ops/deploy-phase1-mba.sh"
 PHASE1_REF="$(sed -n 's/^PHASE1_REF="\([0-9a-f]\{40\}\)".*/\1/p' "$PHASE1")"
 # Reviewed commit the pages are uploaded from. Bump ONLY after a review of the new range.
-MABS_REF="ac89a5c096f6d34d37e7eef1de488e7dc86907ae"
+MABS_REF="8f0bb426a03b1ea85e3954291b5f13d57a288b0c"
 LEGACY="maharaja-agrasen-business-school-one-of-the-best-PGDM-colleges-in-delhi.php"
 OLD="mabs-admission.php"
 PAGES=("$LEGACY" don-bosco-admission.php ndim-admission.php sgtbimit-admission.php api/agent-data.php "$OLD")
