@@ -722,3 +722,136 @@ def test_phase0_owner_order_uses_dry_run_then_apply_for_stage3_and_stage4():
     head = PHASE0.read_text().split("set -euo pipefail")[0]
     assert "deploy-stage3-banner-pages.sh   X --dry-run, then X --apply" in head
     assert "deploy-stage4-double-h1-pages.sh P --dry-run, then P --apply" in head
+
+
+# --- MABS consolidation, Option C (owner 2026-11-28): deploy-mabs-merge.sh + patch-live-sitemap-mabs.sh -----------
+
+MABS = OPS / "deploy-mabs-merge.sh"
+SITEMAP_MABS = OPS / "patch-live-sitemap-mabs.sh"
+MABS_LEGACY = "maharaja-agrasen-business-school-one-of-the-best-PGDM-colleges-in-delhi.php"
+MABS_PAGES = [MABS_LEGACY, "don-bosco-admission.php", "ndim-admission.php", "sgtbimit-admission.php",
+              "api/agent-data.php", "mabs-admission.php"]
+MABS_RULE = f"RewriteRule ^mabs-admission\\.php$ /{MABS_LEGACY} [L,R=301]"
+LIVE_HTACCESS = ("RewriteEngine On\n# live-only line (e.g. a header block the repo does not have)\n"
+                 "RewriteRule ^ipu-mba-admission-2026\\.php$ /mba-admission-ip-university.php [L,R=301]\n"
+                 "RewriteRule ^mait-delhi\\.php$ /mait-admission.php [L,R=301]\n")
+
+
+def _mabs_live(w1_live=True, pages_ref=None):
+    """Live with Phase 1 W1 at PHASE1_REF (or at e3056b1 when w1_live is False); MABS pages at PHASE1_REF."""
+    p1 = pinned(PHASE1, "PHASE1_REF")
+    live = {f: git_show(p1 if w1_live else P1_BASE, f) for f in listed(PHASE1, "W1")}
+    for f in MABS_PAGES:
+        live[f] = git_show(pages_ref or p1, f) if (f != MABS_LEGACY or w1_live) else live[f]
+    live[".htaccess"] = LIVE_HTACCESS.encode()
+    return live
+
+
+def test_mabs_pins_the_merge_commit_and_lists_the_files():
+    ref = pinned(MABS, "MABS_REF")
+    assert subprocess.run(["git", "merge-base", "--is-ancestor", ref, "HEAD"], cwd=ROOT).returncode == 0
+    # the pin carries the latest state of every shipped page
+    assert set(git_names("diff", "--name-only", ref, "HEAD", "--", "website_download/")) & set(MABS_PAGES) == set()
+    assert git_show(ref, MABS_LEGACY).count(b"MABS PGDM at a glance") == 1
+    assert listed(MABS) == MABS_PAGES + [".htaccess"]
+    text = MABS.read_text()
+    head = text.split("set -euo pipefail")[0]
+    assert 'git -C "$REPO" archive' in text and 'cd "$WEB"' not in text
+    assert "patch-live-sitemap-mabs.sh" in head and "merge to main" in head and "rollback-stage1.sh" in head
+    assert "PHASE1_REF" in head and "W1" in head
+
+
+def test_mabs_unknown_or_extra_args_exit_64_without_touching_the_server(tmp_path):
+    env, _, log = fake_env(tmp_path, {})
+    for args in (["--deploy"], ["apply"], ["--apply", "--now"], ["W1"], ["--verfy"], ["--dry-run", "x"]):
+        r = bash(MABS, *args, env=env)
+        assert r.returncode == 64, (args, r.stdout, r.stderr)
+    assert not log.exists() or log.read_text() == ""
+
+
+def test_mabs_dry_run_is_default_shows_one_htaccess_line_and_uploads_nothing(tmp_path):
+    env, live, log = fake_env(tmp_path, _mabs_live())
+    for args in ([], ["--dry-run"]):
+        r = bash(MABS, *args, env=env)
+        assert r.returncode == 0, r.stdout + r.stderr
+        assert "batch W1 live at PHASE1_REF" in r.stdout and "drift check passed (6 pages)" in r.stdout
+        assert "DRY RUN" in r.stdout and f"> {MABS_RULE}" in r.stdout and r.stdout.count("\n> ") == 1
+    assert log_lines(log, "RSYNC") == []
+    assert (live / ".htaccess").read_text() == LIVE_HTACCESS
+
+
+def test_mabs_refuses_unless_phase1_w1_is_live(tmp_path):
+    env, _, log = fake_env(tmp_path, _mabs_live(w1_live=False))
+    for mode in ("--dry-run", "--apply"):
+        r = bash(MABS, mode, env=env)
+        assert r.returncode == 3 and "Phase 1 batch W1 is not live" in r.stdout, r.stdout + r.stderr
+    assert log_lines(log, "RSYNC") == []
+
+
+def test_mabs_drift_stops_on_unexpected_live_content(tmp_path):
+    live = _mabs_live(); live["ndim-admission.php"] = b"<?php // edited on the server\n"
+    env, _, log = fake_env(tmp_path, live)
+    r = bash(MABS, "--apply", env=env)
+    assert r.returncode == 2 and "DRIFT in ndim-admission.php" in r.stdout, r.stdout + r.stderr
+    assert log_lines(log, "RSYNC") == []
+
+
+def test_mabs_htaccess_stops_without_a_single_anchor_or_on_a_foreign_rule(tmp_path):
+    for i, ht in enumerate(("RewriteEngine On\n", LIVE_HTACCESS * 2,
+                            LIVE_HTACCESS + "RewriteRule ^mabs-admission\\.php$ /elsewhere.php [L,R=301]\n")):
+        live = _mabs_live(); live[".htaccess"] = ht.encode()
+        (tmp_path / str(i)).mkdir(); env, _, log = fake_env(tmp_path / str(i), live)
+        r = bash(MABS, "--apply", env=env)
+        assert r.returncode != 0 and "STOP" in (r.stdout + r.stderr), (i, r.stdout, r.stderr)
+        assert log_lines(log, "RSYNC") == []
+
+
+def test_mabs_apply_uploads_the_pinned_ref_then_one_htaccess_line_and_is_rerunnable(tmp_path):
+    ref = pinned(MABS, "MABS_REF")
+    env, live, log = fake_env(tmp_path, _mabs_live())
+    r = bash(MABS, "--apply", env=env)                  # verify fails against the fake site; the upload happened
+    rs = log_lines(log, "RSYNC")
+    assert len(rs) == 7, r.stdout + r.stderr
+    assert MABS_LEGACY in rs[0] and ".htaccess" in rs[-1]
+    for line in rs:
+        assert not line.split()[1][len("cwd="):].startswith(str(WEB))
+    for f in MABS_PAGES:
+        assert (live / f).read_bytes() == git_show(ref, f), f
+    ht = (live / ".htaccess").read_text().splitlines()
+    assert ht == LIVE_HTACCESS.splitlines()[:3] + [MABS_RULE] + LIVE_HTACCESS.splitlines()[3:]
+    assert "ROLLBACK" in r.stdout and "VERIFY FAILED" in r.stdout
+    bk = next((tmp_path / "home" / "ipu-prod-backups").glob("mabs-merge-*"))
+    assert (bk / ".htaccess").read_text() == LIVE_HTACCESS and (bk / MABS_LEGACY).is_file()
+    r2 = bash(MABS, "--dry-run", env=env)
+    assert r2.returncode == 0 and "already live at MABS_REF" in r2.stdout and "rule already live" in r2.stdout, r2.stdout + r2.stderr
+
+
+def test_mabs_verify_checks_the_301_with_curl():
+    text = MABS.read_text()
+    v = text[text.index("verify() {"):text.index('if [ "$MODE" = "--verify" ]')]
+    assert "curl" in v and "%{http_code} %{redirect_url}" in v and '"$code" = 301' in v and '"$SITE/$LEGACY"' in v
+
+
+def test_mabs_unreachable_live_is_refused_loudly(tmp_path):
+    env, _, log = fake_env(tmp_path, _mabs_live())
+    r = bash(MABS, "--dry-run", env={**env, "FAKE_SSH_FAIL": "1"})
+    assert r.returncode == 4 and "REFUSED: could not reach live" in r.stdout, r.stdout + r.stderr
+    assert log_lines(log, "RSYNC") == []
+
+
+def test_mabs_sitemap_patch_swaps_the_url_offline(tmp_path):
+    fixture = SITEMAP_FIXTURE.replace("cuet-bba-admission-ipu.php", "mabs-admission.php")
+    live = tmp_path / "sitemap.xml"; live.write_text(fixture)
+    r = bash(SITEMAP_MABS, env={"LIVE_SRC": str(live)})
+    assert r.returncode == 0, r.stdout + r.stderr
+    assert "removed 1 <url> for mabs-admission.php" in r.stdout and f"added {MABS_LEGACY}" in r.stdout and "DRY RUN" in r.stdout
+    assert "< <loc>https://ipu.co.in/mabs-admission.php</loc>" in r.stdout
+    assert live.read_text() == fixture
+    done = tmp_path / "done.xml"; done.write_text((WEB / "sitemap.xml").read_text())
+    r = bash(SITEMAP_MABS, env={"LIVE_SRC": str(done)})
+    assert r.returncode == 0 and "nothing to do" in r.stdout, r.stdout + r.stderr
+    assert bash(SITEMAP_MABS, "--apply", env={"LIVE_SRC": str(live)}).returncode == 64
+    assert bash(SITEMAP_MABS, "--go", env={"LIVE_SRC": str(live)}).returncode == 64
+    text = SITEMAP_MABS.read_text()
+    assert text.index('"cat public_html/sitemap.xml"') < text.index("rsync")
+    assert text.index('if [ "$MODE" != --apply ]') < text.index("rsync")

@@ -1,6 +1,6 @@
 # Decision memo: two MABS pages (consolidate or keep both)
 
-Prepared 2026-11-27 for the owner (Phase 1, Task 4). **Nothing in this memo has been carried out.** The 301 and the title change on `mabs-admission.php` are owner-gated (class C in `docs/seo/audits/2026-11-27/mba-pgdm-seo.md` §5).
+Prepared 2026-11-27 for the owner (Phase 1, Task 4). **Option C approved by the owner 2026-11-28; built and committed locally (ac89a5c), NOT deployed** (see "What was done" at the end). The 301 and the title change on `mabs-admission.php` are owner-gated (class C in `docs/seo/audits/2026-11-27/mba-pgdm-seo.md` §5).
 
 ## The two pages
 
@@ -74,7 +74,41 @@ Before step 1 of Option C, measure: take a GSC snapshot of both URLs (queries + 
 
 ## Owner sign-off
 
-- [ ] Option C approved (merge + 301 `mabs-admission.php` -> legacy URL) / [ ] Option A instead (keep both, cross-link, fix title)
-- [ ] Title fix on `mabs-admission.php` approved (remove "IPU")
+- [x] Option C approved (merge + 301 `mabs-admission.php` -> legacy URL), approved by owner 2026-11-28 (chat) / [ ] Option A instead (keep both, cross-link, fix title)
+- [ ] Title fix on `mabs-admission.php` approved (remove "IPU") (moot under Option C: the page is 301'd and its title is no longer served)
 
 Signed: ______________________ (Sumit)   Date: ____________
+
+## What was done (2026-11-28, Option C)
+
+Commit ac89a5c (content) and the deploy-script commit after it. Nothing is deployed.
+
+- **Legacy page** (`maharaja-agrasen-business-school-one-of-the-best-PGDM-colleges-in-delhi.php`): head (title, meta
+  description, canonical), H1-H3 and the first 200 words are byte-identical to `PHASE1_REF` a5a9f72. Three sections are
+  appended at the end of `.ipu-body__rest`, below the existing PGDM section: "MABS PGDM at a glance (2027-29 batch)",
+  "MABS PGDM eligibility and admission process", "MABS campus and facilities", plus a phone-first CTA (9899991342, then
+  the enquiry form). Each fact was checked on [mabs.ac.in](https://mabs.ac.in/) and
+  [mabs.ac.in/admissions](https://mabs.ac.in/admissions/) on 28 Nov 2026 and the page cites them. Still one form.
+- **New JSON-LD**: FAQPage (6 questions, `faq-section.php`) and BreadcrumbList (Home > MBA vs PGDM > MABS PGDM).
+- **Links**: the related cards on `don-bosco-admission.php`, `ndim-admission.php`, `sgtbimit-admission.php` (their
+  "BBA and management courses" description was wrong too: now "AICTE-approved PGDM at MABS Rohini (not an IPU
+  programme)"), both `llms.txt` entries, and the two entries in `api/agent-data.php` now point at the legacy URL.
+- **Sitemap**: the repo `sitemap.xml` swaps the `mabs-admission.php` entry for the legacy URL.
+- **.htaccess**: one line, `RewriteRule ^mabs-admission\.php$ /maharaja-agrasen-business-school-one-of-the-best-PGDM-colleges-in-delhi.php [L,R=301]`,
+  in the existing 301 block. `mabs-admission.php` stays on disk.
+- **Deploy**: `docs/ops/deploy-mabs-merge.sh` (refuses unless Phase 1 W1 is live at `PHASE1_REF`; patches the LIVE
+  .htaccess with the one line, never uploads the repo copy). Sitemap: `docs/ops/patch-live-sitemap-mabs.sh` or a merge
+  to main. llms.txt: merge to main or a live patch.
+
+Dropped from `mabs-admission.php` (not carried over):
+- "Recognised by the Association of Indian Universities (AIU)": MABS is not in AIU's PGDM Institution List (June 2026,
+  aiu.ac.in) as text-searched on 28 Nov 2026. The FAQ only tells readers to check the AIU list.
+- "PSP Area, Rohini": the institute gives Maharaja Agrasen Chowk, Plot No. 1, Sector 22, Rohini, Delhi 110086.
+- "Maharaja Agrasen Education Society": the institute names MATES (Maharaja Agrasen Technical Education Society).
+- The specialisation list (International Business, the old "Business Analytics" set): replaced by the institute's list.
+- Generic placement-cell, recruiter-sector and facility copy that the institute's site does not state; any fee.
+- The selection weightage percentages (the published figures do not add up to 100), described in words instead.
+
+Still open (owner decision, untouched): the legacy page's first-batch packages (Rs 5 / 8 / 15 / 22 LPA), the
+"Rs 1.2 Crore" group package, "Google, Amazon, Meta" in its FAQ, and the group "Consistent top placements" line. (Its "10-acre campus" matches the
+institute's "10+ acres".)
