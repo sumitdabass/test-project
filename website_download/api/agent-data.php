@@ -317,7 +317,7 @@ $knowledge_base = [
             'location' => 'Rohini, New Delhi',
             'courses' => ['PGDM'],
             'total_seats' => 120,
-            'page' => '/mabs-admission.php'
+            'page' => '/maharaja-agrasen-business-school-one-of-the-best-PGDM-colleges-in-delhi.php'
         ],
         [
             'code' => 'DIAS',
@@ -660,7 +660,7 @@ $pages = [
     ['url' => 'https://ipu.co.in/jims-admission.php', 'title' => 'JIMS Admission', 'type' => 'college-profile', 'keywords' => ['jims', 'jims rohini admission']],
     ['url' => 'https://ipu.co.in/iitm-admission.php', 'title' => 'IITM Admission', 'type' => 'college-profile', 'keywords' => ['iitm', 'iitm janakpuri admission']],
     ['url' => 'https://ipu.co.in/hmr-admission.php', 'title' => 'HMR Admission', 'type' => 'college-profile', 'keywords' => ['hmr', 'hmr admission']],
-    ['url' => 'https://ipu.co.in/mabs-admission.php', 'title' => 'MABS Admission', 'type' => 'college-profile', 'keywords' => ['mabs', 'mabs mba admission']],
+    ['url' => 'https://ipu.co.in/maharaja-agrasen-business-school-one-of-the-best-PGDM-colleges-in-delhi.php', 'title' => 'MABS PGDM Admission', 'type' => 'college-profile', 'keywords' => ['mabs', 'mabs pgdm admission']],
     ['url' => 'https://ipu.co.in/trinity-law-admission.php', 'title' => 'Trinity / TIPS Law Admission', 'type' => 'college-profile', 'keywords' => ['tips', 'trinity law admission']],
     // Additional course pages
     ['url' => 'https://ipu.co.in/bca-admission-ipu.php', 'title' => 'BCA Admission 2026', 'type' => 'admission-guide', 'keywords' => ['ipu bca admission']],

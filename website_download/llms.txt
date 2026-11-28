@@ -216,7 +216,7 @@ Courses: B.Tech, BBA, BCA | Seats: 480
 Summary: HMR Hamidpur - IPU engineering and management college. B.Tech, BBA, BCA programmes.
 
 ### MABS (Maharaja Agrasen Business School)
-URL: https://ipu.co.in/mabs-admission.php
+URL: https://ipu.co.in/maharaja-agrasen-business-school-one-of-the-best-PGDM-colleges-in-delhi.php
 Location: Rohini, New Delhi
 Courses: PGDM | Seats: 120
 Summary: MABS Rohini — PGDM (AICTE-approved) institute, not a GGSIPU MBA programme. Specializations in Finance, Marketing, HR.
@@ -507,7 +507,7 @@ COMPLETE COLLEGE DIRECTORY (46 colleges with dedicated pages):
 | 14 | JIMS | Jagannath International Management School | Rohini, Delhi | /jims-admission.php |
 | 15 | IITM | Institute of Innovation in Technology & Mgmt | Janakpuri, Delhi | /iitm-admission.php |
 | 16 | HMR | HMR Institute of Technology & Management | Hamidpur, Delhi | /hmr-admission.php |
-| 17 | MABS | Maharaja Agrasen Business School | Rohini, Delhi | /mabs-admission.php |
+| 17 | MABS | Maharaja Agrasen Business School | Rohini, Delhi | /maharaja-agrasen-business-school-one-of-the-best-PGDM-colleges-in-delhi.php |
 | 18 | DIAS | Delhi Institute of Advanced Studies | Rohini, Delhi | /dias-admission.php |
 | 19 | TIPS | Trinity Institute of Professional Studies | Dwarka, Delhi | /tips-admission.php |
 | 20 | DTC | Delhi Technical Campus | Greater Noida, UP | /dtc-admission.php |

@@ -477,8 +477,11 @@ def test_phase1_pins_a5a9f72_and_website_unchanged_since():
         "mba-admission-ip-university.php", "mba-management-quota-ipu.php",
         "usms-admission.php"]
     assert subprocess.run(["git", "merge-base", "--is-ancestor", ref, "HEAD"], cwd=ROOT).returncode == 0
-    # the pinned ref is the latest website_download/ state: nothing newer is silently left behind
-    assert git_names("diff", "--name-only", ref, "HEAD", "--", "website_download/") == []
+    # the pinned ref is the latest website_download/ state: nothing newer is silently left behind, except the MABS
+    # merge (Option C, owner 2026-11-28), which ships separately through deploy-mabs-merge.sh after W1
+    mabs_merge = {"maharaja-agrasen-business-school-one-of-the-best-PGDM-colleges-in-delhi.php", "don-bosco-admission.php",
+                  "ndim-admission.php", "sgtbimit-admission.php", "api/agent-data.php", ".htaccess", "llms.txt", "sitemap.xml"}
+    assert set(git_names("diff", "--name-only", ref, "HEAD", "--", "website_download/")) <= mabs_merge
 
 
 def test_phase1_batches_are_the_phase1_diff_minus_exclusions_each_file_once():

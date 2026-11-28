@@ -327,6 +327,10 @@ def test_mabs_is_the_codemod_output_plus_two_additions():
     spec = importlib.util.spec_from_file_location("unify_legacy_page", ROOT / "scripts" / "unify_legacy_page.py")
     m = importlib.util.module_from_spec(spec); spec.loader.exec_module(m)
     cur = (WEB / MABS).read_text(encoding="utf-8").replace(MABS_TRUST_LINE, "", 1)
+    # MABS consolidation Option C (owner 2026-11-28): the FAQ/BreadcrumbList block after .ipu-body is a third addition
+    # (the merged sections sit inside the PGDM-section span stripped below)
+    m0 = cur.index("<!-- MABS merge (Option C): FAQ"); m1 = cur.index("<!-- /MABS merge -->\n\n", m0) + len("<!-- /MABS merge -->\n\n")
+    cur = cur[:m0] + cur[m1:]
     start = cur.index("\n\n<h2>What a PGDM is")
     end = cur.index("\n  </div>\n\n</div>", start)
     assert m.convert(_mabs_base()) == cur[:start] + cur[end:]

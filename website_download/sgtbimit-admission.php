@@ -72,7 +72,7 @@ $college_data = [
     'related_pages' => [
         ['title' => 'Sirifort Institute Profile', 'url' => '/sirifort-admission.php', 'desc' => 'BBA, BCA & B.Com at Sirifort Rohini'],
         ['title' => 'Kasturi Ram College', 'url' => '/kasturi-ram-admission.php', 'desc' => 'BBA, BCA, B.Com & B.Ed at Kasturi Ram Narela'],
-        ['title' => 'MABS College Profile', 'url' => '/mabs-admission.php', 'desc' => 'BBA and management courses at MABS Delhi'],
+        ['title' => 'MABS PGDM Profile', 'url' => '/maharaja-agrasen-business-school-one-of-the-best-PGDM-colleges-in-delhi.php', 'desc' => 'AICTE-approved PGDM at MABS Rohini (not an IPU programme)'],
         ['title' => 'NDIM College Profile', 'url' => '/ndim-admission.php', 'desc' => 'BBA with 300 seats at NDIM South Delhi'],
         ['title' => 'BBA Colleges in IPU', 'url' => '/comprehensive-guide-to-bba-colleges-under-ip-university-top-10-institutions.php', 'desc' => 'Top 10 BBA colleges under IP University'],
     ],

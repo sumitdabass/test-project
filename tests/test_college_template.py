@@ -170,6 +170,10 @@ def _norm_link(u):
     return "/" if u == "https://ipu.co.in/" else u
 
 
+# Owner-approved link moves since the baseline: MABS consolidation, Option C (2026-11-28; mabs-admission.php 301s)
+MOVED = {"/mabs-admission.php": "/maharaja-agrasen-business-school-one-of-the-best-PGDM-colleges-in-delhi.php"}
+
+
 @pytest.mark.parametrize("page", V2_PAGES)
 def test_v2_page_invariants_against_live_baseline(server, page):
     status, html = _get(f"{server}/{page}")
@@ -188,7 +192,7 @@ def test_v2_page_invariants_against_live_baseline(server, page):
     drop = lambda hs: sorted(h for h in hs if not h.startswith(skip))
     assert drop(got) == drop(base["headings"])
     now = {_norm_link(u) for u in re.findall(r'href="([^"#][^"]*)"', body)}
-    lost = [l for l in base["links"] if _norm_link(l) not in now and l != "/ipu-admission-guide.php"]
+    lost = [l for l in base["links"] if _norm_link(MOVED.get(l, l)) not in now and l != "/ipu-admission-guide.php"]
     assert lost == []
     ld = [json.loads(x) for x in re.findall(r'<script type="application/ld\+json">(.*?)</script>', html, re.S)]
     faq = [(q["name"], q["acceptedAnswer"]["text"]) for b in ld if b.get("@type") == "FAQPage" for q in b["mainEntity"]]

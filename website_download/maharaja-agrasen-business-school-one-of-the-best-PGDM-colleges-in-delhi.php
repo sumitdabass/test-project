@@ -192,9 +192,77 @@ include __DIR__ . '/include/components/page-hero.php';
 <p>The calendars are different too. PGDM applications usually run from about September to March, with GD/PI rounds from December to April, while IPU MBA counselling runs from June to September. Whether a PGDM is treated as equal to an MBA for a PhD or a government post depends on AIU equivalence, which you should check on <a href="https://www.aiu.ac.in/" target="_blank" rel="noopener">aiu.ac.in</a> for the specific institute.</p>
 
 <p>Not sure which route suits your score? Read our <a href="/mba-vs-pgdm.php">MBA vs PGDM comparison</a>, or see the <a href="/mba-admission-ip-university.php">IPU MBA admission guide</a> for the GGSIPU route.</p>
+
+<!-- MABS merge (Option C, owner-approved 2026-11-28): content moved from mabs-admission.php, each fact re-checked on mabs.ac.in -->
+<h2>MABS PGDM at a glance (2027-29 batch)</h2>
+
+<div class="table-responsive">
+<table class="table table-bordered">
+<tbody>
+<tr><th scope="row">Programme</th><td>PGDM (Post Graduate Diploma in Management), two years, full-time</td></tr>
+<tr><th scope="row">Approval</th><td>AICTE (a diploma from the institute, not a GGSIPU degree)</td></tr>
+<tr><th scope="row">Specialisations</th><td>Marketing, Finance, Human Resource, Operations &amp; SCM, Business Analytics (electives start in Trimester 3)</td></tr>
+<tr><th scope="row">Admission route</th><td>MABS's own process; not through GGSIPU (IP University) counselling</td></tr>
+<tr><th scope="row">Run by</th><td>MATES (Maharaja Agrasen Technical Education Society), which also runs MAIT and MAIMS; MABS was founded in 2023</td></tr>
+<tr><th scope="row">Campus</th><td>Maharaja Agrasen Chowk, Plot No. 1, Sector 22, Rohini, Delhi 110086</td></tr>
+</tbody>
+</table>
+</div>
+
+<p>Source: <a href="https://mabs.ac.in/" target="_blank" rel="noopener">mabs.ac.in</a> (checked 28 Nov 2026). Fees are not listed here: confirm the current fee with MABS.</p>
+
+<h2>MABS PGDM eligibility and admission process</h2>
+
+<p><strong>Eligibility:</strong> a graduate in any stream with at least 50% marks (45% for reserved categories), from a university recognised by AIU or UGC. Final-year students can apply, subject to MABS's conditions.</p>
+
+<p><strong>Accepted exams:</strong> CAT, XAT, CMAT, ATMA, MAT or GMAT (or a state common entrance exam). MABS lists a minimum of the 60th percentile for CAT, XAT, CMAT and MAT, and 50 for GMAT, and says a score above the cut-off does not by itself guarantee a shortlist.</p>
+
+<ol>
+<li>Take one of the accepted entrance exams.</li>
+<li>Apply online through the MABS admission portal.</li>
+<li>Shortlisting on the entrance score (the shortlisting cut-off may vary).</li>
+<li>Written Ability Test (WAT), Group Discussion (GD) and Personal Interview (PI).</li>
+<li>Pay the registration fee by the date in your offer letter to secure the seat.</li>
+</ol>
+
+<p>Final selection weighs the entrance score, WAT and PI, academic record (Class 10, Class 12 and graduation) and work experience. Source: <a href="https://mabs.ac.in/admissions/" target="_blank" rel="noopener">MABS admissions page</a> (checked 28 Nov 2026).</p>
+
+<h2>MABS campus and facilities</h2>
+
+<p>MABS lists a green campus of 10+ acres in Sector 22, Rohini, with:</p>
+<ul>
+<li>Sports complex</li>
+<li>Hostel for 200 students (charged separately from the programme fee)</li>
+<li>Podcast studio</li>
+<li>TRIGUN E-Cell and 16 student clubs</li>
+<li>Design Thinking, Drone and Robotics facilities</li>
+<li>Industrial visits</li>
+</ul>
+
+<p>Source: <a href="https://mabs.ac.in/" target="_blank" rel="noopener">mabs.ac.in</a> (checked 28 Nov 2026).</p>
+
+<p>Questions about MABS PGDM admission? Call <a href="tel:+919899991342">9899991342</a>, or <a href="#enquiry-form">send us an enquiry</a>.</p>
+<!-- /MABS merge -->
   </div>
 
 </div>
+
+<!-- MABS merge (Option C): FAQ + BreadcrumbList JSON-LD (new; the page had no schema) -->
+<?php
+$faq_heading = 'MABS PGDM admission: quick answers';
+$faqs = [
+  ['question' => 'Is the MABS PGDM an IP University (GGSIPU) programme?', 'answer' => 'No. The MABS PGDM is an AICTE-approved diploma awarded by the institute. MABS runs its own admissions; the seats are not filled through GGSIPU counselling.'],
+  ['question' => 'Which entrance exams does MABS accept for PGDM?', 'answer' => 'CAT, XAT, CMAT, ATMA, MAT or GMAT. MABS lists a minimum of the 60th percentile for CAT, XAT, CMAT and MAT (50 for GMAT), followed by WAT, GD and PI.'],
+  ['question' => 'What is the eligibility for MABS PGDM?', 'answer' => 'A graduate in any stream with at least 50% marks (45% for reserved categories). Final-year students can apply, subject to the institute\'s conditions.'],
+  ['question' => 'Which specialisations does MABS offer?', 'answer' => 'Marketing, Finance, Human Resource, Operations and SCM, and Business Analytics. Specialisation electives start in Trimester 3.'],
+  ['question' => 'Where is MABS and who runs it?', 'answer' => 'MABS is at Maharaja Agrasen Chowk, Plot No. 1, Sector 22, Rohini, Delhi 110086. It was founded in 2023 by MATES, which also runs MAIT and MAIMS.'],
+  ['question' => 'Is a PGDM treated as equal to an MBA?', 'answer' => 'Recognition of a PGDM as equal to an MBA for a PhD or a government post depends on AIU equivalence, which AIU grants institute by institute. Check the AIU PGDM list on aiu.ac.in for MABS before relying on it. Call 9899991342 for help comparing PGDM and IPU MBA options.'],
+];
+include 'include/components/faq-section.php';
+$breadcrumbs = [['Home', '/'], ['MBA vs PGDM', '/mba-vs-pgdm.php'], ['MABS PGDM', '']];
+include 'include/components/breadcrumb-schema.php';
+?>
+<!-- /MABS merge -->
 
 <?php
 $related_pages = [

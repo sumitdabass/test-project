@@ -62,7 +62,7 @@ $college_data = [
         ['question' => 'How to get admission in NDIM 2026?', 'answer' => 'Appear for IPU CET or CUET, register for GGSIPU counselling, and fill NDIM in your preferences. Management quota seats may also be available. Call 9899991342 for step-by-step guidance.'],
     ],
     'related_pages' => [
-        ['title' => 'MABS College Profile', 'url' => '/mabs-admission.php', 'desc' => 'BBA and management courses at MABS Delhi'],
+        ['title' => 'MABS PGDM Profile', 'url' => '/maharaja-agrasen-business-school-one-of-the-best-PGDM-colleges-in-delhi.php', 'desc' => 'AICTE-approved PGDM at MABS Rohini (not an IPU programme)'],
         ['title' => 'JIMS College Profile', 'url' => '/jims-admission.php', 'desc' => 'BBA, BCA, MBA & PGDM at JIMS Rohini'],
         ['title' => 'Don Bosco Institute', 'url' => '/don-bosco-admission.php', 'desc' => 'BBA, BCA, MCA & B.Com at Don Bosco Okhla'],
         ['title' => 'DIAS College Profile', 'url' => '/dias-admission.php', 'desc' => 'BBA & B.Com at DIAS Rohini'],
