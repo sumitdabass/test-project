@@ -6,7 +6,7 @@ include_once("include/form-handler.php");
 ?>
 
 <!-- SEO META -->
-<title>IPU MBA Admission 2027 | Programme Code 101, CAT/CMAT/CET, USMS Fee Rs.1.93L/yr</title>
+<title>IPU MBA Admission 2027 | Programme Code 101, CAT/CMAT/CET, USMS Fee Rs.1.93L (2026-27)</title>
 
 <meta name="description" content="IPU MBA 2027 (Code 101): 2026 cycle accepted CAT 2025, CMAT 2026, CET 2026. USMS 2026-27 tuition Rs 1,93,600/yr; 2027-28 fee to be notified. Call 9899991342.">
 

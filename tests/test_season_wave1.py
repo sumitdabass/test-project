@@ -6,6 +6,8 @@ pinned against BASE, the commit before the switch.
 """
 import re
 import subprocess
+
+import owner_edits_20261128
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parents[1]
@@ -91,18 +93,18 @@ def test_wave1_titles_say_2027():
             assert len(old) == len(new), (f, getter.__name__)
             for o, n in zip(old, new):
                 if "2026" in o:
-                    assert "2027" in n and "2026" not in n, (f, n)
+                    assert "2027" in n and "2026" not in n.replace("(2026-27)", ""), (f, n)  # dated fee label allowed
                 else:
                     assert o == n, (f, o, n)   # e.g. the 2025 cutoff title stays honest
     assert "IPU MBA Cutoff 2025" in titles(cur("ipu-mba-cutoff-2025.php"))[0]
-    # MSIT wording in the quota title is pending an owner decision: untouched
-    assert "USMS, MAIT, MSIT MBA Guide" in titles(cur("mba-management-quota-ipu.php"))[0]
+    # owner 2026-11-28: the official MBA list has MSI, not MSIT
+    assert "USMS, MAIT, MSI MBA Guide" in titles(cur("mba-management-quota-ipu.php"))[0]
 
 
 def test_wave1_sourced_figures_keep_year():
     """A 2026-27 official fee must never drift to a 2027-28 label."""
     for f in FILES:
-        b, c = base(f), cur(f)
+        b, c = owner_edits_20261128.apply(f, base(f)), cur(f)   # owner-approved fee fixes 2026-11-28
         for fig in SOURCED_FIGURES:
             def near(t, label):
                 # "2027-28 [fee] to be notified" is the honest caveat, not a relabel
@@ -164,9 +166,9 @@ def test_wave1_meta_figures_carry_their_real_year():
                     assert "2026-27" in before or "2026 cycle" in before, (f, fig, desc)
     hub = meta_descriptions(cur("mba-admission-ip-university.php"))[0]
     assert len(hub) <= 160 and "2026-27 tuition Rs 1,93,600" in hub and "2026 cycle accepted CAT 2025" in hub
-    # the title is an owner decision (listed for him): untouched by this fix
+    # owner 2026-11-28: the 2026-27 fee in the 2027 title carries its year
     assert titles(cur("mba-admission-ip-university.php"))[0] == \
-        "IPU MBA Admission 2027 | Programme Code 101, CAT/CMAT/CET, USMS Fee Rs.1.93L/yr"
+        "IPU MBA Admission 2027 | Programme Code 101, CAT/CMAT/CET, USMS Fee Rs.1.93L (2026-27)"
     top = meta_descriptions(cur("top-mba-colleges-ipu.php"))[0]
     assert "Rs.1.3L" not in top and "6-12 LPA" not in top and len(top) <= 160
 
@@ -175,3 +177,9 @@ def test_usms_process_step_labels_exam_years_as_the_2026_cycle():
     c = cur("usms-admission.php")
     assert "Appear for CAT or CMAT 2026</strong>" not in c
     assert "The 2026 cycle accepted CAT 2025 and CMAT 2026" in c
+
+
+def test_usms_page_states_the_official_fee_and_no_gd_pi():
+    c = cur("usms-admission.php")
+    assert "1.5-2 lakh" not in c and "GD/PI" not in c
+    assert c.count("1,93,600") >= 3

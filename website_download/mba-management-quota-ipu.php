@@ -5,7 +5,7 @@ include_once("include/base-head.php");
 include_once("include/form-handler.php");
 ?>
 
-<title>MBA Management Quota Admission in IP University (GGSIPU) 2027 | USMS, MAIT, MSIT MBA Guide</title>
+<title>MBA Management Quota Admission in IP University (GGSIPU) 2027 | USMS, MAIT, MSI MBA Guide</title>
 
 <meta name="description" content="Management Quota MBA IPU 2027: Complete guide to MBA management quota admission in IP University (GGSIPU). Check eligibility, CAT/CMAT requirements, top MBA colleges like USMS, fees, specialisations and placement details.">
 

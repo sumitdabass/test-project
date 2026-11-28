@@ -10,6 +10,8 @@ import json
 import re
 import socket
 import subprocess
+
+import owner_edits_20261128
 import time
 import urllib.error
 import urllib.request
@@ -33,8 +35,9 @@ def _data():
 
 
 def _base(name):
-    return subprocess.run(["git", "show", f"{BASE}:website_download/{name}"], cwd=ROOT,
-                          capture_output=True, text=True, check=True).stdout
+    src = subprocess.run(["git", "show", f"{BASE}:website_download/{name}"], cwd=ROOT,
+                         capture_output=True, text=True, check=True).stdout
+    return owner_edits_20261128.apply(name, src)   # owner-approved fixes 2026-11-28
 
 
 def _words(src, n=200):

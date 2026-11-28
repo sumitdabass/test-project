@@ -88,7 +88,7 @@ include __DIR__ . '/include/components/page-hero.php';
   <div class="ipu-body__rest">
 <?php $cta_card = true; include 'include/components/cta-strip.php'; ?>
 <h2>About USMS – IPU's Management School</h2>
-  <p>USMS operates as a constituent school of GGSIPU, which means it is directly managed by the university with no separate management. This translates to lower fees (approximately Rs 1.5-2 lakh per year), transparent admission, and government-backed quality assurance.</p>
+  <p>USMS operates as a constituent school of GGSIPU, which means it is directly managed by the university with no separate management. This translates to lower fees (tuition Rs 1,93,600 per year in 2026-27 per the GGSIPU PG Brochure; 2027-28 fee to be notified), transparent admission, and government-backed quality assurance.</p>
   <p>The school has well-equipped classrooms, a dedicated management library, computer labs with business analytics software, and seminar halls for industry interactions. Its Delhi location provides students with exposure to corporate hubs in Gurgaon, Noida, and central Delhi.</p>
 
   <h2>MBA Programme at USMS</h2>
@@ -128,8 +128,7 @@ include __DIR__ . '/include/components/page-hero.php';
     <li><strong>Appear for CAT or CMAT</strong> – CAT is conducted by IIMs; CMAT is conducted by NTA. The 2026 cycle accepted CAT 2025 and CMAT 2026 (PG Brochure 2026-27); exam years for 2027-28 to be notified by GGSIPU.</li>
     <li><strong>Register on IPU Portal</strong> – Complete registration at ipu.ac.in with your CAT/CMAT scorecard.</li>
     <li><strong>Choice Filling</strong> – Select USMS MBA programme in your preference list.</li>
-    <li><strong>GD/PI (if applicable)</strong> – Some years include group discussion and personal interview rounds.</li>
-    <li><strong>Seat Allotment</strong> – Based on entrance exam score, GD/PI performance, and category.</li>
+    <li><strong>Seat Allotment</strong> – Through GGSIPU centralised counselling on entrance merit (CAT first, then CMAT, then GGSIPU CET, then CUET PG in the 2026 cycle) and category.</li>
     <li><strong>Report to USMS</strong> – Complete document verification and pay the admission fee.</li>
   </ol>
   <p>Confused about CAT vs CMAT for IPU MBA admission? Call <a href="tel:+919899991342">9899991342</a> for free expert guidance.</p>
@@ -140,7 +139,7 @@ include __DIR__ . '/include/components/page-hero.php';
 
   <h2>Why Choose USMS for MBA?</h2>
   <ul>
-    <li><strong>Affordable fees</strong> – Government university fees, roughly Rs 1.5-2 lakh/year</li>
+    <li><strong>Affordable fees</strong> – Government university fees: tuition Rs 1,93,600/year in 2026-27</li>
     <li><strong>Delhi location</strong> – Access to corporate offices and industry events</li>
     <li><strong>Diverse batch</strong> – Students from varied academic and professional backgrounds</li>
     <li><strong>CAT/CMAT accepted</strong> – Flexibility in entrance exam choice</li>
@@ -176,7 +175,7 @@ include __DIR__ . '/include/components/page-hero.php';
 <?php
 $faqs = [
   ['question' => 'What entrance exams are accepted for USMS MBA?', 'answer' => 'USMS accepts CAT and CMAT scores for MBA admission through GGSIPU counselling. Call 9899991342 for guidance on which exam to prioritise.'],
-  ['question' => 'What is the fee for MBA at USMS IPU?', 'answer' => 'USMS MBA fees are approximately Rs 1.5-2 lakh per year, making it one of the most affordable MBA options in Delhi.'],
+  ['question' => 'What is the fee for MBA at USMS IPU?', 'answer' => 'USMS MBA tuition was Rs 1,93,600 per year for 2026-27 (Rs 2,29,100 in year 1 including university charges), per the GGSIPU PG Brochure 2026-27. The 2027-28 fee will be notified by GGSIPU. It is one of the most affordable MBA options in Delhi.'],
   ['question' => 'What specializations are available in USMS MBA?', 'answer' => 'USMS offers specializations in Marketing, Finance, HR, IT, International Business, and Operations Management.'],
   ['question' => 'How are placements at USMS?', 'answer' => 'USMS placement packages average 6-10 LPA. Top recruiters include Deloitte, KPMG, ICICI Bank, and Amazon.'],
   ['question' => 'Is USMS better than private MBA colleges in Delhi?', 'answer' => 'USMS offers significantly lower fees with comparable placement outcomes to many private colleges. Its government university tag and Delhi location are added advantages.']
