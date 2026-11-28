@@ -99,25 +99,24 @@ include __DIR__ . '/include/components/page-hero.php';
 
                     <div class="placement-box">
                         <ul>
-                            <li><strong>Minimum Package:</strong> ₹5 LPA</li>
-                            <li><strong>Average Package:</strong> ₹8 LPA</li>
-                            <li><strong>Highest Package:</strong> ₹15 LPA</li>
-                            <li><strong>Highest Offer:</strong> ₹22 LPA</li>
+                            <li><strong>Placement rate:</strong> 90.4% (76 of 84 students seeking placement)</li>
+                            <li><strong>Average Package:</strong> ₹8.05 LPA</li>
+                            <li><strong>Median Package:</strong> ₹7.1 LPA</li>
+                            <li><strong>Highest Package:</strong> ₹13.96 LPA</li>
                         </ul>
                     </div>
 
                     <p>
-                        These numbers are exceptionally strong for a first placement batch and validate
-                        the institute’s academic and training framework.
+                        Figures for the PGDM 2024-26 batch as published by the MABS Corporate Resource Centre
+                        (source: <a href="https://mabs.ac.in/placements/" target="_blank" rel="noopener">mabs.ac.in/placements</a>, checked 28 Nov 2026).
                     </p>
 
                     <!-- ===== Group Legacy ===== -->
                     <h3>Maharaja Agrasen Group: Proven Placement Legacy</h3>
 
                     <ul>
-                        <li>Consistent top placements for 3+ years</li>
-                        <li>Highest recorded package: ₹1.2 Crore</li>
-                        <li>Regular recruitment by global MNCs</li>
+                        <li>MABS was founded in 2023 by MATES, the society that also runs MAIT and MAIMS (educational legacy since 1998)</li>
+                        <li>MABS lists 200+ recruitment partners, including EY, PwC, Grant Thornton, Accenture, Amazon and ICICI Bank</li>
                     </ul>
 
                     <!-- ===== PGDM vs MBA ===== -->
@@ -162,7 +161,7 @@ include __DIR__ . '/include/components/page-hero.php';
                     Approximately 10 acres.</p>
 
                     <p><strong>Q. Do top companies visit?</strong><br>
-                    Yes, including Google, Amazon, Meta, and leading MNCs.</p>
+                    MABS lists 200+ recruitment partners on its placements page, including EY, PwC, Grant Thornton, Accenture, Amazon and ICICI Bank.</p>
 
                     <!-- ===== CTA ===== -->
                     <div class="cta-box text-center">
@@ -209,7 +208,7 @@ include __DIR__ . '/include/components/page-hero.php';
 </table>
 </div>
 
-<p>Source: <a href="https://mabs.ac.in/" target="_blank" rel="noopener">mabs.ac.in</a> (checked 28 Nov 2026). Fees are not listed here: confirm the current fee with MABS.</p>
+<p>Source: <a href="https://mabs.ac.in/" target="_blank" rel="noopener">mabs.ac.in</a> (checked 28 Nov 2026). Programme fee for the PGDM 2027-29 batch: Rs 8,90,000 for two years, with hostel charged separately; application fee Rs 1,200 (source: <a href="https://mabs.ac.in/admissions" target="_blank" rel="noopener">mabs.ac.in/admissions</a>, checked 28 Nov 2026).</p>
 
 <h2>MABS PGDM eligibility and admission process</h2>
 

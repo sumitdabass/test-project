@@ -310,7 +310,9 @@ def test_mabs_pgdm_statement_below_first_200_words(server):
 
 def test_mabs_no_unsourced_fee_and_no_counsellor():
     t = (WEB / MABS).read_text(encoding="utf-8")
-    for fee in ("8.9 lakh", "12.98", "8,90,000", "12,98,000"):
+    # owner 2026-11-28: the official fee appears once, with its mabs.ac.in source; no unofficial figure
+    assert t.count("8,90,000") == 1 and owner_edits_20261128.MABS_FEE_NEW in t
+    for fee in ("8.9 lakh", "12.98", "12,98,000", "1.2 Crore", "22 LPA", "Google"):
         assert fee not in t
     assert "counsellor" not in t.lower() and "counselor" not in t.lower()
 
@@ -327,6 +329,7 @@ def test_mabs_is_the_codemod_output_plus_two_additions():
     spec = importlib.util.spec_from_file_location("unify_legacy_page", ROOT / "scripts" / "unify_legacy_page.py")
     m = importlib.util.module_from_spec(spec); spec.loader.exec_module(m)
     cur = (WEB / MABS).read_text(encoding="utf-8").replace(MABS_TRUST_LINE, "", 1)
+    cur = owner_edits_20261128.revert(MABS, cur)   # owner claim fixes 2026-11-28 are hand edits by approval
     # MABS consolidation Option C (owner 2026-11-28): the FAQ/BreadcrumbList block after .ipu-body is a third addition
     # (the merged sections sit inside the PGDM-section span stripped below)
     m0 = cur.index("<!-- MABS merge (Option C): FAQ"); m1 = cur.index("<!-- /MABS merge -->\n\n", m0) + len("<!-- /MABS merge -->\n\n")

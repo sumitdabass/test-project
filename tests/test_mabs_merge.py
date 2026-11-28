@@ -17,6 +17,8 @@ from pathlib import Path
 
 import pytest
 
+import owner_edits_20261128
+
 from test_mba_season import _words
 
 ROOT = Path(__file__).resolve().parents[1]
@@ -61,7 +63,7 @@ def test_legacy_head_title_meta_canonical_unchanged_vs_phase1_ref():
 
 
 def test_legacy_h1_to_h3_and_first_200_words_unchanged_only_appended():
-    c, b = cur(LEGACY), show(phase1_ref(), LEGACY)
+    c, b = cur(LEGACY), owner_edits_20261128.apply(LEGACY, show(phase1_ref(), LEGACY))  # + owner claim fixes
     hc, hb = headings(c), headings(b)
     assert hc[:len(hb) - 1] == hb[:-1] and hc[-1] == hb[-1]          # hero H1 (last item) and every old H2/H3
     added = [t for _, t in hc[len(hb) - 1:-1]]
@@ -76,7 +78,10 @@ def test_merged_content_follows_the_fact_rules():
     blk = merged_block(cur(LEGACY))
     assert blk.count("<!-- /MABS merge -->") == 2
     assert "Association of Indian Universities" not in blk and "recognised by AIU" not in blk.replace("recognised by AIU or UGC", "")
-    assert not re.search(r"(Rs\.?|₹|INR)\s?[\d,.]+|lakh|LPA", blk), "no MABS fee or package in the merged content"
+    # the only figure allowed is the official fee, verbatim with its source (owner 2026-11-28)
+    assert blk.count(owner_edits_20261128.MABS_FEE_NEW) == 1
+    rest = blk.replace(owner_edits_20261128.MABS_FEE_NEW, "")
+    assert not re.search(r"(Rs\.?|₹|INR)\s?[\d,.]+|lakh|LPA", rest), "no other MABS fee or package in the merged content"
     assert "not through GGSIPU" in blk and "AICTE" in blk
     assert "IPU programme" not in blk.replace("an IP University (GGSIPU) programme?", "")
     for src in ("https://mabs.ac.in/", "https://mabs.ac.in/admissions/"):

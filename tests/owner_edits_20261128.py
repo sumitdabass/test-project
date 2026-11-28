@@ -32,3 +32,41 @@ def apply(name, src):
         if old in src:
             src = src.replace(old, new)
     return src
+
+
+# MABS legacy PGDM page (owner "ok" 2026-11-28, second round): unsourced placement claims replaced by the
+# institute's published figures (mabs.ac.in/placements, PGDM 2024-26 batch); the official fee added to the merged block.
+MABS_LEGACY = "maharaja-agrasen-business-school-one-of-the-best-PGDM-colleges-in-delhi.php"
+MABS_FEE_OLD = "Fees are not listed here: confirm the current fee with MABS.</p>"
+MABS_FEE_NEW = ('Programme fee for the PGDM 2027-29 batch: Rs 8,90,000 for two years, with hostel charged separately; '
+                'application fee Rs 1,200 (source: <a href="https://mabs.ac.in/admissions" target="_blank" rel="noopener">'
+                'mabs.ac.in/admissions</a>, checked 28 Nov 2026).</p>')
+EDITS[MABS_LEGACY] = [
+    ('''                            <li><strong>Minimum Package:</strong> ₹5 LPA</li>
+                            <li><strong>Average Package:</strong> ₹8 LPA</li>
+                            <li><strong>Highest Package:</strong> ₹15 LPA</li>
+                            <li><strong>Highest Offer:</strong> ₹22 LPA</li>''',
+     '''                            <li><strong>Placement rate:</strong> 90.4% (76 of 84 students seeking placement)</li>
+                            <li><strong>Average Package:</strong> ₹8.05 LPA</li>
+                            <li><strong>Median Package:</strong> ₹7.1 LPA</li>
+                            <li><strong>Highest Package:</strong> ₹13.96 LPA</li>'''),
+    ('''                        These numbers are exceptionally strong for a first placement batch and validate
+                        the institute’s academic and training framework.''',
+     '''                        Figures for the PGDM 2024-26 batch as published by the MABS Corporate Resource Centre
+                        (source: <a href="https://mabs.ac.in/placements/" target="_blank" rel="noopener">mabs.ac.in/placements</a>, checked 28 Nov 2026).'''),
+    ('''                        <li>Consistent top placements for 3+ years</li>
+                        <li>Highest recorded package: ₹1.2 Crore</li>
+                        <li>Regular recruitment by global MNCs</li>''',
+     '''                        <li>MABS was founded in 2023 by MATES, the society that also runs MAIT and MAIMS (educational legacy since 1998)</li>
+                        <li>MABS lists 200+ recruitment partners, including EY, PwC, Grant Thornton, Accenture, Amazon and ICICI Bank</li>'''),
+    ("                    Yes, including Google, Amazon, Meta, and leading MNCs.</p>",
+     "                    MABS lists 200+ recruitment partners on its placements page, including EY, PwC, Grant Thornton, Accenture, Amazon and ICICI Bank.</p>"),
+    (MABS_FEE_OLD, MABS_FEE_NEW),
+]
+
+
+def revert(name, src):
+    for old, new in EDITS.get(name, []):
+        if new in src:
+            src = src.replace(new, old)
+    return src

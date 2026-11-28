@@ -112,3 +112,11 @@ Dropped from `mabs-admission.php` (not carried over):
 Still open (owner decision, untouched): the legacy page's first-batch packages (Rs 5 / 8 / 15 / 22 LPA), the
 "Rs 1.2 Crore" group package, "Google, Amazon, Meta" in its FAQ, and the group "Consistent top placements" line. (Its "10-acre campus" matches the
 institute's "10+ acres".)
+
+## Owner follow-up 2026-11-28 (chat "ok")
+
+- Fee added to the merged block: Rs 8,90,000 for two years (PGDM 2027-29), application fee Rs 1,200, source mabs.ac.in/admissions.
+- Unsourced claims on the legacy page replaced with the institute's published figures (mabs.ac.in/placements, PGDM 2024-26 batch):
+  90.4% placed, average Rs 8.05 LPA, median Rs 7.1 LPA, highest Rs 13.96 LPA. Removed: Rs 5/8/15/22 LPA, "Rs 1.2 Crore",
+  "Consistent top placements for 3+ years", "global MNCs", and "Google, Amazon, Meta" (Google and Meta are not on the
+  official recruiter list). H3 headings are unchanged. These edits ship with deploy-mabs-merge.sh (after the W1 +14 recheck).
