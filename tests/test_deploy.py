@@ -824,6 +824,15 @@ def test_mabs_apply_uploads_the_pinned_ref_then_one_htaccess_line_and_is_rerunna
     assert (bk / ".htaccess").read_text() == LIVE_HTACCESS and (bk / MABS_LEGACY).is_file()
     r2 = bash(MABS, "--dry-run", env=env)
     assert r2.returncode == 0 and "already live at MABS_REF" in r2.stdout and "rule already live" in r2.stdout, r2.stdout + r2.stderr
+    # a re-run --apply (everything already merged) still backs up the PRE-merge state, so its rollback works
+    import time; time.sleep(1.1)
+    r3 = bash(MABS, "--apply", env=env)
+    bks = sorted((tmp_path / "home" / "ipu-prod-backups").glob("mabs-merge-*"))
+    assert len(bks) == 2, r3.stdout + r3.stderr
+    p1 = pinned(PHASE1, "PHASE1_REF")
+    for f in MABS_PAGES:
+        assert (bks[-1] / f).read_bytes() == git_show(p1, f), f
+    assert (bks[-1] / ".htaccess").read_text() == LIVE_HTACCESS
 
 
 def test_mabs_verify_checks_the_301_with_curl():

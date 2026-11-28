@@ -18,6 +18,9 @@
 # =====================================================================================================================
 #
 # ============================ OWNER DEPLOY ORDER (run --verify after the apply) ============================
+#  -. RUN ONLY AFTER the W1 +14 recheck decision (seo/rechecks/2026-12-wave1/decision.md, by 5 Jan 2027) and only if
+#     the legacy MABS page was KEPT there: a merge inside the +7/+14 window confounds that reading, and a W1 revert of
+#     the legacy page (to e3056b1) after this merge would drop the merged content while the 301 stays.
 #  0. GSC snapshot of BOTH URLs (queries + pages, last 3 months) into seo/baselines/2026-12-wave1/ (memo).
 #  1. bash docs/ops/deploy-mabs-merge.sh --dry-run   (prerequisites, drift, the .htaccess diff, the upload list)
 #  2. bash docs/ops/deploy-mabs-merge.sh --apply     (backup, pages, then .htaccess last, then --verify)
@@ -190,8 +193,15 @@ fi
 # MODE is --apply from here on (anything else exited above).
 echo "== 3. backup live files =="
 BK="$BACKUPS/mabs-merge-$(date +%Y%m%d-%H%M%S)"; mkdir -p "$BK"
-for f in "${PAGES[@]}"; do mkdir -p "$BK/$(dirname "$f")"; live_cat "$f" > "$BK/$f"; done
-cp "$HT_DIR/live" "$BK/.htaccess"
+# The backup is always the PRE-merge state, so it still rolls back after a re-run following a partial upload:
+# drift above guarantees every page is live at PHASE1_REF or MABS_REF, so the pre-merge copy is PHASE1_REF's.
+for f in "${PAGES[@]}"; do mkdir -p "$BK/$(dirname "$f")"; git -C "$REPO" show "$PHASE1_REF:website_download/$f" > "$BK/$f"; done
+python3 - "$HT_DIR/live" "$BK/.htaccess" "$RULE" <<'PY'   # live .htaccess without our one rule
+import sys
+src, dst, rule = sys.argv[1:]
+lines = open(src, newline="").read().splitlines(keepends=True)
+open(dst, "w", newline="").write("".join(l for l in lines if l.strip() != rule))
+PY
 echo "  backup in $BK"
 echo "  ROLLBACK if anything below fails or stops: bash docs/ops/rollback-stage1.sh $BK"
 echo "== 4. upload pages from git $MABS_REF =="

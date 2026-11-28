@@ -98,3 +98,10 @@ approval, then ship that one file with a fresh pinned ref).
 Other batches: M (`mait-admission.php` only; msit-admission.php is unchanged from e3056b1) and `blog.php` revert to `git show e3056b1:website_download/<file>`.
 New files (N pages, lp/, include partials) have no previous version; to withdraw one, delete it on the server with
 the `rm -f` command the deploy printed (after removing the links: blog.php and the hub via their e3056b1 versions).
+
+## MABS merge (after this recheck only)
+
+`docs/ops/deploy-mabs-merge.sh` runs only after the +14 decision above, and only if the legacy MABS PGDM page was kept.
+Once the merge is live, the legacy page's revert target is no longer e3056b1: roll back the merge first with
+`bash docs/ops/rollback-stage1.sh <mabs-merge backup dir>` (restores the PHASE1_REF pages and the live `.htaccess`
+without the 301 line), and only then apply a W1 revert. Never revert the legacy page alone while the 301 is live.
