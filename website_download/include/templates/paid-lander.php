@@ -26,8 +26,8 @@
  */
 
 if (!defined('IPU_LP_BUSINESS_NAME')) {
-    // PLACEHOLDER: the owner fills in the business name shown in the disclosure (spec section 7, item 4).
-    define('IPU_LP_BUSINESS_NAME', 'ipu.co.in');
+    // Business name chosen by the owner, 2026-12-26.
+    define('IPU_LP_BUSINESS_NAME', 'IPU Admission');
 }
 if (!defined('IPU_LP_PHONE_TEL'))  { define('IPU_LP_PHONE_TEL', '+919899991342'); }
 if (!defined('IPU_LP_PHONE_SHOW')) { define('IPU_LP_PHONE_SHOW', '9899991342'); }
@@ -107,6 +107,7 @@ $lp_h1        = (string) ($lp['h1'] ?? '');
 $lp_course    = (string) ($lp['course'] ?? 'Other');
 $lp_facts     = is_array($lp['facts'] ?? null) ? $lp['facts'] : [];
 $lp_colleges  = is_array($lp['colleges'] ?? null) ? $lp['colleges'] : null;
+$lp_tables    = is_array($lp['college_tables'] ?? null) ? $lp['college_tables'] : ($lp_colleges ? [$lp_colleges] : []);   // one or more college tables
 $lp_faqs      = is_array($lp['faqs'] ?? null) ? $lp['faqs'] : [];
 $lp_organic   = (string) ($lp['organic_url'] ?? '/');
 $lp_hours     = lp_hours_state(lp_now_ist(isset($lp_now) && $lp_now instanceof DateTimeInterface ? $lp_now : null));
@@ -220,6 +221,33 @@ include __DIR__ . '/../base-head.php';
   </div>
 </section>
 
+<?php $lp_print_tables = static function () use ($lp_tables) { ?>
+<?php foreach ($lp_tables as $lp_colleges): if (empty($lp_colleges['rows'])) { continue; } ?>
+<section class="lp-section">
+  <div class="lp-wrap">
+    <h2><?= lp_e($lp_colleges['heading'] ?? 'Colleges') ?></h2>
+<?php if (!empty($lp_colleges['intro'])): ?>
+    <p><?= lp_e($lp_colleges['intro']) ?></p>
+<?php endif; ?>
+    <div class="ipu-tablewrap">
+      <table class="lp-table">
+        <thead><tr><?php foreach ($lp_colleges['columns'] ?? [] as $c): ?><th><?= lp_e($c) ?></th><?php endforeach; ?></tr></thead>
+        <tbody>
+<?php foreach ($lp_colleges['rows'] as $row): ?>
+          <tr><?php foreach ($row as $cell): ?><td><?= lp_e($cell) ?></td><?php endforeach; ?></tr>
+<?php endforeach; ?>
+        </tbody>
+      </table>
+    </div>
+<?php if (!empty($lp_colleges['note']) || !empty($lp_colleges['source'])): ?>
+    <p class="lp-note"><?= lp_e($lp_colleges['note'] ?? '') ?><?php if (!empty($lp_colleges['source'])): ?> Source: <a href="<?= lp_e($lp_colleges['source']) ?>" target="_blank" rel="noopener"><?= lp_e($lp_colleges['source_label'] ?? 'official notice (PDF)') ?></a>.<?php endif; ?></p>
+<?php endif; ?>
+  </div>
+</section>
+<?php endforeach; ?>
+<?php }; ?>
+<?php if (!empty($lp['tables_first'])) { $lp_print_tables(); } ?>
+
 <?php if ($lp_facts): ?>
 <section class="lp-section">
   <div class="lp-wrap">
@@ -251,29 +279,7 @@ include __DIR__ . '/../base-head.php';
   </div>
 </section>
 
-<?php if ($lp_colleges && !empty($lp_colleges['rows'])): ?>
-<section class="lp-section">
-  <div class="lp-wrap">
-    <h2><?= lp_e($lp_colleges['heading'] ?? 'Colleges') ?></h2>
-<?php if (!empty($lp_colleges['intro'])): ?>
-    <p><?= lp_e($lp_colleges['intro']) ?></p>
-<?php endif; ?>
-    <div class="ipu-tablewrap">
-      <table class="lp-table">
-        <thead><tr><?php foreach ($lp_colleges['columns'] ?? [] as $c): ?><th><?= lp_e($c) ?></th><?php endforeach; ?></tr></thead>
-        <tbody>
-<?php foreach ($lp_colleges['rows'] as $row): ?>
-          <tr><?php foreach ($row as $cell): ?><td><?= lp_e($cell) ?></td><?php endforeach; ?></tr>
-<?php endforeach; ?>
-        </tbody>
-      </table>
-    </div>
-<?php if (!empty($lp_colleges['note']) || !empty($lp_colleges['source'])): ?>
-    <p class="lp-note"><?= lp_e($lp_colleges['note'] ?? '') ?><?php if (!empty($lp_colleges['source'])): ?> Source: <a href="<?= lp_e($lp_colleges['source']) ?>" target="_blank" rel="noopener"><?= lp_e($lp_colleges['source_label'] ?? 'official notice (PDF)') ?></a>.<?php endif; ?></p>
-<?php endif; ?>
-  </div>
-</section>
-<?php endif; ?>
+<?php if (empty($lp['tables_first'])) { $lp_print_tables(); } ?>
 
 <section class="lp-section">
   <div class="lp-wrap">

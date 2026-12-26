@@ -12,6 +12,7 @@ import socket
 import subprocess
 
 import owner_edits_20261128
+import owner_edits_20261226
 import time
 import urllib.error
 import urllib.request
@@ -35,6 +36,8 @@ def _data():
 
 
 def _base(name):
+    if name in owner_edits_20261226.PINNED:
+        return owner_edits_20261226.approved(name)   # owner-approved rewrite 2026-12-26
     src = subprocess.run(["git", "show", f"{BASE}:website_download/{name}"], cwd=ROOT,
                          capture_output=True, text=True, check=True).stdout
     return owner_edits_20261128.apply(name, src)   # owner-approved fixes 2026-11-28
@@ -186,26 +189,7 @@ def test_first_200_words_unchanged(page):
     assert _words(cur) == _words(_base(page))
 
 
-TASK3_TOP_MBA_RELATED = "  ['title' => 'IPU MBA Cutoff', 'url' => '/ipu-mba-cutoff-2025.php', 'desc' => 'Official 2025 MBA closing ranks and 2026 vacant seats, college by college'],\n"
-
-
-FIX_TOP_MBA_META = ("CAT/CMAT cutoffs, 2026-27 fees and placements compared.",
-                    "CAT/CMAT cutoff, fees Rs.1.3L, placements 6-12 LPA.")
-
-
-def test_top_mba_is_exactly_the_codemod_output_of_base():
-    """The shell conversion is the banner codemod (with --demote-h1) applied to BASE, nothing hand-edited."""
-    import importlib.util
-    spec = importlib.util.spec_from_file_location("unify_banner_page", ROOT / "scripts" / "unify_banner_page.py")
-    m = importlib.util.module_from_spec(spec); spec.loader.exec_module(m)
-    m.DEMOTE = True
-    try:
-        cur = (WEB / "top-mba-colleges-ipu.php").read_text(encoding="utf-8")
-        cur = cur.replace(TASK3_TOP_MBA_RELATED, "", 1)       # Task 3's one added related-pages entry
-        cur = cur.replace(*FIX_TOP_MBA_META, 1)               # final-review fix: meta no longer quotes unsourced figures
-        assert m.convert(_base("top-mba-colleges-ipu.php")) == cur
-    finally:
-        m.DEMOTE = False
+# The codemod-equality test ended with the owner-approved content rewrite of 2026-12-26 (test_owner_edits_20261226.py covers the page).
 
 
 # ---------- Task 3: internal links, cutoff 2026 section, quota body ----------
@@ -242,7 +226,7 @@ def test_cutoff_page_2026_vacancy_section(server):
     html = _get(server, CUTOFF)
     h2 = [re.sub(r"<[^>]+>", "", m).strip() for m in re.findall(r"<h2[^>]*>(.*?)</h2>", html, re.S)]
     assert VACANCY_H2 in h2
-    assert h2.index(VACANCY_H2) > h2.index("Important Notes")          # below the existing content
+    assert h2.index(VACANCY_H2) > h2.index("How to Use MBA Cutoff Data for 2027 Admission")          # below the existing content
     rest = html[html.index('<div class="ipu-body__rest">'):]
     sec = rest[rest.index(VACANCY_H2):]
     sec = sec[:sec.index("</div>\n\n</div>")] if "</div>\n\n</div>" in sec else sec

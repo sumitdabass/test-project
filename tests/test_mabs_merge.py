@@ -13,6 +13,7 @@ import subprocess
 import time
 import urllib.error
 import urllib.request
+import owner_edits_20261226
 from pathlib import Path
 
 import pytest
@@ -168,4 +169,5 @@ def test_website_changes_since_phase1_ref_are_only_the_merge():
     # Owner-requested lead Sheet switch (2026-12-26), separate from the merge
     lead_sheet = {"sendemail.php", "include/form-handler.php", "include/helpers/lead-sheet.php",
                   "include/base-footer.php", "include/templates/paid-lander.php"}   # app.js cache version
-    assert changed <= MERGE_FILES | lead_sheet, changed - MERGE_FILES - lead_sheet
+    ok = MERGE_FILES | lead_sheet | owner_edits_20261226.FILES
+    assert changed <= ok, changed - ok

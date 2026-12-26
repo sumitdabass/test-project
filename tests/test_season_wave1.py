@@ -8,6 +8,7 @@ import re
 import subprocess
 
 import owner_edits_20261128
+import owner_edits_20261226
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parents[1]
@@ -58,6 +59,13 @@ def base(name):
                           capture_output=True, text=True, check=True).stdout
 
 
+def approved_base(name):
+    """The page as the owner last approved it: 2026-12-26 for the rewritten MBA pages, else BASE + the 2026-11-28 fixes."""
+    if name in owner_edits_20261226.PINNED:
+        return owner_edits_20261226.approved(name)
+    return owner_edits_20261128.apply(name, base(name))
+
+
 def titles(t):
     return re.findall(r"<title>(.*?)</title>", t, re.S)
 
@@ -104,7 +112,7 @@ def test_wave1_titles_say_2027():
 def test_wave1_sourced_figures_keep_year():
     """A 2026-27 official fee must never drift to a 2027-28 label."""
     for f in FILES:
-        b, c = owner_edits_20261128.apply(f, base(f)), cur(f)   # owner-approved fee fixes 2026-11-28
+        b, c = approved_base(f), cur(f)   # owner-approved fee fixes 2026-11-28
         for fig in SOURCED_FIGURES:
             def near(t, label):
                 # "2027-28 [fee] to be notified" is the honest caveat, not a relabel
@@ -134,19 +142,20 @@ def test_wave1_urls_unchanged():
 
 def test_wave1_jsonld_unchanged():
     for f in FILES:
-        expected = base(f)
-        for old, new in ALLOWED_JSONLD_DIFFS.get(f, []):
+        expected = approved_base(f)
+        for old, new in [] if f in owner_edits_20261226.PINNED else ALLOWED_JSONLD_DIFFS.get(f, []):
             assert old in expected, (f, old)
             expected = expected.replace(old, new)
         assert jsonld(cur(f)) == jsonld(expected), f
     # FAQ arrays feed generated FAQPage JSON-LD: byte-identical
     faq = lambda t: re.search(r"\$faqs = \[.*?\n\];", t, re.S).group(0)
-    assert faq(cur("top-mba-colleges-ipu.php")) == faq(base("top-mba-colleges-ipu.php"))
+    assert faq(cur("top-mba-colleges-ipu.php")) == faq(approved_base("top-mba-colleges-ipu.php"))
 
 
 def test_wave1_last_updated_is_switch_date():
     for f in LAST_UPDATED_PAGES:
-        assert f"$last_updated = '{SWITCH_DATE}'" in cur(f), f
+        date = owner_edits_20261226.UPDATED if f in owner_edits_20261226.PINNED else SWITCH_DATE
+        assert f"$last_updated = '{date}'" in cur(f), f
 
 
 DATED_FIGURES = ["1,93,600", "1.93L", "CMAT 2026", "CAT 2025"]

@@ -161,10 +161,46 @@ def test_trust_bar_only_where_allowed(open_srv):
     assert marker in _get(open_srv, LANDERS["mba-admission"])[1]
 
 
-def test_pgdm_lander_has_no_college_table(open_srv):
-    _, page = _get(open_srv, LANDERS["pgdm-admission"])
-    assert "<table" not in page
-    assert "AICTE" in page
+def _tables(page):
+    out = {}
+    for h, t in re.findall(r"<h2>([^<]*)</h2>(?:(?!<h2>).)*?<tbody>(.*?)</tbody>", page, re.S):
+        out[h] = [[re.sub(r"\s+", " ", c) for c in re.findall(r"<td>(.*?)</td>", r)] for r in re.findall(r"<tr>(.*?)</tr>", t, re.S)]
+    return out
+
+
+PGDM_H, MBA_H = "PGDM colleges in Delhi", "Top 10 IPU MBA colleges, by demand"
+
+
+@pytest.mark.parametrize("query,course,h1,order", [
+    ("", "PGDM", "PGDM Admission 2027 in Delhi", [PGDM_H, MBA_H]),
+    ("?course=mba", "MBA", "MBA Admission 2027 in Delhi", [MBA_H, PGDM_H]),
+    ("?course=%3Cscript%3Ex", "PGDM", "PGDM Admission 2027 in Delhi", [PGDM_H, MBA_H]),
+])
+def test_pgdm_lander_shows_both_lists_and_matches_the_ad(open_srv, query, course, h1, order):
+    """Owner 2026-12-26: one page for PGDM and MBA ads, with a PGDM list and a rank-wise IPU MBA list."""
+    _, page = _get(open_srv, LANDERS["pgdm-admission"] + query)
+    assert f"<h1>{h1}</h1>" in page and "<script>x" not in page
+    assert set(re.findall(r'name="course" value="([^"]*)"', page)) == {course}
+    assert list(_tables(page)) == order
+    assert page.index("<table") < page.index("Key facts")          # the lists are the first thing after the hero
+    assert "not affiliated with any institute listed here" in page and "not a GGSIPU ranking" in page
+    assert 'canonical" href="https://ipu.co.in/lp/pgdm-admission.php"' in page
+
+
+def test_pgdm_lander_mba_order_comes_from_official_data(open_srv):
+    rows = _tables(_get(open_srv, LANDERS["pgdm-admission"])[1])[MBA_H]
+    assert [r[0] for r in rows] == [str(i) for i in range(1, 11)]
+    assert rows[0][1:3] == ["University School of Management Studies (USMS)", "CAT rank 371"]
+    assert rows[1][1:3] == ["Maharaja Agrasen Institute of Technology (MAIT)", "CMAT rank 18,019"]
+    rest = [int(r[3]) for r in rows[2:]]
+    assert rest == sorted(rest) and all(r[2] == "Not published" for r in rows[2:])
+    assert not re.search("MAIMS|JIMS|Agrasen Business", str(rows))
+
+
+def test_pgdm_list_is_alphabetical_and_quotes_no_rank_or_fee(open_srv):
+    rows = _tables(_get(open_srv, LANDERS["pgdm-admission"])[1])[PGDM_H]
+    assert len(rows) == 7 and [r[0] for r in rows] == sorted(r[0] for r in rows)
+    assert not re.search(r"NIRF|lakh|Rs|\brank", str(rows), re.I)
 
 
 def test_mba_facts_come_from_official_data(open_srv):

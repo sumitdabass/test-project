@@ -1,4 +1,5 @@
 import subprocess, sys, os
+import owner_edits_20261226
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parents[1]
@@ -481,7 +482,10 @@ def test_phase1_pins_a5a9f72_and_website_unchanged_since():
     # merge (Option C, owner 2026-11-28), which ships separately through deploy-mabs-merge.sh after W1
     mabs_merge = {"maharaja-agrasen-business-school-one-of-the-best-PGDM-colleges-in-delhi.php", "don-bosco-admission.php",
                   "ndim-admission.php", "sgtbimit-admission.php", "api/agent-data.php", ".htaccess", "llms.txt", "sitemap.xml"}
-    assert set(git_names("diff", "--name-only", ref, "HEAD", "--", "website_download/")) <= mabs_merge
+    # shipped by hand to the new host on 2026-12-26: lead Sheet switch, then the owner's MBA list/percentile edits
+    lead_sheet = {"sendemail.php", "include/form-handler.php", "include/helpers/lead-sheet.php", "include/base-footer.php",
+                  "include/templates/paid-lander.php"}
+    assert set(git_names("diff", "--name-only", ref, "HEAD", "--", "website_download/")) <= mabs_merge | lead_sheet | owner_edits_20261226.FILES
 
 
 def test_phase1_batches_are_the_phase1_diff_minus_exclusions_each_file_once():
@@ -750,8 +754,8 @@ def _mabs_live(w1_live=True, pages_ref=None):
 def test_mabs_pins_the_merge_commit_and_lists_the_files():
     ref = pinned(MABS, "MABS_REF")
     assert subprocess.run(["git", "merge-base", "--is-ancestor", ref, "HEAD"], cwd=ROOT).returncode == 0
-    # the pin carries the latest state of every shipped page
-    assert set(git_names("diff", "--name-only", ref, "HEAD", "--", "website_download/")) & set(MABS_PAGES) == set()
+    # the pin carries the latest state of every shipped page, apart from the owner's 2026-12-26 edits (shipped by hand)
+    assert set(git_names("diff", "--name-only", ref, "HEAD", "--", "website_download/")) & set(MABS_PAGES) <= owner_edits_20261226.FILES
     assert git_show(ref, MABS_LEGACY).count(b"MABS PGDM at a glance") == 1
     assert listed(MABS) == MABS_PAGES + [".htaccess"]
     text = MABS.read_text()
