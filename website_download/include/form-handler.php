@@ -78,27 +78,16 @@ if ($_SERVER['REQUEST_METHOD'] === 'POST') {
     } elseif ($email && !filter_var($email, FILTER_VALIDATE_EMAIL)) {
         $form_error = ipu_form_error_message('email');
     } else {
-        // ── Layer 4: Phone session dedup — reject same phone in this session ─
-        if (!isset($_SESSION['submitted_phones'])) {
-            $_SESSION['submitted_phones'] = [];
-        }
-        if (in_array($phone, $_SESSION['submitted_phones'], true)) {
+        // ── Layers 4-6: same phone again (session, 24h cookie or 7-day log) ───────
+        // Within 5 minutes it is a double submit and is ignored. Later it is a real repeat
+        // enquiry: delivered marked REPEAT, but never counted as a new conversion.
+        $phone_hash   = 'ipu_eq_' . hash('sha256', $phone);
+        $repeat_state = ipu_repeat_state($phone, (array)($_SESSION['submitted_phones'] ?? []), !empty($_COOKIE[$phone_hash]));
+        if ($repeat_state === 'duplicate') {
             header("Location: /thank-you.php");
             exit();
         }
-
-        // ── Layer 5: Cookie 24h dedup — reject same phone hash within 24h ───
-        $phone_hash = 'ipu_eq_' . hash('sha256', $phone);
-        if (!empty($_COOKIE[$phone_hash])) {
-            header("Location: /thank-you.php");
-            exit();
-        }
-
-        // ── Layer 6: Persistent 7-day dedup — survives cookie clear / new session ─
-        if (phone_recently_seen($phone)) {
-            header("Location: /thank-you.php");
-            exit();
-        }
+        $is_repeat = $repeat_state === 'repeat';
 
         // gclid + utm_* (filled by app.js; falls back to this request's / the referring page's
         // query). Control chars stripped, <= 200 chars, HTML-escaped.
@@ -115,7 +104,7 @@ if ($_SERVER['REQUEST_METHOD'] === 'POST') {
         $subject_name   = str_replace(["\r", "\n"], ' ', $name);
         $subject_course = str_replace(["\r", "\n"], ' ', $course);
         $to      = "sumitdabass@gmail.com,sonamdabas222@gmail.com";
-        $subject = "New Enquiry: $subject_name - $subject_course";
+        $subject = ($is_repeat ? "REPEAT Enquiry" : "New Enquiry") . ": $subject_name - $subject_course";
 
         $body  = "Name: $name\r\n";
         $body .= "Phone: $phone\r\n";
@@ -136,7 +125,7 @@ if ($_SERVER['REQUEST_METHOD'] === 'POST') {
 
         // Send to the owner's Google Sheet (URL + key: include/.private/lead-sheet.json)
         $sheet_ok = ipu_send_lead_to_sheet(ipu_sheet_safe_row([
-            'name'   => $name,
+            'name'   => ($is_repeat ? '[REPEAT] ' : '') . $name,
             'email'  => $email,
             'phone'  => $phone,
             'course' => $course,
@@ -151,6 +140,13 @@ if ($_SERVER['REQUEST_METHOD'] === 'POST') {
             ] + $tracking + [
                 'mail_ok' => (bool)$mail_ok, 'sheet_ok' => $sheet_ok,
             ], 'delivery_failure');
+        }
+
+        if ($is_repeat) {   // delivered, but not a new lead: no conversion flag, no lead count
+            $_SESSION['last_submit_time'] = time();
+            phone_record_seen($phone);
+            header("Location: /thank-you.php");
+            exit();
         }
 
         // Store for enhanced conversions on thank-you page

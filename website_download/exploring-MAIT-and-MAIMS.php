@@ -39,7 +39,7 @@ include_once("include/form-handler.php");
       "name": "Does MAIMS offer management and law courses?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Yes, MAIMS offers BBA, MBA, BJMC, B.Com, BA Economics (Hons) and integrated law programs like BA LL.B and BBA LL.B."
+        "text": "MAIMS offers BBA, BJMC, B.Com, BA Economics (Hons) and integrated law programs like BA LL.B and BBA LL.B. The MBA of the Maharaja Agrasen group runs at MAIT, not MAIMS."
       }
     },
     {
@@ -304,7 +304,7 @@ include __DIR__ . '/include/components/page-hero.php';
                   </button>
                 </h3>
                 <div id="faq2" class="accordion-collapse collapse" data-bs-parent="#maitFaq">
-                  <div class="accordion-body">Yes, MAIMS offers BBA, MBA, BJMC, B.Com, BA Economics (Hons) and integrated law programs including BA LL.B and BBA LL.B.</div>
+                  <div class="accordion-body">MAIMS offers BBA, BJMC, B.Com, BA Economics (Hons) and integrated law programs including BA LL.B and BBA LL.B. The MBA of the Maharaja Agrasen group runs at MAIT, not MAIMS.</div>
                 </div>
               </div>
 

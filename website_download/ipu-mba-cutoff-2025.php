@@ -1,13 +1,13 @@
 <?php session_cache_limiter('public'); session_cache_expire(30); session_start(); ob_start(); include_once("include/form-handler.php"); ?>
 <?php include_once("include/base-head.php"); ?>
 <title>IPU MBA Cutoff 2025 | CAT & CMAT Score College-wise Analysis</title>
-<meta name="description" content="IPU MBA cutoff 2025 – CAT percentile & CMAT score cutoff for USMS, MAIMS, DIAS, JIMS. Round 1 & Round 3 analysis. Call 9899991342 for free rank analysis.">
+<meta name="description" content="IPU MBA cutoff 2025: official closing ranks for USMS (CAT) and MAIT (CMAT), plus MBA seats still vacant in 2026, college by college. Call 9899991342.">
 <meta name="keywords" content="ipu mba cutoff, ggsipu mba cutoff, ipu mba cat cutoff, ipu mba cutoff 2025, ipu mba cmat cutoff, ggsipu mba closing score">
 <link rel="canonical" href="https://ipu.co.in/ipu-mba-cutoff-2025.php">
 
 <!-- Open Graph -->
 <meta property="og:title" content="IPU MBA Cutoff 2025 – CAT/CMAT Score & College-wise Analysis">
-<meta property="og:description" content="Round-wise MBA cutoff for top IPU colleges. CAT percentile & CMAT score ranges for USMS, MAIMS, DIAS, JIMS.">
+<meta property="og:description" content="Official 2025 MBA closing ranks for USMS and MAIT, and 2026 vacant MBA seats at IPU colleges.">
 <meta property="og:url" content="https://ipu.co.in/ipu-mba-cutoff-2025.php">
 <meta property="og:type" content="article">
 <meta property="og:site_name" content="IPU Admission Guide">
@@ -15,7 +15,7 @@
 <!-- Twitter Card -->
 <meta name="twitter:card" content="summary_large_image">
 <meta name="twitter:title" content="IPU MBA Cutoff 2025 – CAT/CMAT Score & College-wise Analysis">
-<meta name="twitter:description" content="Round-wise MBA cutoff for top IPU colleges including USMS, MAIMS, DIAS, JIMS, MABS.">
+<meta name="twitter:description" content="Official 2025 MBA closing ranks for USMS and MAIT, and 2026 vacant MBA seats at IPU colleges.">
 
 <!-- Article Schema -->
 <script type="application/ld+json">
@@ -23,11 +23,11 @@
   "@context": "https://schema.org",
   "@type": "Article",
   "headline": "IPU MBA Cutoff 2025 – CAT/CMAT Score & College-wise Analysis",
-  "description": "College-wise MBA cutoff analysis for GGSIPU 2025 based on CAT percentile and CMAT scores.",
+  "description": "Official GGSIPU MBA closing ranks for 2025 (USMS by CAT, MAIT by CMAT) and MBA seats vacant on 12.09.2026.",
   "author": {"@type": "Organization", "name": "IPU Admission Guide"},
   "publisher": {"@type": "Organization", "name": "IPU Admission Guide", "url": "https://ipu.co.in"},
   "datePublished": "2025-10-15",
-  "dateModified": "2026-11-27"
+  "dateModified": "2026-12-26"
 }
 </script>
 
@@ -50,7 +50,7 @@
 <!-- Hero -->
 <?php
 $hero_h1 = "IPU MBA Cutoff 2025 – CAT/CMAT Score & College-wise Analysis";
-$hero_intro = "College-wise CAT percentile & CMAT score cutoffs for top MBA colleges under GGSIPU";
+$hero_intro = "Official 2025 closing ranks and 2026 vacant MBA seats, college by college";
 $hero_breadcrumbs = [['Home', '/'], ['Cutoff Analysis', '/ipu-cutoff-analysis.php'], ['MBA Cutoff 2025', '']];
 $breadcrumbs = $hero_breadcrumbs;
 include 'include/components/breadcrumb-schema.php';   // hero-banner.php used to emit this; the guard skips it if already emitted
@@ -66,38 +66,16 @@ include __DIR__ . '/include/components/page-hero.php';
   <!-- AI Summary -->
   <section id="ai-summary" style="background:#f0f7ff;border-left:4px solid #1a3a9c;padding:20px 24px;border-radius:0 8px 8px 0;margin-bottom:32px">
     <p style="font-weight:700;color:#0d1b6e;margin-bottom:8px">AI Summary</p>
-    <p style="margin:0;color:#4a5568;font-size:15px">IPU MBA admission is based on CAT or CMAT scores processed through GGSIPU centralized counselling. USMS Dwarka, the top MBA institute under IPU, requires CAT 55+ percentile in Round 1. Affiliated colleges like MAIMS and DIAS require CAT 40–65 percentile. CMAT scores of 180–220 are needed for top colleges. Cutoffs relax by 10–15 percentile points by Round 3. For personalized MBA college prediction, call <a href="tel:+919899991342" style="color:#1a3a9c;font-weight:600">9899991342</a>.</p>
+    <p style="margin:0;color:#4a5568;font-size:15px">GGSIPU publishes MBA cutoffs as closing ranks, not percentiles. Its 2025 list gave a closing rank only for USMS (CAT rank 371 for MBA, 702 for MBA Analytics, 560 for MBA Financial Analysis) and MAIT (CMAT rank 18,019). Every other MBA college showed &ldquo;Not Applicable&rdquo;. In 2026, 632 MBA seats were still vacant on 12.09.2026 after the online rounds. For help with your score, call <a href="tel:+919899991342" style="color:#1a3a9c;font-weight:600">9899991342</a>.</p>
   </section>
 
-  <p>MBA admission at IP University (GGSIPU) is conducted through centralized counselling based on <strong>CAT (Common Admission Test) or CMAT (Common Management Admission Test) scores</strong>. The cutoff represents the minimum score at which the last seat is allotted in each counselling round. IPU offers MBA through its university department (USMS) and several affiliated colleges, making it an affordable alternative to top private B-schools.</p>
+  <p>MBA admission at IP University (GGSIPU) runs through centralised counselling. In the 2026-27 cycle it used <strong>CAT, CMAT and IPU CET scores, with CUET PG last</strong>. The cutoff is the rank of the last candidate who got a seat, so it exists only where a college actually filled its seats.</p>
 
-  <p style="background:#fff8e1;border-left:4px solid #f59e0b;padding:14px 18px;border-radius:0 8px 8px 0;font-size:14px;color:#4a5568;margin:20px 0"><strong>Note:</strong> Cutoffs shown below are for <strong>General Category (OPNO), Home State (Delhi) quota</strong>. Values represent approximate CAT percentile or CMAT score ranges. Outside Delhi and reserved category cutoffs differ.</p>
-
-  <!-- ===== MBA Cutoff Round 1 (CAT) ===== -->
-  <h2>IPU MBA Cutoff 2025 (Round 1) — CAT Percentile</h2>
-  <p>Round 1 cutoffs based on CAT percentile are the most competitive. USMS Dwarka, as the university department, consistently has the highest cutoff due to lower fees and strong brand value.</p>
-
-  <div style="overflow-x:auto;margin:20px 0">
-  <table style="width:100%;border-collapse:collapse;min-width:500px">
-    <thead>
-      <tr style="background:#0d1b6e;color:#fff">
-        <th style="padding:12px 14px;text-align:left;font-size:14px">College</th>
-        <th style="padding:12px 14px;text-align:center;font-size:14px">Opening CAT %ile</th>
-        <th style="padding:12px 14px;text-align:center;font-size:14px">Closing CAT %ile</th>
-      </tr>
-    </thead>
-    <tbody>
-      <tr style="border-bottom:1px solid #e2e8f0"><td style="padding:12px 14px;font-size:14px"><strong>USMS Dwarka</strong> (University Dept.)</td><td style="padding:12px 14px;text-align:center;font-size:14px">~75</td><td style="padding:12px 14px;text-align:center;font-size:14px">~55</td></tr>
-      <tr style="border-bottom:1px solid #e2e8f0;background:#f8faff"><td style="padding:12px 14px;font-size:14px"><a href="/maims-admission.php" style="color:#1a3a9c;font-weight:600">MAIMS Rohini</a></td><td style="padding:12px 14px;text-align:center;font-size:14px">~65</td><td style="padding:12px 14px;text-align:center;font-size:14px">~45</td></tr>
-      <tr style="border-bottom:1px solid #e2e8f0"><td style="padding:12px 14px;font-size:14px"><a href="/dias-admission.php" style="color:#1a3a9c;font-weight:600">DIAS Rohini</a></td><td style="padding:12px 14px;text-align:center;font-size:14px">~60</td><td style="padding:12px 14px;text-align:center;font-size:14px">~40</td></tr>
-      <tr style="border-bottom:1px solid #e2e8f0;background:#f8faff"><td style="padding:12px 14px;font-size:14px"><a href="/jims-admission.php" style="color:#1a3a9c;font-weight:600">JIMS Rohini</a></td><td style="padding:12px 14px;text-align:center;font-size:14px">~55</td><td style="padding:12px 14px;text-align:center;font-size:14px">~35</td></tr>
-      <tr style="border-bottom:1px solid #e2e8f0"><td style="padding:12px 14px;font-size:14px">MABS Rohini (PGDM)</td><td style="padding:12px 14px;text-align:center;font-size:14px">~60</td><td style="padding:12px 14px;text-align:center;font-size:14px">~40</td></tr>
-    </tbody>
-  </table>
-  </div>
-
-  <!-- ===== CMAT Score Cutoff ===== -->
-  
+  <!-- ===== Official 2025 closing ranks ===== -->
+<?php require_once __DIR__ . '/include/components/mba-tables.php'; ?>
+  <h2>IPU MBA Cutoff 2025: Official Closing Ranks</h2>
+  <p>These are the only MBA closing ranks on GGSIPU's 2025 list. A smaller number means a better rank.</p>
+<?php mba_closing_ranks_2025(); ?>
   </div>
 
   <div class="ipu-body__aside">
@@ -106,105 +84,27 @@ include __DIR__ . '/include/components/page-hero.php';
 
   <div class="ipu-body__rest">
 <?php $cta_card = true; include 'include/components/cta-strip.php'; ?>
-<h2>IPU MBA Cutoff 2025 — CMAT Score</h2>
-  <p>Many IPU MBA colleges also accept CMAT scores. CMAT cutoffs are represented as absolute scores (out of 400). Students who find CAT too competitive often prefer CMAT for IPU MBA admission.</p>
-
-  <div style="overflow-x:auto;margin:20px 0">
-  <table style="width:100%;border-collapse:collapse;min-width:500px">
-    <thead>
-      <tr style="background:#0d1b6e;color:#fff">
-        <th style="padding:12px 14px;text-align:left;font-size:14px">College</th>
-        <th style="padding:12px 14px;text-align:center;font-size:14px">Opening CMAT Score</th>
-        <th style="padding:12px 14px;text-align:center;font-size:14px">Closing CMAT Score</th>
-      </tr>
-    </thead>
-    <tbody>
-      <tr style="border-bottom:1px solid #e2e8f0"><td style="padding:12px 14px;font-size:14px"><strong>USMS Dwarka</strong></td><td style="padding:12px 14px;text-align:center;font-size:14px">~220</td><td style="padding:12px 14px;text-align:center;font-size:14px">~180</td></tr>
-      <tr style="border-bottom:1px solid #e2e8f0;background:#f8faff"><td style="padding:12px 14px;font-size:14px">MAIMS Rohini</td><td style="padding:12px 14px;text-align:center;font-size:14px">~200</td><td style="padding:12px 14px;text-align:center;font-size:14px">~150</td></tr>
-      <tr style="border-bottom:1px solid #e2e8f0"><td style="padding:12px 14px;font-size:14px">DIAS Rohini</td><td style="padding:12px 14px;text-align:center;font-size:14px">~190</td><td style="padding:12px 14px;text-align:center;font-size:14px">~140</td></tr>
-    </tbody>
-  </table>
-  </div>
-
-  <!-- ===== MBA Cutoff Round 3 (CAT) ===== -->
-  <h2>IPU MBA Cutoff 2025 (Round 3 – Final) — CAT Percentile</h2>
-  <p>Round 3 cutoffs relax significantly as students vacate seats to join IIMs, XLRI, or other top B-schools. This round offers great opportunities for students in the 25–45 CAT percentile range.</p>
-
-  <div style="overflow-x:auto;margin:20px 0">
-  <table style="width:100%;border-collapse:collapse;min-width:500px">
-    <thead>
-      <tr style="background:#0d1b6e;color:#fff">
-        <th style="padding:12px 14px;text-align:left;font-size:14px">College</th>
-        <th style="padding:12px 14px;text-align:center;font-size:14px">Opening CAT %ile</th>
-        <th style="padding:12px 14px;text-align:center;font-size:14px">Closing CAT %ile</th>
-      </tr>
-    </thead>
-    <tbody>
-      <tr style="border-bottom:1px solid #e2e8f0"><td style="padding:12px 14px;font-size:14px">USMS Dwarka</td><td style="padding:12px 14px;text-align:center;font-size:14px">~65</td><td style="padding:12px 14px;text-align:center;font-size:14px">~45</td></tr>
-      <tr style="border-bottom:1px solid #e2e8f0;background:#f8faff"><td style="padding:12px 14px;font-size:14px">MAIMS Rohini</td><td style="padding:12px 14px;text-align:center;font-size:14px">~55</td><td style="padding:12px 14px;text-align:center;font-size:14px">~35</td></tr>
-      <tr style="border-bottom:1px solid #e2e8f0"><td style="padding:12px 14px;font-size:14px">DIAS Rohini</td><td style="padding:12px 14px;text-align:center;font-size:14px">~50</td><td style="padding:12px 14px;text-align:center;font-size:14px">~30</td></tr>
-      <tr style="border-bottom:1px solid #e2e8f0;background:#f8faff"><td style="padding:12px 14px;font-size:14px">JIMS Rohini</td><td style="padding:12px 14px;text-align:center;font-size:14px">~45</td><td style="padding:12px 14px;text-align:center;font-size:14px">~25</td></tr>
-      <tr style="border-bottom:1px solid #e2e8f0"><td style="padding:12px 14px;font-size:14px">MABS Rohini (PGDM)</td><td style="padding:12px 14px;text-align:center;font-size:14px">~50</td><td style="padding:12px 14px;text-align:center;font-size:14px">~30</td></tr>
-    </tbody>
-  </table>
-  </div>
-
-  <!-- ===== Round 3 CMAT Cutoff ===== -->
-  <h2>IPU MBA Cutoff 2025 (Round 3 – Final) — CMAT Score</h2>
-
-  <div style="overflow-x:auto;margin:20px 0">
-  <table style="width:100%;border-collapse:collapse;min-width:500px">
-    <thead>
-      <tr style="background:#0d1b6e;color:#fff">
-        <th style="padding:12px 14px;text-align:left;font-size:14px">College</th>
-        <th style="padding:12px 14px;text-align:center;font-size:14px">Opening CMAT Score</th>
-        <th style="padding:12px 14px;text-align:center;font-size:14px">Closing CMAT Score</th>
-      </tr>
-    </thead>
-    <tbody>
-      <tr style="border-bottom:1px solid #e2e8f0"><td style="padding:12px 14px;font-size:14px">USMS Dwarka</td><td style="padding:12px 14px;text-align:center;font-size:14px">~200</td><td style="padding:12px 14px;text-align:center;font-size:14px">~160</td></tr>
-      <tr style="border-bottom:1px solid #e2e8f0;background:#f8faff"><td style="padding:12px 14px;font-size:14px">MAIMS Rohini</td><td style="padding:12px 14px;text-align:center;font-size:14px">~180</td><td style="padding:12px 14px;text-align:center;font-size:14px">~130</td></tr>
-      <tr style="border-bottom:1px solid #e2e8f0"><td style="padding:12px 14px;font-size:14px">DIAS Rohini</td><td style="padding:12px 14px;text-align:center;font-size:14px">~170</td><td style="padding:12px 14px;text-align:center;font-size:14px">~120</td></tr>
-    </tbody>
-  </table>
-  </div>
+<h2>What CAT or CMAT Score Do You Need?</h2>
+  <p>GGSIPU does not publish a CAT percentile or CMAT score cutoff for MBA, so we do not quote one. What the official lists show is this:</p>
+  <ul>
+    <li><strong>USMS and MAIT:</strong> both had a closing rank in 2025, so your rank decides.</li>
+    <li><strong>Most other colleges:</strong> no closing rank was published in 2025. The 2026 list below shows how many seats each college still had after the online rounds.</li>
+    <li><strong>Past ranks are a guide only.</strong> They do not promise a seat in the next cycle.</li>
+  </ul>
 
   <!-- ===== How to Use MBA Cutoff Data ===== -->
   <h2>How to Use MBA Cutoff Data for 2027 Admission</h2>
   <p>Understanding cutoff patterns helps you make smart choices during IPU MBA counselling:</p>
   <ul>
-    <li><strong>Compare your CAT/CMAT score</strong> against the closing cutoff of each college. If your score is above the Round 1 closing cutoff, you are likely to get admission in the first round itself.</li>
-    <li><strong>Choose between CAT and CMAT:</strong> If you have both scores, apply through whichever gives you a better chance. Some colleges accept both; check the notification carefully.</li>
-    <li><strong>Target Round 3 cutoffs:</strong> MBA seats see significant vacancies in later rounds as toppers leave for IIMs and other B-schools.</li>
-    <li><strong>Consider PGDM vs MBA:</strong> Some IPU colleges offer PGDM (like MABS) which is AICTE-approved but not a university degree. Check accreditation before applying.</li>
-    <li><strong>Fill choices strategically:</strong> List USMS as first choice, followed by MAIMS, DIAS, JIMS in order of preference.</li>
+    <li><strong>Compare your CAT/CMAT rank</strong> with the official closing rank of USMS or MAIT. Other colleges had no published closing rank in 2025.</li>
+    <li><strong>If you have both CAT and CMAT scores,</strong> check the notice for each round to see which score it uses.</li>
+    <li><strong>Stay registered for later rounds:</strong> many colleges still had seats after the online rounds in 2026.</li>
+    <li><strong>MBA or PGDM:</strong> a PGDM is an AICTE-approved diploma, not an IPU degree. See <a href="/mba-vs-pgdm.php">MBA vs PGDM</a>.</li>
+    <li><strong>Fill choices strategically:</strong> List colleges in the order you would actually join them. USMS, MAIT and MSI had two or fewer general MBA seats left in September 2026, so do not count on them being open late.</li>
   </ul>
   <p>Need help with MBA college prediction? Call <a href="tel:+919899991342" style="color:#1a3a9c;font-weight:600">9899991342</a> for free expert guidance on IPU MBA admission.</p>
 
-  <!-- ===== Factors Affecting MBA Cutoff ===== -->
-  <h2>Factors Affecting IPU MBA Cutoff</h2>
-  <ul>
-    <li><strong>CAT/CMAT difficulty:</strong> Easier exams lead to higher scores and tighter cutoffs.</li>
-    <li><strong>Category:</strong> General (OPNO), OBC, SC, ST, EWS have separate cutoffs.</li>
-    <li><strong>Delhi vs Outside Delhi:</strong> Delhi quota has more seats and significantly more relaxed cutoffs.</li>
-    <li><strong>USMS brand value:</strong> USMS has the lowest fees and highest reputation, creating a wide gap between its cutoff and affiliated colleges.</li>
-    <li><strong>IIM results:</strong> When IIM results come out, many students vacate IPU MBA seats, causing significant drops in later round cutoffs.</li>
-    <li><strong>Work experience:</strong> While not a cutoff factor, colleges may consider work experience during the admission process beyond the score.</li>
-  </ul>
-
-  <!-- ===== Important Notes ===== -->
-  <h2>Important Notes</h2>
-  <div style="background:#fff8e1;border:1px solid #f59e0b;border-radius:8px;padding:20px;margin:20px 0">
-    <ul style="margin:0;padding-left:18px">
-      <li style="margin-bottom:10px">These are <strong>approximate figures</strong> based on official GGSIPU data. For exact cutoffs, refer to the official portal.</li>
-      <li style="margin-bottom:10px">Official cutoff data: <a href="https://ipu.admissions.nic.in/create-cut-off-2025-2026/" target="_blank" rel="noopener" style="color:#1a3a9c;font-weight:600">ipu.admissions.nic.in/create-cut-off-2025-2026/</a></li>
-      <li style="margin-bottom:10px">Cutoff data is approximate and based on official GGSIPU records. Always verify from the official portal.</li>
-      <li style="margin-bottom:0">For personalized college prediction and counselling strategy, call <a href="tel:+919899991342" style="color:#1a3a9c;font-weight:600">9899991342</a>.</li>
-    </ul>
-  </div>
-
   <!-- ===== 2026 vacancies (official, 12.09.2026) ===== -->
-<?php require_once __DIR__ . '/include/components/mba-tables.php'; ?>
   <h2>2026: vacancies (no closing-rank list located)</h2>
   <p>For the 2026-27 admissions we could not locate published MBA closing ranks in GGSIPU's notices. What it did publish is the list of MBA (CET Code-101) seats still vacant on 12.09.2026, after all the online rounds. The 24 rows below add up to <strong>632 vacant seats</strong>. A college with many vacant seats ran out of applicants before it ran out of seats, so it had no closing rank in practice; the colleges near zero are the ones that actually filled.</p>
 <?php mba_vacancy_table(); ?>
@@ -219,11 +119,11 @@ include __DIR__ . '/include/components/page-hero.php';
 <!-- FAQ Section -->
 <?php
 $faqs = [
-  ['question' => 'What CAT percentile is needed for MBA at USMS IPU?', 'answer' => 'USMS Dwarka typically requires a CAT percentile of 55+ in Round 1 for MBA (General category, Delhi quota). In Round 3, the cutoff may relax to around 45 percentile. For updated prediction based on your score, call <a href="tel:+919899991342">9899991342</a>.'],
-  ['question' => 'Does IPU accept both CAT and CMAT scores for MBA?', 'answer' => 'Yes, IPU accepts both CAT and CMAT scores for MBA admission. Students can apply through either exam. CMAT is generally considered easier and is preferred by students who find CAT too competitive. Check the latest IPU notification for accepted exams.'],
-  ['question' => 'Which is the best MBA college under IPU?', 'answer' => 'USMS (University School of Management Studies) Dwarka is the top MBA college under IPU, being a university department with the lowest fees and strong placements. Among affiliated colleges, MAIMS Rohini and DIAS Rohini are highly ranked.'],
-  ['question' => 'What is the MBA fee at IPU colleges?', 'answer' => 'MBA fees at IPU affiliated colleges typically range from Rs 1.5-3 lakh per year. USMS, being a university department, has significantly lower fees of around Rs 50,000-70,000 per year. Exact fees vary by college and are updated annually.'],
-  ['question' => 'Can I get MBA at IPU with a CAT percentile of 40?', 'answer' => 'With a CAT percentile of 40 (Delhi quota, General category), you can target colleges like DIAS and JIMS in Round 3. Alternatively, apply through CMAT where a score of 150+ can secure admission at mid-tier colleges. Call <a href="tel:+919899991342">9899991342</a> for guidance.']
+  ['question' => 'What CAT percentile is needed for MBA at USMS IPU?', 'answer' => 'GGSIPU publishes closing ranks, not percentiles. In 2025 the closing CAT rank at USMS was 371 for MBA, 702 for MBA (Analytics) and 560 for MBA (Financial Analysis). Past ranks do not promise a seat next year.'],
+  ['question' => 'Does IPU accept both CAT and CMAT scores for MBA?', 'answer' => 'Yes. In the 2026-27 cycle GGSIPU used CAT, CMAT and IPU CET scores, with CUET PG used last for remaining seats. The 2027-28 routes will be confirmed in the GGSIPU brochure.'],
+  ['question' => 'Which is the best MBA college under IPU?', 'answer' => 'USMS Dwarka, the university\'s own management school, is the usual first choice. Among affiliated colleges, MAIT and MSI were nearly full or full in 2026: 2 and 0 general MBA seats were vacant on 12.09.2026.'],
+  ['question' => 'What is the MBA fee at IPU colleges?', 'answer' => 'USMS tuition is Rs 1,93,600 per year for the 2026-27 batch (PG Brochure 2026-27). Each affiliated college charges the fee fixed for it by the 6th SFRC notification dated 14.07.2025.'],
+  ['question' => 'Can I get MBA at IPU with a CAT percentile of 40?', 'answer' => 'It may be possible at colleges where seats stay open, but nobody can promise it. After the online rounds in 2026, 632 MBA seats were still vacant on 12.09.2026. USMS, MAIT and MSI were full or nearly full. Call <a href="tel:+919899991342">9899991342</a> to discuss your score.']
 ];
 include 'include/components/faq-section.php';
 ?>

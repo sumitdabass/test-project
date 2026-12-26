@@ -139,8 +139,8 @@ include 'include/components/faq-section.php';
 
 <?php
 $related_pages = [
-  ['title' => 'MAIMS College Profile', 'url' => '/maims-admission.php', 'desc' => 'BBA, MBA, law and media courses at MAIMS Rohini'],
-  ['title' => 'JIMS College Profile', 'url' => '/jims-admission.php', 'desc' => 'BBA, BCA, MBA & PGDM at JIMS Rohini'],
+  ['title' => 'MAIMS College Profile', 'url' => '/maims-admission.php', 'desc' => 'BBA, law and media courses at MAIMS Rohini'],
+  ['title' => 'JIMS College Profile', 'url' => '/jims-admission.php', 'desc' => 'BBA, BCA & PGDM at JIMS Rohini'],
   ['title' => 'DIAS College Profile', 'url' => '/dias-admission.php', 'desc' => 'NAAC-accredited MBA, BBA & BCA in Rohini'],
 ];
 include 'include/components/related-pages.php';
