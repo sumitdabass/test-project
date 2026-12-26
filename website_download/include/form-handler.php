@@ -15,6 +15,7 @@ require_once __DIR__ . '/helpers/phone.php';
 require_once __DIR__ . '/helpers/lead-fallback.php';
 require_once __DIR__ . '/helpers/form-gates.php';
 require_once __DIR__ . '/helpers/tracking.php';
+require_once __DIR__ . '/helpers/lead-sheet.php';
 // Ensure webp_img()/responsive_img() are defined for pages that call them.
 // Bridge until the Phase-2 base-head.php (which also include_once's this) ships; include_once dedupes.
 require_once __DIR__ . '/image-helper.php';
@@ -131,31 +132,26 @@ if ($_SERVER['REQUEST_METHOD'] === 'POST') {
         $headers .= "X-Priority: 1\r\n";
 
         // Send email
-        mail($to, $subject, $body, $headers);
+        $mail_ok = mail($to, $subject, $body, $headers);
 
-        // Send to Google Sheets
-        $sheets_data = json_encode(ipu_sheet_safe_row([
-            'name'     => $name,
-            'email'    => $email,
-            'phone'    => $phone,
-            'course'   => $course,
-            'source'   => $utm_source,
-            'medium'   => $utm_medium,
-            'campaign' => $utm_campaign,
-            'page'     => $page_url,
+        // Send to the owner's Google Sheet (URL + key: include/.private/lead-sheet.json)
+        $sheet_ok = ipu_send_lead_to_sheet(ipu_sheet_safe_row([
+            'name'   => $name,
+            'email'  => $email,
+            'phone'  => $phone,
+            'course' => $course,
+            'page'   => $page_url,
         ] + $tracking));   // formula-injection guard: Sheet only, the mail keeps the raw values
 
-        $ch = curl_init('https://script.google.com/macros/s/AKfycbz_8geQQfgTGW5FT6kVahb7KeVGh0EGyIBzKvwcISjqA0ZN7GhALp9jXqTGN0iqiQaQvw/exec');
-        curl_setopt_array($ch, [
-            CURLOPT_POST           => true,
-            CURLOPT_POSTFIELDS     => $sheets_data,
-            CURLOPT_HTTPHEADER     => ['Content-Type: application/json'],
-            CURLOPT_RETURNTRANSFER => true,
-            CURLOPT_TIMEOUT        => 5,
-            CURLOPT_FOLLOWLOCATION => true,
-        ]);
-        curl_exec($ch);
-        curl_close($ch);
+        // If EITHER delivery channel failed, persist the full lead so it is recoverable.
+        if (!$mail_ok || !$sheet_ok) {
+            lead_fallback_save([
+                'name' => $name, 'phone' => $phone, 'email' => $email,
+                'course' => $course, 'source' => $page_url,
+            ] + $tracking + [
+                'mail_ok' => (bool)$mail_ok, 'sheet_ok' => $sheet_ok,
+            ], 'delivery_failure');
+        }
 
         // Store for enhanced conversions on thank-you page
         $_SESSION['enh_email'] = $email;

@@ -110,7 +110,10 @@ def test_converted_page_invariants(server, page):
         assert "100,000+" in html and "Est. 1998" in html
     texts, links = core_view(html, drop_trust=new_strip)
     assert texts == b["core"]["texts"], _first_diff(b["core"]["texts"], texts)
-    assert links == b["core"]["links"], _first_diff(b["core"]["links"], links)
+    # the app.js ?v= cache-buster changes with every app.js release and is not page content
+    nov = lambda ls: [re.sub(r"(/assets/js/app\.js)\?v=\d+", r"\1", l) for l in ls]
+    links, base_links = nov(links), nov(b["core"]["links"])
+    assert links == base_links, _first_diff(base_links, links)
     # structure the design promises: CTA card present once; the form comes after the first section's heading
     assert html.count('class="ipu-cta-card"') == 1 and html.count("cta-strip") == 0 or html.count('class="ipu-cta-card"') == 1
     intro = body[body.index('<div class="ipu-body__intro">'):body.index('<div class="ipu-body__aside">')]

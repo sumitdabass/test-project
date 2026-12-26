@@ -165,4 +165,7 @@ def test_website_changes_since_phase1_ref_are_only_the_merge():
     out = subprocess.run(["git", "diff", "--name-only", phase1_ref(), "--", "website_download/"], cwd=ROOT,
                          capture_output=True, text=True, check=True).stdout
     changed = {l[len("website_download/"):] for l in out.splitlines()}
-    assert changed <= MERGE_FILES, changed - MERGE_FILES
+    # Owner-requested lead Sheet switch (2026-12-26), separate from the merge
+    lead_sheet = {"sendemail.php", "include/form-handler.php", "include/helpers/lead-sheet.php",
+                  "include/base-footer.php", "include/templates/paid-lander.php"}   # app.js cache version
+    assert changed <= MERGE_FILES | lead_sheet, changed - MERGE_FILES - lead_sheet

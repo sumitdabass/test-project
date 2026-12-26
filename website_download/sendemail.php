@@ -14,6 +14,7 @@ require_once __DIR__ . '/include/helpers/phone.php';
 require_once __DIR__ . '/include/helpers/lead-fallback.php';
 require_once __DIR__ . '/include/helpers/form-gates.php';
 require_once __DIR__ . '/include/helpers/tracking.php';
+require_once __DIR__ . '/include/helpers/lead-sheet.php';
 ob_start();
 if (session_status() === PHP_SESSION_NONE) { session_cache_limiter('public'); session_cache_expire(30); session_start(); }
 
@@ -146,32 +147,14 @@ if ($_SERVER["REQUEST_METHOD"] == "POST") {
 
     $mail_ok = mail($to, $subject, $message, $headers);
 
-    // Send to Google Sheet
-    $url = "https://script.google.com/macros/s/AKfycbz_8geQQfgTGW5FT6kVahb7KeVGh0EGyIBzKvwcISjqA0ZN7GhALp9jXqTGN0iqiQaQvw/exec";
-    $data = json_encode(ipu_sheet_safe_row([
-        'name'    => $name,
-        'email'   => $email,
-        'phone'   => $phone,
-        'course'  => $course,
-        'city'    => 'Website',
-        'message' => $page_url,
-        'source'  => 'ipu.co.in',
+    // Send to the owner's Google Sheet (URL + key: include/.private/lead-sheet.json)
+    $sheet_ok = ipu_send_lead_to_sheet(ipu_sheet_safe_row([
+        'name'   => $name,
+        'email'  => $email,
+        'phone'  => $phone,
+        'course' => $course,
+        'page'   => $page_url,
     ] + $tracking));   // formula-injection guard: Sheet only, the mail keeps the raw values
-
-    $ch = curl_init($url);
-    curl_setopt_array($ch, [
-        CURLOPT_POST           => true,
-        CURLOPT_POSTFIELDS     => $data,
-        CURLOPT_HTTPHEADER     => ['Content-Type: application/json'],
-        CURLOPT_RETURNTRANSFER => true,
-        CURLOPT_TIMEOUT        => 5,
-        CURLOPT_FOLLOWLOCATION => true,
-    ]);
-    $sheet_resp = curl_exec($ch);
-    $sheet_code = curl_getinfo($ch, CURLINFO_HTTP_CODE);
-    $sheet_err  = curl_errno($ch);
-    curl_close($ch);
-    $sheet_ok = ($sheet_err === 0 && $sheet_code >= 200 && $sheet_code < 400);
 
     // If EITHER delivery channel failed, persist the full lead so it is recoverable.
     if (!$mail_ok || !$sheet_ok) {
@@ -179,7 +162,7 @@ if ($_SERVER["REQUEST_METHOD"] == "POST") {
             'name' => $name, 'phone' => $phone, 'email' => $email,
             'course' => $course, 'source' => $page_url,
         ] + $tracking + [
-            'mail_ok' => (bool)$mail_ok, 'sheet_ok' => $sheet_ok, 'sheet_code' => $sheet_code,
+            'mail_ok' => (bool)$mail_ok, 'sheet_ok' => $sheet_ok,
         ], 'delivery_failure');
     }
 
