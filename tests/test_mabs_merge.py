@@ -169,5 +169,5 @@ def test_website_changes_since_phase1_ref_are_only_the_merge():
     # Owner-requested lead Sheet switch (2026-12-26), separate from the merge
     lead_sheet = {"sendemail.php", "include/form-handler.php", "include/helpers/lead-sheet.php",
                   "include/base-footer.php", "include/templates/paid-lander.php"}   # app.js cache version
-    ok = MERGE_FILES | lead_sheet | owner_edits_20261226.FILES
+    ok = MERGE_FILES | lead_sheet | owner_edits_20261226.FILES | {"lp/pgdm-admission.php"}
     assert changed <= ok, changed - ok

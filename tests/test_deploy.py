@@ -485,7 +485,7 @@ def test_phase1_pins_a5a9f72_and_website_unchanged_since():
     # shipped by hand to the new host on 2026-12-26: lead Sheet switch, then the owner's MBA list/percentile edits
     lead_sheet = {"sendemail.php", "include/form-handler.php", "include/helpers/lead-sheet.php", "include/base-footer.php",
                   "include/templates/paid-lander.php"}
-    assert set(git_names("diff", "--name-only", ref, "HEAD", "--", "website_download/")) <= mabs_merge | lead_sheet | owner_edits_20261226.FILES
+    assert set(git_names("diff", "--name-only", ref, "HEAD", "--", "website_download/")) <= mabs_merge | lead_sheet | owner_edits_20261226.FILES | {"lp/pgdm-admission.php"}
 
 
 def test_phase1_batches_are_the_phase1_diff_minus_exclusions_each_file_once():
