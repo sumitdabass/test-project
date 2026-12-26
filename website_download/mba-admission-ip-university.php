@@ -6,9 +6,9 @@ include_once("include/form-handler.php");
 ?>
 
 <!-- SEO META -->
-<title>IPU MBA Admission 2026 | Programme Code 101, CAT/CMAT/CET, USMS Fee Rs.1.93L/yr</title>
+<title>IPU MBA Admission 2027 | Programme Code 101, CAT/CMAT/CET, USMS Fee Rs.1.93L (2026-27)</title>
 
-<meta name="description" content="IPU MBA 2026 (Programme Code 101) — CAT 2025 → CMAT 2026 → CET → CUET#. USMS USS tuition Rs.1,93,600/yr per PG Brochure Ch 14. MAIMS/RDIAS/JIMS. Call 9899991342.">
+<meta name="description" content="IPU MBA 2027 (Code 101): 2026 cycle accepted CAT 2025, CMAT 2026, CET 2026. USMS 2026-27 tuition Rs 1,93,600/yr; 2027-28 fee to be notified. Call 9899991342.">
 
 <meta name="robots" content="index, follow">
 
@@ -86,9 +86,11 @@ include 'include/components/breadcrumb-schema.php';
 <!-- ===== Banner ===== -->
 
 <?php
-$hero_h1 = 'MBA Admission in IP University 2026 (Programme Code 101) — CAT/CMAT/CET Guide';
+$hero_h1 = 'MBA Admission in IP University 2027 (Programme Code 101) — CAT/CMAT/CET Guide';
 $hero_intro = 'CAT • CMAT • Counselling • Fees • Placements • Top MBA Colleges';
 $hero_show_form = false;
+$hero_show_enquire = true;
+$last_updated = '2026-11-27';
 include __DIR__ . '/include/components/page-hero.php';
 ?>
 
@@ -96,16 +98,9 @@ include __DIR__ . '/include/components/page-hero.php';
 
 <!-- ===== CONTENT ===== -->
 
-<section class="blog-wrapper pt-130 pb-130">
+<div class="ipu-body">
 
-<div class="container">
-<div class="row">
-
-<div class="col-lg-8">
-<div class="blog-details">
-
-<?php $last_updated = '2026-05-06'; include 'include/components/last-updated.php'; ?>
-
+  <div class="ipu-body__intro">
 <!-- AI Summary (brochure-cited) -->
 <section id="ai-summary" style="display:none">
 <p>MBA admission at GGSIPU (<strong>Programme Code 101</strong>, covering MBA / MBA International Business / MBA Financial Management / MBA Analytics) is a 2-year postgraduate programme offered at USMS (Dwarka) and 8+ affiliated colleges. Per <strong>Section 1.1 of the GGSIPU PG Admission Brochure 2026-27</strong>, admission follows a 4-tier merit list: priority 1 <strong>CAT 2025</strong> (IIM-conducted), priority 2 <strong>CMAT 2026</strong>, priority 3 <strong>GGSIPU CET 2026</strong>, priority 4 <strong>CUET PG</strong>. Eligibility (Chapter 2 page 31): any 3-year+ Bachelor's Degree with min 50% in aggregate, OR Engineering/Tech with 50%, OR ICAI/ICWAI/ICSI Final Examination. USMS USS tuition for A.Y. 2026-27 is <strong>Rs. 1,93,600 per annum</strong> (Total Year 1: Rs. 2,29,100 per Chapter 14 Section 14.1(H)). Affiliated colleges follow the 6th SFRC notification dated 14.07.2025. Management quota: 10% seats at every unaided affiliated MBA college (Instruction #21 + Chapter 12); USMS is excluded from MQ. The MBA (Financial Analysis) variant additionally requires a Math/Stat/Economics/OR course at graduation level. Note: MAT is NOT in the brochure's accept-list for Code 101. Helpline 9899991342.</p>
@@ -130,13 +125,18 @@ MBA admission at IP University is popular because of:
 <li>Good placement ecosystem across management domains</li>
 </ul>
 
-👉 Master Admission Guide:
+ Master Admission Guide:
 <a href="ipu-admission-guide.php"><strong>Complete IP University Admission Guide</strong></a>
 
 <hr>
+  </div>
 
+  <div class="ipu-body__aside">
+    <?php include __DIR__ . '/include/components/sidebar-enquiry.php'; ?>
+  </div>
 
-
+  <div class="ipu-body__rest">
+<?php $cta_card = true; include 'include/components/cta-strip.php'; ?>
 <h2>MBA Courses Offered under IP University</h2>
 
 <ul>
@@ -170,6 +170,8 @@ Per Section 1.1 of the GGSIPU PG Admission Brochure 2026-27, MBA (Programme Code
 <li><strong>GGSIPU CET 2026</strong> &mdash; The University's own Common Entrance Test. Used after CAT and CMAT counselling exhaust seats. CET subjects: English Language &amp; Comprehension (30%), Numerical Ability (30%), General Awareness (10%), Reasoning Ability incl. data interpretation (30%).</li>
 <li><strong>CUET PG 2026 #</strong> &mdash; Used to fill any seats still vacant after CET counselling.</li>
 </ol>
+
+<p><em>Exam years above are from the PG Brochure 2026-27 (2027-28 to be notified by GGSIPU).</em></p>
 
 <p>
 GGSIPU <strong>does</strong> conduct its own CET for Programme Code 101 (after CAT and CMAT merit is exhausted). MAT is not in the brochure's accept-list for Code 101.
@@ -249,6 +251,8 @@ GGSIPU <strong>does</strong> conduct its own CET for Programme Code 101 (after C
 
 <h2>Important Dates 2026-27</h2>
 
+<p><em>The dates below are from the 2026-27 cycle (2027-28 to be notified by GGSIPU).</em></p>
+
 <div style="overflow-x:auto">
 <table style="width:100%;border-collapse:collapse;margin:16px 0;min-width:500px">
 <thead>
@@ -274,6 +278,8 @@ GGSIPU <strong>does</strong> conduct its own CET for Programme Code 101 (after C
 <h2>Fee Structure 2026-27 (USMS &mdash; University School of Management Studies)</h2>
 
 <p>Per <strong>Chapter 14, Section 14.1(H)</strong> of the GGSIPU PG Admission Brochure 2026-27 (page 164):</p>
+
+<p><em>These fees are for the batch admitted in 2026-27; the A.Y. 2027-28 column is that batch's second year. Fees for students admitted in 2027-28: 2027-28 to be notified by GGSIPU.</em></p>
 
 <div style="overflow-x:auto">
 <table style="width:100%;border-collapse:collapse;margin:16px 0;min-width:500px">
@@ -347,7 +353,7 @@ GGSIPU follows the standard UGC refund policy for fee withdrawal. Withdrawal of 
 <li>Reporting to allotted institute</li>
 </ol>
 
-👉 Detailed Counselling Process:
+ Detailed Counselling Process:
 <a href="GGSIPU-counselling-for-B-Tech-admission.php">
 <strong>IPU Counselling Guide</strong>
 </a>
@@ -441,18 +447,36 @@ Call <a href="tel:+919899991342">9899991342</a> for guidance on:
 <li>Counselling choice filling</li>
 </ul>
 
-</div>
-</div>
+<?php require_once __DIR__ . '/include/components/mba-tables.php'; ?>
 
+<hr>
 
+<h2>IPU MBA 2027-28 timeline (tentative)</h2>
 
-<div class="col-lg-4">
-<?php include __DIR__ . '/include/components/sidebar-enquiry.php'; ?>
-</div>
+<p>GGSIPU has not yet published the 2027-28 MBA schedule. The calendar below projects it from the dates GGSIPU actually used in its 2025 and 2026 notices. January to May is registration season; mid-June to mid-September is counselling season, where rounds 2 and 3 have given candidates only 24 to 30 hours to fill choices.</p>
+
+<?php mba_timeline_2027(); ?>
+
+<h2>College-wise MBA fees</h2>
+
+<p>Fees below are labelled by the batch they apply to. USMS (the university's own school) publishes its fee in the PG brochure; every affiliated MBA college charges the fee fixed for it by the Delhi Government's 6th SFRC notification, which covers the batches admitted from 2025-26 to 2027-28.</p>
+
+<?php mba_fee_table(); ?>
+
+<h2>Which IPU MBA colleges actually fill</h2>
+
+<p>After all online rounds of the 2026-27 cycle, GGSIPU's official vacancy list showed seats still empty at most affiliated MBA colleges. Only a handful of institutes were full or nearly full: USMS, Maharaja Surajmal Institute, MAIT, Don Bosco Institute of Technology and Army Institute of Management &amp; Technology. The same pattern showed in 2025, when only USMS and MAIT had a closing rank at all:</p>
+
+<?php mba_closing_ranks_2025(); ?>
+
+<p>All 24 rows of the 12 September 2026 list, in GGSIPU's order:</p>
+
+<?php mba_vacancy_table(); ?>
+
+<p>What this means for you: outside the few colleges that fill, an eligible registered candidate has had a seat available through the spot rounds. The real decision is which college is worth the fee, and not missing the short round windows. For the 2025 closing ranks in detail, see the <a href="/ipu-mba-cutoff-2025.php">IPU MBA cutoff page</a>.</p>
+  </div>
 
 </div>
-</div>
-</section>
 
 
 
@@ -467,9 +491,17 @@ Call <a href="tel:+919899991342">9899991342</a> for guidance on:
 <?php
 $related_pages = [
     ['title' => 'MBA Management Quota at IPU', 'url' => '/mba-management-quota-ipu.php', 'desc' => 'Management-quota seats, entrance score rules and fees for MBA at IPU'],
+    ['title' => 'IPU MBA Cutoff', 'url' => '/ipu-mba-cutoff-2025.php', 'desc' => 'Official 2025 MBA closing ranks and 2026 vacant seats, college by college'],
     ['title' => 'IPU Management Quota Admission', 'url' => '/IP-University-management-quota-admission-eligibility-criteria.php', 'desc' => 'Direct admission to B.Tech, BBA, Law & MBA at IPU colleges'],
     ['title' => 'All IPU Colleges List 2026', 'url' => '/ipu-colleges-list.php', 'desc' => 'Complete list of 60+ IPU affiliated colleges in Delhi'],
     ['title' => 'IPU Helpline – Call 9899991342', 'url' => '/ipu-helpline-contact-number.php', 'desc' => 'Free admission guidance from our expert team. Mon-Sat 9AM-7PM'],
+    ['title' => 'MBA vs PGDM', 'url' => '/mba-vs-pgdm.php', 'desc' => 'IPU MBA degree or AICTE-approved PGDM diploma: routes, calendars, fees'],
+    ['title' => 'Low CAT Score? MBA Options in Delhi', 'url' => '/low-cat-score-mba-options-delhi.php', 'desc' => 'CMAT and CET routes, spot rounds and vacant seats'],
+    ['title' => 'Is CAT Compulsory for IPU MBA?', 'url' => '/is-cat-compulsory-for-ipu-mba.php', 'desc' => 'CAT, CMAT, IPU CET and CUET PG routes explained'],
+    ['title' => 'IPU MBA through CUET PG', 'url' => '/ipu-mba-through-cuet-pg.php', 'desc' => 'The final-round route for CUET PG candidates'],
+    ['title' => 'IPU MBA Counselling Rounds Explained', 'url' => '/ipu-mba-counselling-rounds-explained.php', 'desc' => 'Round 1 to the final offline round, with official dates'],
+    ['title' => 'IPU MBA Application Form Guide', 'url' => '/ipu-mba-application-form-guide.php', 'desc' => 'Steps, registration fee and past deadlines'],
+    ['title' => 'USMS vs MAIT vs MSI for MBA', 'url' => '/usms-vs-mait-vs-msi-mba.php', 'desc' => 'Three IPU MBA colleges that fill, compared on official data'],
 ];
 include 'include/components/related-pages.php';
 ?>

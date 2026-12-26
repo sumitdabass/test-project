@@ -1,18 +1,29 @@
 <?php
 ob_start();
-if (session_status() === PHP_SESSION_NONE) { session_cache_limiter('public'); session_cache_expire(30); session_start(); }
+// nocache: a cached copy must never re-fire (or swallow) the conversion, independent of .htaccess.
+if (session_status() === PHP_SESSION_NONE) { session_cache_limiter('nocache'); session_start(); }
 include_once("include/base-head.php");
 
-$email = $_SESSION['enh_email'] ?? '';
-$phone = $_SESSION['enh_phone'] ?? '';
+// Conversion fires only for a real lead: the one-shot session flag set by sendemail.php /
+// include/form-handler.php just before redirecting here. src is NOT required: a double-tapped
+// submit lands the browser on the second POST's plain /thank-you.php redirect, and the lead must
+// still count once. The flag is consumed immediately so a reload, bookmark or shared
+// ?src=submit link never re-fires the conversion.
+$ty_real_lead = !empty($_SESSION['lead_ok']);
+unset($_SESSION['lead_ok']);
+
+$email = $ty_real_lead ? ($_SESSION['enh_email'] ?? '') : '';
+$phone = $ty_real_lead ? ($_SESSION['enh_phone'] ?? '') : '';
 
 unset($_SESSION['enh_email'], $_SESSION['enh_phone']);
+
+// Enhanced conversions (spec G6): hashed server-side, phone as E.164 (+91XXXXXXXXXX), email
+// trimmed + lower-cased. Hashing here (not in the browser) puts the data on the same
+// form_submission push the Ads form tag fires on, and keeps plaintext PII out of the page.
+require_once __DIR__ . '/include/helpers/tracking.php';
+$ty_user_data = $ty_real_lead ? ipu_enhanced_user_data((string)$email, (string)$phone) : [];
+$ty_user_data_json = $ty_user_data ? json_encode($ty_user_data, JSON_HEX_TAG | JSON_HEX_APOS | JSON_HEX_QUOT | JSON_HEX_AMP) : '';
 ?>
-<!DOCTYPE html>
-<html lang="en">
-<head>
-<meta charset="UTF-8">
-<meta name="viewport" content="width=device-width, initial-scale=1.0">
 
 <title>Thank You – Enquiry Received | IPU Admission 2026 Helpline</title>
 <meta name="description" content="Your IPU admission enquiry has been received. Call 9899991342 now for instant guidance on B.Tech, MBA, Law, BBA & more under IP University 2026.">
@@ -318,9 +329,9 @@ unset($_SESSION['enh_email'], $_SESSION['enh_phone']);
 }
 </style>
 
-<!-- Conversion tracked via GTM on thank-you pageview — gated on success flag so honeypot/dedup redirects don't inflate counts -->
-<?php if (($_GET['src'] ?? '') === 'submit'): ?>
-<script>window.dataLayer = window.dataLayer || []; dataLayer.push({'event': 'form_submission', 'page_type': 'thank-you'});</script>
+<!-- Conversion tracked via GTM on thank-you pageview — gated on src=submit + one-shot session flag so honeypot/dedup redirects and reloads don't inflate counts -->
+<?php if ($ty_real_lead): ?>
+<script>window.dataLayer = window.dataLayer || []; dataLayer.push({'event': 'form_submission', 'page_type': 'thank-you'<?php if ($ty_user_data_json !== ''): ?>, 'enhanced_conversion_user_data': <?= $ty_user_data_json ?><?php endif; ?>});</script>
 <?php endif; ?>
 </head>
 <body>
@@ -334,16 +345,16 @@ unset($_SESSION['enh_email'], $_SESSION['enh_phone']);
 <section class="ty-hero">
   <div class="ty-check">&#10003;</div>
   <h1>Enquiry Received!</h1>
-  <p>We've got your details. Our expert will reach you within 2 hours.</p>
+  <p>We've got your details. Our team will call you back during office hours (Mon–Sat, 9 AM–7 PM).</p>
 </section>
 
 <!-- ===== URGENT CALL BOX ===== -->
 <div class="container">
   <div class="ty-call-box">
-    <span class="ty-call-badge">&#9679; Lines Open Now</span>
+    <span class="ty-call-badge">&#9679; Free Helpline · Mon–Sat 9 AM–7 PM</span>
     <h2>Don't Wait — Call Us Right Now</h2>
     <p>Get <strong>instant answers</strong> on seat availability, cutoffs &amp; counselling steps. Our experts are available <strong>Mon–Sat, 9AM–7PM</strong>.</p>
-    <a href="tel:+919899991342" class="ty-call-btn">
+    <a href="tel:+919899991342" class="ty-call-btn" data-cta-src="thankyou">
       <svg width="1em" height="1em" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true" style="vertical-align:-0.125em"><path d="M6.62 10.79a15.05 15.05 0 006.59 6.59l2.2-2.2a1 1 0 011.01-.24 11.36 11.36 0 003.58.57 1 1 0 011 1V20a1 1 0 01-1 1A17 17 0 013 4a1 1 0 011-1h3.5a1 1 0 011 1 11.36 11.36 0 00.57 3.58 1 1 0 01-.25 1.01l-2.2 2.2z"/></svg> 9899991342 — Call Free
     </a>
     <br>
@@ -362,7 +373,7 @@ unset($_SESSION['enh_email'], $_SESSION['enh_phone']);
       <div class="ty-step">
         <div class="ty-step-num">1</div>
         <h4>Expert Assigned</h4>
-        <p>A dedicated expert is assigned to your enquiry within minutes.</p>
+        <p>Your enquiry goes to an admission expert who knows your course.</p>
       </div>
       <div class="ty-step">
         <div class="ty-step-num">2</div>
@@ -376,8 +387,8 @@ unset($_SESSION['enh_email'], $_SESSION['enh_phone']);
       </div>
       <div class="ty-step">
         <div class="ty-step-num">4</div>
-        <h4>Seat Secured</h4>
-        <p>We guide you through counselling till your seat is confirmed.</p>
+        <h4>Clear next steps</h4>
+        <p>You know your eligibility and have a realistic college shortlist to work from.</p>
       </div>
     </div>
   </div>
@@ -451,41 +462,23 @@ unset($_SESSION['enh_email'], $_SESSION['enh_phone']);
     <div class="ty-trust-item"><svg width="1em" height="1em" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true" style="vertical-align:-0.125em"><circle cx="12" cy="12" r="9"/><path d="M8 12l3 3 5-6"/></svg> 100% Free Guidance</div>
     <div class="ty-trust-item"><svg width="1em" height="1em" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true" style="vertical-align:-0.125em"><path d="M12 2L2 7v2h20V7L12 2zM4 11v7H3v2h18v-2h-1v-7h-2v7h-3v-7h-2v7h-2v-7H9v7H6v-7H4z"/></svg> 50+ IPU Colleges Covered</div>
     <div class="ty-trust-item"><svg width="1em" height="1em" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true" style="vertical-align:-0.125em"><path d="M6.62 10.79a15.05 15.05 0 006.59 6.59l2.2-2.2a1 1 0 011.01-.24 11.36 11.36 0 003.58.57 1 1 0 011 1V20a1 1 0 01-1 1A17 17 0 013 4a1 1 0 011-1h3.5a1 1 0 011 1 11.36 11.36 0 00.57 3.58 1 1 0 01-.25 1.01l-2.2 2.2z"/></svg>
-      <a href="tel:+919899991342" style="color:#f9a825;font-weight:700;text-decoration:none;">Call: 9899991342</a>
+      <a href="tel:+919899991342" data-cta-src="thankyou" style="color:#f9a825;font-weight:700;text-decoration:none;">Call: 9899991342</a>
     </div>
   </div>
 </div>
 
 <?php include_once("include/base-footer.php"); ?>
 
-<!-- Enhanced Conversion Tracking -->
-<?php if($email || $phone): ?>
+<!-- Enhanced Conversion Tracking: same hashed user data as on form_submission, kept as its own
+     event for the (paused) user-provided-data tag. No plaintext email/phone in the page. -->
+<?php if ($ty_user_data_json !== ''): ?>
 <script>
-const hashSHA256 = async (data) => {
-  const encoder = new TextEncoder();
-  const buffer = await crypto.subtle.digest('SHA-256', encoder.encode(data.trim().toLowerCase()));
-  return Array.from(new Uint8Array(buffer)).map(b => b.toString(16).padStart(2,'0')).join('');
-};
-(async function () {
-  const email = "<?php echo htmlspecialchars($email); ?>";
-  const phone = "<?php echo htmlspecialchars($phone); ?>";
-  const userData = {};
-  if(email) userData.email = await hashSHA256(email);
-  if(phone) userData.phone_number = await hashSHA256(phone);
-  if(Object.keys(userData).length){
-    // GTM dataLayer push for enhanced conversions — GTM tag listens for this
-    // event and forwards to Google Ads (AW-10900888879/IVcxCLiB87IbEK-6-c0o)
-    // with user_data attached. Replaces direct gtag() calls (gtag.js is not
-    // loaded — only GTM is — so the prior code threw ReferenceError and every
-    // enhanced conversion since the GTM-only migration was lost).
-    window.dataLayer = window.dataLayer || [];
-    dataLayer.push({
-      'event': 'enhanced_conversion',
-      'enhanced_conversion_user_data': userData,
-      'send_to': 'AW-10900888879/IVcxCLiB87IbEK-6-c0o'
-    });
-  }
-})();
+window.dataLayer = window.dataLayer || [];
+dataLayer.push({
+  'event': 'enhanced_conversion',
+  'enhanced_conversion_user_data': <?= $ty_user_data_json ?>,
+  'send_to': 'AW-10900888879/IVcxCLiB87IbEK-6-c0o'
+});
 </script>
 <?php endif; ?>
 

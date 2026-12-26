@@ -9,12 +9,14 @@
 // Generate form timestamp for anti-spam
 if (session_status() === PHP_SESSION_NONE) { session_cache_limiter('public'); session_cache_expire(30); session_start(); }
 $_SESSION['form_loaded_at'] = time();
+require_once __DIR__ . '/helpers/form-gates.php';
+$sidebar_cta_error = ipu_page_form_error($form_error ?? null);
 ?>
 
 <!-- Phone CTA Card -->
 <div style="background:linear-gradient(135deg,#0d1b6e 0%,#1a3a9c 100%);border-radius:12px;padding:24px;text-align:center;margin-bottom:20px">
   <p style="color:rgba(255,255,255,.8);font-size:14px;margin-bottom:4px">Talk to Our Expert Team</p>
-  <a href="tel:+919899991342" style="display:inline-flex;align-items:center;gap:8px;color:#f59e0b;font-size:22px;font-weight:700;text-decoration:none;margin-bottom:8px">
+  <a href="tel:+919899991342" data-cta-src="sidebar" style="display:inline-flex;align-items:center;gap:8px;color:#f59e0b;font-size:22px;font-weight:700;text-decoration:none;margin-bottom:8px">
     <svg width="22" height="22" viewBox="0 0 24 24" fill="#f59e0b"><path d="M6.62 10.79a15.05 15.05 0 006.59 6.59l2.2-2.2a1 1 0 011.01-.24 11.36 11.36 0 003.58.57 1 1 0 011 1V20a1 1 0 01-1 1A17 17 0 013 4a1 1 0 011-1h3.5a1 1 0 011 1 11.36 11.36 0 00.57 3.58 1 1 0 01-.25 1.01l-2.2 2.2z"/></svg>
     9899991342
   </a>
@@ -32,6 +34,7 @@ $_SESSION['form_loaded_at'] = time();
     </div>
 
     <input type="hidden" name="page_url" value="<?= htmlspecialchars($_SERVER['REQUEST_URI'] ?? '', ENT_QUOTES, 'UTF-8') ?>">
+    <?php require_once __DIR__ . '/helpers/tracking.php'; ipu_tracking_inputs(); ?>
 
     <div style="margin-bottom:12px">
       <input type="text" name="name" placeholder="Your Name" required autocomplete="name"
@@ -41,7 +44,7 @@ $_SESSION['form_loaded_at'] = time();
 
     <div style="margin-bottom:12px">
       <input type="tel" name="phone" placeholder="Phone Number" required inputmode="tel" autocomplete="tel"
-             pattern="[6-9][0-9]{9}" maxlength="10"
+             maxlength="20"
              style="width:100%;padding:10px 14px;border:1px solid #e2e8f0;border-radius:8px;font-size:14px;transition:border-color .2s"
              onfocus="this.style.borderColor='#1a3a9c'" onblur="this.style.borderColor='#e2e8f0'">
     </div>
@@ -58,6 +61,7 @@ $_SESSION['form_loaded_at'] = time();
         <option value="">Select Course</option>
         <option value="B.Tech">B.Tech</option>
         <option value="MBA">MBA</option>
+        <option value="PGDM">PGDM</option>
         <option value="BBA">BBA</option>
         <option value="BA LLB">BA LLB (Law)</option>
         <option value="BBA LLB">BBA LLB (Law)</option>
@@ -75,6 +79,9 @@ $_SESSION['form_loaded_at'] = time();
       </select>
     </div>
 
+    <?php if ($sidebar_cta_error !== ''): ?>
+      <div role="alert" style="background:#fef2f2;border:1px solid #fecaca;color:#dc2626;padding:8px 12px;border-radius:6px;font-size:13px;margin-bottom:12px"><?= htmlspecialchars($sidebar_cta_error, ENT_QUOTES, 'UTF-8') ?></div>
+    <?php endif; ?>
     <button type="submit"
             style="width:100%;padding:12px;background:#e65c00;color:#fff;border:none;border-radius:8px;font-size:15px;font-weight:700;cursor:pointer;transition:background .2s"
             onmouseover="this.style.background='#cc5200'" onmouseout="this.style.background='#e65c00'">
@@ -87,6 +94,7 @@ $_SESSION['form_loaded_at'] = time();
   </form>
   <script>
   document.querySelector('.enquiry-form').addEventListener('submit', function(e) {
+    if (e.defaultPrevented) return; // app.js blocked an invalid phone
     var btn = this.querySelector('button[type="submit"]');
     if (btn.disabled) { e.preventDefault(); return false; }
     btn.disabled = true;

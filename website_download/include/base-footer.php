@@ -9,9 +9,7 @@
         <!-- Column 1: About -->
         <div class="col-lg-4 col-md-6 mb-4">
           <h4 style="color:#f59e0b;font-size:18px;margin-bottom:16px">IPU Admission Guide</h4>
-          <p style="color:rgba(255,255,255,.7);font-size:14px;line-height:1.8">
-            ipu.co.in is an independent student guidance platform helping students navigate GGSIPU admissions. Not affiliated with GGSIPU. Official info: <a href="https://ipu.ac.in" target="_blank" rel="noopener" style="color:#f59e0b">ipu.ac.in</a>
-          </p>
+          <p style="color:rgba(255,255,255,.7);font-size:14px;line-height:1.8">ipu.co.in is an independent student guidance platform helping students navigate GGSIPU admissions. Not affiliated with GGSIPU. Official info: <a href="https://ipu.ac.in" target="_blank" rel="noopener" style="color:#f59e0b">ipu.ac.in</a></p>
           <div style="margin-top:16px;display:flex;gap:12px">
             <a href="https://www.facebook.com/ggsipuadmission" target="_blank" rel="nofollow noopener" style="width:36px;height:36px;background:rgba(255,255,255,.1);border-radius:50%;display:flex;align-items:center;justify-content:center;color:#fff;transition:background .2s" aria-label="Facebook">
               <svg width="16" height="16" fill="currentColor" viewBox="0 0 24 24"><path d="M18 2h-3a5 5 0 00-5 5v3H7v4h3v8h4v-8h3l1-4h-4V7a1 1 0 011-1h3z"/></svg>
@@ -52,7 +50,7 @@
         <div class="col-lg-3 col-md-6 mb-4">
           <h4 style="color:#fff;font-size:16px;margin-bottom:16px">Contact Us</h4>
           <div style="margin-bottom:12px">
-            <a href="tel:+919899991342" style="color:#f59e0b;font-size:18px;font-weight:700;text-decoration:none;display:flex;align-items:center;gap:8px">
+            <a href="tel:+919899991342" data-cta-src="footer" style="color:#f59e0b;font-size:18px;font-weight:700;text-decoration:none;display:flex;align-items:center;gap:8px">
               <svg width="18" height="18" viewBox="0 0 24 24" fill="#f59e0b"><path d="M6.62 10.79a15.05 15.05 0 006.59 6.59l2.2-2.2a1 1 0 011.01-.24 11.36 11.36 0 003.58.57 1 1 0 011 1V20a1 1 0 01-1 1A17 17 0 013 4a1 1 0 011-1h3.5a1 1 0 011 1 11.36 11.36 0 00.57 3.58 1 1 0 01-.25 1.01l-2.2 2.2z"/></svg>
               +91-9899991342
             </a>
@@ -84,9 +82,7 @@
           </p>
         </div>
         <div class="col-md-4 text-md-end">
-          <p style="color:rgba(255,255,255,.4);font-size:12px;margin:0">
-            Not affiliated with GGSIPU
-          </p>
+          <p style="color:rgba(255,255,255,.4);font-size:12px;margin:0">Not affiliated with GGSIPU</p>
         </div>
       </div>
     </div>
@@ -102,4 +98,4 @@
 
 <!-- JavaScript -->
 <script src="/assets/js/vendor/bootstrap.bundle.min.js" defer></script>
-<script src="/assets/js/app.js" defer></script>
+<script src="/assets/js/app.js?v=20261226" defer></script>

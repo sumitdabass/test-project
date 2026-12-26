@@ -11,12 +11,22 @@
  */
 
 require_once __DIR__ . '/helpers/phone-dedup.php';
+require_once __DIR__ . '/helpers/phone.php';
+require_once __DIR__ . '/helpers/lead-fallback.php';
+require_once __DIR__ . '/helpers/form-gates.php';
+require_once __DIR__ . '/helpers/tracking.php';
+require_once __DIR__ . '/helpers/lead-sheet.php';
 // Ensure webp_img()/responsive_img() are defined for pages that call them.
 // Bridge until the Phase-2 base-head.php (which also include_once's this) ships; include_once dedupes.
 require_once __DIR__ . '/image-helper.php';
 
 if (session_status() === PHP_SESSION_NONE) {
     session_start();
+}
+
+// Seed the time-gate timestamp on GET render when absent (Layer 2 reads it on POST).
+if (($_SERVER['REQUEST_METHOD'] ?? 'GET') !== 'POST' && empty($_SESSION['form_loaded_at'])) {
+    $_SESSION['form_loaded_at'] = time();
 }
 
 $form_error = '';
@@ -31,8 +41,14 @@ if ($_SERVER['REQUEST_METHOD'] === 'POST') {
     }
 
     // ── Layer 2: Time-based check — reject submissions faster than 3 seconds ─
-    $form_loaded = $_SESSION['form_loaded_at'] ?? 0;
+    // Session value only (set on GET render below); a gated submit is logged to
+    // the fallback file and mailed with a "[CHECK: time-gate]" subject so a false
+    // positive is seen the same day (no Sheet row, no conversion flag).
+    $form_loaded = ipu_effective_loaded_at(0, (int)($_SESSION['form_loaded_at'] ?? 0), time());
     if ($form_loaded > 0 && (time() - $form_loaded) < 3) {
+        $gated_lead = ipu_gated_lead($_POST, $_SERVER);
+        lead_fallback_save($gated_lead, 'time_gate');
+        ipu_mail_gated_lead($gated_lead, 'time-gate', __DIR__ . '/.private', (string)($_SERVER['REMOTE_ADDR'] ?? ''));
         header("Location: /thank-you.php");
         exit();
     }
@@ -47,16 +63,20 @@ if ($_SERVER['REQUEST_METHOD'] === 'POST') {
     // Sanitize inputs
     $name   = htmlspecialchars(trim($_POST['name'] ?? ''), ENT_QUOTES, 'UTF-8');
     $email  = htmlspecialchars(trim($_POST['email'] ?? ''), ENT_QUOTES, 'UTF-8');
-    $phone  = htmlspecialchars(trim($_POST['phone'] ?? ''), ENT_QUOTES, 'UTF-8');
+    // Normalise +91 / 91 / 0-prefixed and spaced numbers to 10 digits before
+    // validation + dedup hashing; if it cannot be normalised the raw value is kept so
+    // it fails the 10-digit check below (existing invalid-phone path).
+    $phone_raw = trim((string)($_POST['phone'] ?? ''));
+    $phone  = htmlspecialchars(ipu_normalize_phone($phone_raw) ?? $phone_raw, ENT_QUOTES, 'UTF-8');
     $course = htmlspecialchars(trim($_POST['course'] ?? ''), ENT_QUOTES, 'UTF-8');
 
     // Validate required fields (phone is primary, email is optional)
     if (!$name || !$phone || !$course) {
-        $form_error = 'Please fill in Name, Phone, and Course.';
+        $form_error = ipu_form_error_message('fields');
     } elseif (!preg_match('/^[6-9]\d{9}$/', $phone)) {
-        $form_error = 'Please enter a valid 10-digit Indian phone number.';
+        $form_error = ipu_form_error_message('phone');
     } elseif ($email && !filter_var($email, FILTER_VALIDATE_EMAIL)) {
-        $form_error = 'Please enter a valid email address.';
+        $form_error = ipu_form_error_message('email');
     } else {
         // ── Layer 4: Phone session dedup — reject same phone in this session ─
         if (!isset($_SESSION['submitted_phones'])) {
@@ -80,11 +100,16 @@ if ($_SERVER['REQUEST_METHOD'] === 'POST') {
             exit();
         }
 
-        // Capture UTM parameters if present
-        $utm_source   = htmlspecialchars($_POST['utm_source']   ?? $_GET['utm_source']   ?? '', ENT_QUOTES, 'UTF-8');
-        $utm_medium   = htmlspecialchars($_POST['utm_medium']   ?? $_GET['utm_medium']   ?? '', ENT_QUOTES, 'UTF-8');
-        $utm_campaign = htmlspecialchars($_POST['utm_campaign'] ?? $_GET['utm_campaign'] ?? '', ENT_QUOTES, 'UTF-8');
-        $page_url     = htmlspecialchars($_POST['page_url']     ?? $_SERVER['HTTP_REFERER'] ?? '', ENT_QUOTES, 'UTF-8');
+        // gclid + utm_* (filled by app.js; falls back to this request's / the referring page's
+        // query). Control chars stripped, <= 200 chars, HTML-escaped.
+        $page_url     = htmlspecialchars(ipu_strip_form_error((string)($_POST['page_url'] ?? $_SERVER['HTTP_REFERER'] ?? '')), ENT_QUOTES, 'UTF-8');
+        $tracking     = ipu_tracking_fields($_POST, (string)($_SERVER['REQUEST_URI'] ?? ''));
+        if ($tracking['gclid'] === '' && $tracking['utm_source'] === '') {
+            $tracking = ipu_tracking_fields($_POST, (string)($_POST['page_url'] ?? $_SERVER['HTTP_REFERER'] ?? ''));
+        }
+        $utm_source   = $tracking['utm_source'];
+        $utm_medium   = $tracking['utm_medium'];
+        $utm_campaign = $tracking['utm_campaign'];
 
         // Build email — strip CR/LF from header-bound fields to prevent header injection
         $subject_name   = str_replace(["\r", "\n"], ' ', $name);
@@ -97,9 +122,7 @@ if ($_SERVER['REQUEST_METHOD'] === 'POST') {
         $body .= "Email: $email\r\n";
         $body .= "Course: $course\r\n";
         $body .= "Source Page: $page_url\r\n";
-        if ($utm_source)   $body .= "UTM Source: $utm_source\r\n";
-        if ($utm_medium)   $body .= "UTM Medium: $utm_medium\r\n";
-        if ($utm_campaign) $body .= "UTM Campaign: $utm_campaign\r\n";
+        $body .= ipu_tracking_mail_lines($tracking);
         $body .= "Time: " . date('Y-m-d H:i:s') . "\r\n";
 
         $headers  = "From: noreply@ipu.co.in\r\n";
@@ -109,31 +132,26 @@ if ($_SERVER['REQUEST_METHOD'] === 'POST') {
         $headers .= "X-Priority: 1\r\n";
 
         // Send email
-        mail($to, $subject, $body, $headers);
+        $mail_ok = mail($to, $subject, $body, $headers);
 
-        // Send to Google Sheets
-        $sheets_data = json_encode([
-            'name'     => $name,
-            'email'    => $email,
-            'phone'    => $phone,
-            'course'   => $course,
-            'source'   => $utm_source,
-            'medium'   => $utm_medium,
-            'campaign' => $utm_campaign,
-            'page'     => $page_url,
-        ]);
+        // Send to the owner's Google Sheet (URL + key: include/.private/lead-sheet.json)
+        $sheet_ok = ipu_send_lead_to_sheet(ipu_sheet_safe_row([
+            'name'   => $name,
+            'email'  => $email,
+            'phone'  => $phone,
+            'course' => $course,
+            'page'   => $page_url,
+        ] + $tracking));   // formula-injection guard: Sheet only, the mail keeps the raw values
 
-        $ch = curl_init('https://script.google.com/macros/s/AKfycbz_8geQQfgTGW5FT6kVahb7KeVGh0EGyIBzKvwcISjqA0ZN7GhALp9jXqTGN0iqiQaQvw/exec');
-        curl_setopt_array($ch, [
-            CURLOPT_POST           => true,
-            CURLOPT_POSTFIELDS     => $sheets_data,
-            CURLOPT_HTTPHEADER     => ['Content-Type: application/json'],
-            CURLOPT_RETURNTRANSFER => true,
-            CURLOPT_TIMEOUT        => 5,
-            CURLOPT_FOLLOWLOCATION => true,
-        ]);
-        curl_exec($ch);
-        curl_close($ch);
+        // If EITHER delivery channel failed, persist the full lead so it is recoverable.
+        if (!$mail_ok || !$sheet_ok) {
+            lead_fallback_save([
+                'name' => $name, 'phone' => $phone, 'email' => $email,
+                'course' => $course, 'source' => $page_url,
+            ] + $tracking + [
+                'mail_ok' => (bool)$mail_ok, 'sheet_ok' => $sheet_ok,
+            ], 'delivery_failure');
+        }
 
         // Store for enhanced conversions on thank-you page
         $_SESSION['enh_email'] = $email;
@@ -147,6 +165,8 @@ if ($_SERVER['REQUEST_METHOD'] === 'POST') {
         lead_record($phone, 'form-handler');
 
         // Redirect to thank-you with success flag (only genuine submissions get src=submit)
+        // One-shot flag: thank-you.php fires form_submission only when this is set (then unsets it)
+        $_SESSION['lead_ok'] = 1;
         header("Location: /thank-you.php?src=submit");
         exit();
     }

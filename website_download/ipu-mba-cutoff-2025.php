@@ -27,7 +27,7 @@
   "author": {"@type": "Organization", "name": "IPU Admission Guide"},
   "publisher": {"@type": "Organization", "name": "IPU Admission Guide", "url": "https://ipu.co.in"},
   "datePublished": "2025-10-15",
-  "dateModified": "2026-03-25"
+  "dateModified": "2026-11-27"
 }
 </script>
 
@@ -49,19 +49,20 @@
 
 <!-- Hero -->
 <?php
-$hero_title = "IPU MBA Cutoff 2025 – CAT/CMAT Score & College-wise Analysis";
-$hero_subtitle = "College-wise CAT percentile & CMAT score cutoffs for top MBA colleges under GGSIPU";
+$hero_h1 = "IPU MBA Cutoff 2025 – CAT/CMAT Score & College-wise Analysis";
+$hero_intro = "College-wise CAT percentile & CMAT score cutoffs for top MBA colleges under GGSIPU";
 $hero_breadcrumbs = [['Home', '/'], ['Cutoff Analysis', '/ipu-cutoff-analysis.php'], ['MBA Cutoff 2025', '']];
-$hero_compact = true;
-include 'include/components/hero-banner.php';
+$breadcrumbs = $hero_breadcrumbs;
+include 'include/components/breadcrumb-schema.php';   // hero-banner.php used to emit this; the guard skips it if already emitted
+$hero_show_form = false;
+$hero_show_enquire = true;
+include __DIR__ . '/include/components/page-hero.php';
 ?>
 
 <!-- Content -->
-<section style="padding:50px 0">
-<div class="container">
-<div class="row">
-<div class="col-lg-8">
+<div class="ipu-body">
 
+  <div class="ipu-body__intro">
   <!-- AI Summary -->
   <section id="ai-summary" style="background:#f0f7ff;border-left:4px solid #1a3a9c;padding:20px 24px;border-radius:0 8px 8px 0;margin-bottom:32px">
     <p style="font-weight:700;color:#0d1b6e;margin-bottom:8px">AI Summary</p>
@@ -96,7 +97,16 @@ include 'include/components/hero-banner.php';
   </div>
 
   <!-- ===== CMAT Score Cutoff ===== -->
-  <h2>IPU MBA Cutoff 2025 — CMAT Score</h2>
+  
+  </div>
+
+  <div class="ipu-body__aside">
+    <?php include __DIR__ . '/include/components/sidebar-enquiry.php'; ?>
+  </div>
+
+  <div class="ipu-body__rest">
+<?php $cta_card = true; include 'include/components/cta-strip.php'; ?>
+<h2>IPU MBA Cutoff 2025 — CMAT Score</h2>
   <p>Many IPU MBA colleges also accept CMAT scores. CMAT cutoffs are represented as absolute scores (out of 400). Students who find CAT too competitive often prefer CMAT for IPU MBA admission.</p>
 
   <div style="overflow-x:auto;margin:20px 0">
@@ -160,7 +170,7 @@ include 'include/components/hero-banner.php';
   </div>
 
   <!-- ===== How to Use MBA Cutoff Data ===== -->
-  <h2>How to Use MBA Cutoff Data for 2026 Admission</h2>
+  <h2>How to Use MBA Cutoff Data for 2027 Admission</h2>
   <p>Understanding cutoff patterns helps you make smart choices during IPU MBA counselling:</p>
   <ul>
     <li><strong>Compare your CAT/CMAT score</strong> against the closing cutoff of each college. If your score is above the Round 1 closing cutoff, you are likely to get admission in the first round itself.</li>
@@ -193,16 +203,18 @@ include 'include/components/hero-banner.php';
     </ul>
   </div>
 
+  <!-- ===== 2026 vacancies (official, 12.09.2026) ===== -->
+<?php require_once __DIR__ . '/include/components/mba-tables.php'; ?>
+  <h2>2026: vacancies (no closing-rank list located)</h2>
+  <p>For the 2026-27 admissions we could not locate published MBA closing ranks in GGSIPU's notices. What it did publish is the list of MBA (CET Code-101) seats still vacant on 12.09.2026, after all the online rounds. The 24 rows below add up to <strong>632 vacant seats</strong>. A college with many vacant seats ran out of applicants before it ran out of seats, so it had no closing rank in practice; the colleges near zero are the ones that actually filled.</p>
+<?php mba_vacancy_table(); ?>
+  <p>In 2025 the official list gave a closing rank only for USMS and MAIT (every other MBA row was &ldquo;Not Applicable&rdquo;; <?= mba_src_link(mba_official()['source_urls']['cutoff_2025'], 'GGSIPU list of 01.09.2025') ?>). The 2026 figures above are official for the 2026-27 session; 2027-28 figures are to be notified by GGSIPU. See the <a href="/mba-admission-ip-university.php">IPU MBA admission guide</a> for the round dates, and the <a href="/mba-management-quota-ipu.php">MBA management quota</a> guide if you are looking at an affiliated college.</p>
+  </div>
+
 </div>
-<div class="col-lg-4">
-  <?php include __DIR__ . '/include/components/sidebar-enquiry.php'; ?>
-</div>
-</div>
-</div>
-</section>
 
 <!-- CTA Strip -->
-<?php $cta_heading = "Need Help with MBA Cutoff Analysis?"; $cta_subtext = "Get free college prediction based on your CAT/CMAT score – expert counsellors available Mon-Sat"; include 'include/components/cta-strip.php'; ?>
+<?php $cta_heading = "Need Help with MBA Cutoff Analysis?"; $cta_subtext = "Get free college prediction based on your CAT/CMAT score – call our experts, available Mon-Sat"; include 'include/components/cta-strip.php'; ?>
 
 <!-- FAQ Section -->
 <?php
@@ -220,7 +232,7 @@ include 'include/components/faq-section.php';
 <?php
 $related_pages = [
   ['title' => 'MBA Admission at IPU', 'url' => '/mba-admission-ip-university.php', 'desc' => 'Complete guide to MBA admission at IPU – eligibility, fees & process'],
-  ['title' => 'MBA Management Quota IPU', 'url' => '/bba-management-quota-ipu.php', 'desc' => 'Direct MBA admission without CAT/CMAT cutoff – process, fees & colleges'],
+  ['title' => 'MBA Management Quota IPU', 'url' => '/mba-management-quota-ipu.php', 'desc' => 'Direct MBA admission without CAT/CMAT cutoff – process, fees & colleges'],
   ['title' => 'IPU Cutoff Analysis Hub', 'url' => '/ipu-cutoff-analysis.php', 'desc' => 'Course-wise cutoff analysis for B.Tech, BBA, MBA, Law and more at IPU'],
   ['title' => 'IPU BBA Cutoff 2025', 'url' => '/ipu-bba-cutoff.php', 'desc' => 'Round-wise BBA cutoff for top IPU colleges with CUET percentile analysis'],
   ['title' => 'IPU Counselling Guide', 'url' => '/GGSIPU-counselling-for-B-Tech-admission.php', 'desc' => 'Step-by-step IPU counselling process – choice filling & seat allotment'],
