@@ -247,7 +247,7 @@ $related_pages = [
   ['title' => 'MSIT Admission Guide', 'url' => '/msit-admission.php', 'desc' => 'Complete admission guide for Maharaja Surajmal Institute of Technology'],
   ['title' => 'Top B.Tech Colleges in Delhi', 'url' => '/top-btech-colleges-delhi.php', 'desc' => 'Compare the best engineering colleges under IPU in Delhi'],
   ['title' => 'USICT IPU Admission', 'url' => '/usict-admission.php', 'desc' => 'Admission guide for IPU\'s flagship engineering school USICT'],
-  ['title' => 'MAIMS Delhi Admission', 'url' => '/maims-admission.php', 'desc' => 'Sister college from the same Maharaja Agrasen group — BBA, MBA, Law'],
+  ['title' => 'MAIMS Delhi Admission', 'url' => '/maims-admission.php', 'desc' => 'Sister college from the same Maharaja Agrasen group — BBA, Law'],
   ['title' => 'BPIT Rohini Admission', 'url' => '/BPIT.php', 'desc' => 'Neighbouring engineering college — fees, cutoff, placements'],
   ['title' => 'MAIT Cutoff – Branch-wise Closing Ranks', 'url' => '/mait-cutoff.php', 'desc' => 'JEE Main closing ranks by branch and round at MAIT'],
   ['title' => 'B.Tech Management Quota in IPU', 'url' => '/btech-management-quota-ipu.php', 'desc' => 'Direct B.Tech admission process & eligibility for management seats'],

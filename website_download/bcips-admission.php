@@ -1,5 +1,6 @@
 <?php
 $college_data = [
+    'layout' => 'v2',
     'slug' => 'bcips-admission',
     'name' => 'Banarsidas Chandiwala Institute of Professional Studies',
     'short_name' => 'BCIPS',
@@ -65,7 +66,7 @@ $college_data = [
     'related_pages' => [
         ['title' => 'TIPS Dwarka Profile', 'url' => '/tips-admission.php', 'desc' => 'BBA, Law, BCA, B.Com & BJMC at TIPS Dwarka'],
         ['title' => 'Don Bosco Institute', 'url' => '/don-bosco-admission.php', 'desc' => 'BBA, BCA, MCA & B.Com at Don Bosco Okhla'],
-        ['title' => 'JIMS College Profile', 'url' => '/jims-admission.php', 'desc' => 'BBA, BCA, MBA & PGDM at JIMS Rohini'],
+        ['title' => 'JIMS College Profile', 'url' => '/jims-admission.php', 'desc' => 'BBA, BCA & PGDM at JIMS Rohini'],
         ['title' => 'MERI College Profile', 'url' => '/meri-admission.php', 'desc' => 'BBA, BCA, B.Com & BJMC at MERI Janakpuri'],
         ['title' => 'BBA Colleges in IPU', 'url' => '/comprehensive-guide-to-bba-colleges-under-ip-university-top-10-institutions.php', 'desc' => 'Top 10 BBA colleges under IP University'],
     ],

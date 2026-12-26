@@ -1,5 +1,6 @@
 <?php
 $college_data = [
+    'layout' => 'v2',
     'slug' => 'ndim-admission',
     'name' => 'New Delhi Institute of Management',
     'short_name' => 'NDIM',
@@ -62,7 +63,7 @@ $college_data = [
     ],
     'related_pages' => [
         ['title' => 'MABS College Profile', 'url' => '/mabs-admission.php', 'desc' => 'BBA and management courses at MABS Delhi'],
-        ['title' => 'JIMS College Profile', 'url' => '/jims-admission.php', 'desc' => 'BBA, BCA, MBA & PGDM at JIMS Rohini'],
+        ['title' => 'JIMS College Profile', 'url' => '/jims-admission.php', 'desc' => 'BBA, BCA & PGDM at JIMS Rohini'],
         ['title' => 'Don Bosco Institute', 'url' => '/don-bosco-admission.php', 'desc' => 'BBA, BCA, MCA & B.Com at Don Bosco Okhla'],
         ['title' => 'DIAS College Profile', 'url' => '/dias-admission.php', 'desc' => 'BBA & B.Com at DIAS Rohini'],
         ['title' => 'BBA Colleges in IPU', 'url' => '/comprehensive-guide-to-bba-colleges-under-ip-university-top-10-institutions.php', 'desc' => 'Top 10 BBA colleges under IP University'],

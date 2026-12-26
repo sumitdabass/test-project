@@ -101,7 +101,7 @@ Some private colleges may offer limited management quota seats (approx. 10%) sub
 
 <ul>
 <li><strong>USMS (University School of Management Studies)</strong></li>
-<li><a href="exploring-MAIT-and-MAIMS.php">MAIT / MAIMS Rohini</a></li>
+<li><a href="/mait-admission.php">MAIT Rohini</a></li>
 <li><a href="explore-MSIT-and-MSI-janakpuri.php">MSIT / MSI Janakpuri</a></li>
 </ul>
 
@@ -182,7 +182,7 @@ These institutes are among the most preferred MBA colleges under IP University d
 <h2>Which IPU Colleges Offer MBA Management Quota Seats?</h2>
 
 <p>
-Every unaided affiliated MBA college under IPU reserves 10 percent of its seats as management quota (PG Brochure 2026-27, Chapter 12). The MBA colleges listed on this site include MAIMS Rohini, RDIAS Pitampura, JIMS Rohini, JIMS Kalkaji, BVIMR Paschim Vihar, IINTM Janakpuri and Tecnia Institute; compare them in the <a href="/top-mba-colleges-ipu.php">top MBA colleges under IPU</a> guide. USMS is a university school, so it fills all its seats through GGSIPU centralised counselling and has no management quota. For the university route, see <a href="/usms-admission.php">USMS admission</a>.
+Every unaided affiliated MBA college under IPU reserves 10 percent of its seats as management quota (PG Brochure 2026-27, Chapter 12). The MBA colleges listed on this site include MAIT Rohini, MSI Janakpuri, RDIAS Rohini, BVIMR Paschim Vihar, IINTM Janakpuri and Tecnia Institute; compare them in the <a href="/top-mba-colleges-ipu.php">top MBA colleges under IPU</a> guide. USMS is a university school, so it fills all its seats through GGSIPU centralised counselling and has no management quota. For the university route, see <a href="/usms-admission.php">USMS admission</a>.
 </p>
 
 <p>

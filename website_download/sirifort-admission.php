@@ -1,5 +1,6 @@
 <?php
 $college_data = [
+    'layout' => 'v2',
     'slug' => 'sirifort-admission',
     'name' => 'Sirifort Institute of Management Studies',
     'short_name' => 'Sirifort',
@@ -66,8 +67,8 @@ $college_data = [
     ],
     'related_pages' => [
         ['title' => 'DIAS College Profile', 'url' => '/dias-admission.php', 'desc' => 'BBA & B.Com at DIAS Rohini Sector-25'],
-        ['title' => 'JIMS College Profile', 'url' => '/jims-admission.php', 'desc' => 'BBA, BCA, MBA & PGDM at JIMS Rohini'],
-        ['title' => 'MAIMS College Profile', 'url' => '/maims-admission.php', 'desc' => 'BBA, MBA, law and media at MAIMS Rohini'],
+        ['title' => 'JIMS College Profile', 'url' => '/jims-admission.php', 'desc' => 'BBA, BCA & PGDM at JIMS Rohini'],
+        ['title' => 'MAIMS College Profile', 'url' => '/maims-admission.php', 'desc' => 'BBA, law and media at MAIMS Rohini'],
         ['title' => 'SGTBIMIT College Profile', 'url' => '/sgtbimit-admission.php', 'desc' => 'BBA, BCA & B.Com at SGTBIMIT North Delhi'],
         ['title' => 'BBA Colleges in IPU', 'url' => '/comprehensive-guide-to-bba-colleges-under-ip-university-top-10-institutions.php', 'desc' => 'Top 10 BBA colleges under IP University'],
     ],

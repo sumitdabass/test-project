@@ -1,5 +1,6 @@
 <?php
 $college_data = [
+    'layout' => 'v2',
     'slug' => 'kasturi-ram-admission',
     'name' => 'Kasturi Ram College of Higher Education',
     'short_name' => 'KRCHE',
@@ -67,7 +68,7 @@ $college_data = [
     'related_pages' => [
         ['title' => 'SGTBIMIT College Profile', 'url' => '/sgtbimit-admission.php', 'desc' => 'BBA, BCA & B.Com at SGTBIMIT North Delhi'],
         ['title' => 'Sirifort Institute Profile', 'url' => '/sirifort-admission.php', 'desc' => 'BBA, BCA & B.Com at Sirifort Rohini'],
-        ['title' => 'MAIMS College Profile', 'url' => '/maims-admission.php', 'desc' => 'BBA, MBA, law and media at MAIMS Rohini'],
+        ['title' => 'MAIMS College Profile', 'url' => '/maims-admission.php', 'desc' => 'BBA, law and media at MAIMS Rohini'],
         ['title' => 'Lingayas College Profile', 'url' => '/lingayas-admission.php', 'desc' => 'BBA, BCA, B.Com, BJMC & B.Ed at Lingayas Delhi'],
         ['title' => 'BBA Colleges in IPU', 'url' => '/comprehensive-guide-to-bba-colleges-under-ip-university-top-10-institutions.php', 'desc' => 'Top 10 BBA colleges under IP University'],
     ],

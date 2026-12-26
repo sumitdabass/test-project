@@ -1,5 +1,6 @@
 <?php
 $college_data = [
+    'layout' => 'v2',
     'slug' => 'dias-admission',
     'name' => 'Delhi Institute of Advanced Studies',
     'short_name' => 'DIAS',
@@ -64,8 +65,8 @@ $college_data = [
     ],
     'related_pages' => [
         ['title' => 'Sirifort Institute Profile', 'url' => '/sirifort-admission.php', 'desc' => 'BBA, BCA & B.Com at Sirifort Rohini Sector-25'],
-        ['title' => 'MAIMS College Profile', 'url' => '/maims-admission.php', 'desc' => 'BBA, MBA, law and media at MAIMS Rohini'],
-        ['title' => 'JIMS College Profile', 'url' => '/jims-admission.php', 'desc' => 'BBA, BCA, MBA & PGDM at JIMS Rohini'],
+        ['title' => 'MAIMS College Profile', 'url' => '/maims-admission.php', 'desc' => 'BBA, law and media at MAIMS Rohini'],
+        ['title' => 'JIMS College Profile', 'url' => '/jims-admission.php', 'desc' => 'BBA, BCA & PGDM at JIMS Rohini'],
         ['title' => 'NDIM College Profile', 'url' => '/ndim-admission.php', 'desc' => 'BBA with 300 seats at NDIM South Delhi'],
         ['title' => 'BBA Colleges in IPU', 'url' => '/comprehensive-guide-to-bba-colleges-under-ip-university-top-10-institutions.php', 'desc' => 'Top 10 BBA colleges under IP University'],
     ],

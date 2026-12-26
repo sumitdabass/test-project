@@ -12,7 +12,7 @@
  *   - Filename starts with a dot to skip default Apache directory listing.
  *
  * Public API:
- *   phone_recently_seen(string $phone): bool   — true if phone was logged in the last TTL window
+ *   phone_recently_seen(string $phone, int $within = TTL): bool — true if phone was logged in the last $within seconds
  *   phone_record_seen(string $phone): void     — append phone hash + now() to the log
  */
 
@@ -31,13 +31,13 @@ if (!function_exists('_phone_dedup_log_path')) {
 }
 
 if (!function_exists('phone_recently_seen')) {
-    function phone_recently_seen(string $phone): bool {
+    function phone_recently_seen(string $phone, int $within = PHONE_DEDUP_TTL_SEC): bool {
         $phone = trim($phone);
         if ($phone === '') return false;
         $log = _phone_dedup_log_path();
         if (!file_exists($log)) return false;
         $hash = hash('sha256', $phone);
-        $cutoff = time() - PHONE_DEDUP_TTL_SEC;
+        $cutoff = time() - $within;
         $fh = @fopen($log, 'r');
         if ($fh === false) return false;
         while (($line = fgets($fh)) !== false) {
@@ -54,6 +54,18 @@ if (!function_exists('phone_recently_seen')) {
         }
         fclose($fh);
         return false;
+    }
+}
+
+if (!function_exists('ipu_repeat_state')) {
+    /**
+     * 'new'       first enquiry from this phone in 7 days: normal lead, counts as a conversion.
+     * 'duplicate' same phone again within 5 minutes (double click, reload): ignored.
+     * 'repeat'    same phone again later: delivered to the mail and Sheet marked REPEAT, no conversion.
+     */
+    function ipu_repeat_state(string $phone, array $session_phones, bool $has_cookie): string {
+        if (phone_recently_seen($phone, 300)) return 'duplicate';
+        return (in_array($phone, $session_phones, true) || $has_cookie || phone_recently_seen($phone)) ? 'repeat' : 'new';
     }
 }
 
