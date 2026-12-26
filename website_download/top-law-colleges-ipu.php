@@ -114,7 +114,7 @@ include 'include/components/hero-banner.php';
 
   <?php $last_updated = '2026-04-07'; include 'include/components/last-updated.php'; ?>
 
-  <h1 style="color:#0d1b6e;font-size:32px;margin-bottom:16px">Top 10 Law Colleges in IPU 2026</h1>
+  <h2 style="color:#0d1b6e;font-size:32px;margin-bottom:16px">Top 10 Law Colleges in IPU 2026</h2>
 
   <p style="font-size:16px;line-height:1.8;color:#334155">Guru Gobind Singh Indraprastha University (GGSIPU) has the largest concentration of affordable, reputed law colleges in Delhi-NCR. From USLLS — the university's flagship law school on the Dwarka campus — to VIPS Pitampura, the largest law school under IPU, students have excellent choices across 5-year integrated BA LLB, BBA LLB, 3-year LLB and LLM programmes. This guide ranks the <strong>top 10 law colleges under IP University</strong> for 2026 admissions based on faculty, moot court performance, placements and fees. Call <a href="tel:+919899991342" style="color:#0d1b6e;font-weight:700">9899991342</a> for free expert law admission counselling.</p>
 
@@ -291,7 +291,7 @@ $faqs = [
   ['question' => 'What is the law admission process in IPU 2026?', 'answer' => 'IPU law admission process: (1) Appear in CLAT UG 2026 (for BA LLB/BBA LLB) or CLAT PG (for LLM), (2) Register on IPU counselling portal, (3) Import CLAT scores and pay counselling fee, (4) Document verification, (5) Choice filling — select colleges in order of preference, (6) Seat allotment, (7) Fee payment and reporting. Call 9899991342 for step-by-step guidance.']
 ];
 $faqs = array_merge($faqs ?? [], [
-  ['question' => 'What are IPU law college fees?', 'answer' => 'At USLLS (the university school), BA LLB / BBA LLB (5-year) tuition is Rs. 1,45,200 - 2,12,587 per year, about Rs. 8.9 lakh in total, and the 3-year LLB is Rs. 1,30,000 per year (GGSIPU Admission Brochure 2026-27 and 6th SFRC notification). Affiliated law colleges have their own SFRC-regulated fees. See the <a href="/ipu-fees-structure.php#ballb-fees">IPU fee structure</a>.']
+  ['question' => 'What are IPU law college fees?', 'answer' => 'At USLLS (the university school), BA LLB / BBA LLB (5-year) tuition is Rs. 1,45,200 - 2,12,587 per year, about Rs. 8.9 lakh in total, and the 3-year LLB is Rs. 1,45,200 in year 1, rising to Rs. 2,09,192 in year 3 (PG Brochure 2026-27, Section 14.1(F)). Affiliated law colleges have their own SFRC-regulated fees. See the <a href="/ipu-fees-structure.php#ballb-fees">IPU fee structure</a>.']
 ]);
 include 'include/components/faq-section.php';
 ?>

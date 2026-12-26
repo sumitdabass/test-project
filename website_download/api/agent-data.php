@@ -25,7 +25,7 @@ $knowledge_base = [
     'overview' => [
         'organization' => 'IPU Admission 2026 Guide',
         'tagline' => 'Expert Admission Guidance for IP University (GGSIPU) 2026',
-        'description' => 'Third-party education consultancy providing comprehensive guidance for admissions to IP University (Guru Gobind Singh Indraprastha University), Delhi. Specializing in B.Tech, MBA, MCA, Law, BBA, BCA, BJMC, and B.Com programs.',
+        'description' => 'Independent third-party education consultancy, not affiliated with GGSIPU, providing comprehensive guidance for admissions to IP University (Guru Gobind Singh Indraprastha University), Delhi. Specializing in B.Tech, MBA, MCA, Law, BBA, BCA, BJMC, and B.Com programs.',
         'phone' => '+91-9899991342',
         'email' => 'admission@ipu.co.in',
         'website' => 'https://ipu.co.in',
@@ -66,11 +66,11 @@ $knowledge_base = [
             'name' => 'MBA (Master of Business Administration)',
             'duration' => '2 years',
             'seats' => '600+',
-            'eligibility' => 'CAT or CMAT score (12+ percentile)',
+            'eligibility' => 'Bachelor\'s degree with 50%; merit priority CAT, CMAT, GGSIPU CET, CUET PG',
             'specializations' => ['Finance', 'Marketing', 'Operations', 'HR', 'General Management'],
-            'admission_process' => 'CAT/CMAT followed by GGSIPU Counselling',
-            'colleges' => ['IPU Business School', 'IITM Janakpuri', 'MDI'],
-            'avg_placement_salary' => '₹15-20 LPA'
+            'admission_process' => 'CAT / CMAT / GGSIPU CET / CUET PG merit followed by GGSIPU Counselling',
+            'colleges' => ['USMS', 'See /top-mba-colleges-ipu.php'],
+            'avg_placement_salary' => 'Varies widely by college; see /top-mba-colleges-ipu.php for college-wise figures'
         ],
         [
             'id' => 'law',
@@ -80,13 +80,12 @@ $knowledge_base = [
             'eligibility' => 'CLAT (Common Law Admission Test)',
             'specializations' => ['Corporate Law', 'Constitutional Law', 'Criminal Law', 'Intellectual Property'],
             'admission_process' => 'CLAT score followed by GGSIPU Counselling',
-            'colleges' => ['VIPS', 'IILM', 'Amity Law'],
-            'bar_pass_rate' => '85%+'
+            'colleges' => ['USLLS', 'VIPS', 'DME', 'CPJ', 'Fairfield']
         ],
         [
             'id' => 'bba',
             'name' => 'BBA (Bachelor of Business Administration)',
-            'duration' => '3 years',
+            'duration' => '4 years (NEP 2020)',
             'seats' => '800+',
             'eligibility' => 'Class 12 (CUET)',
             'specializations' => ['Finance', 'Marketing', 'Hotel Management', 'Hospitality'],
@@ -97,7 +96,7 @@ $knowledge_base = [
         [
             'id' => 'bca',
             'name' => 'BCA (Bachelor of Computer Applications)',
-            'duration' => '3 years',
+            'duration' => '4 years (NEP 2020)',
             'seats' => '500+',
             'eligibility' => 'Class 12 (CUET)',
             'specializations' => ['Software Development', 'Web Development', 'Cybersecurity'],
@@ -108,7 +107,7 @@ $knowledge_base = [
         [
             'id' => 'bjmc',
             'name' => 'BJMC (Bachelor of Journalism & Mass Communication)',
-            'duration' => '3 years',
+            'duration' => '4 years (NEP 2020)',
             'seats' => '300+',
             'eligibility' => 'Class 12 (CUET)',
             'specializations' => ['Print Journalism', 'Electronic Media', 'Advertising & PR', 'New Media'],
@@ -175,11 +174,11 @@ $knowledge_base = [
         ],
         [
             'code' => 'USAR',
-            'name' => 'University School of Automation & Robotics (USAR)',
+            'name' => 'University School of Automation & Design (USAR)',
             'short_name' => 'USAR',
-            'location' => 'Dwarka, New Delhi',
-            'courses' => ['B.Tech'],
-            'total_seats' => 300,
+            'location' => 'East Campus, Surajmal Vihar, Delhi',
+            'courses' => ['B.Tech/M.Tech Dual Degree'],
+            'total_seats' => 528,
             'page' => '/usar-admission.php'
         ],
         [
@@ -248,10 +247,10 @@ $knowledge_base = [
         ],
         [
             'code' => 'ADGITM',
-            'name' => 'Apeejay Stya University - Delhi Group of Institutions (ADGITM)',
+            'name' => 'Dr. Akhilesh Das Gupta Institute of Professional Studies (ADGIPS, formerly ADGITM)',
             'short_name' => 'ADGITM',
-            'location' => 'Dwarka, New Delhi',
-            'courses' => ['B.Tech', 'MBA'],
+            'location' => 'FC-26, Shastri Park, New Delhi',
+            'courses' => ['B.Tech', 'MBA', 'MCA'],
             'total_seats' => 420,
             'page' => '/adgitm-admission.php'
         ],
@@ -263,7 +262,7 @@ $knowledge_base = [
             'location' => 'Pitampura, New Delhi',
             'courses' => ['BBA', 'BA LLB', 'BBA LLB', 'BJMC', 'B.Com'],
             'total_seats' => 800,
-            'page' => '/vips-pitampura-courses.php'
+            'page' => '/vips-admission.php'
         ],
         [
             'code' => 'MAIMS',
@@ -315,7 +314,7 @@ $knowledge_base = [
             'name' => 'Maharaja Agrasen Business School (MABS)',
             'short_name' => 'MABS',
             'location' => 'Rohini, New Delhi',
-            'courses' => ['MBA'],
+            'courses' => ['PGDM'],
             'total_seats' => 120,
             'page' => '/mabs-admission.php'
         ],
@@ -554,7 +553,7 @@ $knowledge_base = [
         ],
         [
             'question' => 'What is the cutoff for MSIT B.Tech 2026?',
-            'answer' => 'MSIT cutoffs vary by branch and category. CSE typically has the highest cutoff (around 5,000-8,000 in JEE Main rank), while other branches like Civil have lower cutoffs. For exact 2026 cutoffs, contact us at 9899991342.'
+            'answer' => 'MSIT cutoffs depend on the branch, the counselling round, the region (Delhi or outside Delhi) and the category. As per the GGSIPU 2025-26 B.Tech counselling data, for Delhi-region candidates the JEE Main rank range for CSE (Shift I) was 6,832 to 96,135 in Round 1 and 52,036 to 117,485 in Round 3; lower rank numbers are more competitive. Other branches, for example EEE, ECE and IT, closed at higher rank numbers. The full round-wise table is on https://ipu.co.in/msit-cutoff.php. 2026 cutoffs will depend on this year\'s counselling; for personal guidance call 9899991342.'
         ],
         [
             'question' => 'What is management quota admission in IPU?',
@@ -562,11 +561,11 @@ $knowledge_base = [
         ],
         [
             'question' => 'Which are the best engineering colleges under IP University?',
-            'answer' => 'Top engineering colleges under GGSIPU include: MSIT (NIRF rank 35), MAIT (NIRF rank 38), BVP (NIRF rank 45), BPIT, and VIPS. All offer excellent placements, quality faculty, and modern infrastructure.'
+            'answer' => 'Top engineering colleges under GGSIPU include: MAIT, MSIT, BVP, BPIT and VIPS, along with the university school USICT. Compare them at https://ipu.co.in/top-btech-colleges-delhi.php.'
         ],
         [
             'question' => 'What is the average package in MSIT B.Tech?',
-            'answer' => 'MSIT B.Tech average package is around ₹8-12 LPA. Top students get packages up to ₹18-25 LPA from companies like Microsoft, Google, Deloitte, Amazon, and TCS.'
+            'answer' => 'Packages vary by branch and year. See the MSIT page for placement details: https://ipu.co.in/msit-admission.php.'
         ],
         [
             'question' => 'How much does admissions counselling cost?',
@@ -613,17 +612,14 @@ $knowledge_base = [
     ],
 
     'statistics' => [
-        'total_students_guided' => '5000+',
         'free_counselling' => '100%',
-        'admission_success_rate' => '99%',
         'years_of_experience' => '10+',
         'colleges_covered' => '60+',
         'colleges_with_pages' => 46,
         'total_pages' => 50,
         'top_courses' => ['B.Tech', 'MBA', 'Law', 'BBA', 'BCA', 'BJMC', 'B.Com', 'B.Ed', 'LLB', 'LLM'],
-        'placement_average' => '90%+',
         'average_salary_btech' => '₹8-12 LPA',
-        'average_salary_mba' => '₹15-20 LPA'
+        'average_salary_mba' => 'Varies widely by college; see /top-mba-colleges-ipu.php'
     ]
 ];
 
@@ -644,7 +640,7 @@ $pages = [
     ['url' => 'https://ipu.co.in/msit-admission.php', 'title' => 'MSIT Admission', 'type' => 'college-profile', 'keywords' => ['msit', 'msit admission']],
     ['url' => 'https://ipu.co.in/BPIT.php', 'title' => 'BPIT College Guide', 'type' => 'college-profile', 'keywords' => ['bpit']],
     ['url' => 'https://ipu.co.in/BVP.php', 'title' => 'BVP College Guide', 'type' => 'college-profile', 'keywords' => ['bvp']],
-    ['url' => 'https://ipu.co.in/vips-pitampura-courses.php', 'title' => 'VIPS Pitampura', 'type' => 'college-profile', 'keywords' => ['vips']],
+    ['url' => 'https://ipu.co.in/vips-admission.php', 'title' => 'VIPS Pitampura', 'type' => 'college-profile', 'keywords' => ['vips']],
     ['url' => 'https://ipu.co.in/usict-admission.php', 'title' => 'USICT Admission', 'type' => 'college-profile', 'keywords' => ['usict']],
     ['url' => 'https://ipu.co.in/usar-admission.php', 'title' => 'USAR Admission', 'type' => 'college-profile', 'keywords' => ['usar']],
     ['url' => 'https://ipu.co.in/usls-admission.php', 'title' => 'USLS Admission', 'type' => 'college-profile', 'keywords' => ['usls']],

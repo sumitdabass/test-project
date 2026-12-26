@@ -12,8 +12,8 @@ include_once("include/form-handler.php");
 ?>
 
 <!--====== Title ======-->
-<title>Comprehensive Guide to BBALLB Admission in IP University (IPU) : Eligibility, Counselling, Top Colleges, and CLAT Process  Meta</title>
-<meta name="description" content="Discover the comprehensive and professional guide to BBALLB admission in IP University. Learn about eligibility criteria, counselling process, top colleges, and the exclusive use of CLAT for admission. Gain insights into the differences between BBALLB and BALLB courses and explore their future scopes. Get all the essential information for aspiring BBALLB students in IP University."><meta name="description" content="BBA LLB IPU Admission 2026: Complete guide to BBA LL.B admission in IP University (GGSIPU). Check CLAT eligibility, counselling process, top BBA LLB colleges and fees for GGSIPU integrated law programs."><meta name="keywords" content="Eligibility criteria for BBALLB admission, Counselling process for BBALLB admission, List of colleges under IP University for BBALLB, Top colleges of IP University for BBALLB, Best colleges in IPU for BBALLB, Top 10 colleges of IP University for BBALLB, Admission in IP University BBALLB, Admission process through CLAT, Difference between BBALLB and BALLB, Future scope for BBALLB and BALLB">	
+<title>IPU BBA LLB Admission 2026 – Fees, CLAT Eligibility &amp; Top Colleges</title>
+<meta name="description" content="BBA LLB IPU Admission 2026: Complete guide to BBA LL.B admission in IP University (GGSIPU). Check CLAT eligibility, counselling process, top BBA LLB colleges and fees for GGSIPU integrated law programs."><meta name="keywords" content="Eligibility criteria for BBALLB admission, Counselling process for BBALLB admission, List of colleges under IP University for BBALLB, Top colleges of IP University for BBALLB, Best colleges in IPU for BBALLB, Top 10 colleges of IP University for BBALLB, Admission in IP University BBALLB, Admission process through CLAT, Difference between BBALLB and BALLB, Future scope for BBALLB and BALLB">	
 
 
 <link rel="canonical" href="https://ipu.co.in/comprehensive-guide-to-bballb-admission-in-ip-university.php" />
@@ -33,17 +33,17 @@ include_once("include/form-handler.php");
 <?php
 $hero_h1 = 'Comprehensive Guide to BBALLB Admission in IP University (IPU): Eligibility, Counselling, Top Colleges, and CLAT Process';
 $hero_show_form = false;
+$hero_show_enquire = true;
 include __DIR__ . '/include/components/page-hero.php';
 ?>
     <!--====== BANNER PART ENDS ======-->
 
 
     <!--====== Blog PART STARt ======-->
-    <section class="blog-wrapper pt-130 pb-130">
-        <div class="container">
-            <div class="row">
-                <div class="col-lg-8">
-                    <div class="blog-details">
+    <div class="ipu-body">
+
+  <div class="ipu-body__intro">
+                    
                         <?php webp_img('assets/images/ipu-bballb.jpg', 'Images', 'main-img', false, ['fetchpriority'=>'high','decoding'=>'async']); ?>
 
                         <h2 class="title">Comprehensive Guide to BBALLB Admission in IP University (IPU): Eligibility, Counselling, Top Colleges, and CLAT Process
@@ -143,17 +143,22 @@ include __DIR__ . '/include/components/page-hero.php';
                         <strong>For more information regarding Counselling , Admission process and Managment Quota Call: <b><?php include("include/phone.php"); ?> </b></strong> 
                         
                         </p>
-                    </div>
+                    
 
 
 
-                </div>
-                <div class="col-lg-4">
-                    <?php include __DIR__ . '/include/components/sidebar-enquiry.php'; ?>
-                </div>
-            </div>
-        </div>
-    </section>
+                
+  </div>
+
+  <div class="ipu-body__aside">
+    <?php include __DIR__ . '/include/components/sidebar-enquiry.php'; ?>
+  </div>
+
+  <div class="ipu-body__rest">
+<?php $cta_card = true; include 'include/components/cta-strip.php'; ?>
+  </div>
+
+</div>
     <!--====== Blog PART END ======-->
 
 
@@ -175,6 +180,15 @@ include __DIR__ . '/include/components/page-hero.php';
     <!--====== COUNTER PART ENDS ======-->
 
 
+
+    <?php
+    $faqs = [
+        ['question' => 'What are IPU BBA LLB fees?', 'answer' => 'At USLLS (the university school), BA LLB / BBA LLB (5-year) tuition is Rs. 1,45,200 - 2,12,587 per year, about Rs. 8.9 lakh in total (GGSIPU Admission Brochure 2026-27 and 6th SFRC notification). Affiliated colleges have their own SFRC-regulated fees; see the <a href="/ipu-fees-structure.php#ballb-fees">IPU fee structure</a>.'],
+        ['question' => 'Which colleges offer BBA LLB in IPU?', 'answer' => 'Colleges listed on this page include the University School of Law &amp; Legal Studies (USLLS), VIPS, MAIMS, GIBS, MSIT, Delhi Metropolitan Education (DME), Chandarprabhu Jain College School of Law (CPJ), Dr. Akhilesh Das Gupta Institute (ADGIPS), Fairfield Institute of Management &amp; Technology, JIMS and KCC Institute of Legal &amp; Higher Education.'],
+        ['question' => 'Is CLAT required for IPU BBA LLB?', 'answer' => 'CLAT UG is the primary entrance for BBA LLB (Programme Code 121) per UG Brochure 2026-27 Table 1.1. Vacant seats after CLAT counselling are filled on the CUET (UG) merit list. The 3-year LLB (Code 238) is different: it is admitted only through GGSIPU CET.'],
+    ];
+    include 'include/components/faq-section.php';
+    ?>
 
     <?php
     $related_pages = [

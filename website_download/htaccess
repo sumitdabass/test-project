@@ -64,7 +64,7 @@ RewriteRule ^ipu-b-tech-admission-2025\.php$ /IPU-B-Tech-admission-2026.php [NC,
 RewriteRule ^ipu-ba-llb-admission\.php$ /ultimate-guide-to-ballb-admission-in-ip-university.php [L,R=301]
 RewriteRule ^ipu-cet-2025\.php$ /ipu-cet-admit-card-exam-date-examination-schedule-and-admit-card.php [L,R=301]
 RewriteRule ^ipu-helpline\.php$ /ipu-helpline-contact-number.php [L,R=301]
-RewriteRule ^ipu-law-admission-2026\.php$ /IPU-Law-Admission-2026.php [L,R=301]
+RewriteRule ^ipu-law-admission-2026\.php$ /IPU-Law-Admission.php [L,R=301]
 RewriteRule ^ipu-law-admission\.php$ /IPU-Law-Admission.php [L,R=301]
 RewriteRule ^ipu-mba-admission-2026\.php$ /mba-admission-ip-university.php [L,R=301]
 RewriteRule ^mait-delhi\.php$ /mait-admission.php [L,R=301]
@@ -73,6 +73,9 @@ RewriteRule ^msit-delhi\.php$ /msit-admission.php [L,R=301]
 RewriteRule ^usict-delhi\.php$ /usict-admission.php [L,R=301]
 RewriteRule ^uslls-admission\.php$ /usls-admission.php [L,R=301]
 RewriteRule ^vips-pitampura\.php$ /vips-admission.php [L,R=301]
+# Legacy blog-detail URL that still earned Google clicks (added 2026-12-26)
+RewriteCond %{QUERY_STRING} ^url=guide-to-bjmc-colleges [NC]
+RewriteRule ^blog-detail\.php$ /guide-to-bjmc-colleges-under-ip-university.php? [L,R=301]
 
 # =============================================
 # CANONICAL HOST — www/mail → apex (single-hop with HTTPS)

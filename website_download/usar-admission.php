@@ -1,7 +1,7 @@
 <?php session_cache_limiter('public'); session_cache_expire(30); session_start(); ob_start(); include_once("include/form-handler.php"); ?>
 <?php include_once("include/base-head.php"); ?>
-<title>USAR IPU Admission 2026 – Automation & Design Dual-Degree Courses</title>
-<meta name="description" content="USAR IPU admission 2026. University School of Automation & Design — B.Tech/M.Tech Dual-Degree (AI&DS, AI&ML, IIOT, A&R) at 132 seats each. JEE Main cutoff, placements. Call 9899991342.">
+<title>USAR IPU Delhi 2026 – Admission, Cutoff & Placements</title>
+<meta name="description" content="USAR IPU Delhi: dual-degree B.Tech/M.Tech in AI&DS, AI&ML, IIOT and A&R with 132 seats each. Cutoff, placements and admission process. Call 9899991342.">
 <link rel="canonical" href="https://ipu.co.in/usar-admission.php">
 
 <!-- Open Graph -->
@@ -74,7 +74,7 @@ include 'include/components/hero-banner.php';
   </section>
   <?php $last_updated = '2026-04-06'; include 'include/components/last-updated.php'; ?>
 
-  <h1>USAR IPU Admission 2026 – Complete Guide</h1>
+  <h2>USAR IPU Admission 2026 – Complete Guide</h2>
 
   <p>The University School of Automation & Design (USAR) is one of the specialised constituent schools of Guru Gobind Singh Indraprastha University, listed at Sr. No. 14 in UG Brochure 2026-27 Ch 13. Located on the GGSIPU East Delhi campus (Surajmal Vihar), USAR focuses on emerging fields like AI, machine learning, IoT, robotics and automation through 5-year B.Tech/M.Tech Dual-Degree programmes — disciplines in high demand across technology, manufacturing and defence sectors. For personalised admission advice, call <a href="tel:+919899991342">9899991342</a> for free guidance.</p>
 
