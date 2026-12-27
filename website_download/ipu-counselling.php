@@ -35,8 +35,9 @@
   "@context": "https://schema.org",
   "@type": "Event",
   "name": "GGSIPU Centralized Online Counselling 2026-27",
-  "description": "GGSIPU centralized online counselling 2026-27 across all listed programmes (B.Tech, BCA, Law, BBA, B.Com, BA English/Economics, LL.M., B.Ed.). Enrolment opened 8 June 2026 (Notification 26/2026), Round 1 choice filling from 10 June 2026 (Notification 34/2026), and Round 1 seat allotment result declared 25 June 2026. MBA and MCA schedules announced separately.",
-  "startDate": "2026-06-08",
+  "description": "GGSIPU centralized online counselling 2026-27 across all listed programmes (B.Tech, BCA, Law, BBA, B.Com, BA English/Economics, LL.M., B.Ed.). Enrolment opened on 10 June 2026 (Notification 34/2026). Round 1 results were declared on 30 June and 2 July 2026, and the last offline round was on 14 September 2026 (Notification 248/2026). MBA and MCA schedules announced separately.",
+  "startDate": "2026-06-10",
+  "endDate": "2026-09-14",
   "eventAttendanceMode": "https://schema.org/OnlineEventAttendanceMode",
   "eventStatus": "https://schema.org/EventScheduled",
   "location": {"@type":"VirtualLocation","url":"https://ipu.ac.in"},
@@ -73,7 +74,7 @@ include __DIR__ . '/include/components/page-hero.php';
 <?php require_once __DIR__ . '/include/components/official-tables.php'; off_session_note(''); ?>
   <!-- AI Summary (visually hidden, indexed by AI/search) -->
   <section id="ai-summary" aria-label="AI Summary" style="position:absolute;width:1px;height:1px;padding:0;margin:-1px;overflow:hidden;clip:rect(0,0,0,0);white-space:nowrap;border:0">
-    <p><strong>AI Summary:</strong> IPU (GGSIPU) counselling for 2027-28 has not started and its dates are not out yet. In 2026, enrolment opened on 8 June, Round 1 choice filling began on 10 June and the Round 1 result came on 25 June. There are three online rounds, the last one with sliding, then spot rounds if seats stay vacant. The 2026-27 brochure charges no participation fee for the online rounds, and Rs. 500 for each spot round. After allotment you pay a part academic fee of Rs. 96,000 or Rs. 60,000, depending on the course. For free help, call 9899991342.</p>
+    <p><strong>AI Summary:</strong> IPU (GGSIPU) counselling for 2027-28 has not started and its dates are not out yet. In 2026, enrolment opened on 10 June. The Round 1 result came on 30 June for law, B.Com, BJMC, BA and B.Ed, and on 2 July for B.Tech, BBA, BCA and LLM. There are three online rounds, the last one with sliding, then spot rounds if seats stay vacant. The 2026-27 brochure charges no participation fee for the online rounds, and Rs. 500 for each spot round. After allotment you pay a part academic fee of Rs. 96,000 or Rs. 60,000, depending on the course. For free help, call 9899991342.</p>
   </section>
 
   <h2>IPU Counselling 2027: What We Know So Far</h2>
@@ -84,7 +85,7 @@ include __DIR__ . '/include/components/page-hero.php';
 
   <div style="background:#fff8e6;border:1px solid #f7b731;border-left:5px solid #f7b731;border-radius:8px;padding:16px 18px;margin:18px 0;">
     <p style="margin:0 0 6px;font-weight:700;color:#0d1b6e;font-size:1.02rem;">Counselling 2027 update: dates are not out yet</p>
-    <p style="margin:0;line-height:1.7;font-size:0.96rem;">IPU counselling for 2026-27 is over. The next one is for 2027-28 admission, and GGSIPU has not announced its dates. Last season, enrolment opened on <strong>8 June 2026</strong> and the Round 1 result came on <strong>25 June 2026</strong>, so use that as a guide only. For now, get ready for your entrance test and collect your documents. Check dates on <a href="https://ipu.admissions.nic.in" target="_blank" rel="noopener">ipu.admissions.nic.in</a> or call <a href="tel:+919899991342"><strong>9899991342</strong></a>.</p>
+    <p style="margin:0;line-height:1.7;font-size:0.96rem;">IPU counselling for 2026-27 is over. The next one is for 2027-28 admission, and GGSIPU has not announced its dates. Last season, enrolment opened on <strong>10 June 2026</strong> and the Round 1 results came on <strong>30 June and 2 July 2026</strong>, depending on the course, so use that as a guide only. For now, get ready for your entrance test and collect your documents. Check dates on <a href="https://ipu.admissions.nic.in" target="_blank" rel="noopener">ipu.admissions.nic.in</a> or call <a href="tel:+919899991342"><strong>9899991342</strong></a>.</p>
   </div>
 
   
@@ -110,12 +111,13 @@ include __DIR__ . '/include/components/page-hero.php';
       </tr>
     </thead>
     <tbody>
-      <tr style="border-bottom:1px solid #e2e8f0"><td style="padding:10px 14px">Online Counselling Enrolment Opens</td><td style="padding:10px 14px"><strong>8 June 2026</strong> (Notification 26/2026)</td></tr>
-      <tr style="border-bottom:1px solid #e2e8f0;background:#f8faff"><td style="padding:10px 14px">Round 1 Choice Filling &amp; Document Upload</td><td style="padding:10px 14px"><strong>From 10 June 2026</strong> (Notification 34/2026); window later extended</td></tr>
-      <tr style="border-bottom:1px solid #e2e8f0"><td style="padding:10px 14px">Round 1 Seat Allotment Result</td><td style="padding:10px 14px"><strong>Declared 25 June 2026</strong></td></tr>
-      <tr style="border-bottom:1px solid #e2e8f0;background:#f8faff"><td style="padding:10px 14px">Round 1 Fee Payment, Freeze / Float &amp; Reporting</td><td style="padding:10px 14px">Within the dates given on the portal</td></tr>
-      <tr style="border-bottom:1px solid #e2e8f0"><td style="padding:10px 14px">Round 2 &amp; 3 Seat Allotment</td><td style="padding:10px 14px">Completed. See the <a href="/ipu-cutoff-analysis.php">2026 closing ranks</a></td></tr>
-      <tr style="border-bottom:1px solid #e2e8f0;background:#f8faff"><td style="padding:10px 14px">Spot Round (online, for vacant seats)</td><td style="padding:10px 14px">Held after Round 3, course by course</td></tr>
+      <tr style="border-bottom:1px solid #e2e8f0"><td style="padding:10px 14px">Round 1 registration and choices</td><td style="padding:10px 14px"><strong>10 to 29 June 2026</strong>, after two extensions (<a href="https://cdnbbsr.s3waas.gov.in/s3ea119a40c1592979f51819b0bd38d39d/uploads/2026/06/202606101924812726.pdf" target="_blank" rel="noopener">34/2026</a>, <a href="https://cdnbbsr.s3waas.gov.in/s3ea119a40c1592979f51819b0bd38d39d/uploads/2026/06/202606231420678533.pdf" target="_blank" rel="noopener">54/2026</a>)</td></tr>
+      <tr style="border-bottom:1px solid #e2e8f0;background:#f8faff"><td style="padding:10px 14px">Round 1 result: law, B.Com, BJMC, BA, B.Ed</td><td style="padding:10px 14px"><strong>30 June 2026</strong> (<a href="https://cdnbbsr.s3waas.gov.in/s3ea119a40c1592979f51819b0bd38d39d/uploads/2026/06/20260630580876469.pdf" target="_blank" rel="noopener">70/2026</a>)</td></tr>
+      <tr style="border-bottom:1px solid #e2e8f0"><td style="padding:10px 14px">Round 1 result: B.Tech, BBA, BCA, LLM</td><td style="padding:10px 14px"><strong>2 July 2026</strong> (<a href="https://cdnbbsr.s3waas.gov.in/s3ea119a40c1592979f51819b0bd38d39d/uploads/2026/07/20260702853989357.pdf" target="_blank" rel="noopener">76/2026</a>)</td></tr>
+      <tr style="border-bottom:1px solid #e2e8f0;background:#f8faff"><td style="padding:10px 14px">Round 2 registration and choices</td><td style="padding:10px 14px"><strong>13 to 15 July 2026</strong>. Choices closed on 16 July for B.Tech, BBA and law (<a href="https://cdnbbsr.s3waas.gov.in/s3ea119a40c1592979f51819b0bd38d39d/uploads/2026/07/20260715230387130.pdf" target="_blank" rel="noopener">100/2026</a>, <a href="https://cdnbbsr.s3waas.gov.in/s3ea119a40c1592979f51819b0bd38d39d/uploads/2026/07/202607161469594490.pdf" target="_blank" rel="noopener">101/2026</a>)</td></tr>
+      <tr style="border-bottom:1px solid #e2e8f0"><td style="padding:10px 14px">Round 3 registration and choices</td><td style="padding:10px 14px"><strong>22 to 23 July 2026</strong>, then a sliding round (<a href="https://cdnbbsr.s3waas.gov.in/s3ea119a40c1592979f51819b0bd38d39d/uploads/2026/07/20260722194972150.pdf" target="_blank" rel="noopener">124/2026</a>). See the <a href="/ipu-cutoff-analysis.php">2026 closing ranks</a></td></tr>
+      <tr style="border-bottom:1px solid #e2e8f0;background:#f8faff"><td style="padding:10px 14px">Online spot rounds</td><td style="padding:10px 14px"><strong>From 4 August 2026</strong>, course by course (<a href="https://cdnbbsr.s3waas.gov.in/s3ea119a40c1592979f51819b0bd38d39d/uploads/2026/08/202608031041552571.pdf" target="_blank" rel="noopener">145/2026</a>)</td></tr>
+      <tr style="border-bottom:1px solid #e2e8f0"><td style="padding:10px 14px">Last offline round, Dwarka campus: B.Tech, BBA, BCA, MBA, MCA, BHMCT, BMS</td><td style="padding:10px 14px"><strong>14 September 2026</strong> (<a href="https://cdnbbsr.s3waas.gov.in/s3ea119a40c1592979f51819b0bd38d39d/uploads/2026/09/202609131169792341.pdf" target="_blank" rel="noopener">248/2026</a>)</td></tr>
       <tr style="border-bottom:1px solid #e2e8f0"><td style="padding:10px 14px">MBA (101) &amp; MCA (105) Schedule</td><td style="padding:10px 14px">Separate schedule. See <a href="/ipu-mba-counselling-rounds-explained.php">MBA counselling rounds</a></td></tr>
     </tbody>
   </table>
@@ -148,7 +150,7 @@ include __DIR__ . '/include/components/page-hero.php';
   <ol>
     <li>Class 10 marksheet & passing certificate</li>
     <li>Class 12 marksheet & passing certificate</li>
-    <li>Entrance exam scorecard (JEE Main / CUET / IPU CET / CLAT / NEET / MAT / GMAT)</li>
+    <li>Entrance exam scorecard (JEE Main / CUET / IPU CET / CLAT / NEET / CAT / CMAT)</li>
     <li>Recent passport-size colour photograph (with white background)</li>
     <li>Scanned signature</li>
     <li>Category certificate (SC/ST/OBC-NCL/EWS) — if applicable</li>
@@ -182,7 +184,7 @@ include __DIR__ . '/include/components/page-hero.php';
     <li><strong>Round 1:</strong> First seat allotment, from the choices you filled. Freeze the seat if you want to stop, float if you want a better one, or withdraw.</li>
     <li><strong>Round 2:</strong> Vacant seats are allotted again. If you floated and get nothing better, you keep your seat.</li>
     <li><strong>Round 3 with sliding:</strong> The last online round. Students who paid and did not freeze can move up to a higher choice.</li>
-    <li><strong>Spot rounds:</strong> Held online if seats are still vacant. Each round costs Rs. 500.</li>
+    <li><strong>Spot rounds:</strong> Held if seats are still vacant, online first and then offline at the Dwarka campus. Each online spot round costs Rs. 500.</li>
   </ul>
 
   <h2>Important IPU Counselling Links</h2>
@@ -204,11 +206,11 @@ include __DIR__ . '/include/components/page-hero.php';
 <!-- FAQ Section -->
 <?php
 $faqs = [
-  ['question' => 'When will IPU Counselling 2027 start?', 'answer' => 'GGSIPU has not announced the 2027 dates yet. In 2026, enrolment opened on 8 June, Round 1 choice filling began on 10 June and the Round 1 result came on 25 June. Call 9899991342 for the latest update.'],
+  ['question' => 'When will IPU Counselling 2027 start?', 'answer' => 'GGSIPU has not announced the 2027 dates yet. In 2026, enrolment opened on 10 June. The Round 1 result came on 30 June for law, B.Com, BJMC, BA and B.Ed, and on 2 July for B.Tech, BBA, BCA and LLM. Call 9899991342 for the latest update.'],
   ['question' => 'How do I register for GGSIPU Counselling 2027?', 'answer' => 'When the portal opens, go to ipu.admissions.nic.in, create a login, fill your personal and academic details, upload your documents, enrol for counselling and fill your choices. The steps are in our guide above. For free help, call 9899991342.'],
   ['question' => 'What is the IPU counselling fee?', 'answer' => 'The 2026-27 brochure charges no participation fee for the online rounds. Each spot round costs Rs. 500, non-refundable. After you get a seat, you pay a part academic fee of Rs. 96,000 or Rs. 60,000, depending on the course.'],
   ['question' => 'What is the last date for IPU counselling 2027?', 'answer' => 'It has not been announced. Counselling for 2026-27 is over. GGSIPU gives a last date for each step on ipu.admissions.nic.in, so enrol and fill your choices early.'],
-  ['question' => 'How many rounds are there in IPU counselling?', 'answer' => 'There are three online rounds, and the third includes sliding. If seats stay vacant, GGSIPU may hold spot rounds online.'],
+  ['question' => 'How many rounds are there in IPU counselling?', 'answer' => 'There are three online rounds, and the third includes sliding. If seats stay vacant, GGSIPU may hold spot rounds. In 2026 it held them online in August, then offline at the Dwarka campus until 14 September.'],
   ['question' => 'What documents are required for IPU counselling?', 'answer' => 'You need: Class 10 & 12 marksheets, entrance exam scorecard (JEE Main/CUET/CLAT/IPU CET), photograph, signature, category certificate, proof of the school where you passed Class 12 (for the Delhi list), Aadhaar card, and EWS/income certificate if applicable. Keep all in PDF/JPEG under 200 KB each.'],
   ['question' => 'What is IPU choice filling and how does it work?', 'answer' => 'After registration, you log in to the portal and select your preferred colleges and courses in order of priority. You can add unlimited choices. The system allots seats based on your rank, category, region and choice priority. Always fill maximum choices to maximise admission chances.'],
   ['question' => 'What is the IPU counselling cutoff for B.Tech CSE?', 'answer' => 'In round 3 of 2026, CSE closed at JEE Main rank 60,416 at USICT, 97,331 at MAIT and 1,30,100 at MSIT for Delhi general students. See our IPU B.Tech cutoff page for every college.'],

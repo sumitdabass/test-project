@@ -211,3 +211,12 @@ def test_btech_counselling_dates_are_the_official_2026_ones():
         assert old not in t, old
     for new in ("10 to 29 June", "2 July", "17 July", "14 September", "2027-28 dates yet"):
         assert new in t, new
+
+
+def test_main_counselling_pages_use_official_2026_dates():
+    import pathlib, re
+    site = pathlib.Path(__file__).resolve().parents[1] / "website_download"
+    for n in ("ipu-counselling.php", "ipu-choice-filling-strategy.php"):
+        t = (site / n).read_text()
+        assert not re.search(r"(?<!\d)8 June|25 June|2026-06-08|GMAT", t), n
+        assert "30 June" in t and "2 July" in t and "29 June" in t, n
