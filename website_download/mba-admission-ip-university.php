@@ -371,11 +371,6 @@ IP University MBA graduates receive opportunities across sectors such as:
 <li>Operations & Supply Chain</li>
 </ul>
 
-<p>
-Average packages generally range between <strong>₹4–8 LPA</strong>
-depending on college, specialization and student performance.
-</p>
-
 <?php
 $faqs = array_map(fn($f) => ['question' => $f[0], 'answer' => '<p>' . str_replace('9899991342', '<a href="tel:+919899991342">9899991342</a>', htmlspecialchars($f[1])) . '</p>'], $mba_faqs);
 $faq_schema = false; // already in the page head
