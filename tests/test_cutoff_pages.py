@@ -171,3 +171,15 @@ def test_cet_dates_match_official_2026_notices():
             assert old not in t, (n, old)
     assert "6 June 2026" in (site / names[1]).read_text()
     assert "18 June 2026" in (site / names[2]).read_text()
+
+
+def test_cet_page_entrance_exams_match_brochure_order():
+    import pathlib, re
+    t = (pathlib.Path(__file__).resolve().parents[1] / "website_download" / "ipu-cet-admit-card-exam-date-examination-schedule-and-admit-card.php").read_text()
+    rows = dict(re.findall(r"<td[^>]*>(\d{3})</td><td[^>]*>([^<]*)</td></tr>", t))
+    assert len(rows) == 19
+    for code in ("114", "125", "126", "146", "184", "197"):
+        assert rows[code] == "1. CET, 2. CUET", code
+    assert rows["131"].startswith("1. JEE Main") and "CUET" in rows["131"]
+    assert rows["121"].startswith("1. CLAT") and "CUET" in rows["121"]
+    assert rows["101"].endswith("4. CUET PG") and "CET," not in rows["112"] and rows["100"] == "NATA"

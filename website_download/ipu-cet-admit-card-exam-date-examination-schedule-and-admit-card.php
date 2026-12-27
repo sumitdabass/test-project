@@ -130,30 +130,30 @@ The table below lists all UG and PG programmes at GGSIPU along with their offici
 </tr>
 </thead>
 <tbody>
-<tr style="border-bottom:1px solid #e2e8f0"><td style="padding:10px 14px">MBA</td><td style="padding:10px 14px">101</td><td style="padding:10px 14px">NLT (CAT 2025), CMAT 2026, CET 2026</td></tr>
-<tr style="border-bottom:1px solid #e2e8f0;background:#f8faff"><td style="padding:10px 14px">MCA</td><td style="padding:10px 14px">105</td><td style="padding:10px 14px">NIMCET 2026, CET 2026, CUET PG</td></tr>
-<tr style="border-bottom:1px solid #e2e8f0"><td style="padding:10px 14px">MA Mass Communication</td><td style="padding:10px 14px">106</td><td style="padding:10px 14px">CET, CUET PG</td></tr>
-<tr style="border-bottom:1px solid #e2e8f0;background:#f8faff"><td style="padding:10px 14px">MPT (Master of Physiotherapy)</td><td style="padding:10px 14px">107</td><td style="padding:10px 14px">CET / CUET PG</td></tr>
+<tr style="border-bottom:1px solid #e2e8f0"><td style="padding:10px 14px">MBA</td><td style="padding:10px 14px">101</td><td style="padding:10px 14px">1. CAT 2025, 2. CMAT 2026, 3. CET, 4. CUET PG</td></tr>
+<tr style="border-bottom:1px solid #e2e8f0;background:#f8faff"><td style="padding:10px 14px">MCA</td><td style="padding:10px 14px">105</td><td style="padding:10px 14px">1. NIMCET 2026, 2. CET, 3. CUET PG</td></tr>
+<tr style="border-bottom:1px solid #e2e8f0"><td style="padding:10px 14px">MA Mass Communication</td><td style="padding:10px 14px">106</td><td style="padding:10px 14px">1. CET, 2. CUET PG</td></tr>
+<tr style="border-bottom:1px solid #e2e8f0;background:#f8faff"><td style="padding:10px 14px">MPT (Master of Physiotherapy)</td><td style="padding:10px 14px">107</td><td style="padding:10px 14px">1. CET, 2. CUET PG</td></tr>
 <tr style="border-bottom:1px solid #e2e8f0"><td style="padding:10px 14px">MOT (Master of Occupational Therapy)</td><td style="padding:10px 14px">108</td><td style="padding:10px 14px">CET only</td></tr>
 <tr style="border-bottom:1px solid #e2e8f0;background:#f8faff"><td style="padding:10px 14px">MPO (Prosthetics &amp; Orthotics)</td><td style="padding:10px 14px">109</td><td style="padding:10px 14px">CET only</td></tr>
-<tr style="border-bottom:1px solid #e2e8f0"><td style="padding:10px 14px">LLM</td><td style="padding:10px 14px">112</td><td style="padding:10px 14px">CLAT PG 2026, CET PG 2026, CUET PG</td></tr>
-<tr style="border-bottom:1px solid #e2e8f0;background:#f8faff"><td style="padding:10px 14px">MA English</td><td style="padding:10px 14px">113</td><td style="padding:10px 14px">CET, CUET PG</td></tr>
-<tr style="border-bottom:1px solid #e2e8f0"><td style="padding:10px 14px">M.Ed</td><td style="padding:10px 14px">120</td><td style="padding:10px 14px">CET, CUET PG</td></tr>
-<tr style="border-bottom:1px solid #e2e8f0;background:#f8faff"><td style="padding:10px 14px">BCA</td><td style="padding:10px 14px">114</td><td style="padding:10px 14px">CUET (UG)</td></tr>
-<tr style="border-bottom:1px solid #e2e8f0"><td style="padding:10px 14px">BBA</td><td style="padding:10px 14px">125</td><td style="padding:10px 14px">CUET (UG)</td></tr>
-<tr style="border-bottom:1px solid #e2e8f0;background:#f8faff"><td style="padding:10px 14px">B.Tech</td><td style="padding:10px 14px">131</td><td style="padding:10px 14px">JEE Main + IPU Counselling</td></tr>
-<tr style="border-bottom:1px solid #e2e8f0"><td style="padding:10px 14px">B.Com</td><td style="padding:10px 14px">146</td><td style="padding:10px 14px">CUET (UG)</td></tr>
-<tr style="border-bottom:1px solid #e2e8f0;background:#f8faff"><td style="padding:10px 14px">BJMC</td><td style="padding:10px 14px">126</td><td style="padding:10px 14px">CUET (UG)</td></tr>
-<tr style="border-bottom:1px solid #e2e8f0"><td style="padding:10px 14px">BA Economics</td><td style="padding:10px 14px">197</td><td style="padding:10px 14px">CUET (UG)</td></tr>
-<tr style="border-bottom:1px solid #e2e8f0;background:#f8faff"><td style="padding:10px 14px">BA English</td><td style="padding:10px 14px">184</td><td style="padding:10px 14px">CUET (UG)</td></tr>
-<tr style="border-bottom:1px solid #e2e8f0"><td style="padding:10px 14px">BA-LLB / BBA-LLB</td><td style="padding:10px 14px">121</td><td style="padding:10px 14px">CLAT UG 2026</td></tr>
-<tr style="border-bottom:1px solid #e2e8f0;background:#f8faff"><td style="padding:10px 14px">LLB (3-year)</td><td style="padding:10px 14px">238</td><td style="padding:10px 14px">IPU CET</td></tr>
-<tr style="border-bottom:1px solid #e2e8f0"><td style="padding:10px 14px">B.Arch</td><td style="padding:10px 14px">100</td><td style="padding:10px 14px">NATA / JEE Main Paper 2</td></tr>
+<tr style="border-bottom:1px solid #e2e8f0"><td style="padding:10px 14px">LLM</td><td style="padding:10px 14px">112</td><td style="padding:10px 14px">1. CLAT PG 2026, 2. CUET PG</td></tr>
+<tr style="border-bottom:1px solid #e2e8f0;background:#f8faff"><td style="padding:10px 14px">MA English</td><td style="padding:10px 14px">113</td><td style="padding:10px 14px">1. CET, 2. CUET PG</td></tr>
+<tr style="border-bottom:1px solid #e2e8f0"><td style="padding:10px 14px">M.Ed</td><td style="padding:10px 14px">120</td><td style="padding:10px 14px">1. CET, 2. CUET PG</td></tr>
+<tr style="border-bottom:1px solid #e2e8f0;background:#f8faff"><td style="padding:10px 14px">BCA</td><td style="padding:10px 14px">114</td><td style="padding:10px 14px">1. CET, 2. CUET</td></tr>
+<tr style="border-bottom:1px solid #e2e8f0"><td style="padding:10px 14px">BBA</td><td style="padding:10px 14px">125</td><td style="padding:10px 14px">1. CET, 2. CUET</td></tr>
+<tr style="border-bottom:1px solid #e2e8f0;background:#f8faff"><td style="padding:10px 14px">B.Tech</td><td style="padding:10px 14px">131</td><td style="padding:10px 14px">1. JEE Main 2026, 2. CUET</td></tr>
+<tr style="border-bottom:1px solid #e2e8f0"><td style="padding:10px 14px">B.Com</td><td style="padding:10px 14px">146</td><td style="padding:10px 14px">1. CET, 2. CUET</td></tr>
+<tr style="border-bottom:1px solid #e2e8f0;background:#f8faff"><td style="padding:10px 14px">BJMC</td><td style="padding:10px 14px">126</td><td style="padding:10px 14px">1. CET, 2. CUET</td></tr>
+<tr style="border-bottom:1px solid #e2e8f0"><td style="padding:10px 14px">BA Economics</td><td style="padding:10px 14px">197</td><td style="padding:10px 14px">1. CET, 2. CUET</td></tr>
+<tr style="border-bottom:1px solid #e2e8f0;background:#f8faff"><td style="padding:10px 14px">BA English</td><td style="padding:10px 14px">184</td><td style="padding:10px 14px">1. CET, 2. CUET</td></tr>
+<tr style="border-bottom:1px solid #e2e8f0"><td style="padding:10px 14px">BA-LLB / BBA-LLB</td><td style="padding:10px 14px">121</td><td style="padding:10px 14px">1. CLAT UG 2026, 2. CUET</td></tr>
+<tr style="border-bottom:1px solid #e2e8f0;background:#f8faff"><td style="padding:10px 14px">LLB (3-year)</td><td style="padding:10px 14px">238</td><td style="padding:10px 14px">CET only</td></tr>
+<tr style="border-bottom:1px solid #e2e8f0"><td style="padding:10px 14px">B.Arch</td><td style="padding:10px 14px">100</td><td style="padding:10px 14px">NATA</td></tr>
 </tbody>
 </table>
 </div>
 
-<p style="font-size:13px;color:#666;margin-top:8px"><em>Source: Official GGSIPU PG Admission Brochure 2026-27. Call <a href="tel:+919899991342"><strong>9899991342</strong></a> for free entrance test &amp; admission guidance.</em></p>
+<p style="font-size:13px;color:#666;margin-top:8px"><em>Exams are listed in GGSIPU's order of priority: seats go to the first exam, then to the next one if seats stay vacant. Source: <a href="https://www.ipu.ac.in/adm2026/adm2026br/br280126ugprg/ch01.pdf" target="_blank" rel="noopener">GGSIPU UG Brochure 2026-27, Chapter 1</a> and <a href="https://www.ipu.ac.in/adm2026/adm2026br/br280126pgprg/ch01.pdf" target="_blank" rel="noopener">PG Brochure 2026-27, Chapter 1</a>. Call <a href="tel:+919899991342"><strong>9899991342</strong></a> for free entrance test &amp; admission guidance.</em></p>
 
 <hr>
 
