@@ -28,6 +28,10 @@
 .ipu-frame .ipu-tablewrap tbody tr:last-child{border-bottom:0}
 .ipu-frame .ipu-more summary{cursor:pointer;min-height:48px;padding:12px 16px;margin-bottom:12px;border:1px solid var(--ipu-rule);border-radius:12px;font-weight:700;color:#1a3a9c}
 .ipu-frame .ipu-more summary:focus-visible{outline:3px solid #ff7a1a}
+.ipu-frame .ipu-src{font-size:13px;color:#4a5568;margin:0 0 20px}
+.ipu-frame .ipu-body__intro p>a,.ipu-frame .ipu-body__rest p>a,.ipu-frame .ipu-body__rest li>a{display:inline}
+.ipu-frame .ipu-session{border-left:4px solid #ff7a1a;background:#fff8f2;padding:12px 16px;border-radius:0 8px 8px 0}
+.ipu-frame .ipu-body__rest h3{margin-top:24px}
 /* Outside Mon-Sat 9-7 the callback leads and Call stays visible (class set by jump-links.php) */
 .ipu-closed .ipu-page-hero__enquire{order:-1;background:#ff7a1a!important;border-color:#ff7a1a!important;color:#0d1b6e!important}
 .ipu-closed a.ipu-page-hero__call.ipu-page-hero__call{background:transparent!important;border:1.5px solid rgba(255,255,255,.5)!important;color:#fff!important;box-shadow:none!important}

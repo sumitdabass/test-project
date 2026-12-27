@@ -37,6 +37,7 @@ include_once("include/form-handler.php");
   ]
 }
 </script>
+<?php include 'include/components/article-frame-css.php'; ?>
 </head>
 
 <body>
@@ -47,229 +48,93 @@ include_once("include/form-handler.php");
 
 <?php
 $hero_h1 = 'BBA Admission in IP University — Top Colleges, Eligibility &amp; Counselling Guide';
-$hero_show_form = false;
 $hero_breadcrumbs = [['Home', 'https://ipu.co.in/'], ['IPU Admission Guide', 'ipu-admission-guide.php'], ['BBA Admission', '']];
+$hero_show_form = false;
 $hero_show_enquire = true;
-$last_updated = '2026-05-05';
+$hero_call_label = 'Call about BBA';
+$last_updated = '2026-12-27';
 include __DIR__ . '/include/components/page-hero.php';
 ?>
 
-
-<!-- ================= BLOG SECTION ================= -->
-
-<div class="ipu-body">
-
-  <div class="ipu-body__intro">
-<?php webp_img('assets/images/comprehensive-guide-to-bba-colleges-under-ip-university-top-10-institutions.jpg', 'BBA IP University Admission Guide', 'main-img', false, ['fetchpriority'=>'high','decoding'=>'async']); ?>
-
-<!-- AI Summary (sourced from GGSIPU UG Admission Brochure 2026-27) -->
-<section id="ai-summary" style="display:none">
-<p>BBA admission at Guru Gobind Singh Indraprastha University (GGSIPU / IP University) is offered for 2026-27 at the on-campus University School of Management Studies (USMS, 60 seats) and across 40+ affiliated colleges in Delhi NCR with a combined intake of approximately 5,500+ seats. The largest single-college intake is at MAIMS Rohini (420 seats), followed by VIPS-TC Pitampura (360) and Maharaja Surajmal Institute Janakpuri (360 + 120 BBA Banking & Insurance). Admission is through GGSIPU CET (primary) with CUET (UG) as the second-priority pathway for vacant seats per Important Instruction #37; 10% Management Quota seats are also reserved at every unaided affiliated BBA college per Section 12(1)(a) of the Delhi Professional Colleges Act, 2007 (Chapter 12). USMS tuition is Rs. 1,21,000/year (total Rs. 1,56,500/year incl. all charges); affiliated colleges charge Rs. 80,000-1,30,000/year tuition per the 6th SFRC Delhi Gazette Notification dated 14.07.2025. For free admission counselling call 9899991342.</p>
-</section>
-
-<h2>BBA Colleges under IP University (GGSIPU)</h2>
-
-<p>
-IP University (GGSIPU) offers one of the most popular BBA programs in Delhi NCR. Students choose IPU BBA because of strong placement exposure, industry-oriented curriculum and reputed colleges.
-</p>
-
-<p>
- <a href="ipu-admission-guide.php"><strong>Complete IP University Admission Guide</strong></a>
-</p>
-
-<hr>
-
-<!-- ===== ELIGIBILITY (NEW AUTHORITY SECTION) ===== -->
-  </div>
-
-  <div class="ipu-body__aside">
-    <?php include __DIR__ . '/include/components/sidebar-enquiry.php'; ?>
-  </div>
-
-  <div class="ipu-body__rest">
-<?php $cta_card = true; include 'include/components/cta-strip.php'; ?>
-<h2>BBA Eligibility Criteria (IP University)</h2>
-
-<ul>
-<li><strong>Minimum 50%</strong> aggregate marks in Class 12 (45% for SC/ST/OBC/PwD) with English (core / elective / functional) as a subject — per UG Brochure 2026-27 Ch 2 p.42 (Programme Code 125). Note: there is no "55%" tier — that figure was previously listed in error.</li>
-<li>Admission priority: <strong>1. GGSIPU CET</strong> (primary) / <strong>2. CUET# (vacant-seat fallback per Important Instruction #37)</strong>.</li>
-<li>Participation in centralised GGSIPU counselling is mandatory.</li>
-<li>Final seat allotment based on rank, category and availability.</li>
-</ul>
-
- Detailed counselling process:
-<a href="GGSIPU-counselling-for-B-Tech-admission.php"><strong>IPU Counselling Guide</strong></a>
-
-<hr>
-
-<!-- ===== COLLEGE LIST ===== -->
-
-<h2>Top BBA Colleges under IP University</h2>
-
-<ul>
-<li><a href="vips-admission.php">VIPS Pitampura</a></li>
-<li><a href="exploring-MAIT-and-MAIMS.php">Maharaja Agrasen Institute of Management Studies (MAIMS)</a></li>
-<li><a href="explore-MSIT-and-MSI-janakpuri.php">Maharaja Surajmal Institute (MSIT)</a></li>
-<li>JIMS Rohini</li>
-<li>IITM Janakpuri</li>
-<li>Rukmini Devi Institute</li>
-<li>Trinity Institute</li>
-<li><a href="BPIT.php">BPIT Delhi</a></li>
-<li><a href="BVP.php">Bharatiya Vidya Peeth College</a></li>
-<li>Tecnia Institute</li>
-</ul>
-
-<hr>
-
-<!-- ===== BEST COLLEGES ===== -->
-
-<h2>Best IPU Colleges for BBA</h2>
-
-<h3><a href="vips-admission.php">VIPS Pitampura</a></h3>
-<p>Known for strong academic structure and industry exposure.</p>
-
-<h3><a href="explore-MSIT-and-MSI-janakpuri.php">Maharaja Surajmal Institute (MSIT)</a></h3>
-<p>Strong academic reputation and placement ecosystem.</p>
-
-<h3><a href="exploring-MAIT-and-MAIMS.php">MAIMS</a></h3>
-<p>Balanced academic and practical exposure.</p>
-
-<hr>
-
-<!-- ===== ADMISSION PROCESS ===== -->
-
-<h2>BBA Admission Process (IP University)</h2>
-
-<ul>
-<li>Apply through IPU admission portal</li>
-<li>Appear in IPU CET or CUET</li>
-<li>Register for centralized counselling</li>
-<li>Choice filling and seat allotment</li>
-<li>Document verification and reporting</li>
-</ul>
-
-<hr>
-
-<!-- ===== RELATED COURSE INTERLINKING (AI SEO BOOST) ===== -->
-
-<h2>Related IP University Admission Guides</h2>
-
-<p>
- <a href="IPU-B-Tech-admission-2026.php">B.Tech Admission Guide</a><br>
- <a href="mba-admission-ip-university.php">MBA Admission Guide</a><br>
- <a href="IP-University-management-quota-admission-eligibility-criteria.php">Management Quota Admission Guide</a><br>
- <a href="cuet-bba-admission-ipu.php">BBA Admission Through CUET (UG) &mdash; vacant seats &amp; management quota</a>
-</p>
-
-<hr>
-
-<!-- ===== CET SYLLABUS ===== -->
-
-<h2>IPU CET BBA Exam Pattern & Syllabus</h2>
-
-<ul>
-<li>English & Reading Comprehension</li>
-<li>General Awareness</li>
-<li>Logical Reasoning</li>
-<li>Management Aptitude</li>
-</ul>
-
-<hr>
-
-<!-- ===== FAQ ===== -->
-
-<h2>Frequently Asked Questions (BBA IPU)</h2>
-
-<h3>Which exam is required for BBA admission in IP University?</h3>
-<p>Admission is based on IPU CET or CUET depending on admission notification.</p>
-
-<h3>Is counselling compulsory?</h3>
-<p>Yes, centralized counselling is mandatory for admission confirmation.</p>
-
-<h3>Which are top BBA colleges under IP University?</h3>
-<p>VIPS, MAIMS, MSIT and JIMS are among popular choices.</p>
-
-<h3>Is BBA from IP University good?</h3>
-<p>Yes, IPU offers strong academic ecosystem, industry exposure and placement opportunities.</p>
-
-
-<!-- ===== CTA ===== -->
-
-<div class="cta-box text-center mt-5">
-<h4>Need Help with BBA Admission?</h4>
-<p>Get expert counselling and admission guidance.</p>
-<a href="tel:+919899991342" class="cta-btn">Call Now: +91 98999 91342</a>
-</div>
-  </div>
-
-</div>
-
-<!-- BBA Fees Section — additive 2026-05-28 targeting "ipu bba fees" query -->
-<section style="padding:50px 0;background:#f8faff">
-<div class="container">
-<div style="max-width:900px;margin:0 auto">
-
-  <h2 id="bba-fees-ipu-2026">BBA Fees at IPU 2026-27 &mdash; College-wise Annual Tuition</h2>
-
-  <p>BBA annual fees across IPU-affiliated colleges range from <strong>Rs. 1,21,000 (USMS on-campus)</strong> to <strong>Rs. 1,80,000 (top private colleges)</strong>. Fees are regulated by the <strong>6th SFRC Delhi Gazette Notification dated 14.07.2025</strong>; affiliated colleges cannot exceed the notified slabs without prior approval.</p>
-
-  <div style="overflow-x:auto">
-  <table style="width:100%;border-collapse:collapse;margin:16px 0;min-width:600px;background:#fff">
-    <thead>
-      <tr style="background:#0d1b6e;color:#fff">
-        <th style="padding:10px 14px;text-align:left">College</th>
-        <th style="padding:10px 14px;text-align:left">Location</th>
-        <th style="padding:10px 14px;text-align:left">Annual Tuition (2026-27)</th>
-        <th style="padding:10px 14px;text-align:left">University Charges/yr</th>
-      </tr>
-    </thead>
-    <tbody>
-      <tr style="border-bottom:1px solid #e2e8f0"><td style="padding:10px 14px"><strong>USMS (on-campus)</strong></td><td style="padding:10px 14px">Dwarka</td><td style="padding:10px 14px">Rs. 1,21,000</td><td style="padding:10px 14px">Rs. 35,500</td></tr>
-      <tr style="border-bottom:1px solid #e2e8f0;background:#f8faff"><td style="padding:10px 14px"><a href="/vips-admission.php">VIPS-TC Pitampura</a></td><td style="padding:10px 14px">Pitampura</td><td style="padding:10px 14px">Rs. 1,50,000</td><td style="padding:10px 14px">Rs. 25,000-30,000</td></tr>
-      <tr style="border-bottom:1px solid #e2e8f0"><td style="padding:10px 14px"><a href="/msi-admission.php">MSI Janakpuri</a></td><td style="padding:10px 14px">Janakpuri</td><td style="padding:10px 14px">Rs. 1,25,000</td><td style="padding:10px 14px">Rs. 25,000-30,000</td></tr>
-      <tr style="border-bottom:1px solid #e2e8f0;background:#f8faff"><td style="padding:10px 14px"><a href="/maims-admission.php">MAIMS Rohini</a></td><td style="padding:10px 14px">Rohini</td><td style="padding:10px 14px">Rs. 1,30,000</td><td style="padding:10px 14px">Rs. 25,000-30,000</td></tr>
-      <tr style="border-bottom:1px solid #e2e8f0"><td style="padding:10px 14px"><a href="/tecnia-admission.php">Tecnia Institute</a></td><td style="padding:10px 14px">Rohini</td><td style="padding:10px 14px">Rs. 95,000</td><td style="padding:10px 14px">Rs. 25,000-30,000</td></tr>
-      <tr style="border-bottom:1px solid #e2e8f0;background:#f8faff"><td style="padding:10px 14px"><a href="/jims-admission.php">JIMS Rohini</a></td><td style="padding:10px 14px">Rohini</td><td style="padding:10px 14px">Rs. 1,10,000</td><td style="padding:10px 14px">Rs. 25,000-30,000</td></tr>
-      <tr style="border-bottom:1px solid #e2e8f0"><td style="padding:10px 14px"><a href="/dias-admission.php">DIAS Rohini</a></td><td style="padding:10px 14px">Rohini</td><td style="padding:10px 14px">Rs. 1,00,000</td><td style="padding:10px 14px">Rs. 25,000-30,000</td></tr>
-      <tr style="border-bottom:1px solid #e2e8f0;background:#f8faff"><td style="padding:10px 14px"><a href="/dspsr-admission.php">DSPSR Rohini</a></td><td style="padding:10px 14px">Rohini</td><td style="padding:10px 14px">Rs. 95,000</td><td style="padding:10px 14px">Rs. 25,000-30,000</td></tr>
-      <tr style="border-bottom:1px solid #e2e8f0"><td style="padding:10px 14px"><a href="/gibs-admission.php">GIBS Rohini</a></td><td style="padding:10px 14px">Rohini</td><td style="padding:10px 14px">Rs. 1,15,000</td><td style="padding:10px 14px">Rs. 25,000-30,000</td></tr>
-      <tr style="border-bottom:1px solid #e2e8f0;background:#f8faff"><td style="padding:10px 14px"><a href="/ndim-admission.php">NDIM Tughlakabad</a></td><td style="padding:10px 14px">Tughlakabad</td><td style="padding:10px 14px">Rs. 1,80,000</td><td style="padding:10px 14px">Rs. 25,000-30,000</td></tr>
-    </tbody>
-  </table>
-  </div>
-
-  <p style="font-size:13px;color:#64748b;margin-top:8px"><strong>Source:</strong> 6th SFRC Delhi Gazette Notification dated 14.07.2025 + GGSIPU UG Admission Brochure 2026-27, Chapter 14 Section 14.1 (USMS) and college fee structures. University charges include exam, infrastructure, alumni and innovation fees. <strong>Note:</strong> Confirm exact fee with the college during counselling &mdash; Fee Fixation Committee may revise.</p>
-
-  <p>For a personalised fee breakdown by JEE/CUET rank and college preference, call <a href="tel:+919899991342"><strong>9899991342</strong></a> or see our <a href="/ipu-bba-cutoff.php">IPU BBA Cutoff Guide</a> for round-wise admission chances. The full <a href="/GGSIPU-counselling-for-B-Tech-admission.php">IPU Counselling Process</a> applies equally to BBA admissions.</p>
-
-</div>
-</div>
-</section>
-
-<!-- FAQ Section (sourced from GGSIPU UG Admission Brochure 2026-27) -->
 <?php
-$faqs = [
-  ['question' => 'Which colleges offer BBA under IPU 2026-27?', 'answer' => 'Per the GGSIPU UG Admission Brochure 2026-27 (Chapter 13), BBA is offered at the University School of Management Studies (USMS, on-campus) and across <strong>40+ affiliated colleges</strong> including <a href="vips-admission.php">VIPS Pitampura</a> (180+180), <a href="maims-admission.php">MAIMS Rohini</a> (240+180), <a href="msi-admission.php">Maharaja Surajmal Institute Janakpuri</a> (180+180 + BBA B&I 60+60), <a href="dme-admission.php">Delhi Metropolitan Education Noida</a> (180+120), Gitarattan IBS Rohini (180+180), <a href="rdias-admission.php">Rukmini Devi Rohini</a> (180+180), MERI Janakpuri, IITM Janakpuri, JIMS Rohini/Kalkaji/Vasant Kunj, Trinity Dwarka, Tecnia Rohini, NDIM Tughlakabad, KCC Greater Noida (240), Don Bosco Okhla, <a href="dspsr-admission.php">DSPSR Rohini</a>, Lingayas, Bharatiya Vidya Bhavan, MBS Dwarka, JEMTEC Greater Noida, Sant Hari Dass, Kasturi Ram and Echelon Faridabad (BBA + BBA Digital Marketing + BBA Financial Services).'],
-  ['question' => 'How many BBA seats does IPU offer in total 2026-27?', 'answer' => 'The 2026-27 brochure shows roughly <strong>5,500+ BBA seats</strong> across IPU colleges (Shift 1 + Shift 2 combined). The largest single intake is at MAIMS Rohini (420 — 240 Shift 1 + 180 Shift 2) followed by VIPS Pitampura (360) and Maharaja Surajmal Institute Janakpuri (360 + 120 BBA B&I). USMS on-campus offers 60 BBA seats. Final sanctioned intake is notified on ipu.ac.in before counselling.'],
-  ['question' => 'What is the BBA fee at IPU 2026-27?', 'answer' => 'At <strong>USMS (university campus)</strong> the 2026-27 tuition is Rs. 1,21,000/year, total Rs. 1,56,500/year incl. university charges (Rs. 20,000) + exam (Rs. 3,000) + innovation (Rs. 500) + infrastructure (Rs. 10,000) + alumni one-time (Rs. 2,000) per Part E, Chapter 14. <strong>Affiliated colleges</strong> charge per the 6th SFRC Delhi Gazette Notification dated 14.07.2025 — typically Rs. 80,000 to Rs. 1,30,000 per year. Add Rs. 25,000-30,000 in university charges per year.'],
-  ['question' => 'Is GGSIPU CET or CUET required for BBA admission?', 'answer' => 'For 2026-27, BBA admission priority per UG Brochure 2026-27 Table 1.1 (Code 125) is <strong>1. GGSIPU CET (primary)</strong> / <strong>2. CUET# (vacant-seat fallback per Important Instruction #37)</strong>, followed by centralised online counselling at ipu.ac.in. Candidates should appear in BOTH — CET first, CUET fills any unfilled seats. 10% Management Quota seats are reserved at every unaided affiliated BBA college per Chapter 12 of the GGSIPU Brochure 2026-27 (Section 12(1)(a) DPCI Rules 2007). Call 9899991342 for free guidance.'],
-  ['question' => 'What is the eligibility for BBA at IPU?', 'answer' => 'Class 12 (10+2) pass with minimum <strong>50% aggregate</strong> from a recognised board (45% for SC/ST/OBC/PwD), with English as a compulsory subject. Per Important Instruction #28 of the 2026-27 brochure, marks are <strong>not rounded off</strong> — 49.99% does not become 50%.'],
-  ['question' => 'Does IPU offer specialised BBA programmes?', 'answer' => 'Yes — beyond general BBA, the 2026-27 brochure lists BBA (B&I = Banking & Insurance) at MSI Janakpuri and SGTBIMIT, BBA (CAM = Computer Aided Management) at CPJ Narela, BBA-MBA Integrated 5-yr at Gitarattan IBS, and BBA (Digital Marketing) + BBA (Financial Services) at Echelon Institute, Faridabad. There are also Integrated BBA-LLB (Hons.) 5-year programmes at 12+ colleges.'],
-  ['question' => 'What is the IPU BBA fees per year in 2026-27?', 'answer' => 'IPU BBA annual tuition ranges from <strong>Rs. 1,21,000 at USMS (the on-campus university school)</strong> to <strong>Rs. 1,80,000 at top private colleges</strong> like NDIM. Most affiliated colleges sit between Rs. 95,000 and Rs. 1,30,000 per year. Add university charges (exam + infrastructure + alumni + innovation) of approximately Rs. 25,000-Rs. 35,500 per year on top. Fees are capped by the 6th SFRC Delhi Gazette Notification dated 14.07.2025.'],
-  ['question' => 'Which IPU BBA college has the lowest fees in 2026?', 'answer' => 'USMS (University School of Management Studies, on the GGSIPU Dwarka campus) has the lowest BBA tuition at Rs. 1,21,000 per year &mdash; but admission requires a Delhi-region CUET rank inside the top 100. Among affiliated colleges, Tecnia (Rohini) and DSPSR (Rohini) are the most affordable at approximately Rs. 95,000 per year. Call <a href="tel:+919899991342">9899991342</a> to check your CUET rank chances at the lowest-fee IPU BBA colleges.']
+require_once 'include/components/official-tables.php';
+[$bba_n, $bba_s] = off_count('bba');
+$pf = [
+  'enquiry' => 'BBA',
+  'answer'  => 'BBA in IP University (GGSIPU) is a four-year course at the university\'s own school, USMS, and about 40 affiliated colleges. You need 50% in Class 12 with a pass in English. Seats go first by GGSIPU CET rank, then by CUET for seats left vacant. Tuition is Rs. 69,400 to Rs. 1,15,300 a year at affiliated colleges and Rs. 1,21,000 at USMS.',
+  'intro'   => '<p>The programme code is 125. The main general BBA has the most seats, and some colleges add BBA (Banking &amp; Insurance), BBA (Computer Aided Management) or a five-year BBA-MBA. New to the process? Start with the <a href="/ipu-admission-guide.php">IP University admission guide</a>.</p>',
+  'sections' => [
+    ['eligibility', 'Eligibility', 'BBA eligibility in IP University', function () { off_session_note('cet'); ?>
+<ul>
+<li>50% marks in Class 12, in any stream, from a recognised board.</li>
+<li>A pass in English (core, elective or functional).</li>
+<li>SC, ST, defence and PwD candidates get 5% relaxation: they need 45%. The brochure does not give this relaxation to OBC candidates.</li>
+<li>Marks are not rounded off, so 49.99% does not count as 50%.</li>
+</ul>
+<?php }],
+    ['process', 'Exam and process', 'IPU BBA entrance exam and admission process', '<p>GGSIPU fills BBA seats in this order:</p>
+<ol>
+<li><strong>GGSIPU CET</strong> (code 125). The merit list of this test comes first.</li>
+<li><strong>CUET UG.</strong> Only the seats left after the CET list are filled with CUET scores. See <a href="/cuet-bba-admission-ipu.php">BBA admission through CUET</a>.</li>
+</ol>
+<p>Sit for both if you can, and give the CET more of your time. The CET tests English, general awareness, reasoning and management aptitude.</p>
+<h3>Steps after the exam</h3>
+<ol>
+<li>Register for counselling on the GGSIPU admission portal.</li>
+<li>Fill your college choices in your true order of preference.</li>
+<li>Check the seat allotted to you in each round, and pay the part fee to hold it.</li>
+<li>Report to the college with your documents after the last online round.</li>
+</ol>
+<p>Each step is explained in the <a href="/ipu-counselling.php">IPU counselling guide</a>.</p>'],
+    ['fees', 'Fees', 'BBA fees at IPU colleges', function () { ?>
+<p>The government fixes the tuition of each college, so two IPU colleges can charge very different fees for the same degree. The lowest BBA tuition is Rs. 69,400 a year (DIST and Kamal Institute). Most well-known colleges charge Rs. 1,13,200, and VIPS-TC, IINTM and MAIT charge Rs. 1,15,300. MSI Janakpuri charges Rs. 88,400. The table in the college list below gives every college.</p>
+<?php off_table(['BBA at', 'Tuition a year', 'With yearly university charges'], [
+    ['USMS, university campus (2026-27)', 'Rs. 1,21,000', 'Rs. 1,56,500 in year 1'],
+    ['VIPS-TC, IINTM, MAIT', 'Rs. 1,15,300', 'Rs. 1,39,800'],
+    ['MAIMS, IITM, RDIAS, GIBS, JIMS, BPIT', 'Rs. 1,13,200', 'Rs. 1,37,700'],
+    ['MSI, DIAS, DSPSR, Tecnia, MERI, ADGIPS', 'Rs. 88,400', 'Rs. 1,12,900'],
+    ['DIST, Kamal Institute', 'Rs. 69,400', 'Rs. 93,900'],
+], 'BBA fees'); off_fee_note(); off_src('fee', 'uss'); }],
+    ['strip', 'Questions about BBA fees?', 'Ask us what each college will cost for all four years', 'Call about BBA fees'],
+    ['cutoff', 'Cutoff', 'IPU BBA cutoff 2026', function () { ?>
+<p>These are the official closing ranks of the GGSIPU BBA CET for 2026-27. MSI Janakpuri and VIPS-TC closed first among the affiliated colleges.</p>
+<?php off_cutoff_course('bba', 'CET rank'); ?>
+<p>Older rounds and how to read them: <a href="/ipu-bba-cutoff.php">IPU BBA cutoff</a>.</p>
+<?php }],
+    ['colleges', 'Colleges', 'BBA colleges under IP University', function () { ?>
+<p>The largest BBA intake is at MAIMS Rohini (420 seats). VIPS-TC, MSI, IITM, IINTM, RDIAS and GIBS follow with 360 each.</p>
+<?php off_colleges('bba'); ?>
+<p>MSI also has 120 seats in BBA (Banking &amp; Insurance), and GIBS and MAIT run a five-year BBA-MBA. For a ranked comparison, see <a href="/top-bba-colleges-ipu.php">top BBA colleges in IPU</a>.</p>
+<?php }],
+    ['strip', 'Which BBA college can you get?', 'Tell us your CET rank or Class 12 marks, and we will suggest colleges', 'Call about BBA'],
+    ['management-quota', 'Management quota', 'BBA management quota in IPU', '<p>Private colleges under IP University may fill up to 10% of their BBA seats through the management quota. The college makes a merit list from Class 12 marks. USMS and minority colleges have no management quota.</p>
+<p>Each college puts out its own notice and gives at least 18 days to apply. The full steps are in <a href="/bba-management-quota-ipu.php">BBA management quota in IPU</a>.</p>'],
+    ['after', null, 'What you can do after BBA', '<p>Most students go for an MBA or a job in sales, marketing, banking, HR or operations. If you want to stay in IP University, look at <a href="/mba-admission-ip-university.php">MBA admission in IP University</a>. If you like numbers more than management, compare <a href="/bcom-admission-ipu.php">IPU B.Com (Hons)</a> and <a href="/ba-economics-admission-ipu.php">BA Economics</a>.</p>'],
+  ],
+  'faqs' => [
+    ['question' => 'Which exam is required for BBA admission in IP University?', 'answer' => 'The GGSIPU CET for BBA (code 125) comes first. CUET UG scores are used only for seats left vacant after the CET merit list. This is the order in the 2026-27 brochure; the 2027-28 brochure is not out yet.'],
+    ['question' => 'What is the eligibility for BBA at IPU?', 'answer' => 'You need 50% in Class 12 from any stream, with a pass in English. SC, ST, defence and PwD candidates need 45%. Marks are not rounded off.'],
+    ['question' => 'What is the BBA fee at IPU?', 'answer' => 'Affiliated colleges charge Rs. 69,400 to Rs. 1,15,300 a year in tuition under the 2025-26 fee order, plus Rs. 24,500 a year in university charges. USMS, on the Dwarka campus, charges Rs. 1,21,000 tuition, or Rs. 1,56,500 in all for the first year (2026-27).'],
+    ['question' => 'Which IPU BBA college has the lowest fees?', 'answer' => 'DIST and Kamal Institute have the lowest BBA tuition, Rs. 69,400 a year in the 2025-26 fee order. Among the better-known colleges, MSI Janakpuri charges Rs. 88,400, against Rs. 1,13,200 to Rs. 1,15,300 at MAIMS, RDIAS, GIBS and VIPS-TC.'],
+    ['question' => 'How many BBA seats are there in IPU?', 'answer' => 'The 2026-27 brochure lists about 7,300 general BBA seats at 40 colleges, counting both shifts. That list shows the 2025-26 intake. MAIMS has the most, with 420.'],
+    ['question' => 'Which are the top BBA colleges under IP University?', 'answer' => 'By 2026 cutoff, USMS, MSI Janakpuri and VIPS-TC closed at the best CET ranks. MAIMS, IITM, GIBS and RDIAS are other large choices. Compare the fee and the distance as well as the rank.'],
+    ['question' => 'Is BBA in IPU a three-year or four-year course?', 'answer' => 'It is a four-year course. GGSIPU moved its BBA to the four-year honours structure of the National Education Policy.'],
+    ['question' => 'Does IPU offer specialised BBA programmes?', 'answer' => 'Yes. MSI and SGTBIMIT offer BBA (Banking and Insurance), CPJ offers BBA (Computer Aided Management), Echelon offers BBA (Digital Marketing) and BBA (Financial Services), and GIBS and MAIT run a five-year BBA-MBA.'],
+    ['question' => 'Is counselling compulsory for IPU BBA?', 'answer' => 'Yes, for every seat outside the management quota. You register, fill your choices and get a seat by rank on the GGSIPU admission portal.'],
+  ],
+  'end' => ['Need help with BBA admission?', 'College choice, CET preparation plan and choice filling', 'Call about BBA'],
+  'related' => [
+    ['title' => 'IPU BBA Cutoff', 'url' => '/ipu-bba-cutoff.php', 'desc' => 'Closing ranks by college and round'],
+    ['title' => 'BBA Management Quota', 'url' => '/bba-management-quota-ipu.php', 'desc' => 'How the 10% management seats are filled'],
+    ['title' => 'Top BBA Colleges in IPU', 'url' => '/top-bba-colleges-ipu.php', 'desc' => 'Compare the leading colleges'],
+    ['title' => 'BBA Through CUET', 'url' => '/cuet-bba-admission-ipu.php', 'desc' => 'Vacant seats after the CET rounds'],
+    ['title' => 'MBS College Admission', 'url' => '/mbs-college-admission.php', 'desc' => 'BBA at MBS College, Dwarka'],
+    ['title' => 'All IPU Colleges', 'url' => '/ipu-colleges-list.php', 'desc' => 'Every college under IP University'],
+  ],
 ];
-include 'include/components/faq-section.php';
 ?>
 
-<?php
-$related_pages = [
-  ['title' => 'MBS College Dwarka Admission', 'url' => '/mbs-college-admission.php', 'desc' => 'B.Arch, B.Tech, BBA, BCA and B.Com Hons at MBS College, Dwarka'],
-    ['title' => 'IPU Helpline – Call 9899991342', 'url' => '/ipu-helpline-contact-number.php', 'desc' => 'Free admission guidance from our expert team. Mon-Sat 9AM-7PM'],
-    ['title' => 'All IPU Colleges List 2026', 'url' => '/ipu-colleges-list.php', 'desc' => 'Complete list of 60+ IPU affiliated colleges in Delhi'],
-    ['title' => 'IPU Cutoff Analysis 2025', 'url' => '/ipu-cutoff-analysis.php', 'desc' => 'Course-wise GGSIPU cutoff data for B.Tech, BBA, Law, MBA & more'],
-];
-include 'include/components/related-pages.php';
-?>
+<?php include 'include/templates/page-frame.php'; ?>
 
 <!-- Course Schema (BBA at GGSIPU) -->
 <script type="application/ld+json">
@@ -277,7 +142,7 @@ include 'include/components/related-pages.php';
   "@context": "https://schema.org",
   "@type": "Course",
   "name": "Bachelor of Business Administration (BBA) at Guru Gobind Singh Indraprastha University",
-  "description": "4-year BBA programme offered at USMS (on-campus) and 40+ affiliated colleges under GGSIPU with combined intake of 5,500+ seats per the 2026-27 brochure. Admission via CUET (UG).",
+  "description": "4-year BBA programme offered at USMS (on-campus) and about 39 affiliated colleges under GGSIPU with about 7,300 seats in 2026-27. Admission: GGSIPU CET first, then CUET UG for vacant seats.",
   "provider": {
     "@type": "CollegeOrUniversity",
     "name": "Guru Gobind Singh Indraprastha University (GGSIPU)",

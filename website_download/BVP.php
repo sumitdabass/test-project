@@ -22,61 +22,11 @@ include_once("include/form-handler.php");
 <meta property="og:description" content="Complete guide to Bharati Vidyapeeth's College of Engineering (BVP), Paschim Vihar — affiliated with GGSIPU (Sr. No. 11 in UG Brochure 2026-27 Ch 13). B.Tech programs, placements, admission process and counselling support.">
 <meta property="og:image" content="https://ipu.co.in/assets/images/IP-University-b-tech-admission.jpg">
 
-<!-- FAQ Schema -->
-<script type="application/ld+json">
-{
-  "@context": "https://schema.org",
-  "@type": "FAQPage",
-  "mainEntity": [
-    {
-      "@type": "Question",
-      "name": "How do I get admission in BVP B.Tech?",
-      "acceptedAnswer": {
-        "@type": "Answer",
-        "text": "Admission to BVP B.Tech is through JEE Main exam followed by GGSIPU counselling process. Students need to appear for JEE Main, register on the GGSIPU portal, and participate in the centralized counselling to lock their seat. Call us at 9899991342 for step-by-step guidance."
-      }
-    },
-    {
-      "@type": "Question",
-      "name": "What B.Tech programs does BVP offer?",
-      "acceptedAnswer": {
-        "@type": "Answer",
-        "text": "BVP offers B.Tech programs in Computer Science Engineering (CSE), Information Technology (IT), and Electronics & Communication Engineering (ECE), along with BJMC and MCA programs."
-      }
-    },
-    {
-      "@type": "Question",
-      "name": "Is management quota available at BVP?",
-      "acceptedAnswer": {
-        "@type": "Answer",
-        "text": "Yes, BVP offers Management Quota seats for B.Tech as per GGSIPU regulations. Per Section 12(1)(a) of the Delhi Professional Colleges Act, 2007 (Chapter 12 of the GGSIPU Brochure 2026-27), 10% of total seats at unaided affiliated colleges are reserved as Management Quota. The candidate must still have qualified JEE Main / GGSIPU CET / CUET per Important Instruction #21. Call us at 9899991342 for management quota counselling."
-      }
-    },
-    {
-      "@type": "Question",
-      "name": "What is the placement record at BVP?",
-      "acceptedAnswer": {
-        "@type": "Answer",
-        "text": "BVP has a strong placement record with recruitment from major IT and product companies. Contact us at 9899991342 for detailed placement statistics."
-      }
-    },
-    {
-      "@type": "Question",
-      "name": "How can I get counselling for BVP admission?",
-      "acceptedAnswer": {
-        "@type": "Answer",
-        "text": "Call our admission counsellors at 9899991342 for personalized guidance on BVP admission. We provide expert counselling on eligibility, cutoff analysis, management quota, and admission strategy."
-      }
-    }
-  ]
-}
-</script>
-
-
 <?php
 $breadcrumbs = [['Home', '/'], ['Admissions', '/ipu-admission-guide.php'], ['BVP Admission', '']];
 include 'include/components/breadcrumb-schema.php';
 ?>
+<?php include 'include/components/article-frame-css.php'; ?>
 </head>
 
 <body>
@@ -88,292 +38,65 @@ include 'include/components/breadcrumb-schema.php';
 
 <?php
 $hero_h1 = 'Bharati Vidyapeeth\'s College of Engineering – Complete IPU Admission Guide';
-$hero_show_form = false;
 $hero_breadcrumbs = [['Home', 'https://ipu.co.in/'], ['IPU Admission Guide', 'ipu-admission-guide.php'], ['Bharati Vidyapeeth\'s College of Engineering', '']];
+$hero_show_form = false;
 $hero_show_enquire = true;
-$last_updated = '2026-04-06';
+$hero_call_label = 'Call about BVP';
+$last_updated = '2026-12-27';
 include __DIR__ . '/include/components/page-hero.php';
 ?>
 
-
-<div class="ipu-body">
-
-  <div class="ipu-body__intro">
-
-
-<h2>About Bharati Vidyapeeth's College of Engineering (IP University)</h2>
-
-<p>
-Bharati Vidyapeeth's College of Engineering (BVP) is an unaided affiliated institute under Guru Gobind Singh Indraprastha University (GGSIPU), listed at Sr. No. 11 in UG Brochure 2026-27 Ch 13. Located in Paschim Vihar, Delhi, the college provides engineering, media and computer application programs aligned with industry requirements. (Note: this is Bharati Vidyapeeth — a separate trust from Bharatiya Vidya Bhavan, which has a different KG Marg Delhi campus that does NOT offer engineering under IPU.)
-</p>
-
-<ul>
-<li>Affiliated with GGSIPU (IP University)</li>
-<li>Located at Paschim Vihar, Delhi</li>
-<li>Industry-oriented curriculum</li>
-<li>Technical and professional courses</li>
-<li>Good academic environment</li>
-</ul>
-
-<p>
- Read Master Admission Guide:
-<a href="ipu-admission-guide.php"><strong>IP University Admission Guide</strong></a>
-</p>
-
-<hr>
-  </div>
-
-  <div class="ipu-body__aside">
-    <?php include __DIR__ . '/include/components/sidebar-enquiry.php'; ?>
-  </div>
-
-  <div class="ipu-body__rest">
-<?php $cta_card = true; include 'include/components/cta-strip.php'; ?>
-<h2>Courses Offered</h2>
-
-<h3>B.Tech Programs</h3>
-
-<ul>
-<li>Computer Science Engineering (CSE)</li>
-<li>Information Technology (IT)</li>
-<li>Electronics & Communication Engineering (ECE)</li>
-<li>Computer Science – Artificial Intelligence & Machine Learning (CS-AIML)</li>
-</ul>
-
-<p>
- B.Tech Admission Guide:
-<a href="IPU-B-Tech-admission-2026.php">IPU B.Tech Admission Complete Guide</a>
-</p>
-
-
-<h3>BJMC Program</h3>
-
-<p>
-Bachelor of Journalism and Mass Communication focuses on media, journalism, digital content and communication skills.
-</p>
-
-<p>
- BJMC Admission Guide:
-<a href="guide-to-bjmc-colleges-under-ip-university.php">BJMC Colleges under IP University</a>
-</p>
-
-
-<h3>MCA Program</h3>
-
-<p>
-Master of Computer Applications program focuses on software development, programming and IT skills aligned with industry needs.
-</p>
-
-
-<hr>
-
-<h2>Admission Process (IP University)</h2>
-
-<h3>B.Tech Admission Criteria</h3>
-
-<ul>
-<li>Primary preference: JEE Main score</li>
-<li>Secondary pathway: CUET (if applicable)</li>
-<li>Minimum eligibility: 55% marks in Class 12 PCM</li>
-<li>Centralized IP University counselling mandatory</li>
-</ul>
-
-<p>
- Counselling Process:
-<a href="GGSIPU-counselling-for-B-Tech-admission.php">IPU Counselling Guide</a>
-</p>
-
-
-<h3>BJMC Admission</h3>
-
-<ul>
-<li>IPU CET or CUET based admission</li>
-<li>Centralized online counselling</li>
-</ul>
-
-<h3>MCA Admission</h3>
-
-<ul>
-<li>NIMCET or IPU CET depending on admission notification</li>
-<li>Centralized counselling</li>
-</ul>
-
-
-<hr>
-
-<h2>Placement Overview</h2>
-
-<ul>
-<li>Good placement opportunities for CSE & IT branches</li>
-<li>Roles in software development, analytics and IT services</li>
-<li>Industry-focused training</li>
-<li>Internship opportunities</li>
-</ul>
-
-
-<hr>
-
-<h2>Campus & Location Advantage (Paschim Vihar)</h2>
-
-<ul>
-<li>Located in well-connected Delhi region</li>
-<li>Metro accessibility</li>
-<li>Corporate exposure</li>
-<li>Technical environment and student activities</li>
-</ul>
-
-
-<hr>
-
-<h2>Compare with Other Top IPU Colleges</h2>
-
-<ul>
-<li><a href="exploring-MAIT-and-MAIMS.php">MAIT College Guide</a></li>
-<li><a href="explore-MSIT-and-MSI-janakpuri.php">MSIT Review</a></li>
-<li><a href="vips-admission.php">VIPS Pitampura</a></li>
-<li><a href="b-tech-colleges-under-IP-university.php">Top B.Tech Colleges under IPU</a></li>
-</ul>
-
-
-<hr>
-
-<!-- Fee & Seat Intake -->
-<div style="margin:30px 0;padding:24px;background:#f8faff;border-radius:12px;border:1px solid #e2e8f0">
-  <h3 style="color:#0d1b6e;margin-bottom:16px">Fee Structure & Seat Intake (2025-26)</h3>
-  <p style="font-size:13px;color:#64748b;margin-bottom:12px">Source: 6th SFRC Delhi Gazette Notification — F.No. DHE.18(1)/6th SFRC/2023/3205-15 dated 14.07.2025 (Appendix 13(i) of UG Brochure 2026-27)</p>
-  <table style="width:100%;border-collapse:collapse;font-size:14px">
-    <thead>
-      <tr style="background:#0d1b6e;color:#fff">
-        <th style="padding:10px;text-align:left;border-radius:6px 0 0 0">Course</th>
-        <th style="padding:10px;text-align:center">Annual Fee</th>
-        <th style="padding:10px;text-align:center;border-radius:0 6px 0 0">Seats</th>
-      </tr>
-    </thead>
-    <tbody>
-      <tr style="border-bottom:1px solid #e2e8f0"><td style="padding:10px">B.Tech CSE</td><td style="padding:10px;text-align:center">Rs. 1,65,770 (year 1)</td><td style="padding:10px;text-align:center">210</td></tr>
-      <tr style="border-bottom:1px solid #e2e8f0;background:#f0f4ff"><td style="padding:10px">B.Tech IT</td><td style="padding:10px;text-align:center">Rs. 1,65,770 (year 1)</td><td style="padding:10px;text-align:center">180</td></tr>
-      <tr style="border-bottom:1px solid #e2e8f0"><td style="padding:10px">B.Tech ECE</td><td style="padding:10px;text-align:center">Rs. 1,65,770 (year 1)</td><td style="padding:10px;text-align:center">120</td></tr>
-      <tr style="border-bottom:1px solid #e2e8f0;background:#f0f4ff"><td style="padding:10px">B.Tech AI & Machine Learning</td><td style="padding:10px;text-align:center">Rs. 1,65,770 (year 1)</td><td style="padding:10px;text-align:center">120</td></tr>
-      <tr style="border-bottom:1px solid #e2e8f0"><td style="padding:10px">B.Tech ME</td><td style="padding:10px;text-align:center">Rs. 1,65,770 (year 1)</td><td style="padding:10px;text-align:center">60</td></tr>
-      <tr style="border-bottom:1px solid #e2e8f0;background:#f0f4ff"><td style="padding:10px">B.Tech CSE (Data Science)</td><td style="padding:10px;text-align:center">Rs. 1,65,770 (year 1)</td><td style="padding:10px;text-align:center">60</td></tr>
-    </tbody>
-  </table>
-  <p style="font-size:12px;color:#94a3b8;margin:12px 0 0">Source: GGSIPU Official Notification. Additional charges: University fee Rs. 20,000/yr + Exam fee Rs. 3,000/yr + Innovation fee Rs. 500/yr. Alumni contribution Rs. 2,000 (one-time). Total B.Tech seats at BVP: ~750.</p>
-</div>
-
-<hr>
-
-<h2>Frequently Asked Questions</h2>
-
-<h3>Is Bharati Vidyapeeth's College of Engineering affiliated with IP University?</h3>
-<p>Yes, the college is affiliated with Guru Gobind Singh Indraprastha University (GGSIPU).</p>
-
-<h3>Which courses are offered?</h3>
-<p>CSE, IT, ECE, CS-AIML, BJMC and MCA programs are available.</p>
-
-<h3>Which entrance exam is required?</h3>
-<p>B.Tech requires JEE Main (primary). BJMC requires CET/CUET and MCA requires relevant entrance exam depending on admission notification.</p>
-
-
-<hr>
-
-<h2>Need Admission Guidance?</h2>
-
-<p>
-<b><?php include("include/phone.php"); ?></b>
-</p>
-
-
-
-<!-- Call-to-Action Section for Counselling -->
-<section class="cta-counselling-section" style="background: linear-gradient(135deg, #0b2c5d 0%, #1a4d8a 100%); color: white; padding: 40px 20px; margin: 40px 0; border-radius: 10px;">
-  <div style="text-align: center;">
-    <h3 style="font-size: 24px; margin-bottom: 15px;">Get Expert Counselling for BVP Admission</h3>
-    <p style="font-size: 15px; margin-bottom: 20px;">Call our experts now for:</p>
-    <ul style="list-style: none; padding: 0; text-align: center;">
-      <li style="margin: 8px 0;">✓ B.Tech admission process & cutoff analysis</li>
-      <li style="margin: 8px 0;">✓ Management quota guidance</li>
-      <li style="margin: 8px 0;">✓ Placement & academic insights</li>
-    </ul>
-    <a href="tel:+919899991342"
-       style="display:inline-block; text-decoration:none;
-              background: linear-gradient(135deg, #FFD700 0%, #FFC700 100%);
-              padding: 15px 30px;
-              border-radius: 30px;
-              color: #0b2c5d;
-              font-size: 18px;
-              font-weight: 700;
-              cursor: pointer;
-              margin-top: 15px;
-              box-shadow: 0 4px 15px rgba(0,0,0,0.3);">
-      📱 CALL: 9899991342
-    </a>
-  </div>
-</section>
-
-<!-- Related Colleges Section -->
-<section class="related-colleges-section" style="background: #f9f9f9; padding: 50px 20px; margin: 40px 0; border-radius: 10px;">
-  <div>
-    <h2 style="text-align: center; margin-bottom: 40px; font-size: 24px;">Compare with Other Top IPU Engineering Colleges</h2>
-    
-    <div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(220px, 1fr)); gap: 20px;">
-      
-      <!-- MAIT Card -->
-      <div style="background: white; padding: 20px; border-radius: 10px; box-shadow: 0 2px 10px rgba(0,0,0,0.1); text-align: center;">
-        <h3 style="color: #0b2c5d; margin-bottom: 10px;">MAIT Rohini</h3>
-        <p style="color: #666; margin-bottom: 10px; font-size: 13px;">Top B.Tech Engineering College</p>
-        <p style="font-size: 12px; margin-bottom: 15px;"><strong>Programs:</strong> CSE, IT, ECE</p>
-        <a href="exploring-MAIT-and-MAIMS.php" 
-           style="background: #0b2c5d; color: white; padding: 8px 15px; border-radius: 20px; text-decoration: none; display: inline-block; font-weight: 600; font-size: 12px;">
-          Explore MAIT
-        </a>
-      </div>
-      
-      <!-- MSIT Card -->
-      <div style="background: white; padding: 20px; border-radius: 10px; box-shadow: 0 2px 10px rgba(0,0,0,0.1); text-align: center;">
-        <h3 style="color: #0b2c5d; margin-bottom: 10px;">MSIT Janakpuri</h3>
-        <p style="color: #666; margin-bottom: 10px; font-size: 13px;">Engineering & Management</p>
-        <p style="font-size: 12px; margin-bottom: 15px;"><strong>Programs:</strong> B.Tech, BBA</p>
-        <a href="explore-MSIT-and-MSI-janakpuri.php" 
-           style="background: #0b2c5d; color: white; padding: 8px 15px; border-radius: 20px; text-decoration: none; display: inline-block; font-weight: 600; font-size: 12px;">
-          Explore MSIT & MSI
-        </a>
-      </div>
-      
-      <!-- VIPS Card -->
-      <div style="background: white; padding: 20px; border-radius: 10px; box-shadow: 0 2px 10px rgba(0,0,0,0.1); text-align: center;">
-        <h3 style="color: #0b2c5d; margin-bottom: 10px;">VIPS Pitampura</h3>
-        <p style="color: #666; margin-bottom: 10px; font-size: 13px;">Law & Management Institute</p>
-        <p style="font-size: 12px; margin-bottom: 15px;"><strong>Programs:</strong> Law, BBA</p>
-        <a href="vips-admission.php" 
-           style="background: #0b2c5d; color: white; padding: 8px 15px; border-radius: 20px; text-decoration: none; display: inline-block; font-weight: 600; font-size: 12px;">
-          Explore VIPS
-        </a>
-      </div>
-      
-    </div>
-  </div>
-</section>
-  </div>
-
-</div>
-
-
 <?php
-$related_pages = [
-    ['title' => 'IPU B.Tech Admission 2026', 'url' => '/IPU-B-Tech-admission-2026.php', 'desc' => 'JEE Main eligibility, top colleges, cutoffs & counselling process'],
-    ['title' => 'IPU Management Quota Admission', 'url' => '/IP-University-management-quota-admission-eligibility-criteria.php', 'desc' => 'Direct admission to B.Tech, BBA, Law & MBA at IPU colleges'],
-    ['title' => 'IPU Helpline – Call 9899991342', 'url' => '/ipu-helpline-contact-number.php', 'desc' => 'Free admission guidance from our expert team. Mon-Sat 9AM-7PM'],
+require_once 'include/templates/college-sections.php';
+$pf = [
+  'enquiry' => 'B.Tech',
+  'answer'  => 'BVP under IP University means Bharati Vidyapeeth\'s College of Engineering (BVCOE), Paschim Vihar, Delhi. It is a private college with 960 B.Tech seats in 2026-27, filled on JEE Main rank through GGSIPU counselling. Tuition was Rs. 1,65,770 in 2026-27. In 2026, CSE closed at rank 1,72,267 for Delhi students and 83,471 for students from outside Delhi.',
+  'intro'   => '<p>BVCOE runs only B.Tech under IPU. BJMC and MCA are at <a href="/bvicam-admission.php">BVICAM</a>, a separate Bharati Vidyapeeth institute at the same address. Neither is linked to Bharatiya Vidya Bhavan on KG Marg, which has a similar name.</p>',
+  'sections' => college_sections([
+    'key' => 'bvcoe', 'name' => 'BVP', 'exam' => 'jee',
+    'process' => '<ol>
+<li>Appear for JEE Main Paper 1. You need 55% in Physics, Chemistry and Maths in Class 12, and a pass in English.</li>
+<li>Register for GGSIPU counselling on the official admission portal.</li>
+<li>Fill your choices. On the portal the college is listed as Bharati Vidyapeeth\'s College of Engineering.</li>
+<li>Seats are allotted on JEE Main rank, separately for Delhi and outside Delhi students.</li>
+<li>Pay the part fee online, then report to the college with your documents.</li>
+</ol>
+<p>Seats left after the JEE Main rounds go to CUET candidates. The full process is in <a href="/IPU-B-Tech-admission-2026.php">IPU B.Tech admission</a>.</p>',
+    'fees_note' => '<p>BVCOE\'s own notice for the 2026-27 batch gives an academic fee of Rs. 1,65,770 and Rs. 2,12,270 in all for the first year (<a href="https://bvcoend.ac.in/wp-content/uploads/2026/07/Fee-Structure-1st-Year-LE-Batch-2026-2027.pdf" target="_blank" rel="noopener">BVCOE fee notice</a>). The table shows the government order that fee is built on.</p>',
+    'cutoff_note' => '<p>Compare these with other colleges on the <a href="/ipu-btech-cutoff-2025.php">IPU B.Tech cutoff</a> page.</p>',
+    'placements' => '<p>We could not verify an average package for BVCOE from a dated college document, so we do not quote one. Ask the placement cell how many students of your branch registered last year, how many were placed, and the median offer.</p>',
+    'quota' => ['/btech-management-quota-ipu.php', 'B.Tech management quota in IPU'],
+    'campus' => '<p>The college is at A-4, Paschim Vihar, in west Delhi, on Rohtak Road near the Green Line metro. It reports NBA accreditation for CSE, IT, ECE and EEE, valid up to 30 June 2028, and a place in the NIRF 2024 engineering band 201-300 (<a href="https://bvcoend.ac.in/wp-content/uploads/2025/12/AICTE-Mandatory-Disclosure_2025-26.pdf" target="_blank" rel="noopener">college disclosure</a>).</p>',
+    'similar' => [
+      ['/msit-admission.php', 'MSIT, Janakpuri', 'lower tuition and earlier closing ranks'],
+      ['/BPIT.php', 'BPIT, Rohini', 'similar CSE closing ranks'],
+      ['/gtbit-admission.php', 'GTBIT, Rajouri Garden', 'a Sikh minority college in west Delhi'],
+      ['/vips-admission.php', 'VIPS-TC, Pitampura', 'newer B.Tech branches in AI, cyber security and VLSI'],
+      ['/mait-admission.php', 'MAIT, Rohini', 'earlier closing ranks in every shared branch'],
+    ],
+  ]),
+  'faqs' => [
+    ['question' => 'How do I get admission in BVP B.Tech?', 'answer' => 'Appear for JEE Main, register for GGSIPU counselling and add Bharati Vidyapeeth\'s College of Engineering to your choices. Seats are allotted on JEE Main rank. Seats left after that go to CUET candidates.'],
+    ['question' => 'What B.Tech programs does BVP offer?', 'answer' => 'CSE (240 seats), IT (180), CSE-AI and ML (180), ECE (180), CSE-AI and Data Science (60), Computer Science and Business Systems (60) and EEE (60) in 2026-27.'],
+    ['question' => 'What is the BVP cutoff for CSE?', 'answer' => 'In 2026, CSE closed at JEE Main rank 1,35,541 in round 1 and 1,72,267 in round 3 for Delhi general students. For students from outside Delhi it closed at 68,215 and 83,471.'],
+    ['question' => 'Is management quota available at BVP?', 'answer' => 'Yes. BVCOE has 96 management-quota seats in 2026-27, which is 10% of each branch. They are filled on a merit list, and the college puts out a notice with the dates.'],
+    ['question' => 'What is the placement record at BVP?', 'answer' => 'We could not verify an average package from a dated college document. Ask the college for last year\'s branch-wise figures: students registered, students placed and the median offer.'],
+    ['question' => 'Does BVP offer BJMC or MCA?', 'answer' => 'Not at the engineering college. BA (JMC) and MCA are run by BVICAM, a separate Bharati Vidyapeeth institute at the same Paschim Vihar address.'],
+    ['question' => 'When does BVP admission 2027 start?', 'answer' => 'GGSIPU has not announced the 2027-28 dates. JEE Main 2027 Session 1 is from 20 to 28 January 2027, and Session 2 is in April. Counselling opens after that.'],
+  ],
+  'end' => ['Need help with BVP admission?', 'Branch choice, cutoff check, choice filling and management quota', 'Call about BVP'],
+  'related' => [
+    ['title' => 'IPU B.Tech Admission', 'url' => '/IPU-B-Tech-admission-2026.php', 'desc' => 'Eligibility, fees, cutoff and colleges'],
+    ['title' => 'B.Tech Management Quota', 'url' => '/btech-management-quota-ipu.php', 'desc' => 'How the 10% management seats are filled'],
+    ['title' => 'BVICAM Admission', 'url' => '/bvicam-admission.php', 'desc' => 'BJMC and MCA at Paschim Vihar'],
+    ['title' => 'B.Tech Colleges under IPU', 'url' => '/b-tech-colleges-under-IP-university.php', 'desc' => 'Compare colleges and cutoffs'],
+    ['title' => 'IPU B.Tech Cutoff', 'url' => '/ipu-btech-cutoff-2025.php', 'desc' => 'Round-wise JEE Main ranks'],
+    ['title' => 'Management Quota in IPU', 'url' => '/IP-University-management-quota-admission-eligibility-criteria.php', 'desc' => 'Rules, seats and steps'],
+  ],
 ];
-$facts_key = 'bvp'; include 'include/components/college-facts-block.php';
-// B.Tech round-wise cutoff table (2025-26 GGSIPU counselling)
-
-$cutoff_institute = 'Bharati Vidyapeeths College of Engineering';
-
-include 'include/components/btech-cutoff-rounds-table.php';
-
-include 'include/components/related-pages.php';
 ?>
+
+<?php include 'include/templates/page-frame.php'; ?>
 
 <?php include_once("include/base-footer.php") ?>
 

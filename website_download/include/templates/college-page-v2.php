@@ -9,8 +9,11 @@ $hero_intro = htmlspecialchars($short_name) . ' IPU Admission 2026 – Complete 
 $hero_breadcrumbs = [['Home', '/'], ['Colleges', '/ipu-colleges-list.php'], [$crumb_label, '']];
 $hero_show_form = false;
 $hero_show_enquire = true;
+if (!empty($cd['pf'])) $hero_call_label = 'Call about ' . $short_name;
 include 'include/components/page-hero.php';
 unset($hero_h1, $hero_intro, $hero_breadcrumbs, $hero_show_enquire);
+// 'pf' (opt-in): the approved course/college reading order replaces the sections below.
+if (!empty($cd['pf'])) { $pf = $cd['pf']; include 'include/templates/page-frame.php'; return; }
 ?>
 
 <div class="ipu-body">

@@ -22,11 +22,11 @@
   "@context": "https://schema.org",
   "@type": "Article",
   "headline": "MAIT Admission 2026 – IPU Courses, Cutoff & Placements",
-  "description": "Complete guide to MAIT admission under IPU including B.Tech courses, JEE Main cutoffs, placements and campus facilities.",
+  "description": "MAIT, Rohini: courses, seats, fees, 2026 JEE Main cutoff, management quota and published placement figures.",
   "author": {"@type": "Organization", "name": "IPU Admission Guide"},
   "publisher": {"@type": "Organization", "name": "IPU Admission Guide", "url": "https://ipu.co.in"},
   "datePublished": "2026-03-24",
-  "dateModified": "2026-03-24"
+  "dateModified": "2026-12-27"
 }
 </script>
 
@@ -77,6 +77,7 @@ $college = [
 ];
 include 'include/components/college-schema.php';
 ?>
+<?php include 'include/components/article-frame-css.php'; ?>
 </head>
 <body>
 <?php include_once("include/base-nav.php"); ?>
@@ -89,179 +90,65 @@ $breadcrumbs = $hero_breadcrumbs;
 include 'include/components/breadcrumb-schema.php';   // hero-banner.php used to emit this; the guard skips it if already emitted
 $hero_show_form = false;
 $hero_show_enquire = true;
-$last_updated = '2026-04-06';
+$hero_call_label = 'Call about MAIT';
+$last_updated = '2026-12-27';
 include __DIR__ . '/include/components/page-hero.php';
 ?>
 
-<!-- Content -->
-<div class="ipu-body">
-
-  <div class="ipu-body__intro">
-  <!-- AI Summary -->
-  <section id="ai-summary" style="background:#f0f7ff;border-left:4px solid #1a3a9c;padding:20px 24px;border-radius:0 8px 8px 0;margin-bottom:32px">
-    <p style="font-weight:700;color:#0d1b6e;margin-bottom:8px">AI Summary</p>
-    <p style="margin:0;color:#4a5568;font-size:15px">MAIT (Maharaja Agrasen Institute of Technology) is the top-ranked affiliated engineering college under IPU, located in Rohini, Delhi. It offers B.Tech in CSE, IT, ECE, EEE, AI/ML alongside BBA and BJMC. Admission is through JEE Main via GGSIPU counselling. Average placements range from 7-15 LPA with top companies like Microsoft, Amazon, and Infosys recruiting regularly.</p>
-  </section>
-  <h2>MAIT IPU Admission 2026 – Complete Guide</h2>
-
-  <p>Maharaja Agrasen Institute of Technology (MAIT) is consistently ranked as the top affiliated engineering college under GGSIPU. Located in Sector 22, Rohini, Delhi, MAIT is known for its strong placement record, vibrant campus culture, and diverse course offerings. If you are planning to apply to MAIT for 2026, call <a href="tel:+919899991342">9899991342</a> for free expert guidance on cutoffs and choice filling.</p>
-
-  
-  </div>
-
-  <div class="ipu-body__aside">
-    <?php include __DIR__ . '/include/components/sidebar-enquiry.php'; ?>
-  </div>
-
-  <div class="ipu-body__rest">
-<?php $cta_card = true; include 'include/components/cta-strip.php'; ?>
-<h2>About MAIT – Top IPU Affiliated College</h2>
-  <p>Established in 1999, MAIT is run by the Maharaja Agrasen Technical Education Society and affiliated to GGSIPU. The college is NAAC-accredited and AICTE-approved. Over two decades, MAIT has built a strong reputation for academic excellence, industry-aligned curriculum, and consistent placement outcomes.</p>
-  <p>The college campus spans a well-maintained complex with modern labs, a central library, auditorium, sports facilities, and dedicated placement cells. MAIT's Rohini location provides easy access via Delhi Metro (Rithala station nearby).</p>
-
-  <h2>Courses Offered at MAIT</h2>
-  <table style="width:100%;border-collapse:collapse;margin:16px 0">
-    <thead>
-      <tr style="background:#0d1b6e;color:#fff">
-        <th style="padding:10px 14px;text-align:left">Programme</th>
-        <th style="padding:10px 14px;text-align:left">Duration</th>
-        <th style="padding:10px 14px;text-align:left">Seats (Approx)</th>
-      </tr>
-    </thead>
-    <tbody>
-      <tr style="border-bottom:1px solid #e2e8f0"><td style="padding:10px 14px">B.Tech CSE (incl. 2nd Shift)</td><td style="padding:10px 14px">4 Years</td><td style="padding:10px 14px">360 + 60</td></tr>
-      <tr style="border-bottom:1px solid #e2e8f0;background:#f8faff"><td style="padding:10px 14px">B.Tech Information Technology</td><td style="padding:10px 14px">4 Years</td><td style="padding:10px 14px">300</td></tr>
-      <tr style="border-bottom:1px solid #e2e8f0"><td style="padding:10px 14px">B.Tech Electronics & Communication Engineering</td><td style="padding:10px 14px">4 Years</td><td style="padding:10px 14px">60</td></tr>
-      <tr style="border-bottom:1px solid #e2e8f0;background:#f8faff"><td style="padding:10px 14px">B.Tech Electrical & Electronics Engineering (EEE)</td><td style="padding:10px 14px">4 Years</td><td style="padding:10px 14px">60</td></tr>
-      <tr style="border-bottom:1px solid #e2e8f0"><td style="padding:10px 14px">B.Tech Mechanical Engineering (ME)</td><td style="padding:10px 14px">4 Years</td><td style="padding:10px 14px">60</td></tr>
-      <tr style="border-bottom:1px solid #e2e8f0;background:#f8faff"><td style="padding:10px 14px">B.Tech CST</td><td style="padding:10px 14px">4 Years</td><td style="padding:10px 14px">180</td></tr>
-      <tr style="border-bottom:1px solid #e2e8f0"><td style="padding:10px 14px">B.Tech CSE (AI&ML)</td><td style="padding:10px 14px">4 Years</td><td style="padding:10px 14px">60</td></tr>
-      <tr style="border-bottom:1px solid #e2e8f0;background:#f8faff"><td style="padding:10px 14px">B.Tech CSE (AI)</td><td style="padding:10px 14px">4 Years</td><td style="padding:10px 14px">60</td></tr>
-      <tr style="border-bottom:1px solid #e2e8f0"><td style="padding:10px 14px">B.Tech CSE (Data Science)</td><td style="padding:10px 14px">4 Years</td><td style="padding:10px 14px">60</td></tr>
-      <tr style="border-bottom:1px solid #e2e8f0;background:#f8faff"><td style="padding:10px 14px">B.Tech Electronics Engineering (VLSI Design & Tech)</td><td style="padding:10px 14px">4 Years</td><td style="padding:10px 14px">60</td></tr>
-      <tr style="border-bottom:1px solid #e2e8f0"><td style="padding:10px 14px">B.Tech ECE (Advanced Communication Tech)</td><td style="padding:10px 14px">4 Years</td><td style="padding:10px 14px">60</td></tr>
-      <tr style="border-bottom:1px solid #e2e8f0;background:#f8faff"><td style="padding:10px 14px">BBA (Bachelor of Business Administration)</td><td style="padding:10px 14px">4 Years (NEP)</td><td style="padding:10px 14px">120</td></tr>
-      <tr style="border-bottom:1px solid #e2e8f0"><td style="padding:10px 14px">MBA (Master of Business Administration)</td><td style="padding:10px 14px">2 Years</td><td style="padding:10px 14px">180</td></tr>
-    </tbody>
-  </table>
-
-  <h2>MAIT Admission Process 2026</h2>
-  <p>B.Tech admission at MAIT follows the standard GGSIPU counselling process based on <strong>JEE Main scores</strong>. For BBA and BJMC, admission is through CUET or IPU CET scores.</p>
-  <ol>
-    <li><strong>Clear JEE Main 2026</strong> – For B.Tech; CUET for BBA/BJMC.</li>
-    <li><strong>Register on IPU Portal</strong> – Complete registration at ipu.ac.in with scores.</li>
-    <li><strong>Choice Filling</strong> – Select MAIT courses in your preferred order.</li>
-    <li><strong>Seat Allotment</strong> – Based on entrance rank, category, and preferences.</li>
-    <li><strong>Report to MAIT</strong> – Complete document verification and fee payment.</li>
-  </ol>
-  <p>MAIT also has some management quota seats. For expert advice on admission strategy, call <a href="tel:+919899991342">9899991342</a>.</p>
-
-  <h2>MAIT JEE Main Cutoff Trends</h2>
-  <table style="width:100%;border-collapse:collapse;margin:16px 0">
-    <thead>
-      <tr style="background:#0d1b6e;color:#fff">
-        <th style="padding:10px 14px;text-align:left">Branch</th>
-        <th style="padding:10px 14px;text-align:left">Round 1 Cutoff (Percentile)</th>
-        <th style="padding:10px 14px;text-align:left">Last Round Cutoff</th>
-      </tr>
-    </thead>
-    <tbody>
-      <tr style="border-bottom:1px solid #e2e8f0"><td style="padding:10px 14px">CSE</td><td style="padding:10px 14px">88-91</td><td style="padding:10px 14px">83-86</td></tr>
-      <tr style="border-bottom:1px solid #e2e8f0;background:#f8faff"><td style="padding:10px 14px">IT</td><td style="padding:10px 14px">85-88</td><td style="padding:10px 14px">80-83</td></tr>
-      <tr style="border-bottom:1px solid #e2e8f0"><td style="padding:10px 14px">AI & ML</td><td style="padding:10px 14px">86-89</td><td style="padding:10px 14px">81-84</td></tr>
-      <tr style="border-bottom:1px solid #e2e8f0;background:#f8faff"><td style="padding:10px 14px">ECE</td><td style="padding:10px 14px">78-82</td><td style="padding:10px 14px">72-76</td></tr>
-      <tr style="border-bottom:1px solid #e2e8f0"><td style="padding:10px 14px">EEE</td><td style="padding:10px 14px">72-76</td><td style="padding:10px 14px">65-70</td></tr>
-    </tbody>
-  </table>
-
-  <h2>Placements at MAIT</h2>
-  <p>MAIT has one of the strongest placement records among IPU-affiliated colleges. Key highlights:</p>
-  <ul>
-    <li><strong>Average Package:</strong> 7-15 LPA (CSE and IT branches)</li>
-    <li><strong>Highest Package:</strong> Up to 40+ LPA (top performers in CSE)</li>
-    <li><strong>Top Recruiters:</strong> Microsoft, Amazon, Infosys, TCS, Wipro, Samsung, Adobe, Deloitte, Accenture</li>
-    <li><strong>Placement Rate:</strong> 85-95% for CSE, IT, and AIML branches</li>
-  </ul>
-  <p>The Training and Placement Cell at MAIT conducts regular mock interviews, resume workshops, aptitude training, and coding contests to prepare students for campus placements.</p>
-
-  <h2>Campus Life at MAIT</h2>
-  <ul>
-    <li>Well-equipped computer labs with latest hardware and software</li>
-    <li>Central library with digital resources and reading rooms</li>
-    <li>Sports grounds for cricket, basketball, badminton, and table tennis</li>
-    <li>Cultural fests (Techstorm — annual tech fest, cultural events)</li>
-    <li>Active technical clubs: coding club, robotics club, AI club</li>
-    <li>Cafeteria and food court on campus</li>
-    <li>Wi-Fi enabled campus</li>
-  </ul>
-
-  <p>MAIT is the top choice for students targeting CSE/IT at an IPU-affiliated college. For personalised admission guidance, call <a href="tel:+919899991342">9899991342</a> today.</p>
-
-  <!-- Fee & Seat Intake -->
-  <div style="margin:30px 0;padding:24px;background:#f8faff;border-radius:12px;border:1px solid #e2e8f0">
-    <h3 style="color:#0d1b6e;margin-bottom:16px">Fee Structure & Seat Intake (2025-26)</h3>
-    <p style="font-size:13px;color:#64748b;margin-bottom:12px">Source: UG Brochure 2026-27 Ch 13 SN 47 (MAIT seat intake) + 6th SFRC Notification F.No. DHE.18(1)/6th SFRC/2023/3205-15 dated 14.07.2025 (Appendix 13(i)) for fees</p>
-    <table style="width:100%;border-collapse:collapse;font-size:14px">
-      <thead>
-        <tr style="background:#0d1b6e;color:#fff">
-          <th style="padding:10px;text-align:left;border-radius:6px 0 0 0">Course</th>
-          <th style="padding:10px;text-align:center">Annual Fee</th>
-          <th style="padding:10px;text-align:center;border-radius:0 6px 0 0">Seats</th>
-        </tr>
-      </thead>
-      <tbody>
-        <tr style="border-bottom:1px solid #e2e8f0"><td style="padding:10px">B.Tech CSE</td><td style="padding:10px;text-align:center">Rs. 1,60,100 - 1,65,770 (year 1; confirm with college)</td><td style="padding:10px;text-align:center">360</td></tr>
-        <tr style="border-bottom:1px solid #e2e8f0;background:#f0f4ff"><td style="padding:10px">B.Tech CSE (2nd Shift)</td><td style="padding:10px;text-align:center">Rs. 1,60,100 - 1,65,770 (year 1; confirm with college)</td><td style="padding:10px;text-align:center">60</td></tr>
-        <tr style="border-bottom:1px solid #e2e8f0"><td style="padding:10px">B.Tech IT</td><td style="padding:10px;text-align:center">Rs. 1,60,100 - 1,65,770 (year 1; confirm with college)</td><td style="padding:10px;text-align:center">300</td></tr>
-        <tr style="border-bottom:1px solid #e2e8f0;background:#f0f4ff"><td style="padding:10px">B.Tech ECE</td><td style="padding:10px;text-align:center">Rs. 1,60,100 - 1,65,770 (year 1; confirm with college)</td><td style="padding:10px;text-align:center">60</td></tr>
-        <tr style="border-bottom:1px solid #e2e8f0"><td style="padding:10px">B.Tech EEE</td><td style="padding:10px;text-align:center">Rs. 1,60,100 - 1,65,770 (year 1; confirm with college)</td><td style="padding:10px;text-align:center">60</td></tr>
-        <tr style="border-bottom:1px solid #e2e8f0;background:#f0f4ff"><td style="padding:10px">B.Tech AI & Machine Learning</td><td style="padding:10px;text-align:center">Rs. 1,60,100 - 1,65,770 (year 1; confirm with college)</td><td style="padding:10px;text-align:center">120</td></tr>
-        <tr style="border-bottom:1px solid #e2e8f0"><td style="padding:10px">B.Tech CSE (Data Science)</td><td style="padding:10px;text-align:center">Rs. 1,60,100 - 1,65,770 (year 1; confirm with college)</td><td style="padding:10px;text-align:center">60</td></tr>
-      </tbody>
-    </table>
-    <p style="font-size:12px;color:#94a3b8;margin:12px 0 0">Source: UG Brochure 2026-27 Ch 13 SN 47 (MAIT) + 6th SFRC Notification dated 14.07.2025. Additional charges: University fee Rs. 20,000/yr + Exam fee Rs. 3,000/yr + Innovation fee Rs. 500/yr. Alumni contribution Rs. 2,000 (one-time). Note: this fee table shows 7 of MAIT's 12+ B.Tech streams; for the complete brochure-listed programmes (incl. ME, CST, AI, CSE-AI, VLSI, Adv Comm) see the courses table above. MAIT also offers BBA 120 + MBA 180.</p>
-  </div>
-  </div>
-
-</div>
-
-<!-- CTA Strip -->
-<?php $cta_heading = "Need Help with MAIT Admission?"; $cta_subtext = "Get free expert counselling on JEE Main cutoffs, choice filling and management quota"; include 'include/components/cta-strip.php'; ?>
-
-<!-- FAQ Section -->
 <?php
-$faqs = [
-  ['question' => 'What is the JEE Main cutoff for MAIT CSE?', 'answer' => 'MAIT CSE cutoff typically ranges between 83-91 percentile for General category depending on the counselling round. Call 9899991342 for current year predictions.'],
-  ['question' => 'How are placements at MAIT?', 'answer' => 'MAIT placements average 7-15 LPA for CSE and IT branches, with top packages exceeding 40 LPA. Microsoft, Amazon, and Infosys are regular recruiters.'],
-  ['question' => 'Does MAIT offer B.Tech in AI/ML?', 'answer' => 'Yes, MAIT offers B.Tech in Artificial Intelligence & Machine Learning (AIML) as a separate branch with approximately 60 seats.'],
-  ['question' => 'What is the fee for B.Tech at MAIT?', 'answer' => 'B.Tech fees at MAIT are approximately Rs 2 lakh per year, which is affordable compared to private engineering colleges in Delhi NCR.'],
-  ['question' => 'Is MAIT better than MSIT or BPIT?', 'answer' => 'MAIT consistently ranks above MSIT and BPIT in terms of JEE Main cutoffs and placement packages. However, MSIT has a strong reputation for its faculty and academic rigour. Call 9899991342 for personalised comparison.']
+require_once 'include/templates/college-sections.php';
+$pf = [
+  'enquiry' => 'B.Tech',
+  'answer'  => 'MAIT (Maharaja Agrasen Institute of Technology), Rohini, is a private college under GGSIPU. It has 1,440 B.Tech seats in 2026-27, filled on JEE Main rank through IP University counselling. Tuition is Rs. 1,53,500 a year in the 2025-26 fee order. In 2026, CSE closed at JEE Main rank 97,331 for Delhi students and 58,737 for students from outside Delhi.',
+  'intro'   => '<p>MAIT opened in 1999 and is run by the Maharaja Agrasen Technical Education Society. Besides B.Tech it runs an MBA, a BBA and a five-year BBA-MBA. It does not run BJMC, law or B.Com: those are at its sister college, <a href="/maims-admission.php">MAIMS</a>, on the same Rohini campus.</p>',
+  'sections' => college_sections([
+    'key' => 'mait', 'name' => 'MAIT', 'facts' => 'mait', 'exam' => 'jee',
+    'courses_note' => '<p>MAIT also runs a five-year integrated BBA-MBA, which has its own line in the official 2026 cutoff list. The college lists 60 seats for it.</p>',
+    'process' => '<h3>B.Tech</h3>
+<ol>
+<li>Appear for JEE Main Paper 1. You need 55% in Physics, Chemistry and Maths in Class 12, and a pass in English.</li>
+<li>Register for GGSIPU counselling on the official admission portal and pay the counselling fee.</li>
+<li>Fill your choices. List every MAIT branch you would accept, in your true order of preference.</li>
+<li>Seats are allotted on JEE Main rank, separately for Delhi and outside Delhi students.</li>
+<li>Pay the part fee online, then report to MAIT with your documents.</li>
+</ol>
+<p>Seats left after the JEE Main rounds go to CUET candidates. See <a href="/IPU-B-Tech-admission-2026.php">IPU B.Tech admission</a> for the full process and <a href="/GGSIPU-counselling-for-B-Tech-admission.php">GGSIPU B.Tech counselling</a> for each round.</p>
+<h3>MBA and BBA</h3>
+<p>MBA seats go first to CAT, then CMAT, then GGSIPU CET, then CUET PG candidates: see <a href="/mba-admission-ip-university.php">IPU MBA admission</a>. BBA seats go to GGSIPU CET candidates first, then CUET: see <a href="/comprehensive-guide-to-bba-colleges-under-ip-university-top-10-institutions.php">BBA admission in IP University</a>.</p>',
+    'cutoff_note' => '<p>For all categories and the 2025 ranks, see the <a href="/mait-cutoff.php">MAIT cutoff page</a>.</p>',
+    'placements' => '<p>Ask the college for the branch-wise count of students placed before you choose between two branches.</p>',
+    'quota' => ['/btech-management-quota-ipu.php', 'B.Tech management quota in IPU'],
+    'campus' => '<p>MAIT is in Sector 22, Rohini, in north-west Delhi. Rithala, on the Red Line, is the usual metro station for the campus. The college has computer and engineering labs, a central library, an auditorium, sports grounds and student technical clubs.</p>',
+    'similar' => [
+      ['/msit-admission.php', 'MSIT, Janakpuri', 'the nearest in cutoff, with lower tuition (Rs. 1,23,600 in the same order)'],
+      ['/BPIT.php', 'BPIT, Rohini', 'also in Rohini, with later closing ranks'],
+      ['/BVP.php', 'BVCOE (BVP), Paschim Vihar', '960 B.Tech seats in west Delhi'],
+      ['/usict-admission.php', 'USICT, Dwarka', 'the university\'s own engineering school, with much earlier closing ranks'],
+      ['/top-btech-colleges-delhi.php', 'Top B.Tech colleges in Delhi', 'compare them side by side'],
+    ],
+  ]),
+  'faqs' => [
+    ['question' => 'What is the JEE Main cutoff for MAIT CSE?', 'answer' => 'In 2026, MAIT CSE closed at JEE Main rank 71,153 in round 1 and 97,331 in round 3 for Delhi general students. For students from outside Delhi it closed at 44,869 in round 1 and 58,737 in round 3. These are from the official GGSIPU lists.'],
+    ['question' => 'What is the fee for B.Tech at MAIT?', 'answer' => 'MAIT\'s B.Tech tuition is Rs. 1,53,500 a year in the 2025-26 government fee order. University charges add Rs. 24,500 a year. Tuition rises each year under the same order, so ask for the 2027-28 figure before you pay.'],
+    ['question' => 'How are placements at MAIT?', 'answer' => 'MAIT publishes a highest package of Rs. 130 lakh a year for its 2025 B.Tech batch, and lists 1,375 offers across 159 companies and drives. It does not publish one average for all branches, so ask for the numbers of your branch.'],
+    ['question' => 'Does MAIT offer B.Tech in AI and ML?', 'answer' => 'Yes. MAIT has 180 seats in B.Tech CSE (AI and ML) for 2026-27. In round 3 of 2026 it closed at JEE Main rank 1,10,947 for Delhi general students and 61,322 for students from outside Delhi.'],
+    ['question' => 'Is MAIT a government or private college?', 'answer' => 'MAIT is a private, self-financed college affiliated to Guru Gobind Singh Indraprastha University. Its fees are fixed by a Delhi government fee committee, and 90% of its seats are filled through university counselling.'],
+    ['question' => 'Is MAIT better than MSIT or BPIT?', 'answer' => 'On 2026 cutoffs, MAIT CSE closed first (rank 97,331 for Delhi general students in round 3), then MSIT CSE (1,30,100), then BPIT CSE (1,89,382). MSIT has the lowest tuition of the three. Compare your branch, the fee and the travel before you decide.'],
+    ['question' => 'When does MAIT admission 2027 start?', 'answer' => 'GGSIPU has not announced the 2027-28 dates yet. JEE Main 2027 Session 1 is from 20 to 28 January 2027 and Session 2 is in April. Counselling registration opens after that on the GGSIPU admission portal.'],
+  ],
+  'end' => ['Need help with MAIT admission?', 'Branch choice, cutoff check, choice filling and management quota', 'Call about MAIT'],
+  'related' => [
+    ['title' => 'MAIT Cutoff', 'url' => '/mait-cutoff.php', 'desc' => 'Branch-wise and category-wise closing ranks'],
+    ['title' => 'B.Tech Management Quota', 'url' => '/btech-management-quota-ipu.php', 'desc' => 'How the 10% management seats are filled'],
+    ['title' => 'MSIT Admission', 'url' => '/msit-admission.php', 'desc' => 'Courses, seats, fees and cutoff at MSIT Janakpuri'],
+    ['title' => 'Top B.Tech Colleges in Delhi', 'url' => '/top-btech-colleges-delhi.php', 'desc' => 'Compare IPU engineering colleges'],
+    ['title' => 'IPU MBA Cutoff', 'url' => '/ipu-mba-cutoff-2025.php', 'desc' => 'MBA closing ranks, including MAIT'],
+    ['title' => 'MBA Management Quota', 'url' => '/mba-management-quota-ipu.php', 'desc' => 'Management seats in IPU MBA colleges'],
+  ],
 ];
-$facts_key = 'mait'; include 'include/components/college-facts-faq.php';
-include 'include/components/faq-section.php';
 ?>
 
-<!-- Related Pages -->
-<?php
-$related_pages = [
-  ['title' => 'MSIT Admission Guide', 'url' => '/msit-admission.php', 'desc' => 'Complete admission guide for Maharaja Surajmal Institute of Technology'],
-  ['title' => 'Top B.Tech Colleges in Delhi', 'url' => '/top-btech-colleges-delhi.php', 'desc' => 'Compare the best engineering colleges under IPU in Delhi'],
-  ['title' => 'USICT IPU Admission', 'url' => '/usict-admission.php', 'desc' => 'Admission guide for IPU\'s flagship engineering school USICT'],
-  ['title' => 'MAIMS Delhi Admission', 'url' => '/maims-admission.php', 'desc' => 'Sister college from the same Maharaja Agrasen group — BBA, Law'],
-  ['title' => 'BPIT Rohini Admission', 'url' => '/BPIT.php', 'desc' => 'Neighbouring engineering college — fees, cutoff, placements'],
-  ['title' => 'MAIT Cutoff – Branch-wise Closing Ranks', 'url' => '/mait-cutoff.php', 'desc' => 'JEE Main closing ranks by branch and round at MAIT'],
-  ['title' => 'B.Tech Management Quota in IPU', 'url' => '/btech-management-quota-ipu.php', 'desc' => 'Direct B.Tech admission process & eligibility for management seats'],
-  ['title' => 'IPU MBA Cutoff', 'url' => '/ipu-mba-cutoff-2025.php', 'desc' => 'Official 2025 MBA closing ranks and 2026 vacant seats, college by college'],
-  ['title' => 'MBA Management Quota at IPU', 'url' => '/mba-management-quota-ipu.php', 'desc' => 'How the 10% quota works at affiliated MBA colleges (not USMS)'],
-];
-// B.Tech round-wise cutoff table (2025-26 GGSIPU counselling)
-
-$cutoff_institute = 'Maharaja Agrasen Institute of Technology';
-
-include 'include/components/btech-cutoff-rounds-table.php';
-
-include 'include/components/related-pages.php';
-?>
+<?php include 'include/templates/page-frame.php'; ?>
 
 <?php include_once("include/base-footer.php"); ?>
 </body>

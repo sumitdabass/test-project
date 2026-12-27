@@ -12,6 +12,11 @@ include_once("include/form-handler.php");
 
 
 
+<?php
+$breadcrumbs = [['Home', '/'], ['Admissions', '/ipu-admission-guide.php'], ['BJMC Admission', '']];
+include 'include/components/breadcrumb-schema.php';
+include 'include/components/article-frame-css.php';
+?>
 </head>
 
 <body>
@@ -22,221 +27,85 @@ include_once("include/form-handler.php");
 
 <?php
 $hero_h1 = 'BJMC Admission in IP University (GGSIPU) — Top Colleges, Counselling &amp; Career Guide';
-$hero_show_form = false;
 $hero_breadcrumbs = [['Home', 'https://ipu.co.in/'], ['IPU Admission Guide', 'ipu-admission-guide.php'], ['BJMC Admission', '']];
+$hero_show_form = false;
 $hero_show_enquire = true;
-$last_updated = '2026-05-05';
+$hero_call_label = 'Call about BJMC';
+$last_updated = '2026-12-27';
 include __DIR__ . '/include/components/page-hero.php';
 ?>
 
-
-<!-- ================= CONTENT ================= -->
-
-<div class="ipu-body">
-
-  <div class="ipu-body__intro">
-<?php webp_img('assets/images/IPU-BJMC-Admission.jpg', 'BJMC IP University Admission Guide', 'main-img', false, ['fetchpriority'=>'high','decoding'=>'async']); ?>
-
-<!-- AI Summary (sourced from GGSIPU UG Admission Brochure 2026-27) -->
-<section id="ai-summary" style="display:none">
-<p>BA(JMC) admission at Guru Gobind Singh Indraprastha University (GGSIPU / IP University) is offered for 2026-27 at the on-campus University School of Mass Communication (USMC, 60 seats) and across 15+ affiliated colleges in Delhi NCR with a combined intake of approximately 1,500+ seats. The largest single-college intake is at VIPS-TC Pitampura (300 seats — 180 Shift 1 + 120 Shift 2), followed by BVICAM Paschim Vihar (240). Admission is through CUET (UG) merit followed by centralised online counselling at ipu.ac.in. USMC tuition is Rs. 1,21,000/year (total Rs. 1,56,500/year incl. all charges); affiliated colleges charge Rs. 1,00,000-1,40,000/year tuition per the 6th SFRC Delhi Gazette Notification dated 14.07.2025. Eligibility: Class 12 with min 50% (45% reserved). For free admission counselling call 9899991342.</p>
-</section>
-
-<h2>BJMC Admission in IP University (GGSIPU)</h2>
-
-<p>
-Bachelor of Journalism and Mass Communication (BJMC) under <strong>Guru Gobind Singh Indraprastha University (IP University)</strong> is one of the most popular media and communication programs in Delhi NCR. Students choose BJMC IPU due to strong industry exposure, practical learning and reputed colleges.
-</p>
-
-<p>
- Read master guide:
-<a href="ipu-admission-guide.php"><strong>Complete IP University Admission Guide</strong></a>
-</p>
-
-
-<!-- ===== COLLEGE LIST ===== -->
-  </div>
-
-  <div class="ipu-body__aside">
-    <?php include __DIR__ . '/include/components/sidebar-enquiry.php'; ?>
-  </div>
-
-  <div class="ipu-body__rest">
-<?php $cta_card = true; include 'include/components/cta-strip.php'; ?>
-<h2>BJMC Colleges under IP University</h2>
-
-<ul>
-<li><a href="exploring-MAIT-and-MAIMS.php">MAIT (Maharaja Agrasen Institute of Technology)</a></li>
-<li><a href="vips-admission.php">VIPS Pitampura</a></li>
-<li>Bharti Vidyapeeth (BVP)</li>
-<li>JIMS Rohini</li>
-<li>Trinity School of Communication</li>
-<li>Tecnia Institute</li>
-<li>MERI College</li>
-<li>Delhi Metropolitan Education</li>
-</ul>
-
-
-<!-- ===== TOP COLLEGES ===== -->
-
-<h2>Top BJMC Colleges in IPU</h2>
-
-<h3><a href="exploring-MAIT-and-MAIMS.php">MAIT</a></h3>
-<p>Popular IPU institute offering strong academic environment and career-focused learning.</p>
-
-<h3><a href="vips-admission.php">VIPS Pitampura</a></h3>
-<p>One of the best BJMC colleges under IP University known for media exposure and practical training.</p>
-
-<h3>Bharti Vidyapeeth (BVP)</h3>
-<p>Well-known institute for journalism and communication programs with industry-oriented curriculum.</p>
-
-<h3>JIMS Rohini</h3>
-<p>Focus on practical learning, internships and industry interaction.</p>
-
-
-<!-- ===== ADMISSION PROCESS ===== -->
-
-<h2>BJMC Admission Process (IP University)</h2>
-
-<ul>
-<li>Admission through IPU CET or CUET (as per official notification)</li>
-<li>Centralized online counselling</li>
-<li>Choice filling and seat allotment</li>
-</ul>
-
- Learn counselling steps:
-<a href="GGSIPU-counselling-for-B-Tech-admission.php"><strong>IPU Counselling Guide</strong></a>
-
-
-<!-- ===== DETAILED ELIGIBILITY ===== -->
-
-<h2>Detailed Eligibility (Programme Code 126 &mdash; BA Journalism &amp; Mass Communication)</h2>
-
-<ul>
-<li>Class 12 from any stream with minimum <strong>50% aggregate</strong> (45% for SC/ST)</li>
-<li>No subject restrictions at the 10+2 level</li>
-<li>Final-year Class 12 students appearing for board exams may also apply (provisional)</li>
-</ul>
-
-
-<!-- ===== ENTRANCE TEST ===== -->
-
-<h2>Entrance Test &mdash; CUET (UG) 2026</h2>
-
-<p>
-BJMC admission at IPU is based on <strong>CUET (UG) 2026</strong> with relevant domain subjects. Candidates can opt for English / Mass Communication / General Test domains as per their strengths.
-</p>
-
-
-<!-- ===== IMPORTANT DATES ===== -->
-
-<h2>Important Dates 2026-27</h2>
-
-<div style="overflow-x:auto">
-<table style="width:100%;border-collapse:collapse;margin:16px 0;min-width:500px">
-<thead>
-<tr style="background:#0d1b6e;color:#fff">
-<th style="padding:10px 14px;text-align:left">Event</th>
-<th style="padding:10px 14px;text-align:left">Tentative Date</th>
-</tr>
-</thead>
-<tbody>
-<tr style="border-bottom:1px solid #e2e8f0"><td style="padding:10px 14px">CUET Registration</td><td style="padding:10px 14px">March 2026</td></tr>
-<tr style="border-bottom:1px solid #e2e8f0;background:#f8faff"><td style="padding:10px 14px">CUET Exam</td><td style="padding:10px 14px">May 2026</td></tr>
-<tr style="border-bottom:1px solid #e2e8f0"><td style="padding:10px 14px">IPU Counselling</td><td style="padding:10px 14px">June&ndash;July 2026</td></tr>
-<tr style="border-bottom:1px solid #e2e8f0;background:#f8faff"><td style="padding:10px 14px">Classes Commence</td><td style="padding:10px 14px">August 2026</td></tr>
-</tbody>
-</table>
-</div>
-
-
-<!-- ===== FEE STRUCTURE ===== -->
-
-<h2>Fee Structure 2026-27</h2>
-
-<p>BJMC fees at IPU-affiliated colleges range from <strong>Rs. 90,000 to Rs. 1,50,000 per year</strong> depending on the college. Plus university charges of Rs. 20,000/year and applicable examination &amp; development fees.</p>
-
-
-<!-- ===== REFUND POLICY ===== -->
-
-<h2>Refund Policy (UGC Norms)</h2>
-
-<p>GGSIPU follows the UGC refund policy. Refund of entire fees (less Rs. 1,000 processing charges) is permitted up to 15 days before commencement of classes. After commencement: 100% before classes start, 80% within 15 days, 50% within 30 days, 0% after 30 days.</p>
-
-<p style="font-size:13px;color:#666;margin-top:8px"><em>Source: Official GGSIPU PG Admission Brochure 2026-27. Call <a href="tel:+919899991342"><strong>9899991342</strong></a> for free BJMC admission guidance.</em></p>
-
-
-<!-- ===== CAREER SCOPE ===== -->
-
-<h2>Career Opportunities after BJMC</h2>
-
-<ul>
-<li>Journalism & News Media</li>
-<li>Digital Marketing</li>
-<li>Public Relations</li>
-<li>Content Creation</li>
-<li>Media Production</li>
-</ul>
-
-
-<!-- ===== RELATED GUIDES (AI AUTHORITY LINKING) ===== -->
-
-<h2>Related IP University Admission Guides</h2>
-
-<ul>
-<li><a href="IPU-B-Tech-admission-2026.php">IPU B.Tech Admission Guide</a></li>
-<li><a href="mba-admission-ip-university.php">IPU MBA Admission Guide</a></li>
-<li><a href="IP-University-management-quota-admission-eligibility-criteria.php">Management Quota Admission Guide</a></li>
-</ul>
-
-
-<!-- ===== FAQ SECTION ===== -->
-
-<h2>Frequently Asked Questions (BJMC IPU)</h2>
-
-<h3>Which exam is required for BJMC admission in IP University?</h3>
-<p>Admission is based on IPU CET or CUET depending on admission guidelines.</p>
-
-<h3>Which is best BJMC college under IPU?</h3>
-<p>MAIT, VIPS, Bharti Vidyapeeth and JIMS are among popular BJMC colleges.</p>
-
-<h3>Is BJMC from IP University good?</h3>
-<p>Yes. IPU BJMC offers strong media exposure, internships and career opportunities.</p>
-
-
-<!-- ===== CTA ===== -->
-
-<div class="cta-box text-center mt-5">
-<h4>Need Help with BJMC Admission?</h4>
-<p>Get expert counselling and admission guidance.</p>
-<a href="tel:+919899991342" class="cta-btn">Call Now: +91 98999 91342</a>
-</div>
-  </div>
-
-</div>
-
-
-<!-- FAQ Section (sourced from GGSIPU UG Admission Brochure 2026-27) -->
 <?php
-$faqs = [
-  ['question' => 'Which colleges offer BJMC under IPU 2026-27?', 'answer' => 'Per the GGSIPU UG Admission Brochure 2026-27 (Chapter 13), BA(JMC) is offered at the <strong>University School of Mass Communication (USMC, on-campus)</strong> and across 15+ affiliated colleges including <a href="vips-admission.php">VIPS Pitampura</a> (180+120), <a href="bvicam-admission.php">BVICAM Paschim Vihar</a> (120+120), <a href="dme-admission.php">Delhi Metropolitan Education Noida</a> (60+60), JIMS Vasant Kunj (60+60), <a href="maims-admission.php">MAIMS Rohini</a> (60+60), MERI Janakpuri (60+60), Tecnia Rohini (60+60), Trinity Dwarka (60+60), IITM Janakpuri (120), Lingayas Mandi (60), KCC Greater Noida (30), Kasturi Ram (no — actually not on KR list), Maharaja Agrasen Inst of Mgmt #46 (60+60), and Fairfield Bijwasan (15+15).'],
-  ['question' => 'How many BJMC seats does IPU offer in total?', 'answer' => 'The 2026-27 brochure shows roughly <strong>1,500+ BA(JMC) seats</strong> across IPU colleges (Shift 1 + Shift 2 combined). The largest intake is at VIPS Pitampura (300 — 180 Shift 1 + 120 Shift 2) followed by BVICAM Paschim Vihar (240). USMC on-campus offers 60 seats. Final sanctioned intake for 2026-27 is notified on ipu.ac.in before counselling.'],
-  ['question' => 'What is the BJMC fee at the IPU campus (USMC)?', 'answer' => 'Per Part E, Chapter 14 of the 2026-27 brochure: USMC tuition is Rs. 1,21,000/year, total <strong>Rs. 1,56,500/year</strong> incl. university charges (Rs. 20,000) + exam fee (Rs. 3,000) + innovation (Rs. 500) + infrastructure (Rs. 10,000) + alumni one-time (Rs. 2,000). The on-campus BJMC is the most affordable BJMC option in IPU.'],
-  ['question' => 'What is the BJMC fee at IPU affiliated colleges 2026-27?', 'answer' => 'Affiliated colleges charge per the 6th SFRC Delhi Gazette Notification dated 14.07.2025 — typically Rs. 1,00,000 to Rs. 1,40,000 per year tuition. Add Rs. 25,000-30,000 in university charges (university fee Rs. 20,000 + exam Rs. 3,000 + innovation Rs. 500 + alumni Rs. 2,000 one-time + welfare Rs. 1,000). VIPS, BVICAM and MAIMS sit on the higher end; smaller institutes are more affordable.'],
-  ['question' => 'What is the eligibility & entrance for BJMC at IPU 2026?', 'answer' => 'Class 12 (10+2) pass with minimum <strong>50% aggregate</strong> from a recognised board (45% for SC/ST/OBC/PwD), with English as a compulsory subject. Admission is through <strong>CUET (UG)</strong> merit followed by centralised online counselling at ipu.ac.in. Per Important Instruction #28, marks are not rounded off.'],
-  ['question' => 'Does IPU also offer Master\'s in Mass Communication (MA-MC)?', 'answer' => 'Yes — USMC at the IPU campus offers a 2-year MA(MC) with 60 seats and VIPS Pitampura also offers MA(MC) with 40 seats per the 2026-27 brochure. Most BJMC graduates from IPU pursue MA(MC), an MBA, or directly enter media houses, digital marketing, PR, content strategy and broadcast roles.']
+require_once 'include/components/official-tables.php';
+$pf = [
+  'enquiry' => 'BJMC',
+  'answer'  => 'BJMC in IP University (GGSIPU) is officially called BA (JMC). It is a four-year course at USMC, the university\'s own school, and 11 affiliated colleges, with about 1,560 seats. You need 50% in Class 12, in any stream, with a pass in English. Seats go by GGSIPU CET rank first, then CUET. Tuition is Rs. 82,900 to Rs. 1,21,000 a year.',
+  'intro'   => '<p>The programme code is 126. The course covers reporting, writing, television and radio, digital media, advertising and public relations. First time? Read the <a href="/ipu-admission-guide.php">IP University admission guide</a>.</p>',
+  'sections' => [
+    ['eligibility', 'Eligibility', 'BJMC eligibility in IP University', function () { off_session_note('cet'); ?>
+<ul>
+<li>50% in Class 12, in any stream, from a recognised board.</li>
+<li>A pass in English (core, elective or functional).</li>
+<li>SC, ST, defence and PwD candidates need 45%. The brochure does not give this relaxation to OBC candidates.</li>
+<li>If you are in Class 12 now, you can apply and show your marks later.</li>
+</ul>
+<?php }],
+    ['process', 'Exam and process', 'BJMC entrance exam and admission process', '<p>The merit list of the <strong>GGSIPU CET</strong> comes first. <strong>CUET UG</strong> is used only for the seats left after it. The 2026 CET paper had four equal parts: English, general awareness, reasoning and media aptitude.</p>
+<ol>
+<li>Take the CET, and CUET as a back-up (English, Mass Media and the General Test).</li>
+<li>Register for counselling on the GGSIPU admission portal.</li>
+<li>Fill your college choices in your true order of preference.</li>
+<li>Pay the part fee when a seat is allotted, then report to the college with your documents.</li>
+</ol>
+<p>More detail: <a href="/ipu-counselling.php">IPU counselling</a> and <a href="/cuet-bjmc-admission-ipu.php">BJMC admission through CUET</a>.</p>'],
+    ['fees', 'Fees', 'BJMC fees at IPU colleges', function () { off_table(['BA (JMC) at', 'Tuition a year', 'With yearly university charges'], [
+    ['USMC, university campus (2026-27)', 'Rs. 1,21,000', 'Rs. 1,56,500 in year 1'],
+    ['VIPS-TC', 'Rs. 1,15,300', 'Rs. 1,39,800'],
+    ['BVICAM, MAIMS, IITM, JIMS Vasant Kunj, TIPS, DME, KCC, Lingayas', 'Rs. 1,13,200', 'Rs. 1,37,700'],
+    ['Tecnia, MERI', 'Rs. 82,900', 'Rs. 1,07,400'],
+], 'BJMC fees'); off_fee_note(); off_src('fee', 'feencr', 'uss'); ?>
+<p><strong>Refunds:</strong> GGSIPU follows the UGC refund policy, and pays refunds after all counselling rounds are over. You must withdraw online within the dates in the counselling schedule.</p>
+<?php }],
+    ['strip', 'Questions about BJMC fees?', 'Ask us what each college will cost for all four years', 'Call about BJMC fees'],
+    ['cutoff', 'Cutoff', 'IPU BJMC cutoff 2026', function () { off_cutoff_course('jmc', 'CET rank'); ?>
+<p>Older rounds: <a href="/ipu-bjmc-cutoff-2025.php">IPU BJMC cutoff</a>.</p>
+<?php }],
+    ['colleges', 'Colleges', 'BJMC colleges under IP University', function () { ?>
+<p>VIPS-TC has the most seats (300), then BVICAM (240). MAIT and JIMS Rohini do not run BJMC: the nearest matches are MAIMS and JIMS Vasant Kunj.</p>
+<?php off_colleges('jmc'); }],
+    ['strip', 'Which BJMC college can you get?', 'Tell us your CET rank or Class 12 marks, and we will suggest colleges', 'Call about BJMC'],
+    ['management-quota', 'Management quota', 'BJMC management quota in IPU', '<p>Private colleges under IP University may fill up to 10% of their BJMC seats through the management quota, on a merit list made from Class 12 marks. For 2026-27, VIPS-TC has 30 such seats, BVICAM 24, IITM 18 and MAIMS 12. USMC and JIMS Vasant Kunj have none: all their seats go through counselling.</p>
+<p>Steps and dates: <a href="/IP-University-management-quota-admission-eligibility-criteria.php">management quota admission in IP University</a>.</p>'],
+    ['choose', null, 'How to choose a BJMC college', '<ul>
+<li>Visit the studio and the editing lab, and ask how many hours a week students use them.</li>
+<li>Ask for the list of internships done by last year\'s batch, with the names of the media houses.</li>
+<li>Look at student work: a campus paper, a channel or a podcast that is still running.</li>
+<li>Compare the fee for all four years, not only the first.</li>
+</ul>'],
+    ['after', null, 'What you can do after BJMC', '<p>Graduates work in news, digital media, advertising, public relations, content writing and video production. For further study, USMC and VIPS-TC offer an MA in Mass Communication, and some students move to an <a href="/mba-admission-ip-university.php">MBA</a>.</p>'],
+  ],
+  'faqs' => [
+    ['question' => 'Which exam is required for BJMC admission in IP University?', 'answer' => 'The GGSIPU CET (code 126) comes first. CUET UG scores are used only for seats left vacant after the CET merit list.'],
+    ['question' => 'What is the eligibility for BJMC at IPU?', 'answer' => 'You need 50% in Class 12 from any stream, with a pass in English. SC, ST, defence and PwD candidates need 45%. Marks are not rounded off.'],
+    ['question' => 'Which colleges offer BJMC under IPU?', 'answer' => 'USMC on the university campus, and VIPS-TC, BVICAM, MAIMS, IITM, JIMS Vasant Kunj, TIPS, Tecnia, MERI, DME, Lingayas and KCC.'],
+    ['question' => 'Which is the best BJMC college under IPU?', 'answer' => 'In round 1 of 2026, USMC and VIPS-TC closed at the best CET ranks: 229 and 251 for Delhi general students. After them came MAIMS (373) and JIMS Vasant Kunj (604). Then compare studio time, internships and travel.'],
+    ['question' => 'What is the BJMC fee at IPU?', 'answer' => 'Affiliated colleges charge Rs. 82,900 to Rs. 1,15,300 a year in tuition under the 2025-26 fee order, plus Rs. 24,500 a year in university charges. USMC charges Rs. 1,21,000 tuition, or Rs. 1,56,500 in all for the first year (2026-27).'],
+    ['question' => 'How many BJMC seats does IPU offer in total?', 'answer' => 'About 1,560 seats at 12 colleges in 2026-27, counting both shifts. VIPS-TC has 300 and BVICAM 240. USMC has 60.'],
+    ['question' => 'Does IPU also offer a master\'s in mass communication?', 'answer' => 'Yes. USMC on the Dwarka campus and VIPS-TC offer a two-year MA in Mass Communication. Seats are in the GGSIPU PG brochure for the year.'],
+  ],
+  'end' => ['Need help with BJMC admission?', 'College choice, CET preparation plan and choice filling', 'Call about BJMC'],
+  'related' => [
+    ['title' => 'IPU BJMC Cutoff', 'url' => '/ipu-bjmc-cutoff-2025.php', 'desc' => 'Closing ranks by college and round'],
+    ['title' => 'BJMC Through CUET', 'url' => '/cuet-bjmc-admission-ipu.php', 'desc' => 'Vacant seats after the CET rounds'],
+    ['title' => 'Management Quota in IPU', 'url' => '/IP-University-management-quota-admission-eligibility-criteria.php', 'desc' => 'Rules, seats and steps'],
+    ['title' => 'BVICAM Admission', 'url' => '/bvicam-admission.php', 'desc' => 'BJMC and MCA at Paschim Vihar'],
+    ['title' => 'All IPU Colleges', 'url' => '/ipu-colleges-list.php', 'desc' => 'Every college under IP University'],
+    ['title' => 'BBA Admission in IPU', 'url' => '/comprehensive-guide-to-bba-colleges-under-ip-university-top-10-institutions.php', 'desc' => 'Eligibility, fees, cutoff and colleges'],
+  ],
 ];
-include 'include/components/faq-section.php';
 ?>
 
-<?php
-$related_pages = [
-    ['title' => 'All IPU Colleges List 2026', 'url' => '/ipu-colleges-list.php', 'desc' => 'Complete list of 60+ IPU affiliated colleges in Delhi'],
-    ['title' => 'IPU Management Quota Admission', 'url' => '/IP-University-management-quota-admission-eligibility-criteria.php', 'desc' => 'Direct admission to B.Tech, BBA, Law & MBA at IPU colleges'],
-    ['title' => 'IPU Helpline – Call 9899991342', 'url' => '/ipu-helpline-contact-number.php', 'desc' => 'Free admission guidance from our expert team. Mon-Sat 9AM-7PM'],
-];
-include 'include/components/related-pages.php';
-?>
+<?php include 'include/templates/page-frame.php'; ?>
 
 <!-- Course Schema (BJMC at GGSIPU) -->
 <script type="application/ld+json">
@@ -244,7 +113,7 @@ include 'include/components/related-pages.php';
   "@context": "https://schema.org",
   "@type": "Course",
   "name": "Bachelor of Arts in Journalism and Mass Communication (BA-JMC) at Guru Gobind Singh Indraprastha University",
-  "description": "4-year BA(JMC) programme offered at USMC (on-campus) and 15+ affiliated colleges under GGSIPU with combined intake of 1,500+ seats per the 2026-27 brochure. Admission via CUET (UG).",
+  "description": "4-year BA(JMC) programme offered at USMC (on-campus) and 11 affiliated colleges under GGSIPU with about 1,560 seats in 2026-27. Admission: GGSIPU CET first, then CUET UG for vacant seats.",
   "provider": {
     "@type": "CollegeOrUniversity",
     "name": "Guru Gobind Singh Indraprastha University (GGSIPU)",
@@ -261,7 +130,7 @@ include 'include/components/related-pages.php';
     "@type": "Offer",
     "category": "Tuition",
     "priceCurrency": "INR",
-    "priceSpecification": {"@type": "PriceSpecification", "price": "121000", "priceCurrency": "INR", "description": "USMC tuition per annum 2026-27 (affiliated colleges Rs. 1,00,000-1,40,000)"}
+    "priceSpecification": {"@type": "PriceSpecification", "price": "121000", "priceCurrency": "INR", "description": "USMC tuition per annum 2026-27 (affiliated colleges Rs. 82,900-1,15,300, 2025-26 fee order)"}
   }
 }
 </script>

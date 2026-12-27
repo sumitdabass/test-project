@@ -60,8 +60,7 @@ $accred      = isset($college['accreditation']) ? $esc($college['accreditation']
     "url": "https://ipu.ac.in"
   }<?php if ($founded !== null): ?>,
   "foundingDate": "<?= $founded ?>"<?php endif; ?><?php if ($accred !== null): ?>,
-  "accreditation": "<?= $accred ?>"<?php endif; ?><?php if ($total_seats !== null): ?>,
-  "numberOfStudents": <?= $total_seats ?><?php endif; ?><?php if (!empty($courses)): ?>,
+  "accreditation": "<?= $accred ?>"<?php endif; ?><?php if (!empty($courses)): ?>,
   "knowsAbout": [
     <?php foreach ($courses as $i => $course): ?>"<?= $esc((string) $course) ?>"<?= $i < count($courses) - 1 ? ',' : '' ?>
 <?php endforeach; ?>

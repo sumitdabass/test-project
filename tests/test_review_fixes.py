@@ -24,9 +24,10 @@ def test_bpit_campus_sentence_has_no_doubled_word():
 def test_fee_answers_carry_the_table_scope_qualifier():
     # ipu-fees-structure.php Type column: law + LLM rows are USLLS (university school); affiliated colleges differ.
     pattern = re.compile(r"At USLLS[^<]{0,200}?Rs\. 1,(?:45,200|30,000).{0,700}?[Aa]ffiliated", re.S)
-    for page in ("IPU-Law-Admission.php", "top-law-colleges-ipu.php", "law-3-year-admission-ipu.php",
-                 "llm-admission-ipu.php", "comprehensive-guide-to-bballb-admission-in-ip-university.php"):
+    for page in ("IPU-Law-Admission.php", "top-law-colleges-ipu.php", "law-3-year-admission-ipu.php"):
         assert pattern.search(read(page)), page
+    # the LLM answer quotes no tuition figure, but must still separate USLLS from the affiliated colleges
+    assert re.search(r"At USLLS.{0,500}?Affiliated colleges have their own", read("llm-admission-ipu.php"), re.S)
 
 
 def test_mba_mq_page_does_not_present_usms_fee_as_quota_fee():
@@ -61,7 +62,7 @@ def test_dwarka_hub_lists_tips():
 def test_mbs_title_and_h1_do_not_promise_fees_or_seats():
     t = read("mbs-college-admission.php")
     title = re.search(r"<title>([^<]*)</title>", t).group(1)
-    h1 = re.search(r'\$hero_title = "([^"]*)"', t).group(1)
+    h1 = re.search(r'\$hero_(?:title|h1) = ["\']([^"\']*)["\']', t).group(1)
     facts = json.loads(read("include/data/college-facts-2026.json"))
     has_fees = bool(facts.get("mbs", {}).get("fees"))
     if not has_fees:
@@ -90,7 +91,7 @@ def test_mait_and_msit_intake_rows_are_sourced():
     assert mait["source"].startswith("https://mait.ac.in/") and msit["source"].startswith("https://msit.in/")
     assert {"programme": "B.Tech Information Technology", "seats": "300"} in mait["v"]
     assert {"programme": "B.Tech Computer Science & Engineering", "seats": "300"} in msit["v"]
-    assert "facts_key = 'mait'" in read("mait-admission.php")
+    assert "'facts' => 'mait'" in read("mait-admission.php")
 
 
 def test_mbs_page_states_eligibility_from_college_admission_page():

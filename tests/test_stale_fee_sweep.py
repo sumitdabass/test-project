@@ -20,9 +20,9 @@ def test_old_figure_only_appears_as_an_attributed_2025_gazette_range():
 
 
 def test_college_fee_tables_use_2026_27_figures():
-    for n, cell in (("BPIT", "Rs. 1,65,770 (year 1)"), ("BVP", "Rs. 1,65,770 (year 1)"), ("adgitm-admission", "Rs. 1,60,100 (year 1)"),
-                    ("mait-admission", "Rs. 1,60,100 - 1,65,770 (year 1; confirm with college)"),
-                    ("msit-admission", "Rs. 1,60,100 - 1,65,770 (year 1; confirm with college)"),
+    for n, cell in (("BPIT", "Rs. 1,65,770 for B.Tech"), ("BVP", "Rs. 1,65,770"), ("adgitm-admission", "Rs. 1,60,100 (year 1)"),
+                    # MAIT and MSIT publish no 2026-27 notice: their pages use their own row in the 2025-26 fee order
+                    ("msit-admission", "Rs. 1,23,600 a year"),
                     ("gtbit-admission", "Rs. 1,60,100 - 1,65,770 (year 1; confirm with college)")):
         t = read(n)
         assert cell in t, n

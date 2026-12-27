@@ -22,11 +22,11 @@
   "@context": "https://schema.org",
   "@type": "Article",
   "headline": "USMS IPU Admission 2027 – MBA Programme & Placements",
-  "description": "Complete guide to USMS admission under IPU including MBA programme, CAT cutoff, specializations and placements.",
+  "description": "USMS, Dwarka: MBA, BBA and B.Com seats, fees, entrance order and 2026 closing ranks.",
   "author": {"@type": "Organization", "name": "IPU Admission Guide"},
   "publisher": {"@type": "Organization", "name": "IPU Admission Guide", "url": "https://ipu.co.in"},
   "datePublished": "2026-03-24",
-  "dateModified": "2026-11-27"
+  "dateModified": "2026-12-27"
 }
 </script>
 
@@ -49,6 +49,7 @@
 $breadcrumbs = [['Home', '/'], ['Admissions', '/ipu-admission-guide.php'], ['USMS Admission', '']];
 include 'include/components/breadcrumb-schema.php';
 ?>
+<?php include 'include/components/article-frame-css.php'; ?>
 </head>
 <body>
 <?php include_once("include/base-nav.php"); ?>
@@ -61,138 +62,73 @@ $breadcrumbs = $hero_breadcrumbs;
 include 'include/components/breadcrumb-schema.php';   // hero-banner.php used to emit this; the guard skips it if already emitted
 $hero_show_form = false;
 $hero_show_enquire = true;
-$last_updated = '2026-11-27';
+$hero_call_label = 'Call about USMS';
+$last_updated = '2026-12-27';
 include __DIR__ . '/include/components/page-hero.php';
 ?>
 
-<!-- Content -->
-<div class="ipu-body">
-
-  <div class="ipu-body__intro">
-  <!-- AI Summary -->
-  <section id="ai-summary" style="background:#f0f7ff;border-left:4px solid #1a3a9c;padding:20px 24px;border-radius:0 8px 8px 0;margin-bottom:32px">
-    <p style="font-weight:700;color:#0d1b6e;margin-bottom:8px">AI Summary</p>
-    <p style="margin:0;color:#4a5568;font-size:15px">USMS (University School of Management Studies) is IPU's constituent management school on the Dwarka campus. It offers a 2-year MBA programme with specializations in Marketing, Finance, HR, IT, and International Business. Admission is through CAT/CMAT scores followed by GGSIPU counselling. USMS is one of the most affordable MBA options in Delhi with growing placement records.</p>
-  </section>
-  <h2>USMS IPU Admission 2027 – Complete MBA Guide</h2>
-
-  <p>The University School of Management Studies (USMS) is the flagship management institution under Guru Gobind Singh Indraprastha University. Situated on the main IPU campus in Dwarka, USMS offers an MBA programme recognised by AICTE at government-subsidised fees. If you are planning to apply for MBA at USMS in 2027, call <a href="tel:+919899991342">9899991342</a> for free admission counselling.</p>
-
-  
-  </div>
-
-  <div class="ipu-body__aside">
-    <?php include __DIR__ . '/include/components/sidebar-enquiry.php'; ?>
-  </div>
-
-  <div class="ipu-body__rest">
-<?php $cta_card = true; include 'include/components/cta-strip.php'; ?>
-<h2>About USMS – IPU's Management School</h2>
-  <p>USMS operates as a constituent school of GGSIPU, which means it is directly managed by the university with no separate management. This translates to lower fees (tuition Rs 1,93,600 per year in 2026-27 per the GGSIPU PG Brochure; 2027-28 fee to be notified), transparent admission, and government-backed quality assurance.</p>
-  <p>The school has well-equipped classrooms, a dedicated management library, computer labs with business analytics software, and seminar halls for industry interactions. Its Delhi location provides students with exposure to corporate hubs in Gurgaon, Noida, and central Delhi.</p>
-
-  <h2>MBA Programme at USMS</h2>
-  <table style="width:100%;border-collapse:collapse;margin:16px 0">
-    <thead>
-      <tr style="background:#0d1b6e;color:#fff">
-        <th style="padding:10px 14px;text-align:left">Programme</th>
-        <th style="padding:10px 14px;text-align:left">Duration</th>
-        <th style="padding:10px 14px;text-align:left">Seats (Approx)</th>
-      </tr>
-    </thead>
-    <tbody>
-      <tr style="border-bottom:1px solid #e2e8f0"><td style="padding:10px 14px">MBA (General, Full-Time)</td><td style="padding:10px 14px">2 Years</td><td style="padding:10px 14px">120</td></tr>
-      <tr style="border-bottom:1px solid #e2e8f0;background:#f8faff"><td style="padding:10px 14px">MBA (FA — Financial Analysis)</td><td style="padding:10px 14px">2 Years</td><td style="padding:10px 14px">60</td></tr>
-      <tr style="border-bottom:1px solid #e2e8f0"><td style="padding:10px 14px">MBA (A — Analytics)</td><td style="padding:10px 14px">2 Years</td><td style="padding:10px 14px">60</td></tr>
-      <tr style="border-bottom:1px solid #e2e8f0;background:#f8faff"><td style="padding:10px 14px">MBA (W — Weekend / Working Executives)</td><td style="padding:10px 14px">2-3 Years</td><td style="padding:10px 14px">120</td></tr>
-      <tr style="border-bottom:1px solid #e2e8f0"><td style="padding:10px 14px">BBA</td><td style="padding:10px 14px">4 Years (NEP)</td><td style="padding:10px 14px">60</td></tr>
-      <tr style="border-bottom:1px solid #e2e8f0;background:#f8faff"><td style="padding:10px 14px">B.Com (H)</td><td style="padding:10px 14px">4 Years (NEP)</td><td style="padding:10px 14px">60</td></tr>
-      <tr style="border-bottom:1px solid #e2e8f0"><td style="padding:10px 14px">PhD in Management</td><td style="padding:10px 14px">3-5 Years</td><td style="padding:10px 14px">Varies</td></tr>
-    </tbody>
-  </table>
-  <p style="font-size:13px;color:#64748b;margin-up:8px">Source: UG Brochure 2026-27 Ch 13 SN 3 (USMS programmes + intake) and PG Brochure 2026-27 §14.1H (MBA tuition Rs. 1,93,600/yr). USMS operates from the GGSIPU Sector 16C, Dwarka campus. Note: there is no &ldquo;MBA International Business&rdquo; in the 2026-27 brochure &mdash; the four MBA streams are General, FA (Financial Analysis), A (Analytics) and W (Weekend / Working Executives).</p>
-
-  <h3>MBA Specializations</h3>
-  <ul>
-    <li>Marketing Management</li>
-    <li>Financial Management</li>
-    <li>Human Resource Management</li>
-    <li>Information Technology Management</li>
-    <li>International Business</li>
-    <li>Operations Management</li>
-  </ul>
-
-  <h2>USMS Admission Process 2027</h2>
-  <p>MBA admission at USMS is based on <strong>CAT or CMAT scores</strong>, followed by GGSIPU counselling. The step-by-step process is:</p>
-  <ol>
-    <li><strong>Appear for CAT or CMAT</strong> – CAT is conducted by IIMs; CMAT is conducted by NTA. The 2026 cycle accepted CAT 2025 and CMAT 2026 (PG Brochure 2026-27); exam years for 2027-28 to be notified by GGSIPU.</li>
-    <li><strong>Register on IPU Portal</strong> – Complete registration at ipu.ac.in with your CAT/CMAT scorecard.</li>
-    <li><strong>Choice Filling</strong> – Select USMS MBA programme in your preference list.</li>
-    <li><strong>Seat Allotment</strong> – Through GGSIPU centralised counselling on entrance merit (CAT first, then CMAT, then GGSIPU CET, then CUET PG in the 2026 cycle) and category.</li>
-    <li><strong>Report to USMS</strong> – Complete document verification and pay the admission fee.</li>
-  </ol>
-  <p>Confused about CAT vs CMAT for IPU MBA admission? Call <a href="tel:+919899991342">9899991342</a> for free expert guidance.</p>
-
-  <h2>USMS Placements</h2>
-  <p>USMS placement records have been steadily improving. Average packages range from <strong>6-10 LPA</strong>, with top recruiters including Deloitte, KPMG, ICICI Bank, HDFC, Infosys BPM, Amazon, and Flipkart. The placement cell actively organises pre-placement talks, industry visits, and mock interview sessions.</p>
-  <p>Students also benefit from IPU's alumni network spread across Delhi NCR's corporate ecosystem. Summer internships are mandatory and often convert into pre-placement offers.</p>
-
-  <h2>Why Choose USMS for MBA?</h2>
-  <ul>
-    <li><strong>Affordable fees</strong> – Government university fees: tuition Rs 1,93,600/year in 2026-27</li>
-    <li><strong>Delhi location</strong> – Access to corporate offices and industry events</li>
-    <li><strong>Diverse batch</strong> – Students from varied academic and professional backgrounds</li>
-    <li><strong>CAT/CMAT accepted</strong> – Flexibility in entrance exam choice</li>
-    <li><strong>University campus</strong> – Full access to IPU library, hostels, and facilities</li>
-  </ul>
-
-  <p>USMS is an excellent option for students seeking a quality MBA at affordable fees. Call <a href="tel:+919899991342">9899991342</a> for personalised admission advice.</p>
-
-<?php require_once __DIR__ . '/include/components/mba-tables.php'; ?>
-
-  <h2>USMS MBA seats in 2025 and 2026: official figures</h2>
-  <p>USMS is one of the few IPU MBA schools that filled in both 2025 and 2026. In 2025 it was one of only two MBA institutes on GGSIPU's list with a closing rank:</p>
-  <?php mba_closing_ranks_2025('USMS'); ?>
-  <p>In 2026, after all online rounds, GGSIPU's vacancy list showed almost no seats left at USMS:</p>
-  <?php mba_vacancy_table('University School of Management Studies'); ?>
-  <p>USMS has no management quota seats (<a href="https://www.ipu.ac.in/adm2026/adm2026br/br280126pgprg/ch12.pdf" target="_blank" rel="noopener">PG Brochure 2026-27, Ch 12</a>), so the only route in is GGSIPU counselling on entrance merit. With so few seats left after the online rounds, plan your CAT/CMAT score and choice list around the early rounds.</p>
-
-  <h3>More on IPU MBA admission</h3>
-  <ul>
-    <li><a href="/mba-admission-ip-university.php">IPU MBA admission guide</a> &mdash; 2027-28 timeline (tentative), college-wise fees and the full vacancy list</li>
-    <li><a href="/top-mba-colleges-ipu.php">Top MBA colleges in IPU</a> &mdash; how USMS compares with the affiliated colleges</li>
-    <li><a href="/ipu-mba-cutoff-2025.php">IPU MBA cutoff</a> &mdash; closing ranks from the official 2025 list</li>
-    <li><a href="/mba-management-quota-ipu.php">MBA management quota at IPU</a> &mdash; how the 10% quota works at affiliated colleges (not USMS)</li>
-  </ul>
-  </div>
-
-</div>
-
-<!-- CTA Strip -->
-<?php $cta_heading = "Need Help with MBA Admission at USMS?"; $cta_subtext = "Get free counselling on CAT cutoffs, specialization choice and admission strategy"; include 'include/components/cta-strip.php'; ?>
-
-<!-- FAQ Section -->
 <?php
-$faqs = [
-  ['question' => 'What entrance exams are accepted for USMS MBA?', 'answer' => 'USMS accepts CAT and CMAT scores for MBA admission through GGSIPU counselling. Call 9899991342 for guidance on which exam to prioritise.'],
-  ['question' => 'What is the fee for MBA at USMS IPU?', 'answer' => 'USMS MBA tuition was Rs 1,93,600 per year for 2026-27 (Rs 2,29,100 in year 1 including university charges), per the GGSIPU PG Brochure 2026-27. The 2027-28 fee will be notified by GGSIPU. It is one of the most affordable MBA options in Delhi.'],
-  ['question' => 'What specializations are available in USMS MBA?', 'answer' => 'USMS offers specializations in Marketing, Finance, HR, IT, International Business, and Operations Management.'],
-  ['question' => 'How are placements at USMS?', 'answer' => 'USMS placement packages average 6-10 LPA. Top recruiters include Deloitte, KPMG, ICICI Bank, and Amazon.'],
-  ['question' => 'Is USMS better than private MBA colleges in Delhi?', 'answer' => 'USMS offers significantly lower fees with comparable placement outcomes to many private colleges. Its government university tag and Delhi location are added advantages.']
+require_once 'include/templates/college-sections.php';
+require_once 'include/components/mba-tables.php';
+$pf_sections = college_sections([
+    'key' => 'usms', 'name' => 'USMS', 'exam' => 'cat',
+    'courses_note' => '<p>The four MBA streams in the brochure are general, Financial Analysis, Analytics and Weekend (for working people). Second-year specialisations in the general MBA include marketing, finance, HR, IT, international business and operations.</p>',
+    'process' => '<h3>MBA</h3>
+<p>In the 2026 cycle seats went in this order: CAT 2025, CMAT 2026, GGSIPU CET, then CUET PG. The exam years for 2027-28 will be in the new brochure.</p>
+<ol>
+<li>Appear for CAT or CMAT. Take the GGSIPU CET as a back-up.</li>
+<li>Register on the GGSIPU admission portal with your scorecard.</li>
+<li>Fill your choices and keep all the USMS streams near the top.</li>
+<li>Pay the part fee when a seat is allotted, then report to the Dwarka campus with your documents.</li>
+</ol>
+<h3>BBA and B.Com (Hons)</h3>
+<p>Seats go to GGSIPU CET candidates first, then CUET. USMS closes before every affiliated college, so aim for a very good CET rank. See <a href="/comprehensive-guide-to-bba-colleges-under-ip-university-top-10-institutions.php">BBA admission</a> and <a href="/bcom-admission-ipu.php">B.Com admission in IP University</a>.</p>',
+    'cutoff_note' => '<p>More MBA ranks: <a href="/ipu-mba-cutoff-2025.php">IPU MBA cutoff</a>.</p>',
+    'placements' => '<p>We could not find a published average package for USMS that states the year and the number of students, so we do not quote one. Ask the placement cell for the last batch: students registered, students placed and the median offer. A summer internship is part of the MBA.</p>',
+    'quota' => ['/mba-management-quota-ipu.php', 'MBA management quota in IPU'],
+    'campus' => '<p>USMS is on the main GGSIPU campus in Sector 16C, Dwarka, New Delhi. Students use the university library, computer labs, hostels and sports grounds. Gurugram offices are a short metro or road trip away.</p>',
+    'similar' => [
+      ['/top-mba-colleges-ipu.php', 'Top MBA colleges in IPU', 'compare the affiliated colleges'],
+      ['/mait-admission.php', 'MAIT, Rohini', '180 MBA seats at a private college'],
+      ['/msi-admission.php', 'MSI, Janakpuri', 'MBA with lower tuition than most private colleges'],
+      ['/rdias-admission.php', 'RDIAS, Rohini', '180 MBA seats over two shifts'],
+    ],
+]);
+// Official 2025 and 2026 seat position, between the cutoff strip and placements.
+array_splice($pf_sections, 6, 0, [['seats-left', null, 'USMS MBA seats in 2025 and 2026: official figures', function () { ?>
+<p>In 2025, USMS was one of only two MBA institutes on GGSIPU's list with a closing rank:</p>
+<?php mba_closing_ranks_2025('USMS'); ?>
+<p>In 2026, after all online rounds, GGSIPU's vacancy list showed almost no seats left at USMS:</p>
+<?php mba_vacancy_table('University School of Management Studies'); ?>
+<p>So plan your CAT or CMAT score and your choice list around the early rounds.</p>
+<?php }]]);
+$pf = [
+  'enquiry' => 'MBA',
+  'answer'  => 'USMS (University School of Management Studies) is GGSIPU\'s own management school on the Dwarka campus. The MBA has 240 seats across the general, Financial Analysis and Analytics streams, filled by CAT first, then CMAT, GGSIPU CET and CUET PG. Tuition was Rs. 1,93,600 a year in 2026-27. The 2027-28 fee is not out yet.',
+  'intro'   => '<p>USMS also runs a four-year BBA and a four-year B.Com (Hons), with 60 seats each. It has no management quota, so every seat goes through GGSIPU counselling. For the full MBA process across all colleges, read <a href="/mba-admission-ip-university.php">MBA admission in IP University</a>.</p>',
+  'sections' => $pf_sections,
+  'faqs' => [
+    ['question' => 'What entrance exams are accepted for USMS MBA?', 'answer' => 'CAT comes first, then CMAT, then the GGSIPU CET, then CUET PG. That was the order in 2026-27. The 2027-28 brochure will confirm which exam years count.'],
+    ['question' => 'What is the fee for MBA at USMS IPU?', 'answer' => 'Tuition was Rs. 1,93,600 a year for the 2026-27 batch, and Rs. 2,29,100 in all for the first year with university charges. GGSIPU will notify the 2027-28 fee in its new brochure.'],
+    ['question' => 'What is the CAT cutoff for USMS MBA?', 'answer' => 'GGSIPU publishes ranks in its own CAT merit list, not percentiles. In 2026 the general MBA closed at rank 173 in round 1 and 304 in round 3 for Delhi general students. For students from outside Delhi it closed at 110 and 188.'],
+    ['question' => 'What specialisations are available in USMS MBA?', 'answer' => 'Marketing, finance, HR, IT, international business and operations in the general MBA. Financial Analysis and Analytics are separate streams with 60 seats each.'],
+    ['question' => 'Is there a management quota at USMS?', 'answer' => 'No. University Schools have no management quota. For a management-quota MBA seat you need an affiliated private college.'],
+    ['question' => 'Does USMS offer BBA and B.Com?', 'answer' => 'Yes, with 60 seats each. Both are four-year courses. Seats go to GGSIPU CET candidates first, then CUET.'],
+    ['question' => 'Is USMS better than private MBA colleges in Delhi?', 'answer' => 'USMS is the university\'s own school, with the main campus library and hostels, and it filled almost every MBA seat in 2025 and 2026. Its tuition is close to the private colleges: Rs. 1,93,600 against Rs. 1,37,500 to Rs. 1,88,700 a year.'],
+  ],
+  'end' => ['Need help with USMS admission?', 'CAT or CMAT rank check, stream choice and choice filling', 'Call about USMS'],
+  'related' => [
+    ['title' => 'IPU MBA Admission', 'url' => '/mba-admission-ip-university.php', 'desc' => 'Exams, fees, dates and colleges'],
+    ['title' => 'IPU MBA Cutoff', 'url' => '/ipu-mba-cutoff-2025.php', 'desc' => 'Closing ranks from the official lists'],
+    ['title' => 'MBA Management Quota', 'url' => '/mba-management-quota-ipu.php', 'desc' => 'Seats at the affiliated colleges'],
+    ['title' => 'Top MBA Colleges in IPU', 'url' => '/top-mba-colleges-ipu.php', 'desc' => 'Compare the leading colleges'],
+    ['title' => 'IPU Admission Guide', 'url' => '/ipu-admission-guide.php', 'desc' => 'How admission works, start to finish'],
+    ['title' => 'All IPU Colleges', 'url' => '/ipu-colleges-list.php', 'desc' => 'Every college under IP University'],
+  ],
 ];
-include 'include/components/faq-section.php';
 ?>
 
-<!-- Related Pages -->
-<?php
-$related_pages = [
-    ['title' => 'MBA Management Quota at IPU', 'url' => '/mba-management-quota-ipu.php', 'desc' => 'Management-quota seats, entrance score rules and fees for MBA at IPU'],
-  ['title' => 'MBA Admission at IPU', 'url' => '/mba-admission-ip-university.php', 'desc' => 'Complete MBA admission guide for all IPU affiliated colleges'],
-  ['title' => 'IPU Admission Guide', 'url' => '/ipu-admission-guide.php', 'desc' => 'Master guide for all IPU courses and admission process'],
-  ['title' => 'IPU Colleges List', 'url' => '/ipu-colleges-list.php', 'desc' => 'Complete list of all colleges affiliated to GGSIPU']
-];
-include 'include/components/related-pages.php';
-?>
+<?php include 'include/templates/page-frame.php'; ?>
 
 <?php include_once("include/base-footer.php"); ?>
 </body>

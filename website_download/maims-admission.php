@@ -13,6 +13,7 @@
 $breadcrumbs = [['Home', '/'], ['Admissions', '/ipu-admission-guide.php'], ['MAIMS Admission', '']];
 include 'include/components/breadcrumb-schema.php';
 ?>
+<?php include 'include/components/article-frame-css.php'; ?>
 </head>
 <body>
 <?php include_once("include/base-nav.php"); ?>
@@ -24,155 +25,64 @@ $breadcrumbs = $hero_breadcrumbs;
 include 'include/components/breadcrumb-schema.php';   // hero-banner.php used to emit this; the guard skips it if already emitted
 $hero_show_form = false;
 $hero_show_enquire = true;
-$last_updated = '2026-04-06';
+$hero_call_label = 'Call about MAIMS';
+$last_updated = '2026-12-27';
 include __DIR__ . '/include/components/page-hero.php';
 ?>
 
-<div class="ipu-body">
-
-  <div class="ipu-body__intro">
-<!-- AI Summary -->
-<section id="ai-summary" style="display:none">
-<p>Maharaja Agrasen Institute of Management Studies (MAIMS) is a leading management and professional studies college in Rohini, Sector-22, New Delhi, affiliated to GGSIPU. Part of the Maharaja Agrasen group (same trust as MAIT and MABS), MAIMS offers BBA, B.Com, BA LLB, BJMC, BCA, BA Economics, and a full LLM portfolio (Corporate Law, IPR, ADR). Known for strong management and law programmes. For free admission counselling, call 9899991342.</p>
-</section>
-<h2>About MAIMS &ndash; Maharaja Agrasen Institute of Management Studies</h2>
-
-<p>Maharaja Agrasen Institute of Management Studies (MAIMS) is one of the premier professional studies institutions in Delhi, located in Sector-22, Rohini. Affiliated to Guru Gobind Singh Indraprastha University (GGSIPU), MAIMS is part of the prestigious Maharaja Agrasen Education Society &mdash; the same trust that runs Maharaja Agrasen Institute of Technology (MAIT) and Maharaja Agrasen Business School (MABS).</p>
-
-<p>MAIMS has carved a niche as a top destination for students pursuing management, commerce, law, journalism, and humanities programmes under IP University. The institute is recognised for its experienced faculty, well-structured curriculum, and emphasis on practical skills that prepare students for professional careers. With a sprawling campus in the heart of Rohini, MAIMS combines academic excellence with a vibrant student life.</p>
-
-<p>Whether you are interested in BBA, BA LLB, BJMC, or B.Com, MAIMS offers a comprehensive range of programmes that cater to diverse career aspirations. The college consistently ranks among the top IPU-affiliated institutions for management and law studies. Call 9899991342 for free admission guidance and counselling support.</p>
-
-<hr>
-  </div>
-
-  <div class="ipu-body__aside">
-    <?php include __DIR__ . '/include/components/sidebar-enquiry.php'; ?>
-  </div>
-
-  <div class="ipu-body__rest">
-<?php $cta_card = true; include 'include/components/cta-strip.php'; ?>
-<h2>MAIMS Location &amp; Campus</h2>
-
-<p>MAIMS is located in Sector-22, Rohini, New Delhi &mdash; one of the most well-developed residential and commercial areas in North-West Delhi. The campus is accessible via the Rohini Sector 18-19 Metro Station on the Red Line, and multiple bus routes connect the area to all parts of Delhi.</p>
-
-<p>The campus features a modern academic block, well-equipped moot court for law students, a media lab for journalism students, seminar halls, a well-stocked library, and recreational facilities. The Rohini location also gives students access to a thriving commercial ecosystem, which supports internship and part-time work opportunities.</p>
-
-<hr>
-
-<h2>Courses Offered at MAIMS (IPU Affiliated)</h2>
-
-<h3>Undergraduate Programmes</h3>
-
-<table class="table table-bordered table-striped">
-<thead><tr><th>Programme</th><th>Duration</th><th>Eligibility</th></tr></thead>
-<tbody>
-<tr><td>BBA (Bachelor of Business Administration)</td><td>3 Years</td><td>IPU CET / CUET</td></tr>
-<tr><td>B.Com (Hons)</td><td>3 Years</td><td>IPU CET / CUET</td></tr>
-<tr><td>BA LLB (Integrated Law)</td><td>5 Years</td><td>IPU CET / CLAT</td></tr>
-<tr><td>BJMC (Journalism &amp; Mass Communication)</td><td>3 Years</td><td>IPU CET / CUET</td></tr>
-<tr><td>BCA (Bachelor of Computer Applications)</td><td>3 Years</td><td>IPU CET / CUET</td></tr>
-<tr><td>BA Economics (Hons)</td><td>3 Years</td><td>IPU CET / CUET</td></tr>
-</tbody>
-</table>
-
-<h3>Postgraduate Programmes</h3>
-
-<p>As per the GGSIPU Admission Brochure 2026-27, MAIMS offers the following postgraduate programmes including an expanded LLM portfolio:</p>
-
-<table class="table table-bordered table-striped">
-<thead><tr><th>Programme</th><th>Duration</th><th>Seats</th><th>Eligibility</th></tr></thead>
-<tbody>
-<tr><td>LLM (Corporate Law)</td><td>1 Year</td><td>10</td><td>IPU CET (LLM)</td></tr>
-<tr><td>LLM (Intellectual Property Rights)</td><td>1 Year</td><td>10</td><td>IPU CET (LLM)</td></tr>
-<tr><td>LLM (Alternative Dispute Resolution)</td><td>1 Year</td><td>10</td><td>IPU CET (LLM)</td></tr>
-<tr><td>LLM (Alternative Dispute Resolution) &mdash; Second batch</td><td>1 Year</td><td>10</td><td>IPU CET (LLM)</td></tr>
-</tbody>
-</table>
-
-<hr>
-
-<h2>MAIMS Admission Process 2026</h2>
-
-<p>Admission to undergraduate programmes at MAIMS is conducted through the centralised GGSIPU counselling process. For BBA, B.Com, BCA, BA Economics, and BJMC, candidates typically need IPU CET or CUET scores. BA LLB admission requires IPU CET or CLAT scores, followed by the IPU counselling procedure.</p>
-
-<p>MAIMS does not offer an MBA; the group runs its IPU MBA at <a href="/mait-admission.php">MAIT</a>. Candidates must register on the GGSIPU counselling portal and fill their college preferences carefully. MAIMS attracts strong demand due to its location and reputation, so competitive scores are recommended. Management quota seats may also be available for eligible students. For complete admission assistance, call 9899991342.</p>
-
-<hr>
-
-<h2>MAIMS Placements Overview</h2>
-
-<p>MAIMS has an active Corporate Resource Centre (CRC) that manages campus placements, internships, and industry collaborations. The CRC organises pre-placement training that includes aptitude workshops, group discussion practice, and mock interview sessions to prepare students for the recruitment process.</p>
-
-<p>BBA students are placed across sectors including banking, consulting, FMCG, IT, and e-commerce. BA LLB graduates find positions in law firms, corporate legal departments, and judicial services preparation. BJMC students secure roles in media houses, digital marketing agencies, and PR firms. The diverse programme offering at MAIMS ensures students have access to varied career paths across industries.</p>
-
-<hr>
-
-<h2>Campus Facilities at MAIMS</h2>
-
-<ul>
-<li>Air-conditioned classrooms with smart boards</li>
-<li>Moot court for law students</li>
-<li>Media and journalism lab with editing suites</li>
-<li>Computer labs with modern hardware and software</li>
-<li>Well-stocked central library</li>
-<li>Seminar halls and auditorium</li>
-<li>Cafeteria and recreational areas</li>
-<li>Sports facilities and student activity zones</li>
-</ul>
-
-<!-- Fee & Seat Intake -->
-<div style="margin:30px 0;padding:24px;background:#f8faff;border-radius:12px;border:1px solid #e2e8f0">
-  <h3 style="color:#0d1b6e;margin-bottom:16px">Fee Structure & Seat Intake (2025-26)</h3>
-  <p style="font-size:13px;color:#64748b;margin-bottom:12px">As per 6th SFRC, Delhi Gazette Notification dated 14.07.2025</p>
-  <table style="width:100%;border-collapse:collapse;font-size:14px">
-    <thead>
-      <tr style="background:#0d1b6e;color:#fff">
-        <th style="padding:10px;text-align:left;border-radius:6px 0 0 0">Course</th>
-        <th style="padding:10px;text-align:center">Annual Fee</th>
-        <th style="padding:10px;text-align:center;border-radius:0 6px 0 0">Seats</th>
-      </tr>
-    </thead>
-    <tbody>
-      <tr style="border-bottom:1px solid #e2e8f0"><td style="padding:10px">BBA</td><td style="padding:10px;text-align:center">Rs. 80,400 - 88,400</td><td style="padding:10px;text-align:center">130</td></tr>
-      <tr style="border-bottom:1px solid #e2e8f0;background:#f0f4ff"><td style="padding:10px">BA LLB (5-Year Integrated)</td><td style="padding:10px;text-align:center">Rs. 1,15,000</td><td style="padding:10px;text-align:center">60</td></tr>
-      <tr style="border-bottom:1px solid #e2e8f0;background:#f0f4ff"><td style="padding:10px">B.Com (Hons.)</td><td style="padding:10px;text-align:center">Rs. 80,500</td><td style="padding:10px;text-align:center">-</td></tr>
-      <tr style="border-bottom:1px solid #e2e8f0"><td style="padding:10px">BJMC</td><td style="padding:10px;text-align:center">Rs. 1,13,200</td><td style="padding:10px;text-align:center">-</td></tr>
-      <tr style="border-bottom:1px solid #e2e8f0;background:#f0f4ff"><td style="padding:10px">BCA</td><td style="padding:10px;text-align:center">Rs. 56,700 - 1,03,500</td><td style="padding:10px;text-align:center">-</td></tr>
-      <tr style="border-bottom:1px solid #e2e8f0"><td style="padding:10px">BA Economics (Hons.)</td><td style="padding:10px;text-align:center">Rs. 80,500</td><td style="padding:10px;text-align:center">-</td></tr>
-    </tbody>
-  </table>
-  <p style="font-size:12px;color:#94a3b8;margin:12px 0 0">Source: GGSIPU Official Notification. Additional charges: University fee Rs. 20,000/yr + Exam fee Rs. 3,000/yr + Innovation fee Rs. 500/yr. Alumni contribution Rs. 2,000 (one-time). Seat numbers marked '-' are to be confirmed from official counselling brochure.</p>
-</div>
-  </div>
-
-</div>
-
-<?php $cta_heading = "Need Help with MAIMS Admission?"; include 'include/components/cta-strip.php'; ?>
-
 <?php
-$faqs = [
-  ['question' => 'Is MAIMS a good college for BBA under IPU?', 'answer' => 'Yes, MAIMS is one of the top-ranked IPU colleges for BBA, with experienced faculty, good placements, and a prime location in Rohini, New Delhi. It is part of the well-known Maharaja Agrasen group.'],
-  ['question' => 'What courses does MAIMS offer?', 'answer' => 'MAIMS offers BBA, B.Com (Hons), BA LLB, BJMC, BCA, and BA Economics (Hons), all affiliated to GGSIPU.'],
-  ['question' => 'How to get admission in MAIMS 2026?', 'answer' => 'Admission is through IPU counselling based on IPU CET or CUET scores for UG programmes. For an MBA, apply to MAIT. Register on the GGSIPU portal. Call 9899991342 for step-by-step guidance.'],
-  ['question' => 'Is MAIMS related to MAIT?', 'answer' => 'Yes, both MAIMS and MAIT are run by the Maharaja Agrasen Education Society. They share the same Rohini Sector-22 campus area but offer different programmes &mdash; MAIT focuses on engineering while MAIMS covers management, law, and media.'],
-  ['question' => 'What are the placements like at MAIMS?', 'answer' => 'MAIMS has a strong placement record with students placed in banking, IT, consulting, media, and legal sectors. The Corporate Resource Centre actively supports students with training and campus drives.'],
+require_once 'include/templates/college-sections.php';
+$pf = [
+  'enquiry' => 'BBA',
+  'answer'  => 'MAIMS (Maharaja Agrasen Institute of Management Studies), Rohini, is a private college under GGSIPU for management, law, commerce, media and computer courses. BBA has 420 seats, BA LLB 180 and B.Com (Hons) 240. Tuition is Rs. 1,07,800 to Rs. 1,15,000 a year in the 2025-26 fee order. Most courses use the GGSIPU CET; law uses CLAT.',
+  'intro'   => '<p>MAIMS is run by the same Maharaja Agrasen group as <a href="/mait-admission.php">MAIT</a>, on the same Rohini campus. MAIMS does not offer an MBA or B.Tech: for those, look at MAIT.</p>',
+  'sections' => college_sections([
+    'key' => 'maims', 'name' => 'MAIMS', 'facts' => 'maims', 'exam' => 'cet',
+    'process' => '<h3>BBA, B.Com, BCA, BJMC and BA Economics</h3>
+<p>Seats go to GGSIPU CET candidates first. CUET scores are used only for seats left vacant. You need 50% in Class 12 with a pass in English. BCA also needs Maths or a computer subject.</p>
+<h3>BA LLB and BBA LLB</h3>
+<p>Seats go to CLAT candidates first, then CUET. There is no GGSIPU CET for the five-year law courses. See <a href="/ultimate-guide-to-ballb-admission-in-ip-university.php">BA LLB admission in IP University</a>.</p>
+<h3>Steps</h3>
+<ol>
+<li>Take the entrance test for your course.</li>
+<li>Register for counselling on the GGSIPU admission portal.</li>
+<li>Fill MAIMS and your other choices in your true order of preference.</li>
+<li>Pay the part fee when a seat is allotted, then report to the college with your documents.</li>
+</ol>',
+    'cutoff_note' => '<p>How the BBA ranks compare across colleges: <a href="/ipu-bba-cutoff.php">IPU BBA cutoff</a>.</p>',
+    'placements' => '<p>MAIMS does not publish an average package that we could verify, so we do not quote one. Before you pay the fee, ask the college for last year\'s list for your course: how many students registered, how many were placed, and the median offer. Law students should ask about internships and bar results instead.</p>',
+    'quota' => ['/bba-management-quota-ipu.php', 'BBA management quota in IPU'],
+    'campus' => '<p>MAIMS is in Sector 22, Rohini, in north-west Delhi, near the Red Line metro. The campus has a moot court for law students, a media lab, computer labs, a library and an auditorium. The college reports a NAAC A++ grade and Bar Council of India recognition (<a href="https://maims.ac.in/" target="_blank" rel="noopener">maims.ac.in</a>).</p>',
+    'similar' => [
+      ['/vips-admission.php', 'VIPS-TC, Pitampura', 'BBA, law, B.Com and BJMC, with earlier closing ranks in most courses'],
+      ['/msi-admission.php', 'MSI, Janakpuri', 'BBA, B.Com and law with lower tuition'],
+      ['/rdias-admission.php', 'RDIAS, Rohini', 'BBA, B.Com and MBA in Rohini'],
+      ['/gibs-admission.php', 'GIBS, Rohini', 'BBA, MBA and law in Rohini'],
+      ['/mait-admission.php', 'MAIT, Rohini', 'the sister college for B.Tech and MBA'],
+    ],
+  ]),
+  'faqs' => [
+    ['question' => 'What courses does MAIMS offer?', 'answer' => 'MAIMS offers BBA, B.Com (Hons), BCA, BA (JMC), BA (Hons) Economics, BA LLB, BBA LLB, LLM and a five-year BBA-MBA. It does not offer a separate MBA or B.Tech.'],
+    ['question' => 'What is the BBA cutoff at MAIMS?', 'answer' => 'In 2026, MAIMS BBA (first shift) closed at GGSIPU CET rank 897 in round 1 and 1,944 in round 3 for Delhi general students. For students from outside Delhi it closed at 505 and 1,085.'],
+    ['question' => 'What is the fee at MAIMS?', 'answer' => 'In the 2025-26 fee order, yearly tuition is Rs. 1,13,200 for BBA and BJMC, Rs. 1,07,800 for B.Com and BA Economics, Rs. 1,11,100 for BCA, and Rs. 1,15,000 for BA LLB and BBA LLB. University charges add Rs. 24,500 a year.'],
+    ['question' => 'How do I get admission in MAIMS?', 'answer' => 'Take the GGSIPU CET for BBA, B.Com, BCA, BJMC or BA Economics, or CLAT for law. Then register for GGSIPU counselling and add MAIMS to your choices. MAIMS also has management-quota seats, filled on merit.'],
+    ['question' => 'Is MAIMS good for BBA under IPU?', 'answer' => 'It has the largest BBA intake in IP University, with 420 seats, and its first shift was among the first private colleges to close in 2026. Compare it with VIPS-TC, MSI and RDIAS on fee and travel time.'],
+    ['question' => 'Is MAIMS related to MAIT?', 'answer' => 'Yes. Both belong to the Maharaja Agrasen group and share the Sector 22, Rohini campus. MAIT runs B.Tech, MBA and BBA. MAIMS runs management, law, commerce and media courses.'],
+    ['question' => 'When does MAIMS admission 2027 start?', 'answer' => 'GGSIPU has not announced the 2027-28 dates. Last year the brochure came out on 28 January. For law, the CLAT 2027 score from December 2026 is the one that counts.'],
+  ],
+  'end' => ['Need help with MAIMS admission?', 'Course choice, cutoff check, choice filling and management quota', 'Call about MAIMS'],
+  'related' => [
+    ['title' => 'MAIT Admission', 'url' => '/mait-admission.php', 'desc' => 'B.Tech, MBA and BBA at the sister college'],
+    ['title' => 'BBA Management Quota', 'url' => '/bba-management-quota-ipu.php', 'desc' => 'How the 10% management seats are filled'],
+    ['title' => 'IPU Law Admission', 'url' => '/IPU-Law-Admission.php', 'desc' => 'BA LLB, BBA LLB and LLB in IP University'],
+    ['title' => 'BBA Admission in IPU', 'url' => '/comprehensive-guide-to-bba-colleges-under-ip-university-top-10-institutions.php', 'desc' => 'Eligibility, fees, cutoff and colleges'],
+    ['title' => 'BPIT Rohini', 'url' => '/BPIT.php', 'desc' => 'B.Tech, BBA and MBA in Rohini'],
+    ['title' => 'Management Quota in IPU', 'url' => '/IP-University-management-quota-admission-eligibility-criteria.php', 'desc' => 'Rules, seats and steps'],
+  ],
 ];
-$facts_key = 'maims'; include 'include/components/college-facts-faq.php';
-include 'include/components/faq-section.php';
 ?>
 
-<?php
-$related_pages = [
-  ['title' => 'MAIT Admission Guide', 'url' => '/mait-admission.php', 'desc' => 'Maharaja Agrasen Institute of Technology — sister college, B.Tech focus'],
-  ['title' => 'MSIT Janakpuri Admission', 'url' => '/msit-admission.php', 'desc' => 'Top IPU engineering college close to Rohini — fees, cutoff, placements'],
-  ['title' => 'BPIT Rohini Admission', 'url' => '/BPIT.php', 'desc' => 'Bhagwan Parshuram Institute — neighbouring engineering college in Rohini'],
-  ['title' => 'IPU Management Quota Hub', 'url' => '/IP-University-management-quota-admission-eligibility-criteria.php', 'desc' => 'Eligibility, process & college list for management quota seats'],
-  ['title' => 'BBA Management Quota in IPU', 'url' => '/bba-management-quota-ipu.php', 'desc' => 'Direct BBA admission process — MAIMS is among the top BBA colleges'],
-  ['title' => 'IPU Law Admission 2026', 'url' => '/IPU-Law-Admission.php', 'desc' => 'BA-LLB and BBA-LLB admission at GGSIPU including MAIMS'],
-];
-include 'include/components/related-pages.php';
-?>
+<?php include 'include/templates/page-frame.php'; ?>
 
 <!-- CollegeOrUniversity Schema -->
 <script type="application/ld+json">
@@ -190,7 +100,6 @@ include 'include/components/related-pages.php';
     "postalCode": "110086",
     "addressCountry": "IN"
   },
-  "telephone": "+919899991342",
   "parentOrganization": {
     "@type": "Organization",
     "name": "Guru Gobind Singh Indraprastha University (GGSIPU)"

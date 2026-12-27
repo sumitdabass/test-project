@@ -127,6 +127,7 @@ unset($college);
 $name       = $cd['name']       ?? '';
 $short_name = $cd['short_name'] ?? $name;
 ?>
+<?php if (!empty($cd['pf'])) include 'include/components/article-frame-css.php'; ?>
 </head>
 <body>
 <?php include_once("include/base-nav.php"); ?>

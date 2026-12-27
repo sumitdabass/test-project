@@ -5,8 +5,8 @@ PAGE = Path(__file__).resolve().parents[1] / "website_download" / "comprehensive
 
 def test_fees_section_from_fee_table():
     t = PAGE.read_text()
-    assert "BBALLB Fees at IP University" in t
-    assert "Rs. 1,45,200 - 2,12,587" in t
+    assert "BBA LLB fees at IPU colleges" in t
+    assert "Rs. 1,45,200 in year 1 to Rs. 2,12,587 in year 5" in t
     assert "/ipu-fees-structure.php#ballb-fees" in t
 
 

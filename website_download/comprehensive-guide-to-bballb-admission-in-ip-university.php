@@ -17,6 +17,11 @@ include_once("include/form-handler.php");
 
 
 <link rel="canonical" href="https://ipu.co.in/comprehensive-guide-to-bballb-admission-in-ip-university.php" />
+<?php
+$breadcrumbs = [['Home', '/'], ['Admissions', '/ipu-admission-guide.php'], ['BBA LLB Admission', '']];
+include 'include/components/breadcrumb-schema.php';
+include 'include/components/article-frame-css.php';
+?>
 </head>
 
 <body>
@@ -34,172 +39,77 @@ include_once("include/form-handler.php");
 $hero_h1 = 'Comprehensive Guide to BBALLB Admission in IP University (IPU): Eligibility, Counselling, Top Colleges, and CLAT Process';
 $hero_show_form = false;
 $hero_show_enquire = true;
+$hero_call_label = 'Call about BBA LLB';
+$last_updated = '2026-12-27';
 include __DIR__ . '/include/components/page-hero.php';
 ?>
-    <!--====== BANNER PART ENDS ======-->
 
+<?php
+require_once 'include/components/official-tables.php';
+$pf = [
+  'enquiry' => 'BBA LLB',
+  'answer'  => 'BBA LLB in IP University (GGSIPU) is a five-year course that joins management and law. It runs at USLLS, the university\'s own law school, and 10 affiliated colleges, with around 1,110 seats. You need 50% in Class 12 with English. Seats go by CLAT rank first, then CUET. Tuition is Rs. 92,000 to Rs. 1,17,200 a year at affiliated colleges.',
+  'intro'   => '<p>The programme code is 121, shared with <a href="/ultimate-guide-to-ballb-admission-in-ip-university.php">BA LLB</a>, so one registration covers both. Already a graduate? The <a href="/law-3-year-admission-ipu.php">3-year LLB in IPU</a> is the shorter route.</p>',
+  'sections' => [
+    ['eligibility', 'Eligibility', 'BBA LLB eligibility in IP University', function () { off_session_note('clat'); ?>
+<ul>
+<li>50% in Class 12, in any stream, with a pass in English (core, elective or functional). You do not need Commerce or Maths.</li>
+<li>SC, ST, defence and PwD candidates need 45%. The brochure does not give this relaxation to OBC candidates.</li>
+<li>Candidates who passed Class 12 from an open school or open university are not eligible, under a Bar Council of India rule.</li>
+</ul>
+<?php }],
+    ['process', 'Exam and process', 'CLAT and the BBA LLB counselling process', '<ol>
+<li><strong>Take CLAT UG.</strong> Candidates with a CLAT rank fill the seats first. CUET UG is used only for seats left vacant.</li>
+<li><strong>Register</strong> for counselling on the GGSIPU admission portal with your scorecard.</li>
+<li><strong>Fill your choices.</strong> At USLLS, VIPS-TC, MSI and MAIMS, BBA LLB closed at a later rank than BA LLB in 2026, so add both if you want a particular college.</li>
+<li><strong>Pay the part fee</strong> when a seat is allotted, then report to the college with your documents.</li>
+</ol>
+<p>Each round is explained in the <a href="/ipu-counselling.php">IPU counselling guide</a>.</p>'],
+    ['fees', 'Fees', 'BBA LLB fees at IPU colleges', function () { off_table(['BBA LLB at', 'Tuition a year', 'With yearly university charges'], [
+    ['USLLS, university campus (2026-27)', 'Rs. 1,45,200', 'Rs. 1,80,700 in year 1'],
+    ['VIPS-TC', 'Rs. 1,17,200', 'Rs. 1,41,700'],
+    ['MAIMS, GIBS, CPJ, Fairfield, DME, JEMTEC, KCC', 'Rs. 1,15,000', 'Rs. 1,39,500'],
+    ['MSI, ADGIPS', 'Rs. 92,000', 'Rs. 1,16,500'],
+], 'BBA LLB fees'); off_fee_note(); ?>
+<p>At USLLS, tuition for the 2026-27 batch goes from Rs. 1,45,200 in year 1 to Rs. 2,12,587 in year 5. More fees: <a href="/ipu-fees-structure.php#ballb-fees">IPU fee structure</a>.</p>
+<?php off_src('fee', 'feencr', 'uss'); }],
+    ['strip', 'Questions about BBA LLB fees?', 'Ask us what each college will cost for all five years', 'Call about BBA LLB fees'],
+    ['cutoff', 'Cutoff', 'IPU BBA LLB cutoff 2026', function () { off_cutoff_course('llb', 'CLAT rank', 'BBA LLB', 14); ?>
+<p>More law ranks: <a href="/ipu-law-cutoff-2025.php">IPU law cutoff</a>.</p>
+<?php }],
+    ['colleges', 'Colleges', 'BBA LLB colleges under IP University', function () { ?>
+<p>VIPS-TC has the most BBA LLB seats (240). MAIMS, GIBS, DME and Fairfield have 120 each. In Janakpuri the law college is MSI, not MSIT, which runs only B.Tech.</p>
+<?php off_colleges('bballb', 14); ?>
+<p>For a ranked comparison, see <a href="/top-law-colleges-ipu.php">top law colleges in IPU</a>.</p>
+<?php }],
+    ['strip', 'Which law college can you get?', 'Tell us your CLAT rank and category, and we will check it against these lists', 'Call about BBA LLB'],
+    ['management-quota', 'Management quota', 'BBA LLB management quota in IPU', '<p>Private law colleges under IP University may fill up to 10% of their seats through the management quota, on a merit list made from Class 12 marks. For 2026-27, VIPS-TC has 24 BBA LLB management seats, MAIMS and Fairfield 12 each and CPJ 9. USLLS has none.</p>
+<p>The rules are the same as for BA LLB: see <a href="/ballb-management-quota-ipu.php">law management quota in IPU</a>.</p>'],
+    ['after', null, 'Careers after BBA LLB', '<p>The degree gives you the same right to practise as any LLB once you enrol with a State Bar Council and clear the All India Bar Examination. The management half helps in company law, contracts, compliance, taxation and in-house legal teams. Internships in every year count for more than marks, so ask each college how it arranges them.</p>'],
+  ],
+  'faqs' => [
+    ['question' => 'Is CLAT required for IPU BBA LLB?', 'answer' => 'CLAT UG is the main test. Seats left vacant after the CLAT list go to CUET UG candidates. The three-year LLB is different: it uses only the GGSIPU CET.'],
+    ['question' => 'Which CLAT is valid for BBA LLB admission 2027?', 'answer' => 'CLAT 2027, held on 6 December 2026, is the test for the 2027-28 session. GGSIPU will give the counselling dates in its new brochure.'],
+    ['question' => 'What CLAT rank is needed for BBA LLB in IPU?', 'answer' => 'In round 3 of 2026, for Delhi general students, USLLS closed at CLAT rank 5,091, VIPS-TC at 22,934, MSI at 36,724 and MAIMS at 39,232.'],
+    ['question' => 'What are IPU BBA LLB fees?', 'answer' => 'Affiliated colleges charge Rs. 92,000 to Rs. 1,17,200 a year in tuition under the 2025-26 fee order, plus Rs. 24,500 a year in university charges. USLLS charges Rs. 1,45,200 tuition, or Rs. 1,80,700 in all for the first year (2026-27).'],
+    ['question' => 'Which colleges offer BBA LLB in IPU?', 'answer' => 'USLLS, VIPS-TC, MAIMS, GIBS, MSI, DME, CPJ, ADGIPS, Fairfield, JEMTEC and KCC. The list with seats and fees is on this page.'],
+    ['question' => 'Is BBA LLB better than BA LLB?', 'answer' => 'Neither is better for practice: both give the same law licence. BBA LLB suits company and contract work. BA LLB suits litigation, the judiciary and the civil services.'],
+  ],
+  'end' => ['Need help with BBA LLB admission?', 'CLAT rank check, college choice, choice filling and management quota', 'Call about BBA LLB'],
+  'related' => [
+    ['title' => 'BA LLB Admission in IPU', 'url' => '/ultimate-guide-to-ballb-admission-in-ip-university.php', 'desc' => 'Eligibility, fees, cutoff and colleges'],
+    ['title' => 'IPU Law Admission', 'url' => '/IPU-Law-Admission.php', 'desc' => 'All law courses in IP University'],
+    ['title' => 'Law Management Quota', 'url' => '/ballb-management-quota-ipu.php', 'desc' => 'How the 10% management seats are filled'],
+    ['title' => 'Top Law Colleges in IPU', 'url' => '/top-law-colleges-ipu.php', 'desc' => 'Compare the leading colleges'],
+    ['title' => 'IPU Law Cutoff', 'url' => '/ipu-law-cutoff-2025.php', 'desc' => 'CLAT ranks by college'],
+    ['title' => 'Management Quota in IPU', 'url' => '/IP-University-management-quota-admission-eligibility-criteria.php', 'desc' => 'Rules, seats and steps'],
+  ],
+];
+?>
 
-    <!--====== Blog PART STARt ======-->
-    <div class="ipu-body">
+<?php include 'include/templates/page-frame.php'; ?>
 
-  <div class="ipu-body__intro">
-                    
-                        <?php webp_img('assets/images/ipu-bballb.jpg', 'Images', 'main-img', false, ['fetchpriority'=>'high','decoding'=>'async']); ?>
-
-                        <h2 class="title">Comprehensive Guide to BBALLB Admission in IP University (IPU): Eligibility, Counselling, Top Colleges, and CLAT Process
-                        </h2>
-                        
-                        <p>Welcome to the comprehensive and professional guide on BBALLB admission in IP University. Pursuing a Bachelor of Business Administration Bachelor of Legislative Law (BBALLB) degree offers a promising career path in the intersection of law and business. IP University is renowned for its esteemed BBALLB program, and in this extensive blog, we will provide you with all the information you need to successfully navigate the admission process.</p>
-
-                        <p><strong>For more information regarding Counselling , Admission process and Managment Quota Call: 9899991342</strong></p>
-
-                        <p>If you are already a graduate, the <a href="/law-3-year-admission-ipu.php"><strong>Law (3-Year) admission</strong></a> route (Programme Code 238) may be a faster path than the 5-year integrated programme.</p>
-
-                        <p><strong>BBALLB Fees at IP University :</strong></p>
-
-                        <p>At USLLS (the university school), BA LLB / BBA LLB (5-year) tuition is Rs. 1,45,200 - 2,12,587 per year, about Rs. 8.9 lakh in total (GGSIPU Admission Brochure 2026-27 and 6th SFRC notification). Affiliated colleges have their own SFRC-regulated fees, and university, exam and other charges are extra. See the <a href="/ipu-fees-structure.php#ballb-fees">IPU fee structure</a>.</p>
-
-                        <p><strong>Eligibility Criteria for BBALLB Admission :</strong></p>
-
-                        <p>To secure admission in the BBALLB program at IP University, candidates must meet specific eligibility criteria. These criteria encompass educational qualifications, age limits, and minimum qualifying marks in the qualifying examination. We will delve into each criterion in detail, providing comprehensive explanations and insights into the requirements for aspiring BBALLB students.</p>
-
-                        <p><strong>Counselling Process for BBALLB Admission :</strong></p>
-
-                        <p>The counselling process is a crucial component of the BBALLB admission procedure in IP University. It involves several stages, such as registration, document verification, choice filling, seat allotment, and reporting to the allotted college. We will guide you through each step of the counselling process, offering valuable tips and clarifications. Understanding the counselling process will enhance your chances of securing admission to your desired college.</p>
-
-                        <p><strong>List of Colleges under IP University for BBALLB :</strong></p>
-
-                        <p>IP University boasts an extensive list of colleges offering the BBALLB program. We will provide you with a comprehensive list of these colleges, along with detailed profiles highlighting their unique features, infrastructure, faculty, and placement opportunities. Exploring this list will assist you in making informed decisions about your preferred colleges for BBALLB in IP University.</p>
-
-                        <ol>
-                            <li>University School of Law &amp; Legal Studies(USLS)</li>
-                            <li>Vivekanand Institute of Professional Studies (VIPS)</li>
-                            <li>Maharaja Agrasen Institute of Management Studies (MAIMS)</li>
-                            <li>Gitarattan International Business School (GIBS)</li>
-                            <li>Maharaja Surajmal Institute (MSIT)</li>
-                            <li>Delhi Metropolitan Education (DME)</li>
-                            <li>Chandarprabhu Jain College&nbsp;School of Law (CPJ)</li>
-                            <li>Dr. Akhilesh Das Gupta Institute of Technology &amp; Management</li>
-                            <li>Fairfield Institute of Management &amp; Technology</li>
-                            <li>JIMS Engineering Management Technical Campus (JIMS)</li>
-                            <li>KCC Institute of Legal &amp; Higher Education</li>
-                            <li>United College of Education</li>
-                        </ol>
-
-                        <p>Top Colleges of IP University for BBALLB (1500 words): In this section, we will dive deeper into the top colleges for BBALLB in IP University. These colleges have earned recognition for their academic excellence, faculty expertise, industry exposure, and overall student satisfaction. We will provide detailed profiles of each college, showcasing their strengths and advantages. This information will assist you in making well-informed decisions about your college preferences.</p>
-
-                        <ol>
-                            <li>University School of Law &amp; Legal Studies(USLS)</li>
-                            <li>Vivekanand Institute of Professional Studies (VIPS)</li>
-                            <li>Maharaja Agrasen Institute of Management Studies (MAIMS)</li>
-                        </ol>
-
-                        <p><strong>Best Colleges in IPU for BBALLB</strong>&nbsp;:</p>
-
-                        <p>While IP University hosts several excellent colleges for BBALLB, certain colleges have consistently been recognized as the best. We will discuss these colleges in detail, highlighting their infrastructure, faculty quality, placement records, and overall student experience. Understanding the best colleges in IPU for BBALLB will help you narrow down your choices and select the most suitable institution for your academic journey.</p>
-
-                        <ol>
-                            <li>University School of Law &amp; Legal Studies(USLS)</li>
-                            <li>Vivekanand Institute of Professional Studies (VIPS)</li>
-                            <li>Maharaja Agrasen Institute of Management Studies (MAIMS)</li>
-                        </ol>
-
-                        <p><strong>Top 10 Colleges of IP University for BBALLB </strong></p>
-
-                        <p>&nbsp;To provide a condensed overview, we have compiled a list of the top 10 colleges for BBALLB in IP University. These colleges have consistently demonstrated excellence and have been preferred choices for BBALLB aspirants. We will provide an in-depth analysis of each college, discussing their strengths, rankings, and notable features. This section will help you prioritize your preferences and streamline your college selection process.</p>
-
-                        <ol>
-                            <li>University School of Law &amp; Legal Studies(USLS)</li>
-                            <li>Vivekanand Institute of Professional Studies (VIPS)</li>
-                            <li>Maharaja Agrasen Institute of Management Studies (MAIMS)</li>
-                            <li>Gitarattan International Business School (GIBS)</li>
-                            <li>Maharaja Surajmal Institute (MSIT)</li>
-                            <li>Delhi Metropolitan Education (DME)</li>
-                            <li>Chandarprabhu Jain College&nbsp;School of Law (CPJ)</li>
-                            <li>Dr. Akhilesh Das Gupta Institute of Technology &amp; Management</li>
-                            <li>Fairfield Institute of Management &amp; Technology</li>
-                            <li>JIMS Engineering Management Technical Campus (JIMS)</li>
-                        </ol>
-
-                        <p><strong>Admission in IP University BBALLB through CLAT</strong>&nbsp;</p>
-
-                        <p>The BBA-LLB admission process at IP University (Programme Code 121) follows a two-tier merit list per UG Brochure 2026-27 Table 1.1: <strong>1. CLAT UG 2026 (primary)</strong> / <strong>2. CUET# (vacant-seat fallback per Important Instruction #37)</strong>. CLAT is the dominant entrance &mdash; most seats fill from the CLAT merit list &mdash; but vacant seats after CLAT counselling are filled on the CUET (UG) merit list. CUET-qualified candidates also become eligible for the 10% Management Quota at unaided affiliated Law colleges (Chapter 12). In this section we explain CLAT structure, syllabus, marking scheme, application process, important dates, and preparation strategies. Note: the 3-year LLB (Code 238) is admitted only through GGSIPU CET &mdash; CUET does NOT apply to the 3-yr LLB.</p>
-
-                        <p><strong>Difference between BBALLB and BALLB</strong></p>
-
-                        <p>While both BBALLB and BALLB degrees offer promising career prospects in the field of law, they differ in their curriculum and focus areas. In this section, we will highlight the distinctions between these two programs, discussing their course structures, subject specialization, and career opportunities. Understanding the differences will help you make an informed decision based on your interests and aspirations.</p>
-
-                        <p><strong>Future Scope for BBALLB and BALLB&nbsp;</strong></p>
-
-                        <p>Although the syllabus may vary, the future scopes for BBALLB and BALLB graduates are similar. We will explore the various career opportunities available to BBALLB and BALLB graduates, including law firms, corporate sectors, government organizations, judiciary, and academia. Additionally, we will discuss the prospects of higher education and specialization for BBALLB and BALLB graduates.</p>
-
-                        <p><strong>Conclusion</strong></p>
-
-                        <p>In this extensive and professional guide, we have covered all aspects of BBALLB admission in IP University, including eligibility criteria, counselling process, list of colleges, top colleges, admission through CLAT, and the difference between BBALLB and BALLB. We have also explored the future scope for both courses, emphasizing their promising career opportunities. Armed with this knowledge, you are well-prepared to embark on your BBALLB admission journey. We wish you success in your endeavors and encourage you to stay updated with official notifications and visit the IP University website for the latest information.</p>
-
-                        <p></p>            
-
-                        <p>
-                        <strong>For more information regarding Counselling , Admission process and Managment Quota Call: <b><?php include("include/phone.php"); ?> </b></strong> 
-                        
-                        </p>
-                    
-
-
-
-                
-  </div>
-
-  <div class="ipu-body__aside">
-    <?php include __DIR__ . '/include/components/sidebar-enquiry.php'; ?>
-  </div>
-
-  <div class="ipu-body__rest">
-<?php $cta_card = true; include 'include/components/cta-strip.php'; ?>
-  </div>
-
-</div>
-    <!--====== Blog PART END ======-->
-
-
-    <!--====== COUNTER PART START ======-->
-    <section class="counter-area pt-60 bg_cover" style="background-image: url(assets/images/counter-bg-2.jpg);">
-        <div class="container">
-            <div class="row">
-                <div class="col-lg-12 col-md-12 col-sm-12">
-                    <div class="counter-item text-center mt-30">
-
-                        <h3 class="title"> Call Our Helpline <a href="tel:+919899991342"> +91- 9899991342 </a> </h3>
-
-                    </div>
-                </div>
-
-            </div>
-        </div>
-    </section>
-    <!--====== COUNTER PART ENDS ======-->
-
-
-
-    <?php
-    $faqs = [
-        ['question' => 'What are IPU BBA LLB fees?', 'answer' => 'At USLLS (the university school), BA LLB / BBA LLB (5-year) tuition is Rs. 1,45,200 - 2,12,587 per year, about Rs. 8.9 lakh in total (GGSIPU Admission Brochure 2026-27 and 6th SFRC notification). Affiliated colleges have their own SFRC-regulated fees; see the <a href="/ipu-fees-structure.php#ballb-fees">IPU fee structure</a>.'],
-        ['question' => 'Which colleges offer BBA LLB in IPU?', 'answer' => 'Colleges listed on this page include the University School of Law &amp; Legal Studies (USLLS), VIPS, MAIMS, GIBS, MSIT, Delhi Metropolitan Education (DME), Chandarprabhu Jain College School of Law (CPJ), Dr. Akhilesh Das Gupta Institute (ADGIPS), Fairfield Institute of Management &amp; Technology, JIMS and KCC Institute of Legal &amp; Higher Education.'],
-        ['question' => 'Is CLAT required for IPU BBA LLB?', 'answer' => 'CLAT UG is the primary entrance for BBA LLB (Programme Code 121) per UG Brochure 2026-27 Table 1.1. Vacant seats after CLAT counselling are filled on the CUET (UG) merit list. The 3-year LLB (Code 238) is different: it is admitted only through GGSIPU CET.'],
-    ];
-    include 'include/components/faq-section.php';
-    ?>
-
-    <?php
-    $related_pages = [
-        ['title' => 'IPU Law Admission 2026', 'url' => '/IPU-Law-Admission.php', 'desc' => 'BA LLB & BBA LLB through CLAT – top colleges, fees & process'],
-        ['title' => 'IPU Management Quota Admission', 'url' => '/IP-University-management-quota-admission-eligibility-criteria.php', 'desc' => 'Direct admission to B.Tech, BBA, Law & MBA at IPU colleges'],
-        ['title' => 'IPU Helpline – Call 9899991342', 'url' => '/ipu-helpline-contact-number.php', 'desc' => 'Free admission guidance from our expert team. Mon-Sat 9AM-7PM'],
-    ];
-    include 'include/components/related-pages.php';
-    ?>
-
-    <?php include_once("include/base-footer.php") ?>
+<?php include_once("include/base-footer.php") ?>
 
     <!--====== jquery js ======-->
     <!--====== Bootstrap js ======-->
