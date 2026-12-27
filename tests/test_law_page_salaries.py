@@ -72,3 +72,10 @@ def test_law_fee_range_seat_total_and_llb_tuition():
     for page in ("IPU-Law-Admission.php", "law-3-year-admission-ipu.php", "top-law-colleges-ipu.php"):
         t = (web / page).read_text()
         assert "rising to Rs. 2,09,192" not in t and "Rs. 1,75,692 in year 3" in t, page
+
+
+def test_law_admission_has_no_unsourced_age_limit_and_names_adgips():
+    # UG brochure 2026-27 ch 2, code 121: no age limit printed. Owner OK 2026-12-27
+    law = (PAGE.parent / "IPU-Law-Admission.php").read_text()
+    assert "Amity" not in law and "Dr. Akhilesh Das Gupta" in law
+    assert "aximum age" not in law and "max age" not in law
