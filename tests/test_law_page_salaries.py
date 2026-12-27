@@ -41,3 +41,17 @@ def test_law_faqs_follow_brochure_and_seat_notice():
     t = PAGE.read_text()
     assert "CLAT is mandatory" not in t and "3 colleges" not in t and "around 180" not in t
     assert 60 + 60 + 60 + 30 == 210 and "210 seats" in t
+
+
+def test_three_year_llb_colleges_and_llm_entrance_on_other_law_pages():
+    # GGSIPU notification 67 of 25.06.2026; PG brochure table 1.1 (code 112). Owner OK 2026-12-27
+    web = PAGE.parent
+    three = (web / "law-3-year-admission-ipu.php").read_text()
+    section = three[three.index("Top Colleges Offering Law (3-Year)"): three.index("Management Quota Through CET")]
+    assert "gibs-admission.php" in section and "210 seats" in section
+    for wrong in ("MAIMS", "BCIPS", "Fairfield", "DME", "BVP"):
+        assert wrong not in section, wrong
+    law = (web / "IPU-Law-Admission.php").read_text()
+    assert "GIBS Rohini (60)" in law and "IPU CET (LLM)" not in law
+    llm = (web / "llm-admission-ipu.php").read_text()
+    assert "score is mandatory" not in llm and "2026 (mandatory" not in llm

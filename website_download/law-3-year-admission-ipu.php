@@ -24,7 +24,7 @@ $hero_h1 = 'IPU Law (3-Year) Admission 2027 — Programme Code 238 Guide';
 $hero_show_form = false;
 $hero_breadcrumbs = [['Home', 'https://ipu.co.in/'], ['Admissions', 'ipu-admission-guide.php'], ['Law (3-Year) Admission', '']];
 $hero_show_enquire = true;
-$last_updated = '2026-05-06';
+$last_updated = '2026-12-27';
 include __DIR__ . '/include/components/page-hero.php';
 ?>
 
@@ -97,21 +97,21 @@ The Law &amp; Legal Reasoning section carries the highest weight. The paper is s
 
 <h2>Top Colleges Offering Law (3-Year) Under IPU</h2>
 
-<p>The 3-year LLB programme runs at the University School of Studies (USS) and selected affiliated colleges. Indicative list:</p>
+<p>Four colleges had the 3-year LLB in 2026-27, with 210 seats in all. One is the university's own law school and three are affiliated colleges.</p>
 
-<ul>
-<li><strong>USLLS &mdash; University School of Law &amp; Legal Studies (Dwarka)</strong> &mdash; the on-campus USS option (USS is excluded from management quota).</li>
-<li><a href="vips-admission.php"><strong>VIPS-TC Pitampura</strong></a> &mdash; flagship IPU law college; verify 3-year LLB seats availability for 2026-27.</li>
-<li>MAIMS Rohini &mdash; Maharaja Agrasen Institute of Management Studies.</li>
-<li><a href="bcips-admission.php"><strong>BCIPS</strong></a> &mdash; Banarsidas Chandiwala Institute.</li>
-<li><a href="fairfield-admission.php"><strong>Fairfield Institute</strong></a> of Management &amp; Technology.</li>
-<li><a href="ideal-admission.php"><strong>Ideal Institute</strong></a> of Management &amp; Technology.</li>
-<li><a href="dme-admission.php"><strong>DME Noida</strong></a> &mdash; Delhi Metropolitan Education.</li>
-<li><a href="cpj-admission.php"><strong>CPJ College Narela</strong></a>.</li>
-<li><a href="bharati-vidyapeeth-engineering-college-delhi-admission-courses-placement.php">BVP Paschim Vihar</a>.</li>
-</ul>
+<div style="overflow-x:auto">
+<table style="width:100%;border-collapse:collapse;margin:16px 0">
+<thead><tr style="background:#0d1b6e;color:#fff"><th style="padding:10px 14px;text-align:left">College</th><th style="padding:10px 14px;text-align:left">Seats 2026-27</th><th style="padding:10px 14px;text-align:left">Management quota seats</th></tr></thead>
+<tbody>
+<tr style="border-bottom:1px solid #e2e8f0"><td style="padding:10px 14px"><strong>USLLS</strong>, University School of Law &amp; Legal Studies, Dwarka</td><td style="padding:10px 14px">60</td><td style="padding:10px 14px">None</td></tr>
+<tr style="border-bottom:1px solid #e2e8f0"><td style="padding:10px 14px"><a href="gibs-admission.php"><strong>GIBS</strong></a>, Rohini</td><td style="padding:10px 14px">60</td><td style="padding:10px 14px">6</td></tr>
+<tr style="border-bottom:1px solid #e2e8f0"><td style="padding:10px 14px"><a href="cpj-admission.php"><strong>CPJ College</strong></a>, Narela</td><td style="padding:10px 14px">60</td><td style="padding:10px 14px">6</td></tr>
+<tr style="border-bottom:1px solid #e2e8f0"><td style="padding:10px 14px"><a href="vips-admission.php"><strong>VIPS-TC</strong></a>, Pitampura</td><td style="padding:10px 14px">30</td><td style="padding:10px 14px">3</td></tr>
+</tbody>
+</table>
+</div>
 
-<p style="font-size:13px;color:#666"><em>Final intake distribution per college appears in Chapter 13 (Programme-wise Seat Intake) of the brochure. Confirm 3-year LLB seat availability at the college of your choice before locking preferences in counselling.</em></p>
+<p style="font-size:13px;color:#666">Source: <a href="https://www.ipu.ac.in/Pubinfo2026/nt140720260252.pdf" target="_blank" rel="noopener">GGSIPU sanctioned intake and management-quota seats 2026-27</a>, LLB notice of 25.06.2026. The 2027-28 seats are not out yet, so check the new notice before you fill choices.</p>
 
 <p>
  Comparison of all law colleges: <a href="top-law-colleges-ipu.php"><strong>Top Law Colleges Under IP University</strong></a>
@@ -173,7 +173,7 @@ Per Chapter 12 of the brochure, every unaided affiliated Law college reserves <s
 <h2>Need Free Law (3-Year) IPU Admission Help?</h2>
 
 <p>
-We have placed hundreds of graduates into IPU Law programmes (USLLS, VIPS-TC, MAIMS, Fairfield, BCIPS, DME etc.) through CET-based and management-quota counselling.
+We have placed hundreds of graduates into IPU Law programmes through CET-based and management-quota counselling.
 </p>
 
 <p>
@@ -193,7 +193,7 @@ $faqs = [
   ['question' => 'Which entrance test is required for Programme Code 238?', 'answer' => 'Only the <strong>GGSIPU CET 2026</strong> conducted by Guru Gobind Singh Indraprastha University. The CET paper has three sections: Language &amp; Comprehension 25%, General Knowledge &amp; Current Affairs 25%, Basic Understanding of Law and Legal Reasoning 50%. Admission is on the basis of Common Merit Rank (CML) drawn from this CET.'],
   ['question' => 'Is CUET accepted for the 3-year LLB at IPU?', 'answer' => '<strong>No.</strong> Per Section 1.1 and Chapter 2 of the GGSIPU UG Admission Brochure 2026-27, the "Domain Specific Subjects under CUET 2026" column is blank for Programme Code 238. CUET, CLAT and other national-level law tests do NOT apply to the 3-year LLB at IPU. The only pathway is GGSIPU CET 2026.'],
   ['question' => 'What is the fee structure for IPU Law (3-Year) 2026-27?', 'answer' => 'Per Chapter 14 (Section 14.1 (F)) of the GGSIPU PG Admission Brochure 2026-27: USLLS USS tuition for 3-year LLB is <strong>Rs. 1,45,200 per annum</strong> for A.Y. 2026-27 (Total Year 1: Rs. 1,80,700 including university charges, exam fee, alumni and infrastructure components). Year 2: Rs. 1,93,220. Year 3: Rs. 2,09,192. Affiliated colleges charge as per the 6th SFRC notification F.No. DHE.18(1)/6th SFRC/2023/3205-15 dated 14th July 2025, plus university and welfare charges.'],
-  ['question' => 'Which colleges offer the 3-year LLB under IPU?', 'answer' => 'The University School of Law and Legal Studies (USLLS, Dwarka campus) is the on-campus USS option for Programme Code 238. Affiliated colleges that have offered the 3-year LLB in past admission cycles include VIPS-TC Pitampura, MAIMS, BCIPS, Fairfield, Ideal Institute, DME Noida, CPJ Narela and BVP Paschim Vihar. Final 2026-27 intake per college is per Chapter 13 of the brochure — verify before locking counselling preferences.'],
+  ['question' => 'Which colleges offer the 3-year LLB under IPU?', 'answer' => 'Four colleges, with 210 seats in 2026-27: USLLS on the Dwarka campus (60), GIBS Rohini (60), CPJ Narela (60) and VIPS-TC Pitampura (30). MAIMS, DME, Fairfield and Ideal offer five-year law courses, not the 3-year LLB. The 2027-28 seats will come in a new GGSIPU notice.'],
   ['question' => 'How is the 3-year LLB different from the 5-year Integrated BA-LLB / BBA-LLB?', 'answer' => '<strong>Code 238 (3-year LLB)</strong> is a graduate-entry programme: requires bachelor degree + 50%, admission only via GGSIPU CET, duration 3 years. <strong>Code 121 (5-year Integrated BA-LLB / BBA-LLB)</strong> is a Class-12-entry programme: requires 10+2 with 50% (best of 4 incl. English), admission via CLAT (primary) + CUET (vacant-seat), duration 5 years. Both lead to BCI-recognised LLB enrolment subject to BCI rules.']
 ];
 $faqs = array_merge($faqs ?? [], [
@@ -252,7 +252,7 @@ include 'include/components/related-pages.php';
 "@type":"Article",
 "headline":"IPU Law (3-Year) Admission 2027 | LLB Code 238, Fees, IPU CET",
 "datePublished":"2026-05-06",
-"dateModified":"2026-05-06",
+"dateModified":"2026-12-27",
 "publisher":{"@type":"Organization","name":"ipu.co.in"},
 "mainEntityOfPage":{"@type":"WebPage","@id":"https://ipu.co.in/law-3-year-admission-ipu.php"}
 }

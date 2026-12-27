@@ -35,7 +35,7 @@ include 'include/components/breadcrumb-schema.php';
 $hero_h1 = 'IPU Law Admission 2027 – Eligibility, CLAT, Colleges &amp; Counselling Guide';
 $hero_show_form = false;
 $hero_show_enquire = true;
-$last_updated = '2026-05-05';
+$last_updated = '2026-12-27';
 include __DIR__ . '/include/components/page-hero.php';
 ?>
 
@@ -62,7 +62,7 @@ Guru Gobind Singh Indraprastha University (GGSIPU) offers integrated law program
 </p>
 
 <p>
-If you have already completed your graduation, see the <a href="/law-3-year-admission-ipu.php"><strong>Law (3-Year) admission page</strong></a> for the Programme Code 238 path through GGSIPU CET. For postgraduate law specialisations, see the <a href="/llm-admission-ipu.php"><strong>LL.M. admission page</strong></a> (Programme Code 112, CLAT-PG entry).
+If you have already completed your graduation, see the <a href="/law-3-year-admission-ipu.php"><strong>Law (3-Year) admission page</strong></a> for the Programme Code 238 path through GGSIPU CET. For postgraduate law specialisations, see the <a href="/llm-admission-ipu.php"><strong>LL.M. admission page</strong></a> (Programme Code 112, CLAT PG first, then CUET PG).
 </p>
 
 <hr>
@@ -297,7 +297,7 @@ $faqs = [
   ['question' => 'How many integrated law (BA-LLB / BBA-LLB) seats does IPU offer 2026-27?', 'answer' => 'The 2026-27 brochure shows roughly <strong>2,400+ integrated law seats</strong> across IPU — about 1,500+ BA-LLB (Hons.) and 900+ BBA-LLB (Hons.). USL&LS on-campus offers 120 BA-LLB + 60 BBA-LLB. VIPS-TC Pitampura is the single largest with 540 seats (BA-LLB 300 + BBA-LLB 240). Final sanctioned intake is notified on ipu.ac.in before counselling.'],
   ['question' => 'What is the law fee at the IPU campus (USL&LS) 2026-27?', 'answer' => 'Per Part E, Chapter 14 of the brochure, BA-LLB / BBA-LLB at USL&LS for 2026-27 is: tuition Rs. 1,45,200 + university charges Rs. 20,000 + alumni one-time Rs. 2,000 + exam Rs. 3,000 + innovation Rs. 500 + infrastructure Rs. 10,000 = <strong>Rs. 1,80,700 (Year 1 total)</strong>. Year 2: Rs. 1,93,220. Year 3: Rs. 2,09,192. Year 4: Rs. 2,26,761. Year 5: Rs. 2,46,087.'],
   ['question' => 'What is the law fee at IPU affiliated colleges 2026-27?', 'answer' => 'Affiliated colleges charge per the 6th SFRC Delhi Gazette Notification dated 14.07.2025 — typically <strong>Rs. 1,15,000 to Rs. 1,55,000 per year tuition</strong> for BA-LLB / BBA-LLB. Add Rs. 25,000-30,000 in university charges, exam, innovation, alumni and welfare contributions. Total annual cost ~Rs. 1,40,000-1,80,000 at most affiliated colleges (VIPS, MAIMS, Fairfield, DME, Gitarattan).'],
-  ['question' => 'Does IPU also offer LLB (3-year) and LLM?', 'answer' => 'Yes. Per the 2026-27 brochure: <strong>3-year LLB</strong> is offered at USL&LS (60 seats), VIPS-TC Pitampura (30 seats) and Chanderprabhu Jain Narela (60 seats) — total fee at USS Rs. 1,80,700/year. <strong>1-year LLM</strong> is offered at USL&LS (4 specialisations × 30 seats: Corporate Law, Criminal Justice, IPR, ADR) and 12+ affiliated colleges including MAIMS, VIPS, DIST, Fairfield, Gitarattan, Ideal, KCC and JEMTEC. LLM admission is through IPU CET (LLM).'],
+  ['question' => 'Does IPU also offer LLB (3-year) and LLM?', 'answer' => 'Yes. The <strong>3-year LLB</strong> had 210 seats in 2026-27: USLLS (60), GIBS Rohini (60), CPJ Narela (60) and VIPS-TC Pitampura (30). Admission is through the GGSIPU CET. The <strong>1-year LLM</strong> is at USLLS (four specialisations, 30 seats each) and at CPJ, DIST, DME, Fairfield, GIBS, MAIMS and VIPS-TC. LLM seats go to CLAT PG candidates first, then CUET PG. The year-1 total at USLLS is Rs. 1,80,700 for either course.'],
   ['question' => 'What is the eligibility for BA-LLB and BBA-LLB at IPU 2026?', 'answer' => 'Class 12 (10+2) pass with minimum <strong>50% aggregate</strong> from a recognised board (45% for SC/ST/defence/PwD), with English as a compulsory subject. Maximum age 22 years (24 for SC/ST/OBC) per BCI rules. Admission is on <strong>CLAT</strong> rank first, then <strong>CUET (UG)</strong> for vacant seats, followed by centralised online counselling at ipu.ac.in. Marks are not rounded off (Important Instruction #28).'],
   ['question' => 'What is the IPU law admission process for 2026?', 'answer' => '5-step process: (1) Appear for CLAT 2026 (for BA-LLB/BBA-LLB) or graduation completion (for 3-year LLB). (2) Get CLAT rank or apply directly via IPU CET-Law. (3) Register for GGSIPU online counselling once it opens at ipu.admissions.nic.in. (4) Pay counselling fee, fill college and branch choices, lock by deadline. (5) Accept Round 1 seat allotment and report to allotted college with documents and tuition fee within the reporting window. Round 2 and 3 follow for vacant seats. Call 9899991342 for the latest dates.'],
   ['question' => 'Is there management quota for IPU law colleges?', 'answer' => 'Yes. Private law colleges under IPU may fill up to 10% of their seats through the management quota, on a merit list made from Class 12 marks. You still need the entrance test. USLLS has no management quota. Call 9899991342 for current management-quota seat availability.'],
