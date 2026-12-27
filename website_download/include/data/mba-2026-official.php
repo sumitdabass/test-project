@@ -18,6 +18,8 @@ $u = [
     'cuet_merit_2026'    => 'https://cdnbbsr.s3waas.gov.in/s3ea119a40c1592979f51819b0bd38d39d/uploads/2026/08/202608251372057596.pdf',
     'final_offline_2026' => 'https://cdnbbsr.s3waas.gov.in/s3ea119a40c1592979f51819b0bd38d39d/uploads/2026/09/202609131169792341.pdf',
     'vacancy_2026'       => 'https://cdnbbsr.s3waas.gov.in/s3ea119a40c1592979f51819b0bd38d39d/uploads/2026/09/202609131605798467.pdf',
+    'cet_last_2026'      => 'https://cdnbbsr.s3waas.gov.in/s3ea119a40c1592979f51819b0bd38d39d/uploads/2026/04/202604101558809269.pdf',
+    'nlt_last_2026'      => 'https://cdnbbsr.s3waas.gov.in/s3ea119a40c1592979f51819b0bd38d39d/uploads/2026/05/202605151653011200.pdf',
     'cutoff_2025'        => 'https://cdnbbsr.s3waas.gov.in/s3ea119a40c1592979f51819b0bd38d39d/uploads/2025/09/202509011281367694.pdf',
     'sfrc_2025'          => 'https://cdnbbsr.s3waas.gov.in/s3ea119a40c1592979f51819b0bd38d39d/uploads/2026/01/20260102850241896.pdf',
     'sfrc_ncr_2025'      => 'https://cdnbbsr.s3waas.gov.in/s3ea119a40c1592979f51819b0bd38d39d/uploads/2026/01/202601191976133366.pdf',
@@ -81,6 +83,12 @@ return [
     ],
 
     // What actually happened in the 2026-27 cycle (official notices).
+    // Before counselling, 2026-27 (Notifications 11/2026 and 19/2026, read from the scans).
+    'before_rounds_2026' => [
+        ['step' => 'IPU CET registration closed', 'when' => '11.04.2026, with no further extension', 'source' => $u['cet_last_2026']],
+        ['step' => 'IPU CET exams', 'when' => 'Announced to run from the last week of April 2026', 'source' => $u['cet_last_2026']],
+        ['step' => 'Last date for the CAT/CMAT application form', 'when' => '30.05.2026 (after extensions)', 'source' => $u['nlt_last_2026']],
+    ],
     'rounds_2026' => [
         ['step' => 'Round 1 enrolment and choice filling', 'when' => 'Enrolment 03-09.07.2026; choices 06-09.07.2026', 'source' => $u['round1_2026']],
         ['step' => 'Round 1 result', 'when' => '10.07.2026 (fee by 14.07, withdrawal till 16.07)', 'source' => $u['round1_result_2026']],

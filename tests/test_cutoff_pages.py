@@ -147,3 +147,14 @@ def test_mba_seats_and_comparison_pages_match_official_2026_data():
     cat = (site / "is-cat-compulsory-for-ipu-mba.php").read_text()
     for t in (vs, cat):
         assert "304" in t and "not all-India CAT ranks" in t
+
+
+def test_mba_page_dates_come_from_official_notices():
+    import pathlib
+    site = pathlib.Path(__file__).resolve().parents[1] / "website_download"
+    t = (site / "mba-admission-ip-university.php").read_text()
+    assert "mba_dates_2026()" in t and "11 April 2026" in t
+    for old in ("Registration Starts", "June 2026 (tentative)", "Classes Commence"):
+        assert old not in t
+    d = (site / "include/data/mba-2026-official.php").read_text()
+    assert "before_rounds_2026" in d and "202604101558809269.pdf" in d

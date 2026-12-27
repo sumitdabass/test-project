@@ -60,6 +60,19 @@ function mba_timeline_2027(): void
     echo '<p style="font-size:13px;color:#64748b;margin-top:8px">All 2027 dates are tentative, based on the 2025 and 2026 cycles. GGSIPU has not published the 2027-28 schedule; dates will be replaced with official ones when the notices are out.</p>';
 }
 
+/** What happened in the 2026-27 cycle, registration to final round, each row with its notice. */
+function mba_dates_2026(): void
+{
+    $d = mba_official();
+    echo '<div class="ipu-tablewrap"><table class="ipu-table" style="width:100%;border-collapse:collapse;font-size:14px">';
+    echo '<thead><tr style="background:#0d1b6e;color:#fff">' . mba_th('Step') . mba_th('Date in 2026') . mba_th('Source') . '</tr></thead><tbody>';
+    foreach (array_merge($d['before_rounds_2026'], $d['rounds_2026']) as $i => $r) {
+        echo '<tr style="border-bottom:1px solid #e2e8f0' . ($i % 2 ? ';background:#f8faff' : '') . '">'
+            . mba_td('<strong>' . htmlspecialchars($r['step']) . '</strong>') . mba_td(htmlspecialchars($r['when'])) . mba_td(mba_src_link($r['source'], 'GGSIPU')) . '</tr>';
+    }
+    echo '</tbody></table></div>';
+}
+
 function mba_fee_table(): void
 {
     $d = mba_official();

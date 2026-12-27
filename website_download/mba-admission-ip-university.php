@@ -60,7 +60,7 @@ $hero_show_form = false;
 $hero_show_enquire = true;
 $hero_call_label = 'Call about MBA';
 $hero_breadcrumbs = [['Home', '/'], ['MBA Admission', '']];
-$last_updated = '2026-12-26';
+$last_updated = '2026-12-27';
 include __DIR__ . '/include/components/page-hero.php';
 ?>
 
@@ -216,25 +216,9 @@ GGSIPU <strong>does</strong> conduct its own CET for Programme Code 101 (after C
 
 <h2>Important Dates 2026-27</h2>
 
-<p><em>The dates below are from the 2026-27 cycle (2027-28 to be notified by GGSIPU).</em></p>
+<p>These are the actual dates of the 2026-27 cycle, from GGSIPU's notices. CET registration closed on <strong>11 April 2026</strong>, long before counselling began in July. If you plan to use the IPU CET for 2027, register as soon as GGSIPU opens the form.</p>
 
-<div class="ipu-tablewrap">
-<table class="ipu-table">
-<thead>
-<tr>
-<th>Event</th>
-<th>Tentative Date</th>
-</tr>
-</thead>
-<tbody>
-<tr><td>Registration Starts</td><td>April 2026</td></tr>
-<tr><td>CET Exam</td><td>June 2026 (tentative)</td></tr>
-<tr><td>Result Declaration</td><td>July 2026</td></tr>
-<tr><td>Counselling</td><td>July&ndash;August 2026</td></tr>
-<tr><td>Classes Commence</td><td>August 2026</td></tr>
-</tbody>
-</table>
-</div>
+<?php mba_dates_2026(); ?>
 
 <h2>IPU MBA 2027-28 timeline (tentative)</h2>
 
