@@ -158,3 +158,16 @@ def test_mba_page_dates_come_from_official_notices():
         assert old not in t
     d = (site / "include/data/mba-2026-official.php").read_text()
     assert "before_rounds_2026" in d and "202604101558809269.pdf" in d
+
+
+def test_cet_dates_match_official_2026_notices():
+    import pathlib
+    site = pathlib.Path(__file__).resolve().parents[1] / "website_download"
+    names = ("ipu-cet-admit-card-exam-date-examination-schedule-and-admit-card.php", "mca-admission-ipu.php", "med-admission-ipu.php")
+    for n in names:
+        t = (site / n).read_text()
+        assert "11 April" in t and "202604101558809269.pdf" in t, n
+        for old in ("</strong> June 2026", "April&ndash;May 2026", "April 2026 (tentative)", "Classes commence", "Classes Commence", "Expected Timeline"):
+            assert old not in t, (n, old)
+    assert "6 June 2026" in (site / names[1]).read_text()
+    assert "18 June 2026" in (site / names[2]).read_text()

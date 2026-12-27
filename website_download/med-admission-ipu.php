@@ -172,10 +172,12 @@ include __DIR__ . '/include/components/page-hero.php';
   </ol>
 
   <h2>Important Dates for M.Ed IPU 2026</h2>
+  <p>These are last cycle's dates. GGSIPU has not published the 2027-28 dates yet.</p>
   <ul>
-    <li><strong>IPU CET PG 2026:</strong> June 2026</li>
-    <li><strong>Counselling:</strong> July 2026</li>
-    <li><strong>Classes commence:</strong> August 2026</li>
+    <li><strong>IPU CET registration closed:</strong> 11 April 2026, with no further extension (<a href="https://cdnbbsr.s3waas.gov.in/s3ea119a40c1592979f51819b0bd38d39d/uploads/2026/04/202604101558809269.pdf" target="_blank" rel="noopener">GGSIPU Notification 11/2026</a>)</li>
+    <li><strong>IPU CET for M.Ed:</strong> scheduled for 17 May 2026 (<a href="https://www.freepressjournal.in/education/ipu-cet-2026-exam-schedule-released-tests-to-be-held-from-april-25-to-may-23" target="_blank" rel="noopener">Free Press Journal, 17.04.2026</a>)</li>
+    <li><strong>First offline counselling:</strong> 18 June 2026, Dwarka campus (<a href="https://cdnbbsr.s3waas.gov.in/s3ea119a40c1592979f51819b0bd38d39d/uploads/2026/06/202606151043679317.pdf" target="_blank" rel="noopener">notice</a>)</li>
+    <li><strong>Counselling for vacant seats, CET and CUET PG:</strong> 5 August 2026 (<a href="https://cdnbbsr.s3waas.gov.in/s3ea119a40c1592979f51819b0bd38d39d/uploads/2026/07/20260731760794917.pdf" target="_blank" rel="noopener">notice</a>)</li>
   </ul>
 
   <h2>Refund Policy</h2>

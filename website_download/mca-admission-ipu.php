@@ -26,7 +26,7 @@
   "author": {"@type": "Organization", "name": "IPU Admission Guide"},
   "publisher": {"@type": "Organization", "name": "IPU Admission Guide", "url": "https://ipu.co.in"},
   "datePublished": "2026-04-07",
-  "dateModified": "2026-05-06"
+  "dateModified": "2026-12-27"
 }
 </script>
 
@@ -61,7 +61,7 @@ $breadcrumbs = $hero_breadcrumbs;
 include 'include/components/breadcrumb-schema.php';   // hero-banner.php used to emit this; the guard skips it if already emitted
 $hero_show_form = false;
 $hero_show_enquire = true;
-$last_updated = '2026-05-06';
+$last_updated = '2026-12-27';
 include __DIR__ . '/include/components/page-hero.php';
 ?>
 
@@ -197,11 +197,15 @@ include __DIR__ . '/include/components/page-hero.php';
   </ol>
 
   <h2>Important Dates 2026-27</h2>
+  <p>These are last cycle's dates. GGSIPU has not published the 2027-28 dates yet.</p>
   <ul>
-    <li><strong>NIMCET 2026:</strong> April 2026 (tentative)</li>
-    <li><strong>IPU CET PG 2026:</strong> June 2026</li>
-    <li><strong>Counselling:</strong> July&ndash;August 2026</li>
-    <li><strong>Classes commence:</strong> August 2026</li>
+    <li><strong>IPU CET registration closed:</strong> 11 April 2026, with no further extension (<a href="https://cdnbbsr.s3waas.gov.in/s3ea119a40c1592979f51819b0bd38d39d/uploads/2026/04/202604101558809269.pdf" target="_blank" rel="noopener">GGSIPU Notification 11/2026</a>)</li>
+    <li><strong>IPU CET for MCA:</strong> scheduled for 25 April 2026 (<a href="https://www.freepressjournal.in/education/ipu-cet-2026-exam-schedule-released-tests-to-be-held-from-april-25-to-may-23" target="_blank" rel="noopener">Free Press Journal, 17.04.2026</a>)</li>
+    <li><strong>NIMCET 2026:</strong> 6 June 2026 (<a href="https://cdnbbsr.s3waas.gov.in/s33e6260b81898beacda3d16db379ed329/uploads/2026/02/202602271304076377.pdf" target="_blank" rel="noopener">NIMCET 2026 brochure</a>)</li>
+    <li><strong>Round 1:</strong> enrolment 3 to 9 July, choices 6 to 9 July (<a href="https://cdnbbsr.s3waas.gov.in/s3ea119a40c1592979f51819b0bd38d39d/uploads/2026/07/20260701265979150.pdf" target="_blank" rel="noopener">notice</a>); result announced for 20 July (<a href="https://cdnbbsr.s3waas.gov.in/s3ea119a40c1592979f51819b0bd38d39d/uploads/2026/07/202607171654634562.pdf" target="_blank" rel="noopener">notice</a>)</li>
+    <li><strong>Round 2:</strong> registration and choices 28 to 30 July (<a href="https://cdnbbsr.s3waas.gov.in/s3ea119a40c1592979f51819b0bd38d39d/uploads/2026/07/202607241288095205.pdf" target="_blank" rel="noopener">notice</a>)</li>
+    <li><strong>Round 3:</strong> registration and choices 4 to 5 August (<a href="https://cdnbbsr.s3waas.gov.in/s3ea119a40c1592979f51819b0bd38d39d/uploads/2026/08/20260803178336857.pdf" target="_blank" rel="noopener">notice</a>)</li>
+    <li><strong>Offline spot round:</strong> notified on 27 August for the seats still vacant (<a href="https://cdnbbsr.s3waas.gov.in/s3ea119a40c1592979f51819b0bd38d39d/uploads/2026/08/202608271873149132.pdf" target="_blank" rel="noopener">notice</a>)</li>
   </ul>
 
   <h2>Refund Policy</h2>

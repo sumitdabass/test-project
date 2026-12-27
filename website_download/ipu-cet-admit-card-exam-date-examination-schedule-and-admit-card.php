@@ -153,33 +153,35 @@ The table below lists all UG and PG programmes at GGSIPU along with their offici
 </table>
 </div>
 
-<h3>Universal Tentative Dates 2026-27</h3>
-
-<ul>
-<li><strong>Registration:</strong> April&ndash;May 2026</li>
-<li><strong>CET Exam:</strong> June 2026</li>
-<li><strong>Counselling:</strong> July&ndash;August 2026</li>
-<li><strong>Classes Commence:</strong> August 2026</li>
-</ul>
-
 <p style="font-size:13px;color:#666;margin-top:8px"><em>Source: Official GGSIPU PG Admission Brochure 2026-27. Call <a href="tel:+919899991342"><strong>9899991342</strong></a> for free entrance test &amp; admission guidance.</em></p>
 
 <hr>
 
 <!-- ================= TIMELINE ================= -->
 
-<h2>IPU CET 2026 Expected Timeline</h2>
-
+<h2>IPU CET 2026 Dates</h2>
+<p>The 2027 dates are not out yet. These are the 2026 dates, so you know what to expect. CET registration closed on <strong>11 April 2026</strong> with no further extension, so register as soon as GGSIPU opens the 2027 form.</p>
 <table class="table table-bordered">
-<tr><th>Event</th><th>Expected Timeline</th></tr>
-<tr><td>Application Start</td><td>February 2026</td></tr>
-<tr><td>Last Date</td><td>March 2026</td></tr>
-<tr><td>Admit Card</td><td>April 2026</td></tr>
-<tr><td>Exam Date</td><td>April – May 2026</td></tr>
-<tr><td>Result</td><td>May 2026</td></tr>
-<tr><td>Counselling</td><td>June – July 2026</td></tr>
+<tr><th>Step</th><th>Date in 2026</th><th>Source</th></tr>
+<tr><td>Last date for CET registration</td><td>11 April</td><td><a href="https://cdnbbsr.s3waas.gov.in/s3ea119a40c1592979f51819b0bd38d39d/uploads/2026/04/202604101558809269.pdf" target="_blank" rel="noopener">GGSIPU Notification 11/2026</a></td></tr>
+<tr><td>CET exams</td><td>25 April to 23 May</td><td><a href="https://www.freepressjournal.in/education/ipu-cet-2026-exam-schedule-released-tests-to-be-held-from-april-25-to-may-23" target="_blank" rel="noopener">Free Press Journal, 17.04.2026</a></td></tr>
+<tr><td>First M.Ed counselling</td><td>18 June</td><td><a href="https://cdnbbsr.s3waas.gov.in/s3ea119a40c1592979f51819b0bd38d39d/uploads/2026/06/202606151043679317.pdf" target="_blank" rel="noopener">GGSIPU, 15.06.2026</a></td></tr>
+<tr><td>MBA and MCA counselling began</td><td>3 July</td><td><a href="https://cdnbbsr.s3waas.gov.in/s3ea119a40c1592979f51819b0bd38d39d/uploads/2026/07/202607011911227585.pdf" target="_blank" rel="noopener">MBA notice</a>, <a href="https://cdnbbsr.s3waas.gov.in/s3ea119a40c1592979f51819b0bd38d39d/uploads/2026/07/20260701265979150.pdf" target="_blank" rel="noopener">MCA notice</a></td></tr>
 </table>
-
+<h3>CET 2026 exam date by course</h3>
+<table class="table table-bordered">
+<tr><th>Date</th><th>Courses</th></tr>
+<tr><td>25 April</td><td>MCA, BJMC, MA (Mass Communication), B.Tech (Biotechnology)</td></tr>
+<tr><td>26 April</td><td>MA (English), BHMCT, B.Sc Yoga</td></tr>
+<tr><td>2 May</td><td>MPT, M.Tech (ECE, Biotech, Chemical), MA Economics, B.Des</td></tr>
+<tr><td>3 May</td><td>BA English, BA Liberal Arts, M.Tech (CSE/IT)</td></tr>
+<tr><td>9 May</td><td>BBA (morning); MBA and B.Com (Hons) (evening)</td></tr>
+<tr><td>10 May</td><td>BCA (morning); B.Ed (evening)</td></tr>
+<tr><td>16 May</td><td>BA Economics, lateral entry B.Tech</td></tr>
+<tr><td>17 May</td><td>M.Ed, paramedical courses</td></tr>
+<tr><td>23 May</td><td>LLB (3-year), B.Pharma, B.Sc-M.Sc dual degree</td></tr>
+</table>
+<p>This is the schedule GGSIPU announced, as reported by the <a href="https://www.freepressjournal.in/education/ipu-cet-2026-exam-schedule-released-tests-to-be-held-from-april-25-to-may-23" target="_blank" rel="noopener">Free Press Journal, 17.04.2026</a>. It shows the main courses, not every one. Counselling dates differ by course.</p>
 <hr>
 
 <!-- ================= ADMIT CARD ================= -->
