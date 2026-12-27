@@ -28,7 +28,9 @@ $lp = [
     'title'       => 'MBA Admission in IP University 2027 | Call 9899991342',
     'description' => 'IPU MBA admission 2027-28: CAT, CMAT, IPU CET and CUET PG routes, fees and seats from official GGSIPU notices. Independent guidance, not affiliated with GGSIPU.',
     'h1'          => 'MBA Admission in IP University 2027',
-    'support'     => 'Talk to an admission expert about eligibility, colleges and fees. Free first call.',
+    'h1_accent'   => 'IP University 2027',
+    'badges'      => ['Programme code 101', 'Official GGSIPU data', 'Free first call'],
+    'support'     => 'Talk to an admission expert about eligibility, colleges and fees.',
     'course'      => 'MBA',
     'facts'       => [
         ['label' => 'Entrance routes', 'value' => 'CAT, CMAT and IPU CET; CUET PG is used last for remaining seats (2026-27 cycle)', 'source' => $mba_u['final_offline_2026'], 'source_label' => 'GGSIPU notice, 12.09.2026'],

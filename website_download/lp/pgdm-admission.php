@@ -14,15 +14,15 @@ $is_mba = ($_GET['course'] ?? '') === 'mba';
 $pgdm_table = [
     'heading' => 'PGDM colleges in Delhi',
     'intro'   => 'AICTE-approved PGDM institutes in Delhi and the entrance scores each one says it accepts. Listed A to Z, not by rank.',
-    'columns' => ['College', 'Location', 'Entrance scores accepted'],
+    'cards'   => true,
     'rows'    => [
-        ['Apeejay School of Management (ASM)', 'Dwarka Sector 8', 'CAT, XAT, CMAT, MAT, ATMA, GMAT'],
-        ['Fortune Institute of International Business (FIIB)', 'Vasant Vihar', 'CAT, XAT, CMAT, MAT, ATMA, GMAT'],
-        ['Jagan Institute of Management Studies (JIMS), Rohini', 'Rohini Sector 5', 'CAT, XAT, CMAT, GMAT; MAT with conditions'],
-        ['Jagannath International Management School (JIMS), Kalkaji', 'Kalkaji', 'CAT, XAT, CMAT, MAT, ATMA'],
-        ['Lal Bahadur Shastri Institute of Management (LBSIM)', 'Dwarka Sector 11', 'CAT, XAT, GMAT'],
-        ['Maharaja Agrasen Business School (MABS)', 'Rohini Sector 22', 'CAT, XAT, CMAT, MAT, ATMA, GMAT'],
-        ['New Delhi Institute of Management (NDIM)', 'Tughlakabad Institutional Area', 'CAT, XAT, CMAT, MAT, ATMA, GMAT'],
+        ['short' => 'ASM', 'name' => 'Apeejay School of Management', 'location' => 'Dwarka Sector 8', 'exams' => ['CAT', 'XAT', 'CMAT', 'MAT', 'ATMA', 'GMAT']],
+        ['short' => 'FIIB', 'name' => 'Fortune Institute of International Business', 'location' => 'Vasant Vihar', 'exams' => ['CAT', 'XAT', 'CMAT', 'MAT', 'ATMA', 'GMAT']],
+        ['short' => 'JIMS Kalkaji', 'name' => 'Jagannath International Management School', 'location' => 'Kalkaji', 'exams' => ['CAT', 'XAT', 'CMAT', 'MAT', 'ATMA']],
+        ['short' => 'JIMS Rohini', 'name' => 'Jagan Institute of Management Studies', 'location' => 'Rohini Sector 5', 'exams' => ['CAT', 'XAT', 'CMAT', 'MAT', 'GMAT'], 'exam_note' => 'MAT is accepted with conditions.'],
+        ['short' => 'LBSIM', 'name' => 'Lal Bahadur Shastri Institute of Management', 'location' => 'Dwarka Sector 11', 'exams' => ['CAT', 'XAT', 'GMAT']],
+        ['short' => 'MABS', 'name' => 'Maharaja Agrasen Business School', 'location' => 'Rohini Sector 22', 'exams' => ['CAT', 'XAT', 'CMAT', 'MAT', 'ATMA', 'GMAT']],
+        ['short' => 'NDIM', 'name' => 'New Delhi Institute of Management', 'location' => 'Tughlakabad', 'exams' => ['CAT', 'XAT', 'CMAT', 'MAT', 'ATMA', 'GMAT']],
     ],
     'note'    => 'Source: each institute\'s own website, checked on 26.12.2026. Confirm the current rules, fee and last date with the institute before you apply. We are independent and not affiliated with any institute listed here.',
 ];
@@ -55,6 +55,10 @@ $mba_table = [
     'source_label' => 'GGSIPU vacancy list, 12.09.2026 (PDF)',
 ];
 
+if (!$is_mba) { $mba_table['collapse_after'] = 5; }   // PGDM ads: the MBA list is secondary
+
+$pgdm_exams = array_unique(array_merge(...array_column($pgdm_table['rows'], 'exams')));
+
 $fact_pgdm = [
     ['label' => 'What a PGDM is', 'value' => 'A diploma from an AICTE-approved institute, not an IPU degree', 'source' => '/mba-vs-pgdm.php', 'source_label' => 'MBA vs PGDM guide'],
     ['label' => 'When to apply for PGDM', 'value' => 'Usually about September to March, with interviews from December to April', 'source' => '/mba-vs-pgdm.php', 'source_label' => 'MBA vs PGDM guide'],
@@ -69,9 +73,15 @@ $lp = [
     'title'       => $is_mba ? 'MBA Colleges in Delhi 2027: IPU MBA and PGDM | Call 9899991342' : 'PGDM Admission 2027 in Delhi: College List | Call 9899991342',
     'description' => 'PGDM colleges in Delhi with accepted entrance scores, and IPU MBA colleges ordered by official admission data. Independent guidance, free first call.',
     'h1'          => $is_mba ? 'MBA Admission 2027 in Delhi' : 'PGDM Admission 2027 in Delhi',
+    'h1_accent'   => '2027 in Delhi',
+    'badges'      => $is_mba ? ['IPU MBA and PGDM', 'Official GGSIPU data', 'Free first call'] : ['AICTE-approved institutes', count($pgdm_table['rows']) . ' colleges compared', 'Free first call'],
+    'notice'      => $is_mba ? 'In 2026, IPU MBA counselling ran from July to September. PGDM applications usually run from about September to March.' : 'PGDM applications usually run from about September to March, with interviews from December to April.',
+    'stats'       => $is_mba
+        ? [['value' => (string) count($vacant), 'label' => 'IPU MBA institutes in the 2026 list'], ['value' => (string) array_sum($vacant), 'label' => 'MBA seats vacant on 12.09.2026'], ['value' => (string) count($pgdm_table['rows']), 'label' => 'PGDM colleges compared']]
+        : [['value' => (string) count($pgdm_table['rows']), 'label' => 'PGDM colleges compared'], ['value' => (string) count($pgdm_exams), 'label' => 'Entrance exams accepted'], ['value' => 'Sep–Mar', 'label' => 'Usual application months']],
     'support'     => $is_mba
-        ? 'See the IPU MBA colleges in order, and the PGDM colleges in Delhi with the scores they accept. Free first call.'
-        : 'See the PGDM colleges in Delhi and which scores they accept, plus the IPU MBA colleges in order. Free first call.',
+        ? 'See the IPU MBA colleges in order, and the PGDM colleges in Delhi with the scores they accept.'
+        : 'See the PGDM colleges in Delhi and which scores they accept, plus the IPU MBA colleges in order.',
     'course'      => $is_mba ? 'MBA' : 'PGDM',
     'facts'       => $is_mba ? array_merge($fact_mba, $fact_pgdm) : array_merge($fact_pgdm, $fact_mba),
     'college_tables' => $is_mba ? [$mba_table, $pgdm_table] : [$pgdm_table, $mba_table],
