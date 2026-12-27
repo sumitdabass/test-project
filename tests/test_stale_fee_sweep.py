@@ -31,7 +31,7 @@ def test_college_fee_tables_use_2026_27_figures():
 
 def test_top_pages_no_longer_show_btech_fee_as_mba_fee_or_stale_fee():
     mba = read("top-mba-colleges-ipu")
-    assert "Rs 1,55,700" not in mba and "1.74-2.04" in mba      # B.Tech figure was wrongly used for MAIT's MBA
+    assert "Rs 1,55,700" not in mba and "1.74-2.04" not in mba  # B.Tech figure was wrongly used for MAIT's MBA
     top = read("top-ipu-colleges")
     assert "Rs 1,55,700" not in top and "Rs 1,65,770 (yr 1)" in top and "1.60-1.66" in top
     assert "~₹1.55L/yr" not in read("b-tech-colleges-under-IP-university")
@@ -61,3 +61,16 @@ def test_three_page_metas_carry_official_fees():
         assert "1.6-1.66L" not in head and "1.55L" not in head and "2027" in head
     assert "tuition Rs. 1,53,500" in read("mait-delhi-fees-courses-placements")
     assert "tuition Rs. 1,23,600 to 1,53,500" in read("IPU-B-Tech-admission-2026")
+
+
+def test_top_mba_fees_match_the_official_order():
+    import re
+    mba = read("top-mba-colleges-ipu")
+    data = (WEB / "include/data/college-official-2026.php").read_text()
+    for anchor, key in dict(mait="mait", rdias="rdias", msi="msi", gibs="gibs", tecnia="tecnia", bpit="bpit", dias="dias", donbosco="donbosco").items():
+        rec = re.search(r"^    '%s' .*" % key, data, re.M).group(0)
+        n = re.search(r"'mba' => (\d{6})", rec).group(1)
+        shown = f"Rs {n[0]},{n[1:3]},{n[3:]}"
+        row = re.search(r'<tr>.*?href="#%s".*?</tr>' % anchor, mba).group(0)
+        assert shown in row, (anchor, shown)
+    assert "lowest fees" not in mba and "1.10 lakh" not in mba and "10-20 lakh" not in mba
