@@ -32,3 +32,9 @@ def test_dme_figures_have_a_source_in_the_displayed_facts():
     f = json.loads((SITE / "include/data/college-facts-2026.json").read_text())["dme"]
     assert f["avg_package_lpa"]["v"] == 3.5 and f["highest_package_lpa"]["v"] == 10
     assert all(f[k]["source"].startswith("https://dme.ac.in/") for k in ("avg_package_lpa", "highest_package_lpa"))
+
+
+def test_usar_uses_the_university_placement_report():
+    t = (SITE / "usar-admission.php").read_text()
+    assert "USARPlacrep2526.pdf" in t and t.count("252 USAR students") == 2
+    assert not re.search(r"\d ?LPA|Siemens|Honeywell", t)

@@ -72,7 +72,7 @@ include 'include/components/hero-banner.php';
     <p style="font-weight:700;color:#0d1b6e;margin-bottom:8px">AI Summary</p>
     <p style="margin:0;color:#4a5568;font-size:15px">USAR (University School of Automation & Design) is a constituent school of GGSIPU per UG Brochure 2026-27 Ch 13 SN 14. It offers four <strong>B.Tech/M.Tech Dual-Degree programmes</strong> (132 seats each) — AI & Data Science, AI & Machine Learning, Industrial IoT (IIOT), and Automation & Robotics — plus a PG Diploma in Cyber Security, Cyber Disaster & Block-Chain Technology (60 seats). Admission to the dual-degrees is through <strong>JEE Main Paper-I</strong> per Programme Code 131 in Table 1.1. USAR is known for specialised robotics labs and growing industry partnerships.</p>
   </section>
-  <?php $last_updated = '2026-04-06'; include 'include/components/last-updated.php'; ?>
+  <?php $last_updated = '2026-12-27'; include 'include/components/last-updated.php'; ?>
 
   <h2>USAR IPU Admission 2026 – Complete Guide</h2>
 
@@ -129,7 +129,7 @@ include 'include/components/hero-banner.php';
   </table>
 
   <h2>Placements at USAR</h2>
-  <p>USAR graduates are recruited by companies in the automation, manufacturing, IT, and embedded systems sectors. Key recruiters include Siemens, ABB, Honeywell, Infosys, TCS, and Wipro. Average packages range from <strong>6-10 LPA</strong>, with top performers securing offers up to 15 LPA. The placement cell also facilitates internships with leading automation firms.</p>
+  <p>The university's placement report for 2025-26 lists 252 USAR students placed with 30 companies. Infosys took 105 students and Accenture took 50. Other names on the list include Nagarro, Capgemini, OSTTRA, IBM Consulting and L&amp;T. Packages on the list run from Rs. 3.6 lakh to Rs. 11 lakh a year, and the highest is from Infosys. The report gives no overall average, so we do not quote one. Source: <a href="https://www.ipu.ac.in/Pubinfo2026/USARPlacrep2526.pdf" target="_blank" rel="noopener">GGSIPU report of placement 2025-26</a>.</p>
 
   <h2>Labs & Facilities</h2>
   <ul>
@@ -161,7 +161,7 @@ $faqs = [
   ['question' => 'What courses does USAR IPU offer?', 'answer' => 'USAR (University School of Automation & Design) offers four 5-year B.Tech/M.Tech Dual-Degree programmes (132 seats each) per UG Brochure 2026-27 Ch 13 SN 14: (1) AI & Data Science, (2) AI & Machine Learning, (3) Industrial IoT (IIOT), (4) Automation & Robotics. It also offers a 1-year PG Diploma in Cyber Security, Cyber Disaster & Block-Chain Technology (60 seats).'],
   ['question' => 'What is the admission process for USAR?', 'answer' => 'Dual-Degree admission at USAR is through JEE Main Paper-I (Programme Code 131) per UG Brochure 2026-27 Table 1.1. CUET (UG) fills vacant seats per Important Instruction #37. Register on ipu.ac.in after JEE results, fill choices, and wait for seat allotment. Call 9899991342 for help.'],
   ['question' => 'What is the JEE Main cutoff for USAR?', 'answer' => 'JEE Main cutoffs for USAR Dual-Degrees (2025 historical) typically ranged between 72-90 percentile for General category, with AI & Data Science being the most competitive (85-90) and IIOT/Automation & Robotics around 78-84. Cutoffs vary by counselling round.'],
-  ['question' => 'How are placements at USAR IPU?', 'answer' => 'USAR placement packages average 6-10 LPA. Recruiters include Siemens, ABB, Honeywell, Infosys, and TCS. The Dual-Degree (5-yr B.Tech + M.Tech) format gives students an automatic master\'s qualification valued highly in research roles.'],
+  ['question' => 'How are placements at USAR IPU?', 'answer' => 'The university report for 2025-26 lists 252 USAR students placed with 30 companies, with packages from Rs. 3.6 lakh to Rs. 11 lakh a year. Infosys took 105 students and Accenture took 50. The report gives no overall average. The Dual-Degree (5-yr B.Tech + M.Tech) format gives students an automatic master\'s qualification valued highly in research roles.'],
   ['question' => 'Is USAR located on the main IPU campus?', 'answer' => 'USAR is a constituent school located on the GGSIPU East Delhi campus (Surajmal Vihar), separate from the main Dwarka Sec 16C campus where USICT is.']
 ];
 include 'include/components/faq-section.php';
