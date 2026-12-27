@@ -51,3 +51,9 @@ def test_usar_cutoffs_are_official_ranks():
 def test_no_unproven_student_counts():
     bad = re.compile(r"(placed|guided|helped) (hundreds|thousands|[\d,]+\+)", re.I)
     assert [p.name for p in SITE.glob("*.php") if bad.search(p.read_text())] == []
+
+
+def test_trust_strip_has_no_unsourced_student_count():
+    t = (SITE / "include/components/trust-bar.php").read_text()
+    assert "100,000" not in t and "Graduated" not in t
+    assert "NAAC A++" in t and "60+" in t and "15+" in t
