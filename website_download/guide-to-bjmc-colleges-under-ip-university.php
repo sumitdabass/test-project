@@ -5,9 +5,9 @@ include_once("include/base-head.php");
 include_once("include/form-handler.php");
 ?>
 
-<title>Top BJMC Colleges in IPU 2026 | Fees, Cutoff, CUET Eligibility Guide</title>
+<title>Top BJMC Colleges in IPU 2027 | Fees, CET Cutoff, Eligibility Guide</title>
 
-<meta name="description" content="Best BJMC (Journalism & Mass Comm) colleges under IP University 2026 – VIPS, BVIMR, MAIMS, JIMS. Fees, CUET cutoff, placements. Call 9899991342.">
+<meta name="description" content="BJMC admission in IP University 2027: GGSIPU CET first, then CUET. Fees, 2026 closing ranks and colleges like VIPS, MAIMS, JIMS. Call 9899991342.">
 <link rel="canonical" href="https://ipu.co.in/guide-to-bjmc-colleges-under-ip-university.php">
 
 

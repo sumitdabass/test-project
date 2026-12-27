@@ -1,27 +1,27 @@
 <?php session_cache_limiter('public'); session_cache_expire(30); session_start(); ob_start(); include_once("include/form-handler.php"); ?>
 <?php include_once("include/base-head.php"); ?>
-<title>M.Tech Admission 2026 IP University (GGSIPU) | Eligibility, GATE Score, Fees &ndash; ipu.co.in</title>
-<meta name="description" content="IPU M.Tech Admission 2026 — CSE, IT, ECE, AI & DS, Robotics specializations. GATE-based entry, eligibility, fees, top colleges. Call 9899991342.">
+<title>M.Tech Admission 2027 IP University (GGSIPU) | Eligibility, GATE, Fees</title>
+<meta name="description" content="IPU M.Tech admission 2027: GATE-based entry, specialisations in CSE, IT, ECE, AI &amp; DS and Robotics, eligibility, fees and process. Call 9899991342.">
 <link rel="canonical" href="https://ipu.co.in/mtech-admission-ipu.php">
 
 <!-- Open Graph -->
-<meta property="og:title" content="M.Tech Admission 2026 IP University (GGSIPU) | Eligibility, GATE Score, Fees">
-<meta property="og:description" content="Complete guide to M.Tech admission IPU 2026 via GATE — CSE, IT, ECE, AI & DS, Robotics, VLSI specializations at USICT, USAR and USCT.">
+<meta property="og:title" content="M.Tech Admission 2027 IP University (GGSIPU) | Eligibility, GATE, Fees">
+<meta property="og:description" content="IPU M.Tech admission 2027: GATE-based entry, specialisations in CSE, IT, ECE, AI &amp; DS and Robotics, eligibility, fees and process. Call 9899991342.">
 <meta property="og:url" content="https://ipu.co.in/mtech-admission-ipu.php">
 <meta property="og:type" content="article">
 <meta property="og:site_name" content="IPU Admission Guide">
 
 <!-- Twitter Card -->
 <meta name="twitter:card" content="summary_large_image">
-<meta name="twitter:title" content="M.Tech Admission 2026 IP University (GGSIPU) | Eligibility, GATE Score, Fees">
-<meta name="twitter:description" content="M.Tech admission IPU GATE 2026. CSE, IT, ECE, AI & DS, Robotics, VLSI at USICT, USAR, USCT. Eligibility, fees and process.">
+<meta name="twitter:title" content="M.Tech Admission 2027 IP University (GGSIPU) | Eligibility, GATE, Fees">
+<meta name="twitter:description" content="IPU M.Tech admission 2027: GATE-based entry, specialisations in CSE, IT, ECE, AI &amp; DS and Robotics, eligibility, fees and process. Call 9899991342.">
 
 <!-- Article Schema -->
 <script type="application/ld+json">
 {
   "@context": "https://schema.org",
   "@type": "Article",
-  "headline": "M.Tech Admission 2026 IP University (GGSIPU) | Eligibility, GATE Score, Fees",
+  "headline": "M.Tech Admission 2027 IP University (GGSIPU) | Eligibility, GATE, Fees",
   "description": "Complete guide to M.Tech admission at GGSIPU 2026 covering specialisations, GATE eligibility, programme codes, fee structure and top colleges including USICT, USAR and USCT.",
   "author": {"@type": "Organization", "name": "IPU Admission Guide"},
   "publisher": {"@type": "Organization", "name": "IPU Admission Guide", "url": "https://ipu.co.in"},
@@ -55,7 +55,7 @@ include 'include/components/breadcrumb-schema.php';
 
 <!-- Hero -->
 <?php
-$hero_h1 = "M.Tech Admission IPU 2026 (GATE-based)";
+$hero_h1 = "M.Tech Admission IPU 2027 (GATE-based)";
 $hero_breadcrumbs = [['Home', '/'], ['Admissions', '/ipu-admission-guide.php'], ['M.Tech Admission', '']];
 $breadcrumbs = $hero_breadcrumbs;
 include 'include/components/breadcrumb-schema.php';   // hero-banner.php used to emit this; the guard skips it if already emitted
@@ -69,6 +69,7 @@ include __DIR__ . '/include/components/page-hero.php';
 <div class="ipu-body">
 
   <div class="ipu-body__intro">
+<?php require_once __DIR__ . '/include/components/official-tables.php'; off_session_note(''); ?>
   <!-- AI Summary -->
   <section id="ai-summary" style="background:#f0f7ff;border-left:4px solid #1a3a9c;padding:20px 24px;border-radius:0 8px 8px 0;margin-bottom:32px">
     <p style="font-weight:700;color:#0d1b6e;margin-bottom:8px">AI Summary</p>
@@ -224,10 +225,10 @@ include 'include/components/faq-section.php';
 <!-- Related Pages -->
 <?php
 $related_pages = [
-  ['title' => 'B.Tech Admission 2026', 'url' => '/IPU-B-Tech-admission-2026.php', 'desc' => 'Complete IPU B.Tech admission guide with JEE, fees and colleges'],
+  ['title' => 'B.Tech Admission 2027', 'url' => '/IPU-B-Tech-admission-2026.php', 'desc' => 'Complete IPU B.Tech admission guide with JEE, fees and colleges'],
   ['title' => 'USICT Admission', 'url' => '/usict-admission.php', 'desc' => 'University School of Information & Communication Technology admission'],
-  ['title' => 'MCA Admission IPU 2026', 'url' => '/mca-admission-ipu.php', 'desc' => 'MCA admission Programme Code 105 — eligibility, NIMCET and fees'],
-  ['title' => 'IPU Admission Guide 2026', 'url' => '/ipu-admission-guide.php', 'desc' => 'Master guide for all IPU UG and PG courses 2026']
+  ['title' => 'MCA Admission IPU 2027', 'url' => '/mca-admission-ipu.php', 'desc' => 'MCA admission Programme Code 105 — eligibility, NIMCET and fees'],
+  ['title' => 'IPU Admission Guide 2027', 'url' => '/ipu-admission-guide.php', 'desc' => 'Master guide for all IPU UG and PG courses 2026']
 ];
 include 'include/components/related-pages.php';
 ?>

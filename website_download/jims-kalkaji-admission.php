@@ -4,10 +4,10 @@ $college_data = [
     'slug' => 'jims-kalkaji-admission',
     'name' => 'Jagannath International Management School (Kalkaji)',
     'short_name' => 'JIMS Kalkaji',
-    'title' => 'JIMS Kalkaji Admission 2026 | BBA & B.Com Courses, Cutoff, Fees & Placements – IPU',
-    'meta_desc' => 'JIMS Kalkaji Delhi BBA admission 2026 under IPU. BBA 120 seats, B.Com 120 seats. Cutoff 75-82. Placements 5-8 LPA. Call 9899991342.',
-    'og_title' => 'JIMS Kalkaji Admission 2026 – IPU BBA & B.Com Courses & Placements',
-    'og_desc' => 'Complete guide to Jagannath International Management School Kalkaji admission under IPU. BBA and B.Com courses, cutoffs and placements in South Delhi.',
+    'title' => 'JIMS Kalkaji Admission 2027 | BBA & B.Com Cutoff, Fees – IPU',
+    'meta_desc' => 'JIMS Kalkaji, Delhi admission 2027 under IPU: BBA 120 seats and B.Com 120 seats, with fees, closing ranks and process. Call 9899991342.',
+    'og_title' => 'JIMS Kalkaji Admission 2027 | BBA & B.Com Cutoff, Fees – IPU',
+    'og_desc' => 'JIMS Kalkaji, Delhi admission 2027 under IPU: BBA 120 seats and B.Com 120 seats, with fees, closing ranks and process. Call 9899991342.',
     'address' => 'MOR Pocket-105, Kalkaji, Delhi-110019',
     'founded' => '',
     'accreditation' => 'AICTE Approved',
@@ -66,9 +66,9 @@ $college_data = [
         ['question' => 'How does JIMS Kalkaji compare to JIMS Vasant Kunj?', 'answer' => 'Both are Jagannath group colleges under IPU. JIMS Kalkaji focuses on BBA and B.Com only (240 seats), while JIMS Vasant Kunj also offers BCA and BJMC (480 seats). Kalkaji generally has higher cutoffs. Call 9899991342 for a comparison.'],
     ],
     'related_pages' => [
-        ['title' => 'JIMS Vasant Kunj Admission 2026', 'url' => '/jims-vasant-kunj-admission.php', 'desc' => 'Explore the Vasant Kunj campus of Jagannath International Management School'],
-        ['title' => 'IPU BBA Admission 2026', 'url' => '/comprehensive-guide-to-bba-colleges-under-ip-university-top-10-institutions.php', 'desc' => 'Complete guide to BBA admission process at IP University'],
-        ['title' => 'IPU BBA Cutoff 2025', 'url' => '/ipu-bba-cutoff.php', 'desc' => 'Check BBA cutoff trends across all IPU colleges'],
+        ['title' => 'JIMS Vasant Kunj Admission 2027', 'url' => '/jims-vasant-kunj-admission.php', 'desc' => 'Explore the Vasant Kunj campus of Jagannath International Management School'],
+        ['title' => 'IPU BBA Admission 2027', 'url' => '/comprehensive-guide-to-bba-colleges-under-ip-university-top-10-institutions.php', 'desc' => 'Complete guide to BBA admission process at IP University'],
+        ['title' => 'IPU BBA Cutoff 2026', 'url' => '/ipu-bba-cutoff.php', 'desc' => 'Check BBA cutoff trends across all IPU colleges'],
     ],
 ];
 include 'include/templates/college-page-template.php';

@@ -215,7 +215,7 @@ include 'include/components/faq-section.php';
 
 <?php
 $related_pages = [
-    ['title' => 'IPU B.Tech Admission 2026', 'url' => '/IPU-B-Tech-admission-2026.php', 'desc' => 'Full B.Tech admission guide — JEE Main route, fees, top colleges'],
+    ['title' => 'IPU B.Tech Admission 2027', 'url' => '/IPU-B-Tech-admission-2026.php', 'desc' => 'Full B.Tech admission guide — JEE Main route, fees, top colleges'],
     ['title' => 'GGSIPU Counselling Process', 'url' => '/GGSIPU-counselling-for-B-Tech-admission.php', 'desc' => 'Step-by-step online counselling walkthrough'],
     ['title' => 'B.Tech Management Quota Admission', 'url' => '/btech-management-quota-ipu.php', 'desc' => 'Direct admission via 10% management quota at IPU colleges'],
     ['title' => 'IPU B.Tech College Comparison', 'url' => '/b-tech-colleges-under-IP-university.php', 'desc' => 'MAIT vs MSIT vs BPIT vs GTBIT — placements, fees, cutoffs'],

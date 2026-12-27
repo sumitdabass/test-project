@@ -6,9 +6,9 @@ include_once("include/form-handler.php");
 ?>
 
 <!-- SEO META -->
-<title>IPU B.Tech Admission 2026 | JEE Main Cutoff, Fees, Top Colleges List</title>
+<title>IPU B.Tech Admission 2027 | JEE Main Cutoff, Fees, Top Colleges List</title>
 
-<meta name="description" content="IP University B.Tech Admission 2026 via JEE Main – eligibility, year-1 fee Rs.1.6-1.66L, cutoff 65-95 percentile, top colleges MAIT/MSIT/USICT. Call 9899991342.">
+<meta name="description" content="IP University B.Tech admission 2027 via JEE Main: eligibility, tuition Rs. 1,23,600 to 1,53,500, 2026 closing ranks, top colleges. Call 9899991342.">
 
 <meta name="robots" content="index, follow">
 <link rel="canonical" href="https://ipu.co.in/IPU-B-Tech-admission-2026.php" />
@@ -24,7 +24,7 @@ include_once("include/form-handler.php");
 <!-- ================= BANNER ================= -->
 
 <?php
-$hero_h1 = 'IPU B.Tech Admission 2026–27: Complete Guide (Eligibility, JEE Main, CUET &amp; Counselling)';
+$hero_h1 = 'IPU B.Tech Admission 2027–28: Complete Guide (Eligibility, JEE Main, CUET &amp; Counselling)';
 $hero_breadcrumbs = [['Home', 'https://ipu.co.in/'], ['IPU Admission Guide', 'ipu-admission-guide.php'], ['B.Tech Admission', '']];
 $hero_show_form = false;
 $hero_show_enquire = true;
@@ -147,7 +147,7 @@ $pf = [
 {
 "@context":"https://schema.org",
 "@type":"Article",
-"headline":"IPU B.Tech Admission 2026–27",
+"headline":"IPU B.Tech Admission 2027 | JEE Main Cutoff, Fees, Top Colleges List",
 "publisher":{"@type":"Organization","name":"ipu.co.in"},
 "mainEntityOfPage":{"@type":"WebPage","@id":"https://ipu.co.in/IPU-B-Tech-admission-2026.php"}
 }

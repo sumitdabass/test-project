@@ -5,9 +5,9 @@ include_once("include/base-head.php");
 include_once("include/form-handler.php");
 ?>
 
-<title>IPU Admission 2026 Process | Eligibility, Dates, Fees & Online Form Guide</title>
+<title>IPU Admission 2027 Process | Eligibility, Dates, Fees &amp; Online Form Guide</title>
 
-<meta name="description" content="Complete IPU (GGSIPU) 2026 admission process – registration dates, eligibility, entrance tests, counselling schedule & fee structure. Free expert help at 9899991342.">
+<meta name="description" content="Complete IPU (GGSIPU) admission process for 2027: eligibility, entrance tests, registration, counselling and fees, course by course. Call 9899991342.">
 
 
 <link rel="canonical" href="https://ipu.co.in/ipu-admission-guide.php" />
@@ -40,7 +40,7 @@ include_once("include/form-handler.php");
 
 <!-- HERO -->
 <?php
-$hero_h1 = 'IP University Admission Guide 2026–27';
+$hero_h1 = 'IP University Admission Guide 2027–28';
 $hero_intro = 'Courses • Colleges • Counselling • Management Quota • Expert Guidance';
 $hero_show_form = false;
 include __DIR__ . '/include/components/page-hero.php';
@@ -155,8 +155,8 @@ include 'include/components/faq-details.php';
 
 <?php
 $related_pages = [
-    ['title' => 'All IPU Colleges List 2026', 'url' => '/ipu-colleges-list.php', 'desc' => 'Complete list of 60+ IPU affiliated colleges in Delhi'],
-    ['title' => 'IPU Cutoff Analysis 2025', 'url' => '/ipu-cutoff-analysis.php', 'desc' => 'Course-wise GGSIPU cutoff data for B.Tech, BBA, Law, MBA & more'],
+    ['title' => 'All IPU Colleges List 2027', 'url' => '/ipu-colleges-list.php', 'desc' => 'Complete list of 60+ IPU affiliated colleges in Delhi'],
+    ['title' => 'IPU Cutoff Analysis 2026', 'url' => '/ipu-cutoff-analysis.php', 'desc' => 'Course-wise GGSIPU cutoff data for B.Tech, BBA, Law, MBA & more'],
     ['title' => 'IPU Helpline – Call 9899991342', 'url' => '/ipu-helpline-contact-number.php', 'desc' => 'Free admission guidance from our expert team. Mon-Sat 9AM-7PM'],
     ['title' => 'GGSIPU B.Tech Counselling', 'url' => '/GGSIPU-counselling-for-B-Tech-admission.php', 'desc' => 'Step-by-step IPU B.Tech counselling, dates and registration.'],
     ['title' => 'IPU Law Admission', 'url' => '/IPU-Law-Admission.php', 'desc' => 'BA LLB / BBA LLB admission and counselling under IPU.'],
@@ -165,8 +165,8 @@ $related_pages = [
     ['title' => 'IPU B.Com Admission', 'url' => '/bcom-admission-ipu.php', 'desc' => 'B.Com (Hons) admission and top colleges under IP University.'],
     ['title' => 'IPU Management Quota Admission', 'url' => '/IP-University-management-quota-admission-eligibility-criteria.php', 'desc' => 'Management-quota eligibility and process across IPU courses.'],
     ['title' => 'IPU Fee Structure 2026', 'url' => '/ipu-fees-structure.php', 'desc' => 'Course-wise annual fees for B.Tech, BBA, MBA, Law and BCA under IPU.'],
-    ['title' => 'IPU B.Arch Admission 2026', 'url' => '/barch-admission-ipu.php', 'desc' => 'B.Arch eligibility, NATA requirement, fees and colleges under GGSIPU.'],
-    ['title' => 'IPU M.Ed Admission 2026', 'url' => '/med-admission-ipu.php', 'desc' => 'Master of Education (M.Ed) eligibility, IPU CET and top colleges.'],
+    ['title' => 'IPU B.Arch Admission 2027', 'url' => '/barch-admission-ipu.php', 'desc' => 'B.Arch eligibility, NATA requirement, fees and colleges under GGSIPU.'],
+    ['title' => 'IPU M.Ed Admission 2027', 'url' => '/med-admission-ipu.php', 'desc' => 'Master of Education (M.Ed) eligibility, IPU CET and top colleges.'],
 ];
 include 'include/components/related-pages.php';
 ?>

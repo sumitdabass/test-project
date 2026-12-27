@@ -1,27 +1,27 @@
 <?php session_cache_limiter('public'); session_cache_expire(30); session_start(); ob_start(); include_once("include/form-handler.php"); ?>
 <?php include_once("include/base-head.php"); ?>
-<title>M.Ed Admission 2026 IP University (GGSIPU) | Eligibility, CET, Top Colleges &ndash; ipu.co.in</title>
-<meta name="description" content="IPU M.Ed Admission 2026 — Programme Code 120. Eligibility, IPU CET entrance, fee structure, top B.Ed colleges. Call 9899991342.">
+<title>M.Ed Admission 2027 IP University (GGSIPU) | Eligibility, CET, Colleges</title>
+<meta name="description" content="IPU M.Ed admission 2027 (Programme Code 120): eligibility, IPU CET entrance, fee structure, colleges and process. Call 9899991342.">
 <link rel="canonical" href="https://ipu.co.in/med-admission-ipu.php">
 
 <!-- Open Graph -->
-<meta property="og:title" content="M.Ed Admission 2026 IP University (GGSIPU) | Eligibility, CET, Top Colleges">
-<meta property="og:description" content="Complete guide to M.Ed admission IPU 2026 — Programme Code 120. Eligibility, IPU CET PG, top B.Ed/M.Ed colleges and fee structure.">
+<meta property="og:title" content="M.Ed Admission 2027 IP University (GGSIPU) | Eligibility, CET, Colleges">
+<meta property="og:description" content="IPU M.Ed admission 2027 (Programme Code 120): eligibility, IPU CET entrance, fee structure, colleges and process. Call 9899991342.">
 <meta property="og:url" content="https://ipu.co.in/med-admission-ipu.php">
 <meta property="og:type" content="article">
 <meta property="og:site_name" content="IPU Admission Guide">
 
 <!-- Twitter Card -->
 <meta name="twitter:card" content="summary_large_image">
-<meta name="twitter:title" content="M.Ed Admission 2026 IP University (GGSIPU) | Eligibility, CET, Top Colleges">
-<meta name="twitter:description" content="M.Ed admission IPU 2026 Programme Code 120. Eligibility, CET PG, top colleges and fees under GGSIPU.">
+<meta name="twitter:title" content="M.Ed Admission 2027 IP University (GGSIPU) | Eligibility, CET, Colleges">
+<meta name="twitter:description" content="IPU M.Ed admission 2027 (Programme Code 120): eligibility, IPU CET entrance, fee structure, colleges and process. Call 9899991342.">
 
 <!-- Article Schema -->
 <script type="application/ld+json">
 {
   "@context": "https://schema.org",
   "@type": "Article",
-  "headline": "M.Ed Admission 2026 IP University (GGSIPU) | Eligibility, CET, Top Colleges",
+  "headline": "M.Ed Admission 2027 IP University (GGSIPU) | Eligibility, CET, Colleges",
   "description": "Complete guide to M.Ed admission at GGSIPU 2026 covering Programme Code 120 eligibility, IPU CET entrance, top B.Ed and M.Ed colleges, fee structure and admission process.",
   "author": {"@type": "Organization", "name": "IPU Admission Guide"},
   "publisher": {"@type": "Organization", "name": "IPU Admission Guide", "url": "https://ipu.co.in"},
@@ -55,7 +55,7 @@ include 'include/components/breadcrumb-schema.php';
 
 <!-- Hero -->
 <?php
-$hero_h1 = "M.Ed Admission IPU 2026 (Programme Code 120)";
+$hero_h1 = "M.Ed Admission IPU 2027 (Programme Code 120)";
 $hero_breadcrumbs = [['Home', '/'], ['Admissions', '/ipu-admission-guide.php'], ['M.Ed Admission', '']];
 $breadcrumbs = $hero_breadcrumbs;
 include 'include/components/breadcrumb-schema.php';   // hero-banner.php used to emit this; the guard skips it if already emitted
@@ -69,6 +69,7 @@ include __DIR__ . '/include/components/page-hero.php';
 <div class="ipu-body">
 
   <div class="ipu-body__intro">
+<?php require_once __DIR__ . '/include/components/official-tables.php'; off_session_note(''); ?>
   <!-- AI Summary -->
   <section id="ai-summary" style="background:#f0f7ff;border-left:4px solid #1a3a9c;padding:20px 24px;border-radius:0 8px 8px 0;margin-bottom:32px">
     <p style="font-weight:700;color:#0d1b6e;margin-bottom:8px">AI Summary</p>
@@ -200,9 +201,9 @@ include 'include/components/faq-section.php';
 <?php
 $related_pages = [
   ['title' => 'BCA Admission Guide IPU', 'url' => '/bca-admission-ipu.php', 'desc' => 'BCA admission process, CUET, top colleges and fees at GGSIPU'],
-  ['title' => 'LLM Admission IPU 2026', 'url' => '/llm-admission-ipu.php', 'desc' => 'Master of Laws admission, USLS specialisations and fees at GGSIPU'],
-  ['title' => 'MCA Admission IPU 2026', 'url' => '/mca-admission-ipu.php', 'desc' => 'MCA Programme Code 105 — eligibility, NIMCET and top colleges'],
-  ['title' => 'IPU Admission Guide 2026', 'url' => '/ipu-admission-guide.php', 'desc' => 'Master guide for all IPU UG and PG courses 2026']
+  ['title' => 'LLM Admission IPU 2027', 'url' => '/llm-admission-ipu.php', 'desc' => 'Master of Laws admission, USLS specialisations and fees at GGSIPU'],
+  ['title' => 'MCA Admission IPU 2027', 'url' => '/mca-admission-ipu.php', 'desc' => 'MCA Programme Code 105 — eligibility, NIMCET and top colleges'],
+  ['title' => 'IPU Admission Guide 2027', 'url' => '/ipu-admission-guide.php', 'desc' => 'Master guide for all IPU UG and PG courses 2026']
 ];
 include 'include/components/related-pages.php';
 ?>

@@ -1,27 +1,27 @@
 <?php session_cache_limiter('public'); session_cache_expire(30); session_start(); ob_start(); include_once("include/form-handler.php"); ?>
 <?php include_once("include/base-head.php"); ?>
-<title>B.Arch Admission in IP University 2026 | NATA, Eligibility & Colleges</title>
-<meta name="description" content="B.Arch admission in IPU 2026 via NATA only (Programme Code 100). Eligibility (Physics + Math + 1-of-many at 45%), top colleges, fees & career scope. Call 9899991342 for free admission guidance.">
+<title>B.Arch Admission in IP University 2027 | NATA, Eligibility &amp; Colleges</title>
+<meta name="description" content="B.Arch admission in IPU 2027 through NATA (Programme Code 100): eligibility, colleges, fees and the admission process. Call 9899991342.">
 <link rel="canonical" href="https://ipu.co.in/barch-admission-ipu.php">
 
 <!-- Open Graph -->
-<meta property="og:title" content="B.Arch Admission in IP University 2026 | NATA, Eligibility & Colleges">
-<meta property="og:description" content="Complete guide to B.Arch admission at GGSIPU 2026 via NATA only. Programme Code 100, eligibility, colleges and career scope.">
+<meta property="og:title" content="B.Arch Admission in IP University 2027 | NATA, Eligibility &amp; Colleges">
+<meta property="og:description" content="B.Arch admission in IPU 2027 through NATA (Programme Code 100): eligibility, colleges, fees and the admission process. Call 9899991342.">
 <meta property="og:url" content="https://ipu.co.in/barch-admission-ipu.php">
 <meta property="og:type" content="article">
 <meta property="og:site_name" content="IPU Admission Guide">
 
 <!-- Twitter Card -->
 <meta name="twitter:card" content="summary_large_image">
-<meta name="twitter:title" content="B.Arch Admission in IP University 2026 | NATA, Eligibility & Colleges">
-<meta name="twitter:description" content="Complete guide to B.Arch admission at GGSIPU 2026 via NATA only. Programme Code 100, eligibility, colleges and career scope.">
+<meta name="twitter:title" content="B.Arch Admission in IP University 2027 | NATA, Eligibility &amp; Colleges">
+<meta name="twitter:description" content="B.Arch admission in IPU 2027 through NATA (Programme Code 100): eligibility, colleges, fees and the admission process. Call 9899991342.">
 
 <!-- Article Schema -->
 <script type="application/ld+json">
 {
   "@context": "https://schema.org",
   "@type": "Article",
-  "headline": "B.Arch Admission in IP University 2026 | NATA, Eligibility & Colleges",
+  "headline": "B.Arch Admission in IP University 2027 | NATA, Eligibility & Colleges",
   "description": "Complete guide to B.Arch admission at Guru Gobind Singh Indraprastha University (Programme Code 100) via NATA only — the University does not conduct its own CET for B.Arch. Eligibility (Physics + Mathematics + one of Chemistry/Biology/Tech-Vocational/CS/IT/IP/Engineering Graphics/Business Studies at 45% aggregate), colleges and career scope.",
   "author": {"@type": "Organization", "name": "IPU Admission Guide"},
   "publisher": {"@type": "Organization", "name": "IPU Admission Guide", "url": "https://ipu.co.in"},
@@ -54,7 +54,7 @@ include 'include/components/breadcrumb-schema.php';
 
 <!-- Hero -->
 <?php
-$hero_h1 = "B.Arch Admission in IP University 2026";
+$hero_h1 = "B.Arch Admission in IP University 2027";
 $hero_breadcrumbs = [['Home', '/'], ['Admissions', '/ipu-admission-guide.php'], ['B.Arch Admission', '']];
 $breadcrumbs = $hero_breadcrumbs;
 include 'include/components/breadcrumb-schema.php';   // hero-banner.php used to emit this; the guard skips it if already emitted
@@ -68,6 +68,7 @@ include __DIR__ . '/include/components/page-hero.php';
 <div class="ipu-body">
 
   <div class="ipu-body__intro">
+<?php require_once __DIR__ . '/include/components/official-tables.php'; off_session_note(''); ?>
   <!-- AI Summary -->
   <section id="ai-summary" style="background:#f0f7ff;border-left:4px solid #1a3a9c;padding:20px 24px;border-radius:0 8px 8px 0;margin-bottom:32px">
     <p style="font-weight:700;color:#0d1b6e;margin-bottom:8px">AI Summary</p>
@@ -257,10 +258,10 @@ include 'include/components/faq-section.php';
 <?php
 $related_pages = [
   ['title' => 'MBS College Dwarka Admission', 'url' => '/mbs-college-admission.php', 'desc' => 'B.Arch, B.Tech, BBA, BCA and B.Com Hons at MBS College, Dwarka'],
-  ['title' => 'IPU Colleges List 2026', 'url' => '/ipu-colleges-list.php', 'desc' => 'Complete list of all 60+ colleges affiliated to GGSIPU'],
-  ['title' => 'IPU B.Tech Admission 2026', 'url' => '/IPU-B-Tech-admission-2026.php', 'desc' => 'B.Tech admission process via JEE Main at GGSIPU'],
+  ['title' => 'IPU Colleges List 2027', 'url' => '/ipu-colleges-list.php', 'desc' => 'Complete list of all 60+ colleges affiliated to GGSIPU'],
+  ['title' => 'IPU B.Tech Admission 2027', 'url' => '/IPU-B-Tech-admission-2026.php', 'desc' => 'B.Tech admission process via JEE Main at GGSIPU'],
   ['title' => 'Top B.Tech Colleges in Delhi', 'url' => '/top-btech-colleges-delhi.php', 'desc' => 'Compare the best engineering colleges under IPU in Delhi'],
-  ['title' => 'IPU Admission Guide 2026', 'url' => '/ipu-admission-guide.php', 'desc' => 'Master guide for all IPU courses and admission process']
+  ['title' => 'IPU Admission Guide 2027', 'url' => '/ipu-admission-guide.php', 'desc' => 'Master guide for all IPU courses and admission process']
 ];
 include 'include/components/related-pages.php';
 ?>

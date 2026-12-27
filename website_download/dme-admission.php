@@ -4,10 +4,10 @@ $college_data = [
     'slug' => 'dme-admission',
     'name' => 'Delhi Metropolitan Education',
     'short_name' => 'DME',
-    'title' => 'DME Noida Admission 2026 | BBA, Law, BJMC, LLM Courses & Cutoff – IPU',
-    'meta_desc' => 'DME Noida admission 2026 under IPU. BBA, BA-LLB, BBA-LLB, BJMC, LLM courses. Cutoff 70-78. Placements 4-7 LPA. Call 9899991342.',
-    'og_title' => 'DME Admission 2026 – IPU BBA, Law, BJMC Courses & Placements',
-    'og_desc' => 'Complete guide to Delhi Metropolitan Education admission under IPU. BBA, Law, BJMC, LLM courses, cutoffs and placements in Noida.',
+    'title' => 'DME Noida Admission 2027 | BBA, Law, BJMC, LLM Cutoff – IPU',
+    'meta_desc' => 'DME Noida admission 2027 under IPU: BA LLB 180 seats, BBA LLB 120, BBA 300, BJMC 90 and LLM. Fees, closing ranks and process. Call 9899991342.',
+    'og_title' => 'DME Noida Admission 2027 | BBA, Law, BJMC, LLM Cutoff – IPU',
+    'og_desc' => 'DME Noida admission 2027 under IPU: BA LLB 180 seats, BBA LLB 120, BBA 300, BJMC 90 and LLM. Fees, closing ranks and process. Call 9899991342.',
     'address' => 'B-12, Sector 62, Noida, Uttar Pradesh (Sunshine Education & Development Society)',
     'founded' => '',
     'accreditation' => 'AICTE Approved',
@@ -78,9 +78,9 @@ $college_data = [
         ['question' => 'Where is DME located?', 'answer' => 'DME is located at B-12, Sector 62, Noida, UP. The campus is well-connected via Noida Metro and close to major IT offices in Sector 62. Call 9899991342 for campus visit arrangements.'],
     ],
     'related_pages' => [
-        ['title' => 'CPJ College Admission 2026', 'url' => '/cpj-admission.php', 'desc' => 'Explore Chandarprabhu Jain College for BBA and Law under IPU'],
-        ['title' => 'IPU BBA Admission 2026', 'url' => '/comprehensive-guide-to-bba-colleges-under-ip-university-top-10-institutions.php', 'desc' => 'Complete guide to BBA admission process at IP University'],
-        ['title' => 'IPU Law Admission 2026', 'url' => '/IPU-Law-Admission.php', 'desc' => 'Guide to BA-LLB and BBA-LLB admission under GGSIPU'],
+        ['title' => 'CPJ College Admission 2027', 'url' => '/cpj-admission.php', 'desc' => 'Explore Chandarprabhu Jain College for BBA and Law under IPU'],
+        ['title' => 'IPU BBA Admission 2027', 'url' => '/comprehensive-guide-to-bba-colleges-under-ip-university-top-10-institutions.php', 'desc' => 'Complete guide to BBA admission process at IP University'],
+        ['title' => 'IPU Law Admission 2027', 'url' => '/IPU-Law-Admission.php', 'desc' => 'Guide to BA-LLB and BBA-LLB admission under GGSIPU'],
     ],
 ];
 include 'include/templates/college-page-template.php';

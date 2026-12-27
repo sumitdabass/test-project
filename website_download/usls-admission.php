@@ -1,27 +1,27 @@
 <?php session_cache_limiter('public'); session_cache_expire(30); session_start(); ob_start(); include_once("include/form-handler.php"); ?>
 <?php include_once("include/base-head.php"); ?>
-<title>USLS (USLLS) Admission 2026 | IPU Law School – CLAT Cutoff & Fees</title>
-<meta name="description" content="USLS/USLLS Dwarka admission 2026 – BA LLB, BBA LLB, LLM at IPU campus. CLAT cutoff, fees & placements. Top IPU law school. Call 9899991342 for help.">
+<title>USLS (USLLS) Admission 2027 | IPU Law School – CLAT Cutoff &amp; Fees</title>
+<meta name="description" content="USLS (USLLS) Dwarka admission 2027: BA LLB 120 seats, BBA LLB 60, LLB and LLM at the IPU campus. CLAT closing ranks and fees. Call 9899991342.">
 <link rel="canonical" href="https://ipu.co.in/usls-admission.php">
 
 <!-- Open Graph -->
-<meta property="og:title" content="USLS IPU Admission 2026 – LLB Law Courses & Placements">
-<meta property="og:description" content="Complete guide to USLS IPU admission. LLB courses, CLAT cutoff, moot courts and career prospects.">
+<meta property="og:title" content="USLS (USLLS) Admission 2027 | IPU Law School – CLAT Cutoff &amp; Fees">
+<meta property="og:description" content="USLS (USLLS) Dwarka admission 2027: BA LLB 120 seats, BBA LLB 60, LLB and LLM at the IPU campus. CLAT closing ranks and fees. Call 9899991342.">
 <meta property="og:url" content="https://ipu.co.in/usls-admission.php">
 <meta property="og:type" content="article">
 <meta property="og:site_name" content="IPU Admission Guide">
 
 <!-- Twitter Card -->
 <meta name="twitter:card" content="summary_large_image">
-<meta name="twitter:title" content="USLS IPU Admission 2026 – LLB Law Courses & Placements">
-<meta name="twitter:description" content="Complete guide to USLS IPU admission. LLB courses, CLAT cutoff, moot courts and career prospects.">
+<meta name="twitter:title" content="USLS (USLLS) Admission 2027 | IPU Law School – CLAT Cutoff &amp; Fees">
+<meta name="twitter:description" content="USLS (USLLS) Dwarka admission 2027: BA LLB 120 seats, BBA LLB 60, LLB and LLM at the IPU campus. CLAT closing ranks and fees. Call 9899991342.">
 
 <!-- Article Schema -->
 <script type="application/ld+json">
 {
   "@context": "https://schema.org",
   "@type": "Article",
-  "headline": "USLS IPU Admission 2026 – LLB Law Courses & Placements",
+  "headline": "USLS (USLLS) Admission 2027 | IPU Law School – CLAT Cutoff & Fees",
   "description": "USLS (USLLS), Dwarka: BA LLB, BBA LLB, LLB and LLM seats, fees and 2026 CLAT cutoff.",
   "author": {"@type": "Organization", "name": "IPU Admission Guide"},
   "publisher": {"@type": "Organization", "name": "IPU Admission Guide", "url": "https://ipu.co.in"},
@@ -56,7 +56,7 @@ include 'include/components/breadcrumb-schema.php';
 
 <!-- Hero -->
 <?php
-$hero_h1 = "USLS IPU Admission 2026 – Law Courses, Cutoff & Career";
+$hero_h1 = "USLS IPU Admission 2027 – Law Courses, Cutoff &amp; Career";
 $hero_breadcrumbs = [['Home', '/'], ['Admissions', '/ipu-admission-guide.php'], ['USLS Admission', '']];
 $breadcrumbs = $hero_breadcrumbs;
 include 'include/components/breadcrumb-schema.php';   // hero-banner.php used to emit this; the guard skips it if already emitted

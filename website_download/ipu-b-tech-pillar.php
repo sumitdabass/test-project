@@ -5,9 +5,9 @@ include_once("include/base-head.php");
 include_once("include/form-handler.php");
 ?>
 
-<title>IPU B.Tech Admission Hub 2026–27 | Counselling, Cutoff & Top Colleges Guide</title>
+<title>IPU B.Tech Admission Hub 2027–28 | Counselling, Cutoff &amp; Top Colleges Guide</title>
 
-<meta name="description" content="Complete IPU B.Tech admission hub 2026–27. Access counselling guide, eligibility, cutoff analysis, top colleges and management quota rules under GGSIPU.">
+<meta name="description" content="IPU B.Tech admission hub for 2027-28: links to eligibility, JEE Main cutoff, counselling, top colleges and management quota guides. Call 9899991342.">
 
 
 <link rel="canonical" href="https://ipu.co.in/ipu-b-tech-pillar.php" />
@@ -21,7 +21,7 @@ include_once("include/form-handler.php");
 <!-- ===== BANNER ===== -->
 
 <?php
-$hero_h1 = 'IPU B.Tech Admission Hub 2026–27';
+$hero_h1 = 'IPU B.Tech Admission Hub 2027–28';
 $hero_intro = 'All Counselling, Eligibility, Cutoff &amp; College Guides in One Place';
 $hero_show_form = false;
 $hero_show_enquire = true;
@@ -34,6 +34,7 @@ include __DIR__ . '/include/components/page-hero.php';
 
 <div class="ipu-body">
   <div class="ipu-body__intro">
+<?php require_once __DIR__ . '/include/components/official-tables.php'; off_session_note('jee'); ?>
 <h2>Complete IP University B.Tech Admission Resources</h2>
 
 <p>
@@ -118,9 +119,9 @@ include 'include/components/faq-details.php';
 
 <?php
 $related_pages = [
-    ['title' => 'IPU B.Tech Admission 2026', 'url' => '/IPU-B-Tech-admission-2026.php', 'desc' => 'JEE Main eligibility, top colleges, cutoffs & admission process'],
-    ['title' => 'IPU Cutoff Analysis 2025', 'url' => '/ipu-cutoff-analysis.php', 'desc' => 'Course-wise GGSIPU cutoff data for B.Tech, BBA, Law, MBA & more'],
-    ['title' => 'All IPU Colleges List 2026', 'url' => '/ipu-colleges-list.php', 'desc' => 'Complete list of 60+ IPU affiliated colleges in Delhi'],
+    ['title' => 'IPU B.Tech Admission 2027', 'url' => '/IPU-B-Tech-admission-2026.php', 'desc' => 'JEE Main eligibility, top colleges, cutoffs & admission process'],
+    ['title' => 'IPU Cutoff Analysis 2026', 'url' => '/ipu-cutoff-analysis.php', 'desc' => 'Course-wise GGSIPU cutoff data for B.Tech, BBA, Law, MBA & more'],
+    ['title' => 'All IPU Colleges List 2027', 'url' => '/ipu-colleges-list.php', 'desc' => 'Complete list of 60+ IPU affiliated colleges in Delhi'],
     ['title' => 'IPU B.Tech Cutoff 2025 (Round-wise)', 'url' => '/ipu-btech-cutoff-2025.php', 'desc' => 'Branch & college-wise closing ranks across counselling rounds.'],
     ['title' => 'Best B.Tech Colleges under IPU — Compared', 'url' => '/best-btech-colleges-ipu.php', 'desc' => 'Compare top IPU engineering colleges on cutoff, fees and placements.'],
     ['title' => 'IPU B.Tech via CUET', 'url' => '/ipu-btech-via-cuet.php', 'desc' => 'How CUET scores map to IPU B.Tech admission.'],
@@ -141,7 +142,7 @@ include 'include/components/related-pages.php';
 {
 "@context":"https://schema.org",
 "@type":"Article",
-"headline":"IPU B.Tech Admission Hub 2026–27",
+"headline":"IPU B.Tech Admission Hub 2027–28 | Counselling, Cutoff & Top Colleges Guide",
 "publisher":{"@type":"Organization","name":"ipu.co.in"},
 "mainEntityOfPage":{"@type":"WebPage","@id":"https://ipu.co.in/ipu-b-tech-pillar.php"}
 }

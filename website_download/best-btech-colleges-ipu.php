@@ -6,8 +6,8 @@ include_once("include/form-handler.php");
 ?>
 
 <!-- SEO META -->
-<title>Best B.Tech Colleges under IP University (GGSIPU) – Complete 2026 Guide</title>
-<meta name="description" content="Explore best B.Tech colleges under IP University including MAIT, MSIT, BPIT, BVP, VIPS, USICT and USAR. Courses, location, admission process and management quota details.">
+<title>Best B.Tech Colleges under IP University (GGSIPU) – Complete 2027 Guide</title>
+<meta name="description" content="Best B.Tech colleges under IP University for 2027: MAIT, MSIT, BPIT, BVP, VIPS, USICT and USAR. Courses, location and process. Call 9899991342.">
 <meta name="robots" content="index, follow">
 
 <link rel="canonical" href="https://ipu.co.in/best-btech-colleges-ipu.php" />
@@ -158,6 +158,7 @@ include __DIR__ . '/include/components/page-hero.php';
         
 
           <div class="section-block">
+<?php require_once __DIR__ . '/include/components/official-tables.php'; off_session_note('jee'); ?>
             <h2>Top Engineering Colleges under IP University</h2>
             <p>Guru Gobind Singh Indraprastha University (GGSIPU) affiliates several engineering colleges across Delhi NCR. Choosing the right college depends on your preferred branch, location, JEE Main cutoff rank and placement track record.</p>
             <p>This guide compares the best IPU engineering colleges to help you make an informed decision based on your career goals and rank.</p>
@@ -385,7 +386,7 @@ include __DIR__ . '/include/components/page-hero.php';
 
 <?php
 $related_pages = [
-    ['title' => 'IPU B.Tech Admission 2026', 'url' => '/IPU-B-Tech-admission-2026.php', 'desc' => 'JEE Main eligibility, top colleges, cutoffs & counselling process'],
+    ['title' => 'IPU B.Tech Admission 2027', 'url' => '/IPU-B-Tech-admission-2026.php', 'desc' => 'JEE Main eligibility, top colleges, cutoffs & counselling process'],
     ['title' => 'IPU Management Quota Admission', 'url' => '/IP-University-management-quota-admission-eligibility-criteria.php', 'desc' => 'Direct admission to B.Tech, BBA, Law & MBA at IPU colleges'],
     ['title' => 'IPU Helpline – Call 9899991342', 'url' => '/ipu-helpline-contact-number.php', 'desc' => 'Free admission guidance from our expert team. Mon-Sat 9AM-7PM'],
 ];

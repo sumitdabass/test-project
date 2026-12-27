@@ -7,9 +7,9 @@ include_once("include/form-handler.php");
 
 <!-- SEO META -->
 
-<title>IPU BA LLB Admission 2026 | Fees, CLAT Cutoff, Top Colleges, Eligibility</title>
+<title>IPU BA LLB Admission 2027 | Fees, CLAT Cutoff, Top Colleges, Eligibility</title>
 
-<meta name="description" content="IP University BA LLB (Hons) 5-Year 2026 via CLAT – fees Rs.1.45L/yr, cutoff, 14 top colleges (VIPS, USLLS, MAIMS). Free admission guidance at 9899991342.">
+<meta name="description" content="IPU BA LLB (Hons) 5-year admission 2027 through CLAT 2027: eligibility, fees, closing ranks and colleges (USLLS, VIPS, MAIMS). Call 9899991342.">
 
 <meta name="robots" content="index, follow">
 
@@ -31,7 +31,7 @@ include 'include/components/article-frame-css.php';
 <!-- ===== Banner ===== -->
 
 <?php
-$hero_h1 = 'BA LL.B Admission in IP University (GGSIPU) 2026 – Complete Guide';
+$hero_h1 = 'BA LL.B Admission in IP University (GGSIPU) 2027 – Complete Guide';
 $hero_show_form = false;
 $hero_show_enquire = true;
 $hero_call_label = 'Call about BA LLB';

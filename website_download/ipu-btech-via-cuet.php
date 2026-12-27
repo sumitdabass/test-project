@@ -3,8 +3,8 @@
 <html lang="en">
 <head><meta charset="utf-8">
     <?php include_once("include/base-head.php"); ?>
-    <title>IPU B.Tech Admission via CUET 2026 | GGSIPU CUET Pathway & Colleges</title>
-    <meta name="description" content="IPU B.Tech Admission via CUET 2026: Complete guide to GGSIPU B.Tech seats available through CUET scores. Eligibility, process, top colleges, fees & counselling details.">
+    <title>IPU B.Tech Admission via CUET 2027 | GGSIPU CUET Pathway &amp; Colleges</title>
+    <meta name="description" content="IPU B.Tech admission via CUET 2027: CUET is used for seats left after JEE Main. Eligibility, process, colleges, fees, counselling. Call 9899991342.">
     <link rel="canonical" href="https://ipu.co.in/ipu-btech-via-cuet.php" />
     <script type="application/ld+json">
     {
@@ -66,7 +66,7 @@
         {
           "@type": "ListItem",
           "position": 3,
-          "name": "B.Tech via CUET 2026",
+          "name": "B.Tech via CUET 2027",
           "item": "https://ipu.co.in/ipu-btech-via-cuet.php"
         }
       ]
@@ -78,7 +78,7 @@
 
 <div class="container-fluid hero-section" style="background:#1a3a6b;color:#fff;padding:60px 15px;text-align:center;">
   <div class="container">
-    <h1 style="font-size:2.2rem;font-weight:700;margin-bottom:15px;">IPU B.Tech Admission via CUET 2026</h1>
+    <h1 style="font-size:2.2rem;font-weight:700;margin-bottom:15px;">IPU B.Tech Admission via CUET 2027</h1>
     <p style="font-size:1.1rem;margin-bottom:25px;">Complete Guide: Eligibility, CUET Score, GGSIPU Counselling &amp; Top Colleges</p>
     <a href="tel:+919899991342" style="background:#f7b731;color:#1a3a6b;padding:14px 32px;border-radius:30px;font-weight:700;font-size:1rem;text-decoration:none;">&#128222; Call Helpline: 9899991342</a>
   </div>
@@ -88,6 +88,7 @@
   <div class="row">
     <div class="col-md-8">
 
+<?php require_once __DIR__ . '/include/components/official-tables.php'; off_session_note('cet'); ?>
       <h2 style="color:#1a3a6b;font-size:1.6rem;font-weight:700;margin-bottom:15px;">IPU B.Tech Admission via CUET &ndash; Overview</h2>
       <p>Guru Gobind Singh Indraprastha University (GGSIPU) accepts <strong>CUET (Common University Entrance Test)</strong> as the <strong>second-priority pathway</strong> for B.Tech admission, after JEE Main Paper-I. Per UG Brochure 2026-27 §1.2 (page 29) and Important Instruction #37, "admissions through merit of CUET shall be carried out <strong>after exhausting</strong> of merit of respective National Level test" — meaning B.Tech (Programme Code 131) seats are filled first from the JEE Main merit list, and any vacant seats remaining are then offered on CUET (UG) merit. CUET is NOT a co-equal alternative — it is a vacant-seat fallback. CUET also qualifies you for the 10% Management Quota at unaided affiliated B.Tech colleges (Chapter 12).</p>
 
@@ -200,8 +201,8 @@
 
 <?php
 $related_pages = [
-    ['title' => 'IPU B.Tech Admission 2026', 'url' => '/IPU-B-Tech-admission-2026.php', 'desc' => 'JEE Main eligibility, top colleges, cutoffs & admission process'],
-    ['title' => 'IPU Cutoff Analysis 2025', 'url' => '/ipu-cutoff-analysis.php', 'desc' => 'Course-wise GGSIPU cutoff data for B.Tech, BBA, Law, MBA & more'],
+    ['title' => 'IPU B.Tech Admission 2027', 'url' => '/IPU-B-Tech-admission-2026.php', 'desc' => 'JEE Main eligibility, top colleges, cutoffs & admission process'],
+    ['title' => 'IPU Cutoff Analysis 2026', 'url' => '/ipu-cutoff-analysis.php', 'desc' => 'Course-wise GGSIPU cutoff data for B.Tech, BBA, Law, MBA & more'],
     ['title' => 'IPU Helpline – Call 9899991342', 'url' => '/ipu-helpline-contact-number.php', 'desc' => 'Free admission guidance from our expert team. Mon-Sat 9AM-7PM'],
 ];
 include 'include/components/related-pages.php';

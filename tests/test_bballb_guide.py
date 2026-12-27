@@ -11,9 +11,9 @@ def test_fees_section_from_fee_table():
 
 
 def test_title_fixed_single_description_canonical_unchanged():
-    # tier-C fix approved by Sumit 2026-09-30 (see seo/rechecks/2026-12-01/decision.md)
+    # tier-C fix approved by Sumit 2026-09-30 ; moved to 2027 with owner OK 2026-12-27
     t = PAGE.read_text()
-    assert "<title>IPU BBA LLB Admission 2026 – Fees, CLAT Eligibility &amp; Top Colleges</title>" in t
+    assert "<title>IPU BBA LLB Admission 2027 – Fees, CLAT Eligibility &amp; Top Colleges</title>" in t
     assert t.count('<meta name="description"') == 1
-    assert "BBA LLB IPU Admission 2026: Complete guide to BBA LL.B admission" in t
+    assert "IPU BBA LLB admission 2027 through CLAT 2027, then CUET" in t
     assert 'rel="canonical" href="https://ipu.co.in/comprehensive-guide-to-bballb-admission-in-ip-university.php"' in t

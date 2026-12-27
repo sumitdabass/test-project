@@ -1,14 +1,14 @@
 <?php session_cache_limiter('public'); session_cache_expire(30); session_start(); ob_start(); include_once("include/form-handler.php"); ?>
 <?php include_once("include/base-head.php"); ?>
-<title>MABS Admission 2026 | IPU PGDM Business School</title>
-<meta name="description" content="MABS Rohini admission 2026. PGDM equivalent to MBA, Maharaja Agrasen group, IPU Delhi. Call 9899991342 for free guidance.">
+<title>MABS Admission 2027 | Maharaja Agrasen PGDM, Rohini</title>
+<meta name="description" content="MABS Rohini (Maharaja Agrasen Business School) admission 2027: AICTE-approved PGDM. Eligibility, process and free guidance. Call 9899991342.">
 <link rel="canonical" href="https://ipu.co.in/mabs-admission.php">
-<meta property="og:title" content="MABS Admission 2026 | PGDM at Maharaja Agrasen Business School">
-<meta property="og:description" content="MABS Rohini PGDM admission 2026. Maharaja Agrasen group business school. Call 9899991342 for free guidance.">
+<meta property="og:title" content="MABS Admission 2027 | Maharaja Agrasen PGDM, Rohini">
+<meta property="og:description" content="MABS Rohini (Maharaja Agrasen Business School) admission 2027: AICTE-approved PGDM. Eligibility, process and free guidance. Call 9899991342.">
 <meta property="og:url" content="https://ipu.co.in/mabs-admission.php">
 <meta property="og:type" content="article">
 <meta name="twitter:card" content="summary_large_image">
-<meta name="twitter:title" content="MABS Admission 2026 | IPU PGDM Business School">
+<meta name="twitter:title" content="MABS Admission 2027 | Maharaja Agrasen PGDM, Rohini">
 <?php
 $breadcrumbs = [['Home', '/'], ['Admissions', '/ipu-admission-guide.php'], ['MABS Admission', '']];
 include 'include/components/breadcrumb-schema.php';
@@ -18,7 +18,7 @@ include 'include/components/breadcrumb-schema.php';
 <?php include_once("include/base-nav.php"); ?>
 
 <?php
-$hero_h1 = "MABS Admission 2026 &ndash; Maharaja Agrasen Business School PGDM";
+$hero_h1 = "MABS Admission 2027 – Maharaja Agrasen Business School PGDM";
 $hero_breadcrumbs = [['Home', '/'], ['Colleges', '/ipu-colleges-list.php'], ['MABS', '']];
 $breadcrumbs = $hero_breadcrumbs;
 include 'include/components/breadcrumb-schema.php';   // hero-banner.php used to emit this; the guard skips it if already emitted

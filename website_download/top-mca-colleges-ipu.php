@@ -1,27 +1,27 @@
 <?php session_cache_limiter('public'); session_cache_expire(30); session_start(); ob_start(); include_once("include/form-handler.php"); ?>
 <?php include_once("include/base-head.php"); ?>
-<title>Top 10 MCA Colleges in IPU 2026 | NIMCET, Fees, Placements Ranking</title>
-<meta name="description" content="Top 10 MCA colleges under IP University 2026 ranked: USICT, VIPS, JIMS, Tecnia, Bharati Vidyapeeth. NIMCET cutoff, fees Rs.1.3L, placements. Call 9899991342.">
+<title>Top 10 MCA Colleges in IPU 2027 | NIMCET, Fees, Compared</title>
+<meta name="description" content="Top 10 MCA colleges in IPU for 2027 compared: official fees, the NIMCET, CET and CUET PG route, and how to choose between them. Call 9899991342.">
 <link rel="canonical" href="https://ipu.co.in/top-mca-colleges-ipu.php">
 
 <!-- Open Graph -->
-<meta property="og:title" content="Top 10 MCA Colleges in IPU 2026 – NIMCET Ranking & Fees">
-<meta property="og:description" content="Compare the top 10 MCA colleges under IP University with NIMCET cutoffs, fees and placements. USICT, VIPS, C-DAC, JIMS and more.">
+<meta property="og:title" content="Top 10 MCA Colleges in IPU 2027 | NIMCET, Fees, Compared">
+<meta property="og:description" content="Top 10 MCA colleges in IPU for 2027 compared: official fees, the NIMCET, CET and CUET PG route, and how to choose between them. Call 9899991342.">
 <meta property="og:url" content="https://ipu.co.in/top-mca-colleges-ipu.php">
 <meta property="og:type" content="article">
 <meta property="og:site_name" content="IPU Admission Guide">
 
 <!-- Twitter Card -->
 <meta name="twitter:card" content="summary_large_image">
-<meta name="twitter:title" content="Top 10 MCA Colleges in IPU 2026 – NIMCET Ranking & Fees">
-<meta name="twitter:description" content="Compare the top 10 MCA colleges under IP University with NIMCET cutoffs, fees and placements.">
+<meta name="twitter:title" content="Top 10 MCA Colleges in IPU 2027 | NIMCET, Fees, Compared">
+<meta name="twitter:description" content="Top 10 MCA colleges in IPU for 2027 compared: official fees, the NIMCET, CET and CUET PG route, and how to choose between them. Call 9899991342.">
 
 <!-- Article Schema -->
 <script type="application/ld+json">
 {
   "@context": "https://schema.org",
   "@type": "Article",
-  "headline": "Top 10 MCA Colleges in IPU 2026 – NIMCET, Fees, Placements Ranking",
+  "headline": "Top 10 MCA Colleges in IPU 2027 | NIMCET, Fees, Compared",
   "description": "Ranked list of the top 10 MCA colleges under GGSIPU 2026 including USICT, VIPS, Bharati Vidyapeeth, C-DAC Noida, JIMS Rohini, Don Bosco, Tecnia, Banarsidas Chandiwala, Guru Nanak and IITM.",
   "author": {"@type": "Organization", "name": "IPU Admission Guide"},
   "publisher": {"@type": "Organization", "name": "IPU Admission Guide", "url": "https://ipu.co.in"},
@@ -36,7 +36,7 @@
 {
   "@context": "https://schema.org",
   "@type": "ItemList",
-  "name": "Top 10 MCA Colleges in IPU 2026",
+  "name": "Top 10 MCA Colleges in IPU 2027",
   "itemListOrder": "https://schema.org/ItemListOrderDescending",
   "numberOfItems": 10,
   "itemListElement": [
@@ -66,7 +66,7 @@ include 'include/components/breadcrumb-schema.php';
 
 <!-- Hero -->
 <?php
-$hero_h1 = "Top 10 MCA Colleges in IPU 2026 – NIMCET Ranking";
+$hero_h1 = "Top 10 MCA Colleges in IPU 2027 – NIMCET Ranking";
 $hero_breadcrumbs = [['Home', '/'], ['Colleges', '/ipu-colleges-list.php'], ['Top MCA Colleges', '']];
 $breadcrumbs = $hero_breadcrumbs;
 include 'include/components/breadcrumb-schema.php';   // hero-banner.php used to emit this; the guard skips it if already emitted

@@ -5,10 +5,10 @@ $college_data = [
     'cutoff_institute' => 'Fairfield Institute of Management & Technology',
     'name' => 'Fairfield Institute of Management & Technology',
     'short_name' => 'FIMT',
-    'title' => 'Fairfield Institute (FIMT) Kapashera Admission 2026 | B.Tech, BBA, Law, BCA, B.Ed – IPU',
-    'meta_desc' => 'FIMT Kapashera Delhi IPU admission 2026. B.Tech, BBA, BA-LLB, BCA, B.Com, BJMC, B.Ed, LLM. Most versatile IPU college. Call 9899991342.',
-    'og_title' => 'Fairfield (FIMT) Admission 2026 – IPU Courses, Cutoff & Placements',
-    'og_desc' => 'Complete guide to Fairfield Institute admission under IPU. B.Tech, BBA, Law, BCA, BJMC, B.Ed, LLM courses in Kapashera, New Delhi.',
+    'title' => 'Fairfield (FIMT) Kapashera Admission 2027 | B.Tech, BBA, Law, BCA – IPU',
+    'meta_desc' => 'FIMT Kapashera admission 2027 under IPU: BA LLB, BBA LLB, LLM, B.Tech, BBA, BCA and B.Com. Seats, fees, closing ranks and process. Call 9899991342.',
+    'og_title' => 'Fairfield (FIMT) Kapashera Admission 2027 | B.Tech, BBA, Law, BCA – IPU',
+    'og_desc' => 'FIMT Kapashera admission 2027 under IPU: BA LLB, BBA LLB, LLM, B.Tech, BBA, BCA and B.Com. Seats, fees, closing ranks and process. Call 9899991342.',
     'address' => 'Plot 1037/1, Kapashera, New Delhi-110037',
     'founded' => '',
     'accreditation' => 'AICTE Approved',
@@ -90,9 +90,9 @@ $college_data = [
         ['question' => 'Does FIMT offer B.Ed under IPU?', 'answer' => 'Yes, FIMT is one of the few IPU colleges offering B.Ed with 100 seats. It is a 2-year programme ideal for aspiring teachers. Call 9899991342 for B.Ed admission guidance at FIMT.'],
     ],
     'related_pages' => [
-        ['title' => 'CPJ College Admission 2026', 'url' => '/cpj-admission.php', 'desc' => 'Explore Chandarprabhu Jain College for Law and BBA under IPU'],
-        ['title' => 'IPU Law Admission 2026', 'url' => '/IPU-Law-Admission.php', 'desc' => 'Complete guide to BA-LLB and BBA-LLB admission under GGSIPU'],
-        ['title' => 'IPU B.Tech Admission 2026', 'url' => '/IPU-B-Tech-admission-2026.php', 'desc' => 'Guide to B.Tech admission process at IP University'],
+        ['title' => 'CPJ College Admission 2027', 'url' => '/cpj-admission.php', 'desc' => 'Explore Chandarprabhu Jain College for Law and BBA under IPU'],
+        ['title' => 'IPU Law Admission 2027', 'url' => '/IPU-Law-Admission.php', 'desc' => 'Complete guide to BA-LLB and BBA-LLB admission under GGSIPU'],
+        ['title' => 'IPU B.Tech Admission 2027', 'url' => '/IPU-B-Tech-admission-2026.php', 'desc' => 'Guide to B.Tech admission process at IP University'],
     ],
 ];
 include 'include/templates/college-page-template.php';

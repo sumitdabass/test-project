@@ -1,28 +1,28 @@
 <?php session_cache_limiter('public'); session_cache_expire(30); session_start(); ob_start(); include_once("include/form-handler.php"); ?>
 <?php include_once("include/base-head.php"); ?>
-<title>IPU B.Com Cutoff 2025 | CUET Score & College-wise Analysis</title>
-<meta name="description" content="IPU B.Com cutoff 2025 – CUET percentile & score-based cutoff for VIPS, MSI, MAIMS, IITM. Round 1 & Round 3 college-wise analysis. Call 9899991342 for guidance.">
+<title>IPU B.Com Cutoff 2026: CET Ranks for 2027 Admission</title>
+<meta name="description" content="IPU B.Com cutoff 2026: closing CET ranks for USMS, VIPS-TC, MSI, MAIMS and every other college, to plan 2027 admission. Call 9899991342.">
 <meta name="keywords" content="ipu bcom cutoff, ip university bcom cutoff, ipu bcom cutoff 2025, ggsipu bcom closing score, bcom colleges in ipu cutoff">
 <link rel="canonical" href="https://ipu.co.in/ipu-bcom-cutoff-2025.php">
 
 <!-- Open Graph -->
-<meta property="og:title" content="IPU B.Com Cutoff 2025 – CUET Score & College-wise Analysis">
-<meta property="og:description" content="Round-wise B.Com cutoff for top IPU colleges. CUET percentile ranges for VIPS, MSI, MAIMS, IITM.">
+<meta property="og:title" content="IPU B.Com Cutoff 2026: CET Ranks for 2027 Admission">
+<meta property="og:description" content="IPU B.Com cutoff 2026: closing CET ranks for USMS, VIPS-TC, MSI, MAIMS and every other college, to plan 2027 admission. Call 9899991342.">
 <meta property="og:url" content="https://ipu.co.in/ipu-bcom-cutoff-2025.php">
 <meta property="og:type" content="article">
 <meta property="og:site_name" content="IPU Admission Guide">
 
 <!-- Twitter Card -->
 <meta name="twitter:card" content="summary_large_image">
-<meta name="twitter:title" content="IPU B.Com Cutoff 2025 – CUET Score & College-wise Analysis">
-<meta name="twitter:description" content="Round-wise B.Com cutoff for top IPU colleges including VIPS, MSI, MAIMS, IITM.">
+<meta name="twitter:title" content="IPU B.Com Cutoff 2026: CET Ranks for 2027 Admission">
+<meta name="twitter:description" content="IPU B.Com cutoff 2026: closing CET ranks for USMS, VIPS-TC, MSI, MAIMS and every other college, to plan 2027 admission. Call 9899991342.">
 
 <!-- Article Schema -->
 <script type="application/ld+json">
 {
   "@context": "https://schema.org",
   "@type": "Article",
-  "headline": "IPU B.Com Cutoff 2025 – CUET Score & Round-wise Analysis",
+  "headline": "IPU B.Com Cutoff 2026: CET Ranks for 2027 Admission",
   "description": "College-wise B.Com cutoff analysis for GGSIPU 2025 based on CUET percentile scores.",
   "author": {"@type": "Organization", "name": "IPU Admission Guide"},
   "publisher": {"@type": "Organization", "name": "IPU Admission Guide", "url": "https://ipu.co.in"},
@@ -50,9 +50,9 @@
 
 <!-- Hero -->
 <?php
-$hero_h1 = "IPU B.Com Cutoff 2025 – CUET Score & Round-wise Analysis";
+$hero_h1 = "IPU B.Com Cutoff 2026 – CET Ranks for 2027 Admission";
 $hero_intro = "College-wise CUET percentile cutoffs for top B.Com colleges under GGSIPU";
-$hero_breadcrumbs = [['Home', '/'], ['Cutoff Analysis', '/ipu-cutoff-analysis.php'], ['B.Com Cutoff 2025', '']];
+$hero_breadcrumbs = [['Home', '/'], ['Cutoff Analysis', '/ipu-cutoff-analysis.php'], ['B.Com Cutoff 2026', '']];
 $breadcrumbs = $hero_breadcrumbs;
 include 'include/components/breadcrumb-schema.php';   // hero-banner.php used to emit this; the guard skips it if already emitted
 $hero_show_form = false;

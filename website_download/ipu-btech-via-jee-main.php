@@ -3,8 +3,8 @@
 <html lang="en">
 <head>
     <?php include_once("include/base-head.php"); ?>
-    <title>IPU B.Tech Admission via JEE Main 2026 | GGSIPU JEE Counselling & Colleges</title>
-    <meta name="description" content="IPU B.Tech admission via JEE Main 2026. Complete guide on JEE Main eligibility, rank requirements, GGSIPU counselling process and top engineering colleges.">
+    <title>IPU B.Tech Admission via JEE Main 2027 | GGSIPU JEE Counselling &amp; Colleges</title>
+    <meta name="description" content="IPU B.Tech admission via JEE Main 2027: exam dates, eligibility, closing ranks, GGSIPU counselling process and colleges. Call 9899991342.">
     <meta name="robots" content="index, follow">
     <link rel="canonical" href="https://ipu.co.in/ipu-btech-via-jee-main.php">
     <script type="application/ld+json">
@@ -22,7 +22,7 @@
                                                                                                                                         <div class="container">
                                                                                                                                                 <div class="row justify-content-center text-center">
                                                                                                                                                           <div class="col-lg-8">
-                                                                                                                                                                      <h1 style="color:#fff;font-size:2rem;font-weight:700;">IPU B.Tech Admission via JEE Main 2026</h1>
+                                                                                                                                                                      <h1 style="color:#fff;font-size:2rem;font-weight:700;">IPU B.Tech Admission via JEE Main 2027</h1>
                                                                                                                                                                               <p style="color:#cce0ff;font-size:1.1rem;margin-top:10px;">Complete Guide: Eligibility, JEE Rank, GGSIPU Counselling & Top Colleges</p>
                                                                                                                                                                                       <div style="margin-top:25px;">
                                                                                                                                                                                                     <a href="tel:+919899991342" style="background:#f5a623;color:#fff;padding:14px 28px;border-radius:50px;font-size:1rem;font-weight:700;text-decoration:none;">&#128222; Call Helpline: 9899991342</a>
@@ -117,9 +117,9 @@ include 'include/components/faq-details.php';
 
 <?php
 $related_pages = [
-    ['title' => 'IPU B.Tech Admission 2026', 'url' => '/IPU-B-Tech-admission-2026.php', 'desc' => 'JEE Main eligibility, top colleges, cutoffs & admission process'],
-    ['title' => 'IPU Cutoff Analysis 2025', 'url' => '/ipu-cutoff-analysis.php', 'desc' => 'Course-wise GGSIPU cutoff data for B.Tech, BBA, Law, MBA & more'],
-    ['title' => 'All IPU Colleges List 2026', 'url' => '/ipu-colleges-list.php', 'desc' => 'Complete list of 60+ IPU affiliated colleges in Delhi'],
+    ['title' => 'IPU B.Tech Admission 2027', 'url' => '/IPU-B-Tech-admission-2026.php', 'desc' => 'JEE Main eligibility, top colleges, cutoffs & admission process'],
+    ['title' => 'IPU Cutoff Analysis 2026', 'url' => '/ipu-cutoff-analysis.php', 'desc' => 'Course-wise GGSIPU cutoff data for B.Tech, BBA, Law, MBA & more'],
+    ['title' => 'All IPU Colleges List 2027', 'url' => '/ipu-colleges-list.php', 'desc' => 'Complete list of 60+ IPU affiliated colleges in Delhi'],
 ];
 include 'include/components/related-pages.php';
 ?>

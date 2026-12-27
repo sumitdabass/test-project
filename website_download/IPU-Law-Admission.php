@@ -7,15 +7,15 @@ include_once("include/form-handler.php");
 
 <!--====== SEO META ======-->
 
-<title>IPU Law Admission 2026 | BA LLB, BBA LLB, LLM Fees, CLAT Cutoff Guide</title>
+<title>IPU Law Admission 2027 | BA LLB, BBA LLB, LLM Fees, CLAT Cutoff Guide</title>
 
-<meta name="description" content="IP University Law Admission 2026 – BA LLB (5 Yr) / BBA LLB / LLM via CLAT. 14 colleges, fees Rs.1.4-2.1L/yr, cutoff, VIPS/USLLS/MAIMS guide. Call 9899991342.">
+<meta name="description" content="IP University law admission 2027: BA LLB and BBA LLB via CLAT 2027, then CUET. Colleges, fees, cutoff, LLB and LLM guide. Call 9899991342.">
 
 <meta name="keywords" content="IPU Law Admission 2026, GGSIPU Law Eligibility, CLAT for IPU Law, USLLS admission, VIPS Law, MAIMS Law, IPU Counselling Law">
 <link rel="canonical" href="https://ipu.co.in/IPU-Law-Admission.php" />
 
 <?php
-$breadcrumbs = [['Home', '/'], ['Law Admission 2026', '']];
+$breadcrumbs = [['Home', '/'], ['Law Admission 2027', '']];
 include 'include/components/breadcrumb-schema.php';
 ?>
 
@@ -32,7 +32,7 @@ include 'include/components/breadcrumb-schema.php';
 <!--====== BANNER ======-->
 
 <?php
-$hero_h1 = 'IPU Law Admission 2026 – Eligibility, CLAT, Colleges &amp; Counselling Guide';
+$hero_h1 = 'IPU Law Admission 2027 – Eligibility, CLAT, Colleges &amp; Counselling Guide';
 $hero_show_form = false;
 $hero_show_enquire = true;
 $last_updated = '2026-05-05';
@@ -46,6 +46,7 @@ include __DIR__ . '/include/components/page-hero.php';
   <div class="ipu-body__intro">
 <?php webp_img('assets/images/IPU-Law-Admission-2025.jpg', 'IPU Law Admission Guide', 'main-img', false, ['fetchpriority'=>'high','decoding'=>'async']); ?>
 
+<?php require_once __DIR__ . '/include/components/official-tables.php'; off_session_note('clat'); ?>
 <!-- AI Summary (sourced from GGSIPU UG Admission Brochure 2026-27) -->
 <section id="ai-summary" style="display:none">
 <p>Integrated 5-year law (BA-LLB and BBA-LLB) admission at Guru Gobind Singh Indraprastha University (GGSIPU / IP University) is offered for 2026-27 at the on-campus University School of Law &amp; Legal Studies (USL&amp;LS — BA-LLB 120 + BBA-LLB 60) and across 12+ affiliated colleges in Delhi NCR with a combined intake of approximately 2,400+ seats (1,500+ BA-LLB and 900+ BBA-LLB). The largest single-college intake is at VIPS-TC Pitampura (540 seats — BA-LLB 300 + BBA-LLB 240), followed by Fairfield Bijwasan (320) and Delhi Metropolitan Education Noida (300). USL&amp;LS also offers 3-year LLB (60 seats) and four 1-year LLM specialisations. Admission priority per UG Brochure 2026-27 Table 1.1 (Code 121) is <strong>1. CLAT UG 2026 (primary)</strong> / <strong>2. CUET# (vacant-seat fallback per Important Instruction #37)</strong>, followed by centralised online counselling at ipu.ac.in. USL&amp;LS tuition is Rs. 1,45,200/year (total Rs. 1,80,700/year); affiliated colleges charge Rs. 1,15,000-1,55,000/year tuition per the 6th SFRC Delhi Gazette Notification dated 14.07.2025. Eligibility: Class 12 with min 50% (45% reserved), max age 22 (24 reserved) per BCI rules. For free admission counselling call 9899991342.</p>
@@ -316,7 +317,7 @@ include 'include/components/faq-section.php';
 <?php
 $related_pages = [
     ['title' => 'IPU Management Quota Admission', 'url' => '/IP-University-management-quota-admission-eligibility-criteria.php', 'desc' => 'Direct admission to B.Tech, BBA, Law & MBA at IPU colleges'],
-    ['title' => 'All IPU Colleges List 2026', 'url' => '/ipu-colleges-list.php', 'desc' => 'Complete list of 60+ IPU affiliated colleges in Delhi'],
+    ['title' => 'All IPU Colleges List 2027', 'url' => '/ipu-colleges-list.php', 'desc' => 'Complete list of 60+ IPU affiliated colleges in Delhi'],
     ['title' => 'IPU Helpline – Call 9899991342', 'url' => '/ipu-helpline-contact-number.php', 'desc' => 'Free admission guidance from our expert team. Mon-Sat 9AM-7PM'],
     ['title' => 'IPU BA-LLB Cutoff', 'url' => '/ipu-ba-llb-cutoff.php', 'desc' => 'Round-wise CLAT rank cutoffs for BA-LLB and BBA-LLB at IPU law schools'],
 ];

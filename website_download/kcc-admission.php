@@ -4,10 +4,10 @@ $college_data = [
     'slug' => 'kcc-admission',
     'name' => 'KCC Institute of Legal & Higher Education',
     'short_name' => 'KCC',
-    'title' => 'KCC Institute Greater Noida Admission 2026 | BBA, Law, BCA, BJMC Courses & Cutoff – IPU',
-    'meta_desc' => 'KCC Institute Greater Noida IPU admission 2026. BBA 240, BA-LLB, BBA-LLB, BCA, B.Com, BJMC. Cutoff 65-72. Placements 3-5 LPA. Call 9899991342.',
-    'og_title' => 'KCC Institute Admission 2026 – IPU BBA, Law, BCA Courses & Placements',
-    'og_desc' => 'Complete guide to KCC Institute of Legal & Higher Education admission under IPU. BBA, Law, BCA, B.Com, BJMC courses in Greater Noida.',
+    'title' => 'KCC Institute Greater Noida Admission 2027 | BBA, Law, BCA, BJMC – IPU',
+    'meta_desc' => 'KCC Institute Greater Noida admission 2027 under IPU: BBA 240 seats, BA LLB, BBA LLB, BCA, B.Com and BJMC. Fees, ranks, process. Call 9899991342.',
+    'og_title' => 'KCC Institute Greater Noida Admission 2027 | BBA, Law, BCA, BJMC – IPU',
+    'og_desc' => 'KCC Institute Greater Noida admission 2027 under IPU: BBA 240 seats, BA LLB, BBA LLB, BCA, B.Com and BJMC. Fees, ranks, process. Call 9899991342.',
     'address' => '2B-2C, Knowledge Park III, Greater Noida, Uttar Pradesh',
     'founded' => '',
     'accreditation' => 'AICTE Approved',
@@ -72,9 +72,9 @@ $college_data = [
         ['question' => 'How are placements at KCC Greater Noida?', 'answer' => 'KCC placements average 3-5 LPA with recruiters from IT, banking, law, and media sectors. The institute has a placement cell that organises campus drives regularly. Call 9899991342 for placement details.'],
     ],
     'related_pages' => [
-        ['title' => 'JEMTEC Admission 2026', 'url' => '/jemtec-admission.php', 'desc' => 'Explore JEMTEC for multi-discipline courses in Greater Noida'],
-        ['title' => 'IPU BBA Admission 2026', 'url' => '/comprehensive-guide-to-bba-colleges-under-ip-university-top-10-institutions.php', 'desc' => 'Complete guide to BBA admission process at IP University'],
-        ['title' => 'IPU Law Admission 2026', 'url' => '/IPU-Law-Admission.php', 'desc' => 'Guide to BA-LLB and BBA-LLB admission under GGSIPU'],
+        ['title' => 'JEMTEC Admission 2027', 'url' => '/jemtec-admission.php', 'desc' => 'Explore JEMTEC for multi-discipline courses in Greater Noida'],
+        ['title' => 'IPU BBA Admission 2027', 'url' => '/comprehensive-guide-to-bba-colleges-under-ip-university-top-10-institutions.php', 'desc' => 'Complete guide to BBA admission process at IP University'],
+        ['title' => 'IPU Law Admission 2027', 'url' => '/IPU-Law-Admission.php', 'desc' => 'Guide to BA-LLB and BBA-LLB admission under GGSIPU'],
     ],
 ];
 include 'include/templates/college-page-template.php';

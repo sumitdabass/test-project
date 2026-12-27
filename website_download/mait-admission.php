@@ -1,27 +1,27 @@
 <?php session_cache_limiter('public'); session_cache_expire(30); session_start(); ob_start(); include_once("include/form-handler.php"); ?>
 <?php include_once("include/base-head.php"); ?>
-<title>MAIT Delhi Admission 2026 | Fees, Cutoff, Govt/Private, Placements – IPU</title>
-<meta name="description" content="Maharaja Agrasen Institute of Technology (MAIT) Rohini 2026 – private college under GGSIPU. B.Tech fees Rs.1.6-1.66L, 83-91 percentile cutoff, 7-15 LPA placements. Call 9899991342.">
+<title>MAIT Delhi Admission 2027 | Fees, Cutoff, Govt/Private, Placements – IPU</title>
+<meta name="description" content="MAIT Rohini, Delhi admission 2027: private IPU college with 1,440 B.Tech seats. Fees, CSE closing rank 97,331 in 2026, and process. Call 9899991342.">
 <link rel="canonical" href="https://ipu.co.in/mait-admission.php">
 
 <!-- Open Graph -->
-<meta property="og:title" content="MAIT Delhi Admission 2026 | Fees, Cutoff, Govt/Private, Placements – IPU">
-<meta property="og:description" content="Maharaja Agrasen Institute of Technology (MAIT) Rohini 2026 – private college under GGSIPU. B.Tech fees Rs.1.6-1.66L, 83-91 percentile cutoff, 7-15 LPA placements. Call 9899991342.">
+<meta property="og:title" content="MAIT Delhi Admission 2027 | Fees, Cutoff, Govt/Private, Placements – IPU">
+<meta property="og:description" content="MAIT Rohini, Delhi admission 2027: private IPU college with 1,440 B.Tech seats. Fees, CSE closing rank 97,331 in 2026, and process. Call 9899991342.">
 <meta property="og:url" content="https://ipu.co.in/mait-admission.php">
 <meta property="og:type" content="article">
 <meta property="og:site_name" content="IPU Admission Guide">
 
 <!-- Twitter Card -->
 <meta name="twitter:card" content="summary_large_image">
-<meta name="twitter:title" content="MAIT Delhi Admission 2026 | Fees, Cutoff, Govt/Private, Placements – IPU">
-<meta name="twitter:description" content="Maharaja Agrasen Institute of Technology (MAIT) Rohini 2026 – private college under GGSIPU. B.Tech fees Rs.1.6-1.66L, 83-91 percentile cutoff, 7-15 LPA placements. Call 9899991342.">
+<meta name="twitter:title" content="MAIT Delhi Admission 2027 | Fees, Cutoff, Govt/Private, Placements – IPU">
+<meta name="twitter:description" content="MAIT Rohini, Delhi admission 2027: private IPU college with 1,440 B.Tech seats. Fees, CSE closing rank 97,331 in 2026, and process. Call 9899991342.">
 
 <!-- Article Schema -->
 <script type="application/ld+json">
 {
   "@context": "https://schema.org",
   "@type": "Article",
-  "headline": "MAIT Admission 2026 – IPU Courses, Cutoff & Placements",
+  "headline": "MAIT Delhi Admission 2027 | Fees, Cutoff, Govt/Private, Placements – IPU",
   "description": "MAIT, Rohini: courses, seats, fees, 2026 JEE Main cutoff, management quota and published placement figures.",
   "author": {"@type": "Organization", "name": "IPU Admission Guide"},
   "publisher": {"@type": "Organization", "name": "IPU Admission Guide", "url": "https://ipu.co.in"},
@@ -84,7 +84,7 @@ include 'include/components/college-schema.php';
 
 <!-- Hero -->
 <?php
-$hero_h1 = "MAIT Admission 2026 – Courses, Cutoff & Placements";
+$hero_h1 = "MAIT Admission 2027 – Courses, Cutoff &amp; Placements";
 $hero_breadcrumbs = [['Home', '/'], ['Admissions', '/ipu-admission-guide.php'], ['MAIT Admission', '']];
 $breadcrumbs = $hero_breadcrumbs;
 include 'include/components/breadcrumb-schema.php';   // hero-banner.php used to emit this; the guard skips it if already emitted

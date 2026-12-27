@@ -232,7 +232,7 @@ function off_session_note(string $exam = ''): void
         'cet'  => 'The GGSIPU CET 2027 dates and the CUET UG 2027 dates are not out yet. ',
         'cat'  => '',
     ][$exam] ?? '';
-    echo '<p class="ipu-session"><strong>Session 2027-28:</strong> ' . $x . 'GGSIPU has not yet released its 2027-28 brochure; last year it came out on 28 January. Until then, the figures here are from 2026-27. Checked on 27 December 2026.</p>' . "\n";
+    echo '<p class="ipu-session" style="border-left:4px solid #ff7a1a;background:#fff8f2;padding:12px 16px;border-radius:0 8px 8px 0"><strong>Session 2027-28:</strong> ' . $x . 'GGSIPU has not yet released its 2027-28 brochure; last year it came out on 28 January. Until then, the figures here are from 2026-27. Checked on 27 December 2026.</p>' . "\n";
 }
 
 }

@@ -1,14 +1,14 @@
 <?php session_cache_limiter('public'); session_cache_expire(30); session_start(); ob_start(); include_once("include/form-handler.php"); ?>
 <?php include_once("include/base-head.php"); ?>
-<title>IITM Delhi Admission 2026 | IPU B.Com, BCA, BBA</title>
-<meta name="description" content="IITM Delhi admission 2026 under IPU. B.Com, BCA, BBA courses, placements & fees at IITM Janakpuri. Call 9899991342 for guidance.">
+<title>IITM Delhi Admission 2027 | IPU B.Com, BCA, BBA</title>
+<meta name="description" content="IITM Janakpuri, Delhi admission 2027 under IPU: BBA 360 seats, BCA 240, BJMC 180 and B.Com 120. Fees, closing ranks and process. Call 9899991342.">
 <link rel="canonical" href="https://ipu.co.in/iitm-admission.php">
-<meta property="og:title" content="IITM Delhi Admission 2026 | IPU B.Com, BCA, BBA Courses">
-<meta property="og:description" content="IITM Delhi admission 2026 under IPU. B.Com, BCA, BBA courses & placements. Call 9899991342 for free guidance.">
+<meta property="og:title" content="IITM Delhi Admission 2027 | IPU B.Com, BCA, BBA">
+<meta property="og:description" content="IITM Janakpuri, Delhi admission 2027 under IPU: BBA 360 seats, BCA 240, BJMC 180 and B.Com 120. Fees, closing ranks and process. Call 9899991342.">
 <meta property="og:url" content="https://ipu.co.in/iitm-admission.php">
 <meta property="og:type" content="article">
 <meta name="twitter:card" content="summary_large_image">
-<meta name="twitter:title" content="IITM Delhi Admission 2026 | IPU B.Com, BCA, BBA">
+<meta name="twitter:title" content="IITM Delhi Admission 2027 | IPU B.Com, BCA, BBA">
 <?php
 $breadcrumbs = [['Home', '/'], ['Admissions', '/ipu-admission-guide.php'], ['IITM Admission', '']];
 include 'include/components/breadcrumb-schema.php';
@@ -19,7 +19,7 @@ include 'include/components/breadcrumb-schema.php';
 <?php include_once("include/base-nav.php"); ?>
 
 <?php
-$hero_h1 = "IITM Delhi Admission 2026 &ndash; B.Com, BCA &amp; BBA Courses";
+$hero_h1 = "IITM Delhi Admission 2027 – B.Com, BCA &amp; BBA Courses";
 $hero_breadcrumbs = [['Home', '/'], ['Colleges', '/ipu-colleges-list.php'], ['IITM', '']];
 $breadcrumbs = $hero_breadcrumbs;
 include 'include/components/breadcrumb-schema.php';   // hero-banner.php used to emit this; the guard skips it if already emitted

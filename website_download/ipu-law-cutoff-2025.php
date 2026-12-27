@@ -1,28 +1,28 @@
 <?php session_cache_limiter('public'); session_cache_expire(30); session_start(); ob_start(); include_once("include/form-handler.php"); ?>
 <?php include_once("include/base-head.php"); ?>
-<title>IPU Law Cutoff 2025 | CLAT Score for BA LLB & BBA LLB</title>
-<meta name="description" content="IPU law cutoff 2025 – CLAT score-based cutoff for USLS (USLLS), VIPS Law, MAIMS Law, Trinity. BA LLB & BBA LLB round-wise cutoff analysis. Call 9899991342.">
+<title>IPU Law Cutoff 2026: CLAT Ranks for 2027 Admission</title>
+<meta name="description" content="IPU Law cutoff 2026: closing CLAT ranks for BA LLB and BBA LLB at every law college, to plan 2027 admission. Call 9899991342.">
 <meta name="keywords" content="ipu law cutoff, ggsipu clat cutoff, uslls clat cut off, ipu law cutoff 2025, ipu ba llb cutoff, usls clat cutoff">
 <link rel="canonical" href="https://ipu.co.in/ipu-law-cutoff-2025.php">
 
 <!-- Open Graph -->
-<meta property="og:title" content="IPU Law Cutoff 2025 – CLAT Score for BA LLB & BBA LLB">
-<meta property="og:description" content="College-wise law cutoff for GGSIPU 2025. CLAT score ranges for USLS, VIPS Law, MAIMS Law, Trinity.">
+<meta property="og:title" content="IPU Law Cutoff 2026: CLAT Ranks for 2027 Admission">
+<meta property="og:description" content="IPU Law cutoff 2026: closing CLAT ranks for BA LLB and BBA LLB at every law college, to plan 2027 admission. Call 9899991342.">
 <meta property="og:url" content="https://ipu.co.in/ipu-law-cutoff-2025.php">
 <meta property="og:type" content="article">
 <meta property="og:site_name" content="IPU Admission Guide">
 
 <!-- Twitter Card -->
 <meta name="twitter:card" content="summary_large_image">
-<meta name="twitter:title" content="IPU Law Cutoff 2025 – CLAT Score for BA LLB & BBA LLB">
-<meta name="twitter:description" content="College-wise CLAT cutoff for IPU law colleges – USLS, VIPS, MAIMS, Trinity.">
+<meta name="twitter:title" content="IPU Law Cutoff 2026: CLAT Ranks for 2027 Admission">
+<meta name="twitter:description" content="IPU Law cutoff 2026: closing CLAT ranks for BA LLB and BBA LLB at every law college, to plan 2027 admission. Call 9899991342.">
 
 <!-- Article Schema -->
 <script type="application/ld+json">
 {
   "@context": "https://schema.org",
   "@type": "Article",
-  "headline": "IPU Law Cutoff 2025 – CLAT Score for BA LLB & BBA LLB",
+  "headline": "IPU Law Cutoff 2026: CLAT Ranks for 2027 Admission",
   "description": "Complete college-wise law cutoff analysis for GGSIPU 2025 based on CLAT scores.",
   "author": {"@type": "Organization", "name": "IPU Admission Guide"},
   "publisher": {"@type": "Organization", "name": "IPU Admission Guide", "url": "https://ipu.co.in"},
@@ -37,9 +37,9 @@
 
 <!-- Hero -->
 <?php
-$hero_h1 = "IPU Law Cutoff 2025 – CLAT Score for BA LLB & BBA LLB";
+$hero_h1 = "IPU Law Cutoff 2026 – CLAT Ranks for 2027 Admission";
 $hero_intro = "College-wise CLAT cutoff for USLS, VIPS Law, MAIMS Law & Trinity – General Category, Delhi Quota";
-$hero_breadcrumbs = [['Home', '/'], ['Law Admission', '/IPU-Law-Admission.php'], ['Law Cutoff 2025', '']];
+$hero_breadcrumbs = [['Home', '/'], ['Law Admission', '/IPU-Law-Admission.php'], ['Law Cutoff 2026', '']];
 $breadcrumbs = $hero_breadcrumbs;
 include 'include/components/breadcrumb-schema.php';   // hero-banner.php used to emit this; the guard skips it if already emitted
 $hero_show_form = false;

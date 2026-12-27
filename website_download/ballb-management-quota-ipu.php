@@ -5,9 +5,9 @@ include_once("include/base-head.php");
 include_once("include/form-handler.php");
 ?>
 
-<title>BA LL.B Management Quota IP University (GGSIPU) 2026 | Law Admission Guide</title>
+<title>BA LL.B Management Quota IP University (GGSIPU) 2027 | Law Admission</title>
 
-<meta name="description" content="Management Quota BA LLB IPU 2026: Complete guide to BA LL.B management quota admission in IP University (GGSIPU). Check eligibility, CLAT requirements, top law colleges, fees and admission process for management quota seats.">
+<meta name="description" content="IPU BA LLB management quota 2027: eligibility, CLAT score needed, seats by law college, fees and how to apply. Call 9899991342.">
 
 <meta name="keywords" content="ballb management quota ipu, ip university law management quota, ggsipu law admission direct">
 

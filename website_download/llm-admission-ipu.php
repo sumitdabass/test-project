@@ -1,27 +1,27 @@
 <?php session_cache_limiter('public'); session_cache_expire(30); session_start(); ob_start(); include_once("include/form-handler.php"); ?>
 <?php include_once("include/base-head.php"); ?>
-<title>IPU LLM Admission 2026 | Programme Code 112, CLAT PG, USLLS Specialisations</title>
-<meta name="description" content="IPU LLM 1-Year 2026 (Programme Code 112) via CLAT-PG – Corporate/IPR/Criminal Justice/ADR specialisations at USLLS Dwarka. LLB+55% eligibility. Call 9899991342.">
+<title>IPU LLM Admission 2027 | Programme Code 112, CLAT PG, USLLS Specialisations</title>
+<meta name="description" content="IPU LLM 1-year admission 2027 (Programme Code 112) via CLAT PG: LLB with 55%, specialisations at USLLS Dwarka, colleges, process. Call 9899991342.">
 <link rel="canonical" href="https://ipu.co.in/llm-admission-ipu.php">
 
 <!-- Open Graph -->
-<meta property="og:title" content="IPU LLM Admission 2026 | Programme Code 112, CLAT PG, USLLS Specialisations">
-<meta property="og:description" content="IPU LLM 1-Year 2026 (Programme Code 112) via CLAT-PG – Corporate/IPR/Criminal Justice/ADR specialisations at USLLS Dwarka. LLB+55% eligibility. Call 9899991342.">
+<meta property="og:title" content="IPU LLM Admission 2027 | Programme Code 112, CLAT PG, USLLS Specialisations">
+<meta property="og:description" content="IPU LLM 1-year admission 2027 (Programme Code 112) via CLAT PG: LLB with 55%, specialisations at USLLS Dwarka, colleges, process. Call 9899991342.">
 <meta property="og:url" content="https://ipu.co.in/llm-admission-ipu.php">
 <meta property="og:type" content="article">
 <meta property="og:site_name" content="IPU Admission Guide">
 
 <!-- Twitter Card -->
 <meta name="twitter:card" content="summary_large_image">
-<meta name="twitter:title" content="IPU LLM Admission 2026 | Fees, CLAT PG Cutoff, USLLS, VIPS, 8 Colleges">
-<meta name="twitter:description" content="IP University LLM 1-Year 2026 via CLAT PG – 4 specializations (Corporate/ADR/IPR/Criminal). Fees, 8 LLM colleges, cutoff. Call 9899991342 for guidance.">
+<meta name="twitter:title" content="IPU LLM Admission 2027 | Programme Code 112, CLAT PG, USLLS Specialisations">
+<meta name="twitter:description" content="IPU LLM 1-year admission 2027 (Programme Code 112) via CLAT PG: LLB with 55%, specialisations at USLLS Dwarka, colleges, process. Call 9899991342.">
 
 <!-- Article Schema -->
 <script type="application/ld+json">
 {
   "@context": "https://schema.org",
   "@type": "Article",
-  "headline": "LLM Admission in IP University 2026 | Eligibility, Process & Colleges",
+  "headline": "IPU LLM Admission 2027 | Programme Code 112, CLAT PG, USLLS Specialisations",
   "description": "Complete guide to LLM admission at Guru Gobind Singh Indraprastha University including eligibility, process, specialisations and career scope.",
   "author": {"@type": "Organization", "name": "IPU Admission Guide"},
   "publisher": {"@type": "Organization", "name": "IPU Admission Guide", "url": "https://ipu.co.in"},
@@ -54,7 +54,7 @@ include 'include/components/breadcrumb-schema.php';
 
 <!-- Hero -->
 <?php
-$hero_h1 = "LLM Admission in IP University 2026";
+$hero_h1 = "LLM Admission in IP University 2027";
 $hero_breadcrumbs = [['Home', '/'], ['Admissions', '/ipu-admission-guide.php'], ['LLM Admission', '']];
 $breadcrumbs = $hero_breadcrumbs;
 include 'include/components/breadcrumb-schema.php';   // hero-banner.php used to emit this; the guard skips it if already emitted
@@ -68,6 +68,7 @@ include __DIR__ . '/include/components/page-hero.php';
 <div class="ipu-body">
 
   <div class="ipu-body__intro">
+<?php require_once __DIR__ . '/include/components/official-tables.php'; off_session_note(''); ?>
   <!-- AI Summary -->
   <section id="ai-summary" style="background:#f0f7ff;border-left:4px solid #1a3a9c;padding:20px 24px;border-radius:0 8px 8px 0;margin-bottom:32px">
     <p style="font-weight:700;color:#0d1b6e;margin-bottom:8px">AI Summary</p>
@@ -248,11 +249,11 @@ include 'include/components/faq-section.php';
 <!-- Related Pages -->
 <?php
 $related_pages = [
-  ['title' => 'IPU Law Admission 2026', 'url' => '/IPU-Law-Admission.php', 'desc' => 'Complete guide to BA LLB, BBA LLB and LLM admission at IPU'],
+  ['title' => 'IPU Law Admission 2027', 'url' => '/IPU-Law-Admission.php', 'desc' => 'Complete guide to BA LLB, BBA LLB and LLM admission at IPU'],
   ['title' => 'Law (3-Year) Admission (Code 238)', 'url' => '/law-3-year-admission-ipu.php', 'desc' => 'Graduate-entry 3-year LLB via IPU CET (Programme Code 238)'],
   ['title' => 'CUET Law Admission', 'url' => '/cuet-law-admission-ipu.php', 'desc' => 'CUET vacant-seat round for 5-year Integrated Law'],
-  ['title' => 'IPU Colleges List 2026', 'url' => '/ipu-colleges-list.php', 'desc' => 'Complete list of all 60+ colleges affiliated to GGSIPU'],
-  ['title' => 'IPU Admission Guide 2026', 'url' => '/ipu-admission-guide.php', 'desc' => 'Master guide for all IPU courses and admission process']
+  ['title' => 'IPU Colleges List 2027', 'url' => '/ipu-colleges-list.php', 'desc' => 'Complete list of all 60+ colleges affiliated to GGSIPU'],
+  ['title' => 'IPU Admission Guide 2027', 'url' => '/ipu-admission-guide.php', 'desc' => 'Master guide for all IPU courses and admission process']
 ];
 include 'include/components/related-pages.php';
 ?>

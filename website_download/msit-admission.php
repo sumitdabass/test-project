@@ -1,27 +1,27 @@
 <?php session_cache_limiter('public'); session_cache_expire(30); session_start(); ob_start(); include_once("include/form-handler.php"); ?>
 <?php include_once("include/base-head.php"); ?>
-<title>MSIT Janakpuri Admission 2026 | B.Tech Fees, Cutoff, Placements – IPU</title>
-<meta name="description" content="Maharaja Surajmal Institute of Technology (MSIT) Janakpuri – B.Tech admission 2026. Fees, JEE Main cutoff, placements 6-12 LPA. Free admission guidance at 9899991342.">
+<title>MSIT Janakpuri Admission 2027 | B.Tech Fees, Cutoff, Placements – IPU</title>
+<meta name="description" content="MSIT Janakpuri admission 2027 under IPU: 780 B.Tech seats, tuition Rs. 1,23,600 (2025-26 order), JEE Main closing ranks and process. Call 9899991342.">
 <link rel="canonical" href="https://ipu.co.in/msit-admission.php">
 
 <!-- Open Graph -->
-<meta property="og:title" content="MSIT Janakpuri Admission 2026 | B.Tech Fees, Cutoff, Placements – IPU">
-<meta property="og:description" content="Maharaja Surajmal Institute of Technology (MSIT) Janakpuri – B.Tech admission 2026. Fees, JEE Main cutoff, placements 6-12 LPA. Free admission guidance at 9899991342.">
+<meta property="og:title" content="MSIT Janakpuri Admission 2027 | B.Tech Fees, Cutoff, Placements – IPU">
+<meta property="og:description" content="MSIT Janakpuri admission 2027 under IPU: 780 B.Tech seats, tuition Rs. 1,23,600 (2025-26 order), JEE Main closing ranks and process. Call 9899991342.">
 <meta property="og:url" content="https://ipu.co.in/msit-admission.php">
 <meta property="og:type" content="article">
 <meta property="og:site_name" content="IPU Admission Guide">
 
 <!-- Twitter Card -->
 <meta name="twitter:card" content="summary_large_image">
-<meta name="twitter:title" content="MSIT Janakpuri Admission 2026 | B.Tech Fees, Cutoff, Placements – IPU">
-<meta name="twitter:description" content="Maharaja Surajmal Institute of Technology (MSIT) Janakpuri – B.Tech admission 2026. Fees, JEE Main cutoff, placements 6-12 LPA. Free admission guidance at 9899991342.">
+<meta name="twitter:title" content="MSIT Janakpuri Admission 2027 | B.Tech Fees, Cutoff, Placements – IPU">
+<meta name="twitter:description" content="MSIT Janakpuri admission 2027 under IPU: 780 B.Tech seats, tuition Rs. 1,23,600 (2025-26 order), JEE Main closing ranks and process. Call 9899991342.">
 
 <!-- Article Schema -->
 <script type="application/ld+json">
 {
   "@context": "https://schema.org",
   "@type": "Article",
-  "headline": "MSIT Admission 2026 – IPU Courses, Cutoff & Placements",
+  "headline": "MSIT Janakpuri Admission 2027 | B.Tech Fees, Cutoff, Placements – IPU",
   "description": "MSIT, Janakpuri: B.Tech seats, fees, 2026 JEE Main cutoff, management quota and published placement figures.",
   "author": {"@type": "Organization", "name": "IPU Admission Guide"},
   "publisher": {"@type": "Organization", "name": "IPU Admission Guide", "url": "https://ipu.co.in"},
@@ -75,7 +75,7 @@ include 'include/components/college-schema.php';
 
 <!-- Hero -->
 <?php
-$hero_h1 = "MSIT Admission 2026 – Courses, Cutoff & Placements";
+$hero_h1 = "MSIT Admission 2027 – Courses, Cutoff &amp; Placements";
 $hero_breadcrumbs = [['Home', '/'], ['Admissions', '/ipu-admission-guide.php'], ['MSIT Admission', '']];
 $breadcrumbs = $hero_breadcrumbs;
 include 'include/components/breadcrumb-schema.php';   // hero-banner.php used to emit this; the guard skips it if already emitted

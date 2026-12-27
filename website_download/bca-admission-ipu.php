@@ -1,27 +1,27 @@
 <?php session_cache_limiter('public'); session_cache_expire(30); session_start(); ob_start(); include_once("include/form-handler.php"); ?>
 <?php include_once("include/base-head.php"); ?>
-<title>IPU BCA Admission 2026 | CUET Eligibility, Fees, Top 20 Colleges List</title>
-<meta name="description" content="IP University BCA 2026 via CUET – 50% in Class 12, fee Rs.80K-1.5L, 30+ colleges (VIPS/IITM/MSI/MAIMS). Call 9899991342 for free guidance.">
+<title>IPU BCA Admission 2027 | CET Eligibility, Fees, Colleges List</title>
+<meta name="description" content="IP University BCA admission 2027: GGSIPU CET first, then CUET for vacant seats. 50% in Class 12, fees, colleges and process. Call 9899991342.">
 <link rel="canonical" href="https://ipu.co.in/bca-admission-ipu.php">
 
 <!-- Open Graph -->
-<meta property="og:title" content="IPU BCA Admission 2026 | CUET Eligibility, Fees, Top 20 Colleges List">
-<meta property="og:description" content="IP University BCA 2026 via CUET – 50% in Class 12, fee Rs.80K-1.5L, 30+ colleges (VIPS/IITM/MSI/MAIMS). Call 9899991342 for free guidance.">
+<meta property="og:title" content="IPU BCA Admission 2027 | CET Eligibility, Fees, Colleges List">
+<meta property="og:description" content="IP University BCA admission 2027: GGSIPU CET first, then CUET for vacant seats. 50% in Class 12, fees, colleges and process. Call 9899991342.">
 <meta property="og:url" content="https://ipu.co.in/bca-admission-ipu.php">
 <meta property="og:type" content="article">
 <meta property="og:site_name" content="IPU Admission Guide">
 
 <!-- Twitter Card -->
 <meta name="twitter:card" content="summary_large_image">
-<meta name="twitter:title" content="IPU BCA Admission 2026 | CUET Eligibility, Fees, Top 20 Colleges List">
-<meta name="twitter:description" content="IP University BCA 2026 via CUET – 50% in Class 12, fee Rs.80K-1.5L, 30+ colleges (VIPS/IITM/MSI/MAIMS). Call 9899991342 for free guidance.">
+<meta name="twitter:title" content="IPU BCA Admission 2027 | CET Eligibility, Fees, Colleges List">
+<meta name="twitter:description" content="IP University BCA admission 2027: GGSIPU CET first, then CUET for vacant seats. 50% in Class 12, fees, colleges and process. Call 9899991342.">
 
 <!-- Article Schema -->
 <script type="application/ld+json">
 {
   "@context": "https://schema.org",
   "@type": "Article",
-  "headline": "BCA Admission in IP University 2026 | Eligibility, CUET & Top Colleges",
+  "headline": "IPU BCA Admission 2027 | CET Eligibility, Fees, Colleges List",
   "description": "Complete guide to BCA admission at Guru Gobind Singh Indraprastha University including CUET process, top colleges, fees and career scope.",
   "author": {"@type": "Organization", "name": "IPU Admission Guide"},
   "publisher": {"@type": "Organization", "name": "IPU Admission Guide", "url": "https://ipu.co.in"},
@@ -54,7 +54,7 @@ include 'include/components/breadcrumb-schema.php';
 
 <!-- Hero -->
 <?php
-$hero_h1 = "BCA Admission in IP University 2026";
+$hero_h1 = "BCA Admission in IP University 2027";
 $hero_breadcrumbs = [['Home', '/'], ['Admissions', '/ipu-admission-guide.php'], ['BCA Admission', '']];
 $breadcrumbs = $hero_breadcrumbs;
 include 'include/components/breadcrumb-schema.php';   // hero-banner.php used to emit this; the guard skips it if already emitted
@@ -68,6 +68,7 @@ include __DIR__ . '/include/components/page-hero.php';
 <div class="ipu-body">
 
   <div class="ipu-body__intro">
+<?php require_once __DIR__ . '/include/components/official-tables.php'; off_session_note('cet'); ?>
   <!-- AI Summary -->
   <section id="ai-summary" style="background:#f0f7ff;border-left:4px solid #1a3a9c;padding:20px 24px;border-radius:0 8px 8px 0;margin-bottom:32px">
     <p style="font-weight:700;color:#0d1b6e;margin-bottom:8px">AI Summary</p>
@@ -236,10 +237,10 @@ include 'include/components/faq-section.php';
 <!-- Related Pages -->
 <?php
 $related_pages = [
-  ['title' => 'IPU Colleges List 2026', 'url' => '/ipu-colleges-list.php', 'desc' => 'Complete list of all 60+ colleges affiliated to GGSIPU'],
+  ['title' => 'IPU Colleges List 2027', 'url' => '/ipu-colleges-list.php', 'desc' => 'Complete list of all 60+ colleges affiliated to GGSIPU'],
   ['title' => 'B.Com Admission at IPU', 'url' => '/bcom-admission-ipu.php', 'desc' => 'B.Com admission process, colleges and CUET cutoff at IPU'],
-  ['title' => 'IPU BBA Admission 2026', 'url' => '/comprehensive-guide-to-bba-colleges-under-ip-university-top-10-institutions.php', 'desc' => 'BBA admission process, colleges and fees at GGSIPU'],
-  ['title' => 'IPU Admission Guide 2026', 'url' => '/ipu-admission-guide.php', 'desc' => 'Master guide for all IPU courses and admission process']
+  ['title' => 'IPU BBA Admission 2027', 'url' => '/comprehensive-guide-to-bba-colleges-under-ip-university-top-10-institutions.php', 'desc' => 'BBA admission process, colleges and fees at GGSIPU'],
+  ['title' => 'IPU Admission Guide 2027', 'url' => '/ipu-admission-guide.php', 'desc' => 'Master guide for all IPU courses and admission process']
 ];
 include 'include/components/related-pages.php';
 ?>

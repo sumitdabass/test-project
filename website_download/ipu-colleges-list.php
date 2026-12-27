@@ -1,27 +1,27 @@
 <?php session_cache_limiter('public'); session_cache_expire(30); session_start(); ob_start(); include_once("include/form-handler.php"); ?>
 <?php include_once("include/base-head.php"); ?>
-<title>IPU Colleges List 2026: 80+ GGSIPU Colleges, Courses & Fees</title>
-<meta name="description" content="Full list of 80+ IPU (GGSIPU) affiliated colleges in Delhi – Engineering, MBA, BBA, Law, BJMC, B.Com. Courses, fees & cutoff. Call 9899991342.">
+<title>IPU Colleges List 2027: 80+ GGSIPU Colleges, Courses &amp; Fees</title>
+<meta name="description" content="List of 80+ IPU (GGSIPU) colleges for 2027 admission: engineering, MBA, BBA, law, BJMC and B.Com, with courses and fees. Call 9899991342.">
 <link rel="canonical" href="https://ipu.co.in/ipu-colleges-list.php">
 
 <!-- Open Graph -->
-<meta property="og:title" content="Complete List of IPU Colleges 2026 | 80+ GGSIPU Affiliated Colleges in Delhi">
-<meta property="og:description" content="Complete directory of all 80+ colleges affiliated to GGSIPU organised by category with locations, courses and admission links.">
+<meta property="og:title" content="IPU Colleges List 2027: 80+ GGSIPU Colleges, Courses &amp; Fees">
+<meta property="og:description" content="List of 80+ IPU (GGSIPU) colleges for 2027 admission: engineering, MBA, BBA, law, BJMC and B.Com, with courses and fees. Call 9899991342.">
 <meta property="og:url" content="https://ipu.co.in/ipu-colleges-list.php">
 <meta property="og:type" content="article">
 <meta property="og:site_name" content="IPU Admission Guide">
 
 <!-- Twitter Card -->
 <meta name="twitter:card" content="summary_large_image">
-<meta name="twitter:title" content="Complete List of IPU Colleges 2026 | 80+ GGSIPU Affiliated Colleges in Delhi">
-<meta name="twitter:description" content="Complete directory of all 80+ colleges affiliated to GGSIPU organised by category with locations, courses and admission links.">
+<meta name="twitter:title" content="IPU Colleges List 2027: 80+ GGSIPU Colleges, Courses &amp; Fees">
+<meta name="twitter:description" content="List of 80+ IPU (GGSIPU) colleges for 2027 admission: engineering, MBA, BBA, law, BJMC and B.Com, with courses and fees. Call 9899991342.">
 
 <!-- Article Schema -->
 <script type="application/ld+json">
 {
   "@context": "https://schema.org",
   "@type": "Article",
-  "headline": "Complete List of IPU Colleges 2026 | 80+ GGSIPU Affiliated Colleges in Delhi",
+  "headline": "IPU Colleges List 2027: 80+ GGSIPU Colleges, Courses & Fees",
   "description": "Comprehensive list of all colleges affiliated to Guru Gobind Singh Indraprastha University organized by course type with locations and key programmes.",
   "author": {"@type": "Organization", "name": "IPU Admission Guide"},
   "publisher": {"@type": "Organization", "name": "IPU Admission Guide", "url": "https://ipu.co.in"},
@@ -35,7 +35,7 @@
 {
   "@context": "https://schema.org",
   "@type": "ItemList",
-  "name": "GGSIPU Affiliated Colleges 2026",
+  "name": "GGSIPU Affiliated Colleges 2027",
   "description": "Directory of major colleges affiliated to Guru Gobind Singh Indraprastha University across Delhi NCR",
   "numberOfItems": 25,
   "itemListElement": [
@@ -73,7 +73,7 @@
 
 <!-- Hero -->
 <?php
-$hero_h1 = "Complete List of IPU Colleges 2026";
+$hero_h1 = "Complete List of IPU Colleges 2027";
 $hero_breadcrumbs = [['Home', '/'], ['Admissions', '/ipu-admission-guide.php'], ['IPU Colleges List', '']];
 $breadcrumbs = $hero_breadcrumbs;
 include 'include/components/breadcrumb-schema.php';   // hero-banner.php used to emit this; the guard skips it if already emitted
@@ -86,6 +86,7 @@ include __DIR__ . '/include/components/page-hero.php';
 <div class="ipu-body">
 
   <div class="ipu-body__intro">
+<?php require_once __DIR__ . '/include/components/official-tables.php'; off_session_note(''); ?>
   <!-- AI Summary -->
   <section id="ai-summary" style="background:#f0f7ff;border-left:4px solid #1a3a9c;padding:20px 24px;border-radius:0 8px 8px 0;margin-bottom:32px">
     <p style="font-weight:700;color:#0d1b6e;margin-bottom:8px">AI Summary</p>
@@ -512,13 +513,13 @@ $related_pages = [
   ['title' => 'IPU Colleges in Dwarka', 'url' => '/ipu-colleges-in-dwarka.php', 'desc' => 'GGSIPU campus schools and affiliated colleges near Dwarka metro'],
   ['title' => 'MBS College Dwarka', 'url' => '/mbs-college-admission.php', 'desc' => 'B.Arch, B.Tech, BBA, BCA and B.Com Hons at MBS College'],
   ['title' => 'Top B.Tech Colleges in Delhi', 'url' => '/top-btech-colleges-delhi.php', 'desc' => 'Compare the best engineering colleges under IPU in Delhi'],
-  ['title' => 'IPU Admission Guide 2026', 'url' => '/ipu-admission-guide.php', 'desc' => 'Master guide for all IPU courses and the complete admission process'],
-  ['title' => 'IPU BBA Admission 2026', 'url' => '/comprehensive-guide-to-bba-colleges-under-ip-university-top-10-institutions.php', 'desc' => 'BBA colleges, CET cutoff and admission process at IPU'],
-  ['title' => 'IPU Law Admission 2026', 'url' => '/IPU-Law-Admission.php', 'desc' => 'BA LLB, BBA LLB and LLM admission process at GGSIPU'],
+  ['title' => 'IPU Admission Guide 2027', 'url' => '/ipu-admission-guide.php', 'desc' => 'Master guide for all IPU courses and the complete admission process'],
+  ['title' => 'IPU BBA Admission 2027', 'url' => '/comprehensive-guide-to-bba-colleges-under-ip-university-top-10-institutions.php', 'desc' => 'BBA colleges, CET cutoff and admission process at IPU'],
+  ['title' => 'IPU Law Admission 2027', 'url' => '/IPU-Law-Admission.php', 'desc' => 'BA LLB, BBA LLB and LLM admission process at GGSIPU'],
   ['title' => 'College Admission in Delhi', 'url' => '/college-admission-delhi.php', 'desc' => 'Complete guide to college admissions in Delhi through IPU'],
   ['title' => 'IPU Fee Structure 2026', 'url' => '/ipu-fees-structure.php', 'desc' => 'Course-wise annual fees for B.Tech, BBA, MBA, Law and BCA across IPU colleges'],
-  ['title' => 'IPU B.Arch Admission 2026', 'url' => '/barch-admission-ipu.php', 'desc' => 'B.Arch eligibility, NATA requirement, fees and colleges under GGSIPU'],
-  ['title' => 'IPU M.Ed Admission 2026', 'url' => '/med-admission-ipu.php', 'desc' => 'Master of Education (M.Ed) eligibility, IPU CET and top colleges']
+  ['title' => 'IPU B.Arch Admission 2027', 'url' => '/barch-admission-ipu.php', 'desc' => 'B.Arch eligibility, NATA requirement, fees and colleges under GGSIPU'],
+  ['title' => 'IPU M.Ed Admission 2027', 'url' => '/med-admission-ipu.php', 'desc' => 'Master of Education (M.Ed) eligibility, IPU CET and top colleges']
 ];
 include 'include/components/related-pages.php';
 ?>

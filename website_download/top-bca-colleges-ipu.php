@@ -1,27 +1,27 @@
 <?php session_cache_limiter('public'); session_cache_expire(30); session_start(); ob_start(); include_once("include/form-handler.php"); ?>
 <?php include_once("include/base-head.php"); ?>
-<title>Top 10 BCA Colleges in IPU 2026 | Fees, Cutoff, Placements Ranking</title>
-<meta name="description" content="Top 10 BCA colleges under IP University 2026 ranked: VIPS, IITM, MSI, MAIMS, JIMS. Fees Rs.80K-1.5L, cutoff, placements. Call 9899991342 for free guidance.">
+<title>Top 10 BCA Colleges in IPU 2027 | Fees, Cutoff, Seats Compared</title>
+<meta name="description" content="Top 10 BCA colleges in IPU for 2027 compared on official seats, tuition and 2026 GGSIPU CET closing ranks. Call 9899991342.">
 <link rel="canonical" href="https://ipu.co.in/top-bca-colleges-ipu.php">
 
 <!-- Open Graph -->
-<meta property="og:title" content="Top 10 BCA Colleges in IPU 2026 – Ranking, Fees & Placements">
-<meta property="og:description" content="Compare the top 10 BCA colleges under IP University with official 2026 CET cutoffs, seats and fees. VIPS, IITM, MSI, MAIMS and more.">
+<meta property="og:title" content="Top 10 BCA Colleges in IPU 2027 | Fees, Cutoff, Seats Compared">
+<meta property="og:description" content="Top 10 BCA colleges in IPU for 2027 compared on official seats, tuition and 2026 GGSIPU CET closing ranks. Call 9899991342.">
 <meta property="og:url" content="https://ipu.co.in/top-bca-colleges-ipu.php">
 <meta property="og:type" content="article">
 <meta property="og:site_name" content="IPU Admission Guide">
 
 <!-- Twitter Card -->
 <meta name="twitter:card" content="summary_large_image">
-<meta name="twitter:title" content="Top 10 BCA Colleges in IPU 2026 – Ranking, Fees & Placements">
-<meta name="twitter:description" content="Compare the top 10 BCA colleges under IP University with official 2026 CET cutoffs, seats and fees.">
+<meta name="twitter:title" content="Top 10 BCA Colleges in IPU 2027 | Fees, Cutoff, Seats Compared">
+<meta name="twitter:description" content="Top 10 BCA colleges in IPU for 2027 compared on official seats, tuition and 2026 GGSIPU CET closing ranks. Call 9899991342.">
 
 <!-- Article Schema -->
 <script type="application/ld+json">
 {
   "@context": "https://schema.org",
   "@type": "Article",
-  "headline": "Top 10 BCA Colleges in IPU 2026 – Ranking, Fees, Cutoff & Placements",
+  "headline": "Top 10 BCA Colleges in IPU 2027 | Fees, Cutoff, Seats Compared",
   "description": "Ranked list of the top 10 BCA colleges under GGSIPU 2026 including VIPS, IITM, MSI, MAIMS, GIBS, JIMS, IITM Innovation, SGTBIMIT, Trinity and Don Bosco.",
   "author": {"@type": "Organization", "name": "IPU Admission Guide"},
   "publisher": {"@type": "Organization", "name": "IPU Admission Guide", "url": "https://ipu.co.in"},
@@ -36,7 +36,7 @@
 {
   "@context": "https://schema.org",
   "@type": "ItemList",
-  "name": "Top 10 BCA Colleges in IPU 2026",
+  "name": "Top 10 BCA Colleges in IPU 2027",
   "itemListOrder": "https://schema.org/ItemListOrderDescending",
   "numberOfItems": 10,
   "itemListElement": [
@@ -66,7 +66,7 @@ include 'include/components/breadcrumb-schema.php';
 
 <!-- Hero -->
 <?php
-$hero_h1 = "Top 10 BCA Colleges in IPU 2026 – Ranking & Fees";
+$hero_h1 = "Top 10 BCA Colleges in IPU 2027 – Ranking &amp; Fees";
 $hero_breadcrumbs = [['Home', '/'], ['Colleges', '/ipu-colleges-list.php'], ['Top BCA Colleges', '']];
 $breadcrumbs = $hero_breadcrumbs;
 include 'include/components/breadcrumb-schema.php';   // hero-banner.php used to emit this; the guard skips it if already emitted

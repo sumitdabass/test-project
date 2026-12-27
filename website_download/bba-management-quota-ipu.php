@@ -9,9 +9,9 @@ include_once("include/form-handler.php");
 
 <?php include_once("include/base-head.php"); ?>
 
-<title>BBA Management Quota IP University (GGSIPU) 2026 | Top Colleges & Admission Guide</title>
+<title>BBA Management Quota IP University (GGSIPU) 2027 | Colleges &amp; Process</title>
 
-<meta name="description" content="Management Quota BBA IPU 2026: Complete guide to BBA management quota admission in IP University (GGSIPU). Check eligibility, top BBA colleges, fees and direct admission process for management quota seats.">
+<meta name="description" content="IPU BBA management quota 2027: eligibility, the entrance score you need, top BBA colleges, fees and how to apply. Call 9899991342.">
 
 <meta name="keywords" content="bba management quota ipu, ip university bba admission direct, ggsipu bba colleges, bba management quota delhi">
 

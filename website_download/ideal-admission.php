@@ -4,10 +4,10 @@ $college_data = [
     'slug' => 'ideal-admission',
     'name' => 'Ideal Institute of Management and Technology',
     'short_name' => 'Ideal',
-    'title' => 'Ideal Institute Vivek Vihar Admission 2026 | BBA, Law, BCA, LLM Courses & Cutoff – IPU',
-    'meta_desc' => 'Ideal Institute Vivek Vihar Delhi IPU admission 2026. BBA, BA-LLB, BCA, LLM courses. Cutoff 68-76. Placements 3-6 LPA. Call 9899991342.',
-    'og_title' => 'Ideal Institute Admission 2026 – IPU BBA, Law, BCA Courses & Placements',
-    'og_desc' => 'Complete guide to Ideal Institute of Management and Technology admission under IPU. BBA, Law, BCA, LLM courses in East Delhi.',
+    'title' => 'Ideal Institute Delhi Admission 2027 | BBA, BCA Cutoff & Fees – IPU',
+    'meta_desc' => 'Ideal Institute Karkardooma, Delhi admission 2027 under IPU: BBA 120 seats and BCA 90 seats, with fees, closing ranks and process. Call 9899991342.',
+    'og_title' => 'Ideal Institute Delhi Admission 2027 | BBA, BCA Cutoff & Fees – IPU',
+    'og_desc' => 'Ideal Institute Karkardooma, Delhi admission 2027 under IPU: BBA 120 seats and BCA 90 seats, with fees, closing ranks and process. Call 9899991342.',
     'address' => '16X Karkardooma, Vivek Vihar, Delhi-110092',
     'founded' => '',
     'accreditation' => 'AICTE Approved',
@@ -73,9 +73,9 @@ $college_data = [
         ['question' => 'Where is Ideal Institute located?', 'answer' => 'Ideal Institute is at 16X Karkardooma, Vivek Vihar, Delhi-110092, in East Delhi. It is well-connected to Anand Vihar ISBT and the Delhi Metro network. Call 9899991342 for campus visit details.'],
     ],
     'related_pages' => [
-        ['title' => 'CPJ College Admission 2026', 'url' => '/cpj-admission.php', 'desc' => 'Explore CPJ College for Law and BBA in Narela, Delhi'],
-        ['title' => 'IPU BBA Admission 2026', 'url' => '/comprehensive-guide-to-bba-colleges-under-ip-university-top-10-institutions.php', 'desc' => 'Complete guide to BBA admission process at IP University'],
-        ['title' => 'IPU Law Admission 2026', 'url' => '/IPU-Law-Admission.php', 'desc' => 'Guide to BA-LLB and BBA-LLB admission under GGSIPU'],
+        ['title' => 'CPJ College Admission 2027', 'url' => '/cpj-admission.php', 'desc' => 'Explore CPJ College for Law and BBA in Narela, Delhi'],
+        ['title' => 'IPU BBA Admission 2027', 'url' => '/comprehensive-guide-to-bba-colleges-under-ip-university-top-10-institutions.php', 'desc' => 'Complete guide to BBA admission process at IP University'],
+        ['title' => 'IPU Law Admission 2027', 'url' => '/IPU-Law-Admission.php', 'desc' => 'Guide to BA-LLB and BBA-LLB admission under GGSIPU'],
     ],
 ];
 include 'include/templates/college-page-template.php';

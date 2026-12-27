@@ -6,9 +6,9 @@ include_once("include/form-handler.php");
 ?>
 
 <!-- SEO META -->
-<title>IPU Law (3-Year) Admission 2026 — Programme Code 238 Eligibility, Fees, IPU CET</title>
+<title>IPU Law (3-Year) Admission 2027 | LLB Code 238, Fees, IPU CET</title>
 
-<meta name="description" content="GGSIPU Law (3-Year) admission 2026 — Programme Code 238 via IPU CET. Graduation in any discipline + 50%, USLLS Rs.1,45,200 tuition, top colleges. Free guidance: 9899991342.">
+<meta name="description" content="IPU 3-year LLB admission 2027 (Programme Code 238) via IPU CET: graduation with 50%, USLLS tuition Rs. 1,45,200 (2026-27), colleges. Call 9899991342.">
 
 <meta name="robots" content="index, follow">
 <link rel="canonical" href="https://ipu.co.in/law-3-year-admission-ipu.php" />
@@ -20,7 +20,7 @@ include_once("include/form-handler.php");
 <?php include_once("include/base-nav.php"); ?>
 
 <?php
-$hero_h1 = 'IPU Law (3-Year) Admission 2026 — Programme Code 238 Guide';
+$hero_h1 = 'IPU Law (3-Year) Admission 2027 — Programme Code 238 Guide';
 $hero_show_form = false;
 $hero_breadcrumbs = [['Home', 'https://ipu.co.in/'], ['Admissions', 'ipu-admission-guide.php'], ['Law (3-Year) Admission', '']];
 $hero_show_enquire = true;
@@ -33,6 +33,7 @@ include __DIR__ . '/include/components/page-hero.php';
   <div class="ipu-body__intro">
 <?php webp_img('assets/images/IPU-Law-Admission-2025.jpg', 'IPU Law (3-Year) Admission - Programme Code 238 - graduate-entry LLB at GGSIPU', 'main-img', false, ['fetchpriority'=>'high','decoding'=>'async']); ?>
 
+<?php require_once __DIR__ . '/include/components/official-tables.php'; off_session_note(''); ?>
 <!-- AI Summary -->
 <section id="ai-summary" style="display:none">
 <p>The Law (3-Year) Programme at GGSIPU (<strong>Programme Code 238</strong>) is a 3-year LLB course for candidates who have already completed graduation. Per the GGSIPU UG Admission Brochure 2026-27 (Chapter 2, Sr. No. 35, page 63), admission is conducted exclusively through the <strong>GGSIPU Common Entrance Test (CET)</strong> — CUET is NOT accepted for this programme, and there is no National Level Test pathway. Eligibility: graduation in any discipline with <strong>50% marks</strong> from a recognized University, with reserved-category relaxation per the brochure. CET pattern: Language &amp; Comprehension 25% + General Knowledge &amp; Current Affairs 25% + Basic Understanding of Law and Legal Reasoning 50%. USLLS USS tuition for 2026-27 is <strong>Rs. 1,45,200 per annum</strong> (Year 1 total Rs. 1,80,700 incl. university charges and one-time alumni/security per Chapter 14). Affiliated colleges follow the 6th SFRC notification F.No. DHE.18(1)/6th SFRC/2023/3205-15 dated 14th July 2025. BCI bar applies: Open School candidates without basic qualification are not eligible (BCI Letter BCI:D:1823/2010 dated 31.11.2010). Helpline 9899991342 for free admission guidance.</p>
@@ -203,7 +204,7 @@ include 'include/components/faq-section.php';
 
 <?php
 $related_pages = [
-    ['title' => 'IPU Law Admission 2026 (Integrated)', 'url' => '/IPU-Law-Admission.php', 'desc' => '5-year BA-LLB / BBA-LLB admission guide via CLAT'],
+    ['title' => 'IPU Law Admission 2027 (Integrated)', 'url' => '/IPU-Law-Admission.php', 'desc' => '5-year BA-LLB / BBA-LLB admission guide via CLAT'],
     ['title' => 'CUET Law Admission (Code 121)', 'url' => '/cuet-law-admission-ipu.php', 'desc' => 'CUET vacant-seat round for 5-year Integrated Law'],
     ['title' => 'BBA-LLB Comprehensive Guide', 'url' => '/comprehensive-guide-to-bballb-admission-in-ip-university.php', 'desc' => 'BBA-LLB programme details, top colleges, fees'],
     ['title' => 'Top Law Colleges IPU', 'url' => '/top-law-colleges-ipu.php', 'desc' => 'Comparison of all IPU-affiliated Law colleges'],
@@ -249,7 +250,7 @@ include 'include/components/related-pages.php';
 {
 "@context":"https://schema.org",
 "@type":"Article",
-"headline":"IPU Law (3-Year) Admission 2026 — Programme Code 238 Eligibility, Fees, IPU CET",
+"headline":"IPU Law (3-Year) Admission 2027 | LLB Code 238, Fees, IPU CET",
 "datePublished":"2026-05-06",
 "dateModified":"2026-05-06",
 "publisher":{"@type":"Organization","name":"ipu.co.in"},

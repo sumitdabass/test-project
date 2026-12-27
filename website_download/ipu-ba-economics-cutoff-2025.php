@@ -1,28 +1,28 @@
 <?php session_cache_limiter('public'); session_cache_expire(30); session_start(); ob_start(); include_once("include/form-handler.php"); ?>
 <?php include_once("include/base-head.php"); ?>
-<title>IPU BA Economics Cutoff 2025 | CUET Score & Admission Analysis</title>
-<meta name="description" content="IPU BA Economics cutoff 2025 – CUET percentile & score-based cutoff for MSI, VIPS, MAIMS. Round 1 & Round 3 analysis. Call 9899991342 for free rank analysis.">
+<title>IPU BA Economics Cutoff 2026: CET Ranks for 2027 Admission</title>
+<meta name="description" content="IPU BA Economics cutoff 2026: closing CET ranks for USHSS, MAIMS, VIPS-TC and JIMS Rohini, to plan 2027 admission. Call 9899991342.">
 <meta name="keywords" content="ipu ba economics cutoff, ipu ba eco cutoff, ipu ba economics cutoff 2025, ggsipu ba economics closing score, ba economics colleges in ipu">
 <link rel="canonical" href="https://ipu.co.in/ipu-ba-economics-cutoff-2025.php">
 
 <!-- Open Graph -->
-<meta property="og:title" content="IPU BA Economics Cutoff 2025 – CUET Score & Admission Analysis">
-<meta property="og:description" content="Round-wise BA Economics cutoff for top IPU colleges. CUET percentile ranges for MSI, VIPS, MAIMS.">
+<meta property="og:title" content="IPU BA Economics Cutoff 2026: CET Ranks for 2027 Admission">
+<meta property="og:description" content="IPU BA Economics cutoff 2026: closing CET ranks for USHSS, MAIMS, VIPS-TC and JIMS Rohini, to plan 2027 admission. Call 9899991342.">
 <meta property="og:url" content="https://ipu.co.in/ipu-ba-economics-cutoff-2025.php">
 <meta property="og:type" content="article">
 <meta property="og:site_name" content="IPU Admission Guide">
 
 <!-- Twitter Card -->
 <meta name="twitter:card" content="summary_large_image">
-<meta name="twitter:title" content="IPU BA Economics Cutoff 2025 – CUET Score & Admission Analysis">
-<meta name="twitter:description" content="Round-wise BA Economics cutoff for top IPU colleges including MSI, VIPS, MAIMS.">
+<meta name="twitter:title" content="IPU BA Economics Cutoff 2026: CET Ranks for 2027 Admission">
+<meta name="twitter:description" content="IPU BA Economics cutoff 2026: closing CET ranks for USHSS, MAIMS, VIPS-TC and JIMS Rohini, to plan 2027 admission. Call 9899991342.">
 
 <!-- Article Schema -->
 <script type="application/ld+json">
 {
   "@context": "https://schema.org",
   "@type": "Article",
-  "headline": "IPU BA Economics Cutoff 2025 – CUET Score & Round-wise Analysis",
+  "headline": "IPU BA Economics Cutoff 2026: CET Ranks for 2027 Admission",
   "description": "College-wise BA Economics cutoff analysis for GGSIPU 2025 based on CUET percentile scores.",
   "author": {"@type": "Organization", "name": "IPU Admission Guide"},
   "publisher": {"@type": "Organization", "name": "IPU Admission Guide", "url": "https://ipu.co.in"},
@@ -50,9 +50,9 @@
 
 <!-- Hero -->
 <?php
-$hero_h1 = "IPU BA Economics Cutoff 2025 – CUET Score & Round-wise Analysis";
+$hero_h1 = "IPU BA Economics Cutoff 2026 – CET Ranks for 2027 Admission";
 $hero_intro = "College-wise CUET percentile cutoffs for BA Economics colleges under GGSIPU";
-$hero_breadcrumbs = [['Home', '/'], ['Cutoff Analysis', '/ipu-cutoff-analysis.php'], ['BA Economics Cutoff 2025', '']];
+$hero_breadcrumbs = [['Home', '/'], ['Cutoff Analysis', '/ipu-cutoff-analysis.php'], ['BA Economics Cutoff 2026', '']];
 $breadcrumbs = $hero_breadcrumbs;
 include 'include/components/breadcrumb-schema.php';   // hero-banner.php used to emit this; the guard skips it if already emitted
 $hero_show_form = false;

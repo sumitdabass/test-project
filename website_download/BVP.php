@@ -8,9 +8,9 @@ include_once("include/base-head.php");
 include_once("include/form-handler.php");
 ?>
 
-<title>BVP College Delhi 2026 | B.Tech Admission, Fees & Placements – IPU</title>
+<title>BVP College Delhi 2027 | B.Tech Admission, Fees &amp; Placements – IPU</title>
 
-<meta name="description" content="BVP (Bharati Vidyapeeth) Paschim Vihar – B.Tech CSE, IT, ECE, BJMC, MCA. JEE Main cutoff, fees & placements at IPU college. Call 9899991342 for free help.">
+<meta name="description" content="BVP (Bharati Vidyapeeth, BVCOE) Paschim Vihar admission 2027: 960 B.Tech seats, fees, JEE Main closing ranks and process under IPU. Call 9899991342.">
 
 <!-- Canonical URL -->
 <link rel="canonical" href="https://ipu.co.in/BVP.php">
@@ -18,8 +18,8 @@ include_once("include/form-handler.php");
 <!-- Open Graph Tags -->
 <meta property="og:type" content="article">
 <meta property="og:url" content="https://ipu.co.in/BVP.php">
-<meta property="og:title" content="Bharati Vidyapeeth's College of Engineering - B.Tech Admission Guide">
-<meta property="og:description" content="Complete guide to Bharati Vidyapeeth's College of Engineering (BVP), Paschim Vihar — affiliated with GGSIPU (Sr. No. 11 in UG Brochure 2026-27 Ch 13). B.Tech programs, placements, admission process and counselling support.">
+<meta property="og:title" content="BVP College Delhi 2027 | B.Tech Admission, Fees &amp; Placements – IPU">
+<meta property="og:description" content="BVP (Bharati Vidyapeeth, BVCOE) Paschim Vihar admission 2027: 960 B.Tech seats, fees, JEE Main closing ranks and process under IPU. Call 9899991342.">
 <meta property="og:image" content="https://ipu.co.in/assets/images/IP-University-b-tech-admission.jpg">
 
 <?php

@@ -1,27 +1,27 @@
 <?php session_cache_limiter('public'); session_cache_expire(30); session_start(); ob_start(); include_once("include/form-handler.php"); ?>
 <?php include_once("include/base-head.php"); ?>
-<title>USICT Admission 2026: B.Tech Courses, Cutoff & Placements</title>
-<meta name="description" content="USICT Dwarka (University School of ICT) – B.Tech CSE, IT, ECE at IPU campus. JEE Main cutoff, fees & placements. Call 9899991342 for guidance.">
+<title>USICT Admission 2027: B.Tech Courses, Cutoff &amp; Placements</title>
+<meta name="description" content="USICT Dwarka admission 2027: 540 B.Tech seats and MCA at the IPU campus. Fees, JEE Main closing ranks and process. Call 9899991342.">
 <link rel="canonical" href="https://ipu.co.in/usict-admission.php">
 
 <!-- Open Graph -->
-<meta property="og:title" content="USICT Admission 2026 – IPU B.Tech Courses & Placements">
-<meta property="og:description" content="Complete guide to USICT IPU admission 2026. Courses, cutoffs, placements and campus details.">
+<meta property="og:title" content="USICT Admission 2027: B.Tech Courses, Cutoff &amp; Placements">
+<meta property="og:description" content="USICT Dwarka admission 2027: 540 B.Tech seats and MCA at the IPU campus. Fees, JEE Main closing ranks and process. Call 9899991342.">
 <meta property="og:url" content="https://ipu.co.in/usict-admission.php">
 <meta property="og:type" content="article">
 <meta property="og:site_name" content="IPU Admission Guide">
 
 <!-- Twitter Card -->
 <meta name="twitter:card" content="summary_large_image">
-<meta name="twitter:title" content="USICT Admission 2026 – IPU B.Tech Courses & Placements">
-<meta name="twitter:description" content="Complete guide to USICT IPU admission 2026. Courses, cutoffs, placements and campus details.">
+<meta name="twitter:title" content="USICT Admission 2027: B.Tech Courses, Cutoff &amp; Placements">
+<meta name="twitter:description" content="USICT Dwarka admission 2027: 540 B.Tech seats and MCA at the IPU campus. Fees, JEE Main closing ranks and process. Call 9899991342.">
 
 <!-- Article Schema -->
 <script type="application/ld+json">
 {
   "@context": "https://schema.org",
   "@type": "Article",
-  "headline": "USICT Admission 2026 – IPU B.Tech Courses & Placements",
+  "headline": "USICT Admission 2027: B.Tech Courses, Cutoff & Placements",
   "description": "USICT, Dwarka: B.Tech seats, fees and 2026 JEE Main cutoff at the GGSIPU campus.",
   "author": {"@type": "Organization", "name": "IPU Admission Guide"},
   "publisher": {"@type": "Organization", "name": "IPU Admission Guide", "url": "https://ipu.co.in"},
@@ -56,7 +56,7 @@ include 'include/components/breadcrumb-schema.php';
 
 <!-- Hero -->
 <?php
-$hero_h1 = "USICT Admission 2026 – Courses, Cutoff & Placements";
+$hero_h1 = "USICT Admission 2027 – Courses, Cutoff &amp; Placements";
 $hero_breadcrumbs = [['Home', '/'], ['Admissions', '/ipu-admission-guide.php'], ['USICT Admission', '']];
 $breadcrumbs = $hero_breadcrumbs;
 include 'include/components/breadcrumb-schema.php';   // hero-banner.php used to emit this; the guard skips it if already emitted

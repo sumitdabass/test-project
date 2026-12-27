@@ -1,27 +1,27 @@
 <?php session_cache_limiter('public'); session_cache_expire(30); session_start(); ob_start(); include_once("include/form-handler.php"); ?>
 <?php include_once("include/base-head.php"); ?>
-<title>Best B.Tech Colleges in Delhi 2026 | Top 10 IPU Engineering Colleges</title>
-<meta name="description" content="Top B.Tech colleges in Delhi under IPU – USICT, MAIT, MSIT, BPIT, BVP ranked by cutoff, placement & fees. Free admission help – call 9899991342.">
+<title>Best B.Tech Colleges in Delhi 2027 | Top 10 IPU Engineering Colleges</title>
+<meta name="description" content="Top B.Tech colleges in Delhi under IPU for 2027: USICT, MAIT, MSIT, BVP and BPIT by 2026 closing rank, seats and fees. Call 9899991342.">
 <link rel="canonical" href="https://ipu.co.in/top-btech-colleges-delhi.php">
 
 <!-- Open Graph -->
-<meta property="og:title" content="Top B.Tech Colleges in Delhi 2026 – IPU Rankings & Fees">
-<meta property="og:description" content="Compare the best B.Tech colleges in Delhi under IPU. MAIT, MSIT, BPIT, USICT cutoffs and placements.">
+<meta property="og:title" content="Best B.Tech Colleges in Delhi 2027 | Top 10 IPU Engineering Colleges">
+<meta property="og:description" content="Top B.Tech colleges in Delhi under IPU for 2027: USICT, MAIT, MSIT, BVP and BPIT by 2026 closing rank, seats and fees. Call 9899991342.">
 <meta property="og:url" content="https://ipu.co.in/top-btech-colleges-delhi.php">
 <meta property="og:type" content="article">
 <meta property="og:site_name" content="IPU Admission Guide">
 
 <!-- Twitter Card -->
 <meta name="twitter:card" content="summary_large_image">
-<meta name="twitter:title" content="Top B.Tech Colleges in Delhi 2026 – IPU Rankings & Fees">
-<meta name="twitter:description" content="Compare the best B.Tech colleges in Delhi under IPU. MAIT, MSIT, BPIT, USICT cutoffs and placements.">
+<meta name="twitter:title" content="Best B.Tech Colleges in Delhi 2027 | Top 10 IPU Engineering Colleges">
+<meta name="twitter:description" content="Top B.Tech colleges in Delhi under IPU for 2027: USICT, MAIT, MSIT, BVP and BPIT by 2026 closing rank, seats and fees. Call 9899991342.">
 
 <!-- Article Schema -->
 <script type="application/ld+json">
 {
   "@context": "https://schema.org",
   "@type": "Article",
-  "headline": "Top B.Tech Colleges in Delhi 2026 – IPU Rankings & Fees",
+  "headline": "Best B.Tech Colleges in Delhi 2027 | Top 10 IPU Engineering Colleges",
   "description": "Ranking and comparison of top B.Tech colleges in Delhi under GGSIPU including MAIT, MSIT, BPIT, BVP, USICT and GTBIT.",
   "author": {"@type": "Organization", "name": "IPU Admission Guide"},
   "publisher": {"@type": "Organization", "name": "IPU Admission Guide", "url": "https://ipu.co.in"},
@@ -36,7 +36,7 @@
 
 <!-- Hero -->
 <?php
-$hero_h1 = "Top B.Tech Colleges in Delhi 2026 – IPU Rankings";
+$hero_h1 = "Top B.Tech Colleges in Delhi 2027 – IPU Rankings";
 $hero_breadcrumbs = [['Home', '/'], ['Admissions', '/ipu-admission-guide.php'], ['Top B.Tech Colleges Delhi', '']];
 $breadcrumbs = $hero_breadcrumbs;
 include 'include/components/breadcrumb-schema.php';   // hero-banner.php used to emit this; the guard skips it if already emitted
@@ -54,7 +54,7 @@ $pf = [
   'answer'  => 'By 2026 closing rank, the top IP University (GGSIPU) engineering colleges in Delhi are USICT, MAIT, MSIT, BVCOE (BVP) and BPIT. For CSE, USICT closed at JEE Main rank 60,416, MAIT at 97,331 and MSIT at 1,30,100 for Delhi general students in round 3. MSIT has the lowest tuition of the five, Rs. 1,23,600 a year.',
   'intro'   => '<p>This page compares colleges under IP University. For eligibility, dates and the full list, see <a href="/IPU-B-Tech-admission-2026.php">B.Tech admission in IP University</a>.</p>',
   'sections' => [
-    ['list', 'Top 10', 'Top 10 IPU B.Tech colleges in Delhi by CSE cutoff', function () { off_top('btech', 'btech', 'Computer Science & Engineering (CSE)', 'JEE Main rank'); }],
+    ['list', 'Top 10', 'Top 10 IPU B.Tech colleges in Delhi by CSE cutoff', function () { off_session_note('jee'); off_top('btech', 'btech', 'Computer Science & Engineering (CSE)', 'JEE Main rank'); }],
     ['strip', 'Which of these can you get?', 'Tell us your JEE Main rank and category, and we will check it against the 2026 list', 'Call about B.Tech colleges'],
     ['choose', 'How to choose', 'How to choose from this list', '<ul>
 <li><strong>University\'s own school:</strong> <a href="/usict-admission.php">USICT</a>. It has no management quota.</li>

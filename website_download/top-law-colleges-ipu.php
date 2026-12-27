@@ -1,29 +1,29 @@
 <?php session_cache_limiter('public'); session_cache_expire(30); session_start(); ob_start(); include_once("include/form-handler.php"); ?>
 <?php include_once("include/base-head.php"); ?>
-<title>Top 10 Law Colleges in IPU 2026 | BA LLB Fees, CLAT Cutoff, Placements</title>
-<meta name="description" content="Top 10 Law colleges under IP University 2026: USLLS, VIPS, MAIMS, CPJ, DME, Fairfield, Ideal. BA LLB fees Rs.1.45L, CLAT cutoff, placements. Call 9899991342.">
+<title>Top 10 Law Colleges in IPU 2027 | BA LLB Fees, CLAT Cutoff</title>
+<meta name="description" content="Top 10 law colleges under IP University for 2027: USLLS, VIPS, MAIMS, GIBS, CPJ, DME and Fairfield. BA LLB fees and CLAT cutoff. Call 9899991342.">
 <meta name="keywords" content="top law colleges IPU, best law colleges GGSIPU, USLLS Dwarka, VIPS law, BA LLB IPU, BBA LLB IPU, CLAT cutoff IPU, IPU law admission 2026">
 <link rel="canonical" href="https://ipu.co.in/top-law-colleges-ipu.php">
 <meta name="robots" content="index, follow">
 
 <!-- Open Graph -->
-<meta property="og:title" content="Top 10 Law Colleges in IPU 2026 – BA LLB Fees, CLAT Cutoff & Placements">
-<meta property="og:description" content="Compare the top 10 Law colleges under IP University. USLLS, VIPS, MAIMS, CPJ, DME ranked by placements, fees and CLAT cutoff.">
+<meta property="og:title" content="Top 10 Law Colleges in IPU 2027 | BA LLB Fees, CLAT Cutoff">
+<meta property="og:description" content="Top 10 law colleges under IP University for 2027: USLLS, VIPS, MAIMS, GIBS, CPJ, DME and Fairfield. BA LLB fees and CLAT cutoff. Call 9899991342.">
 <meta property="og:url" content="https://ipu.co.in/top-law-colleges-ipu.php">
 <meta property="og:type" content="article">
 <meta property="og:site_name" content="IPU Admission Guide">
 
 <!-- Twitter Card -->
 <meta name="twitter:card" content="summary_large_image">
-<meta name="twitter:title" content="Top 10 Law Colleges in IPU 2026 – BA LLB Fees, CLAT Cutoff & Placements">
-<meta name="twitter:description" content="Compare the top 10 Law colleges under IP University. USLLS, VIPS, MAIMS, CPJ, DME ranked by placements, fees and CLAT cutoff.">
+<meta name="twitter:title" content="Top 10 Law Colleges in IPU 2027 | BA LLB Fees, CLAT Cutoff">
+<meta name="twitter:description" content="Top 10 law colleges under IP University for 2027: USLLS, VIPS, MAIMS, GIBS, CPJ, DME and Fairfield. BA LLB fees and CLAT cutoff. Call 9899991342.">
 
 <!-- Article Schema -->
 <script type="application/ld+json">
 {
   "@context": "https://schema.org",
   "@type": "Article",
-  "headline": "Top 10 Law Colleges in IPU 2026 – BA LLB Fees, CLAT Cutoff & Placements",
+  "headline": "Top 10 Law Colleges in IPU 2027 | BA LLB Fees, CLAT Cutoff",
   "description": "Ranking and comparison of top 10 law colleges under Guru Gobind Singh Indraprastha University (GGSIPU) offering BA LLB, BBA LLB, LLB 3-year and LLM programmes with CLAT cutoffs, fees and placement data.",
   "author": {"@type": "Organization", "name": "IPU Admission Guide"},
   "publisher": {"@type": "Organization", "name": "IPU Admission Guide", "url": "https://ipu.co.in"},
@@ -38,7 +38,7 @@
 {
   "@context": "https://schema.org",
   "@type": "ItemList",
-  "name": "Top 10 Law Colleges in IPU 2026",
+  "name": "Top 10 Law Colleges in IPU 2027",
   "description": "Ranking of the top 10 law colleges under IP University (GGSIPU) for BA LLB, BBA LLB and LLM programmes in 2026.",
   "itemListOrder": "https://schema.org/ItemListOrderAscending",
   "numberOfItems": 10,
@@ -61,7 +61,7 @@
 $breadcrumbs = [
   ['Home', '/'],
   ['Admissions', '/ipu-admission-guide.php'],
-  ['Top Law Colleges IPU 2026', '']
+  ['Top Law Colleges IPU 2027', '']
 ];
 include 'include/components/breadcrumb-schema.php';
 ?>
@@ -93,7 +93,7 @@ include 'include/components/breadcrumb-schema.php';
 
 <!-- Hero -->
 <?php
-$hero_title = "Top 10 Law Colleges in IPU 2026 – Ranking & Fees";
+$hero_title = "Top 10 Law Colleges in IPU 2027 – Ranking &amp; Fees";
 $hero_breadcrumbs = [['Home', '/'], ['Admissions', '/ipu-admission-guide.php'], ['Top Law Colleges IPU', '']];
 $hero_compact = true;
 include 'include/components/hero-banner.php';
@@ -105,6 +105,7 @@ include 'include/components/hero-banner.php';
 <div class="row">
 <div class="col-lg-8">
 
+<?php require_once __DIR__ . '/include/components/official-tables.php'; off_session_note('clat'); ?>
   <!-- AI Summary -->
   <section id="ai-summary" class="ai-summary-box">
     <p class="label">AI Summary</p>
@@ -299,7 +300,7 @@ include 'include/components/faq-section.php';
 <!-- Related Pages -->
 <?php
 $related_pages = [
-  ['title' => 'IPU Law Admission 2026', 'url' => '/IPU-Law-Admission.php', 'desc' => 'Complete law admission guide with CLAT eligibility and dates'],
+  ['title' => 'IPU Law Admission 2027', 'url' => '/IPU-Law-Admission.php', 'desc' => 'Complete law admission guide with CLAT eligibility and dates'],
   ['title' => 'USLLS Dwarka Admission Guide', 'url' => '/usls-admission.php', 'desc' => 'Detailed guide for USLLS BA LLB and LLM programmes'],
   ['title' => 'VIPS Pitampura Law', 'url' => '/vips-admission.php', 'desc' => 'VIPS Pitampura law programme admission and fees'],
   ['title' => 'IPU BA LLB Admission', 'url' => '/ultimate-guide-to-ballb-admission-in-ip-university.php', 'desc' => '5-year integrated BA LLB admission under IPU'],

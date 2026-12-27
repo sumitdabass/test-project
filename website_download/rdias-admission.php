@@ -4,10 +4,10 @@ $college_data = [
     'slug' => 'rdias-admission',
     'name' => 'Rukmini Devi Institute of Advanced Studies',
     'short_name' => 'RDIAS',
-    'title' => 'RDIAS Rohini Admission 2026 | BBA & B.Com Courses, Cutoff, Fees & Placements – IPU',
-    'meta_desc' => 'RDIAS Rohini Delhi BBA admission 2026 under IPU. 360 BBA seats, B.Com 60 seats. Cutoff 72-80. Placements 4-7 LPA. Call 9899991342.',
-    'og_title' => 'RDIAS Admission 2026 – IPU BBA & B.Com Courses, Cutoff & Placements',
-    'og_desc' => 'Complete guide to Rukmini Devi Institute of Advanced Studies admission under IPU. BBA, B.Com courses, cutoffs and placements in Rohini, Delhi.',
+    'title' => 'RDIAS Rohini Admission 2027 | BBA & B.Com Cutoff, Fees – IPU',
+    'meta_desc' => 'RDIAS Rohini, Delhi admission 2027 under IPU: BBA 360 seats, MBA 180 and B.Com 120. Fees, closing ranks and process. Call 9899991342.',
+    'og_title' => 'RDIAS Rohini Admission 2027 | BBA & B.Com Cutoff, Fees – IPU',
+    'og_desc' => 'RDIAS Rohini, Delhi admission 2027 under IPU: BBA 360 seats, MBA 180 and B.Com 120. Fees, closing ranks and process. Call 9899991342.',
     'address' => '2A & 2B, Phase I, Madhuban Chowk, Rohini, Delhi-110085',
     'founded' => '',
     'accreditation' => 'AICTE Approved',
@@ -63,9 +63,9 @@ $college_data = [
         ['question' => 'How does RDIAS compare to JIMS for BBA under IPU?', 'answer' => 'Both RDIAS and JIMS Kalkaji are top BBA colleges under IPU. RDIAS has 360 BBA seats in Rohini while JIMS Kalkaji has 120 seats in South Delhi. RDIAS has a larger intake while JIMS may have slightly higher cutoffs. Call 9899991342 for a personalised comparison.'],
     ],
     'related_pages' => [
-        ['title' => 'GIBS Admission 2026', 'url' => '/gibs-admission.php', 'desc' => 'Explore Gitarattan International Business School for BBA in Rohini'],
-        ['title' => 'IPU BBA Admission 2026', 'url' => '/comprehensive-guide-to-bba-colleges-under-ip-university-top-10-institutions.php', 'desc' => 'Complete guide to BBA admission process at IP University'],
-        ['title' => 'IPU BBA Cutoff 2025', 'url' => '/ipu-bba-cutoff.php', 'desc' => 'Check BBA cutoff trends across all IPU colleges'],
+        ['title' => 'GIBS Admission 2027', 'url' => '/gibs-admission.php', 'desc' => 'Explore Gitarattan International Business School for BBA in Rohini'],
+        ['title' => 'IPU BBA Admission 2027', 'url' => '/comprehensive-guide-to-bba-colleges-under-ip-university-top-10-institutions.php', 'desc' => 'Complete guide to BBA admission process at IP University'],
+        ['title' => 'IPU BBA Cutoff 2026', 'url' => '/ipu-bba-cutoff.php', 'desc' => 'Check BBA cutoff trends across all IPU colleges'],
     ],
 ];
 include 'include/templates/college-page-template.php';

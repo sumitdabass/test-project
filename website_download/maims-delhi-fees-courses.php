@@ -1,28 +1,28 @@
 <?php session_cache_limiter('public'); session_cache_expire(30); session_start(); ob_start(); include_once("include/form-handler.php"); ?>
 <?php include_once("include/base-head.php"); ?>
-<title>MAIMS Rohini 2026: Fees, BBA Courses & Placements</title>
-<meta name="description" content="MAIMS Rohini (Maharaja Agrasen Institute of Management Studies) – full form, private/govt, BBA fees Rs.1.2L, cutoff & placements. Call 9899991342.">
+<title>MAIMS Rohini 2027: Fees, BBA Courses &amp; Placements</title>
+<meta name="description" content="MAIMS Rohini (Maharaja Agrasen Institute of Management Studies): full form, private or govt, BBA tuition Rs. 1,13,200, 2027 admission. Call 9899991342.">
 <meta name="keywords" content="maims, maims full form, maims full form in medical, maims bba fees, maims delhi, maims ipu, maims rohini, maims college, maims courses, maims mba fees, maims placement, maharaja agrasen college mba fees, maharaja agrasen business school, maharaja agrasen institute of management studies">
 <link rel="canonical" href="https://ipu.co.in/maims-delhi-fees-courses.php">
 
 <!-- Open Graph -->
-<meta property="og:title" content="MAIMS Rohini: Full Form, BBA Fees, Placements 2026">
-<meta property="og:description" content="MAIMS Maharaja Agrasen Institute of Management Studies Rohini – BBA, BCA, BA LLB fees, courses, placements & admission. Call 9899991342.">
+<meta property="og:title" content="MAIMS Rohini 2027: Fees, BBA Courses &amp; Placements">
+<meta property="og:description" content="MAIMS Rohini (Maharaja Agrasen Institute of Management Studies): full form, private or govt, BBA tuition Rs. 1,13,200, 2027 admission. Call 9899991342.">
 <meta property="og:url" content="https://ipu.co.in/maims-delhi-fees-courses.php">
 <meta property="og:type" content="article">
 <meta property="og:site_name" content="IPU Admission Guide">
 
 <!-- Twitter Card -->
 <meta name="twitter:card" content="summary_large_image">
-<meta name="twitter:title" content="MAIMS Rohini: Full Form, BBA Fees, Placements 2026">
-<meta name="twitter:description" content="MAIMS Maharaja Agrasen Institute of Management Studies Rohini – fees, courses & placements. Call 9899991342.">
+<meta name="twitter:title" content="MAIMS Rohini 2027: Fees, BBA Courses &amp; Placements">
+<meta name="twitter:description" content="MAIMS Rohini (Maharaja Agrasen Institute of Management Studies): full form, private or govt, BBA tuition Rs. 1,13,200, 2027 admission. Call 9899991342.">
 
 <!-- Article Schema -->
 <script type="application/ld+json">
 {
   "@context": "https://schema.org",
   "@type": "Article",
-  "headline": "MAIMS Rohini: Full Form, Fees, Courses & Placements 2026",
+  "headline": "MAIMS Rohini 2027: Fees, BBA Courses & Placements",
   "description": "Complete guide to Maharaja Agrasen Institute of Management Studies (MAIMS) Rohini Delhi – BBA, BCA, BA LLB, B.Com, MBA fees, courses and placements.",
   "author": {"@type": "Organization", "name": "IPU Admission Guide"},
   "publisher": {"@type": "Organization", "name": "IPU Admission Guide", "url": "https://ipu.co.in"},
@@ -42,7 +42,7 @@ include 'include/components/breadcrumb-schema.php';
 
 <!-- Hero -->
 <?php
-$hero_h1 = "MAIMS Rohini: Full Form, Fees, Courses & Placements 2026";
+$hero_h1 = "MAIMS Rohini: Full Form, Fees, Courses &amp; Placements 2027";
 $hero_intro = "Maharaja Agrasen Institute of Management Studies – Complete Guide";
 $hero_breadcrumbs = [['Home', '/'], ['Colleges', '/college-admission-delhi.php'], ['MAIMS Rohini', '']];
 $breadcrumbs = $hero_breadcrumbs;

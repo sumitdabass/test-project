@@ -6,9 +6,9 @@ include_once("include/form-handler.php");
 ?>
 
 <!-- SEO META -->
-<title>IPU CET 2026 – Exam Date, Admit Card Download, Syllabus & Pattern</title>
+<title>IPU CET 2027 – Exam Date Updates, Admit Card, Syllabus &amp; Pattern</title>
 
-<meta name="description" content="IPU CET 2026 exam dates, admit card download link, syllabus, exam pattern for B.Tech, BBA, BCA, BJMC, LLM & MBA. Registration last date & result info.">
+<meta name="description" content="IPU CET 2027: exam dates are not out yet. See the 2026 schedule, admit card steps, syllabus, exam pattern and CET-based courses. Call 9899991342.">
 
 <meta name="keywords" content="IPU CET 2026, IPU CET Courses, BBA CET IPU, BCA CET IPU, BJMC CET IPU, IPU CET Admit Card">
 
@@ -31,7 +31,7 @@ include_once("include/form-handler.php");
 <!-- ================= BANNER ================= -->
 
 <?php
-$hero_h1 = 'IPU CET 2026 – Exam Date, Admit Card &amp; CET-Based Courses';
+$hero_h1 = 'IPU CET 2027 – Exam Date, Admit Card &amp; CET-Based Courses';
 $hero_intro = 'BBA • BCA • B.Com • BJMC | Application • Result • Counselling';
 $hero_show_form = false;
 $hero_show_enquire = true;
@@ -48,6 +48,7 @@ include __DIR__ . '/include/components/page-hero.php';
 
 <!-- ================= WHAT IS CET ================= -->
 
+<?php require_once __DIR__ . '/include/components/official-tables.php'; off_session_note('cet'); ?>
 <h2>What is IPU CET?</h2>
 
 <p>
@@ -240,8 +241,8 @@ Call <a href="tel:+919899991342">9899991342</a> for admission guidance.
 
 <?php
 $related_pages = [
-    ['title' => 'IPU Admission Guide 2026', 'url' => '/ipu-admission-guide.php', 'desc' => 'Complete guide to all IPU courses, eligibility & admission process'],
-    ['title' => 'IPU Cutoff Analysis 2025', 'url' => '/ipu-cutoff-analysis.php', 'desc' => 'Course-wise GGSIPU cutoff data for B.Tech, BBA, Law, MBA & more'],
+    ['title' => 'IPU Admission Guide 2027', 'url' => '/ipu-admission-guide.php', 'desc' => 'Complete guide to all IPU courses, eligibility & admission process'],
+    ['title' => 'IPU Cutoff Analysis 2026', 'url' => '/ipu-cutoff-analysis.php', 'desc' => 'Course-wise GGSIPU cutoff data for B.Tech, BBA, Law, MBA & more'],
     ['title' => 'IPU Helpline – Call 9899991342', 'url' => '/ipu-helpline-contact-number.php', 'desc' => 'Free admission guidance from our expert team. Mon-Sat 9AM-7PM'],
 ];
 include 'include/components/related-pages.php';

@@ -1,27 +1,27 @@
 <?php session_cache_limiter('public'); session_cache_expire(30); session_start(); ob_start(); include_once("include/form-handler.php"); ?>
 <?php include_once("include/base-head.php"); ?>
-<title>IPU MCA Admission 2026 | Programme Code 105, NIMCET, USICT Fee Rs.1.45L/yr</title>
-<meta name="description" content="IPU MCA 2026 (Programme Code 105) via NIMCET → CET → CUET#. USICT USS tuition Rs.1,45,200/yr per PG Brochure Ch 14. VIPS/JIMS/Tecnia. Call 9899991342.">
+<title>IPU MCA Admission 2027 | Programme Code 105, NIMCET, Fees, Colleges</title>
+<meta name="description" content="IPU MCA admission 2027 (Programme Code 105): NIMCET, then CET, then CUET PG. USICT tuition Rs. 1,45,200 (2026-27) and colleges. Call 9899991342.">
 <link rel="canonical" href="https://ipu.co.in/mca-admission-ipu.php">
 
 <!-- Open Graph -->
-<meta property="og:title" content="IPU MCA Admission 2026 | NIMCET Eligibility, Fees, Top Colleges Guide">
-<meta property="og:description" content="IP University MCA 2026 via NIMCET/CET PG – eligibility, fees Rs.1.3L, top colleges (USICT/VIPS/JIMS/Tecnia). 12+ colleges. Call 9899991342.">
+<meta property="og:title" content="IPU MCA Admission 2027 | Programme Code 105, NIMCET, Fees, Colleges">
+<meta property="og:description" content="IPU MCA admission 2027 (Programme Code 105): NIMCET, then CET, then CUET PG. USICT tuition Rs. 1,45,200 (2026-27) and colleges. Call 9899991342.">
 <meta property="og:url" content="https://ipu.co.in/mca-admission-ipu.php">
 <meta property="og:type" content="article">
 <meta property="og:site_name" content="IPU Admission Guide">
 
 <!-- Twitter Card -->
 <meta name="twitter:card" content="summary_large_image">
-<meta name="twitter:title" content="IPU MCA Admission 2026 | NIMCET Eligibility, Fees, Top Colleges Guide">
-<meta name="twitter:description" content="IP University MCA 2026 via NIMCET/CET PG – eligibility, fees Rs.1.3L, top colleges (USICT/VIPS/JIMS/Tecnia). 12+ colleges. Call 9899991342.">
+<meta name="twitter:title" content="IPU MCA Admission 2027 | Programme Code 105, NIMCET, Fees, Colleges">
+<meta name="twitter:description" content="IPU MCA admission 2027 (Programme Code 105): NIMCET, then CET, then CUET PG. USICT tuition Rs. 1,45,200 (2026-27) and colleges. Call 9899991342.">
 
 <!-- Article Schema -->
 <script type="application/ld+json">
 {
   "@context": "https://schema.org",
   "@type": "Article",
-  "headline": "MCA Admission 2026 IP University (GGSIPU) | Eligibility, Fees, Top Colleges",
+  "headline": "IPU MCA Admission 2027 | Programme Code 105, NIMCET, Fees, Colleges",
   "description": "Complete guide to MCA admission at Guru Gobind Singh Indraprastha University 2026 including Programme Code 105 eligibility, NIMCET/CET entrance, top colleges and fee structure.",
   "author": {"@type": "Organization", "name": "IPU Admission Guide"},
   "publisher": {"@type": "Organization", "name": "IPU Admission Guide", "url": "https://ipu.co.in"},
@@ -55,7 +55,7 @@ include 'include/components/breadcrumb-schema.php';
 
 <!-- Hero -->
 <?php
-$hero_h1 = "MCA Admission IPU 2026 (Programme Code 105)";
+$hero_h1 = "MCA Admission IPU 2027 (Programme Code 105)";
 $hero_breadcrumbs = [['Home', '/'], ['Admissions', '/ipu-admission-guide.php'], ['MCA Admission', '']];
 $breadcrumbs = $hero_breadcrumbs;
 include 'include/components/breadcrumb-schema.php';   // hero-banner.php used to emit this; the guard skips it if already emitted
@@ -69,6 +69,7 @@ include __DIR__ . '/include/components/page-hero.php';
 <div class="ipu-body">
 
   <div class="ipu-body__intro">
+<?php require_once __DIR__ . '/include/components/official-tables.php'; off_session_note(''); ?>
   <!-- AI Summary -->
   <section id="ai-summary" style="background:#f0f7ff;border-left:4px solid #1a3a9c;padding:20px 24px;border-radius:0 8px 8px 0;margin-bottom:32px">
     <p style="font-weight:700;color:#0d1b6e;margin-bottom:8px">AI Summary</p>
@@ -234,8 +235,8 @@ $related_pages = [
   ['title' => 'BCA Admission Guide IPU', 'url' => '/bca-admission-ipu.php', 'desc' => 'BCA admission process, CUET, top colleges and fees at GGSIPU'],
   ['title' => 'MBA Admission IPU (Code 101)', 'url' => '/mba-admission-ip-university.php', 'desc' => 'MBA admission via CAT/CMAT/CET — companion 2-year PG path'],
   ['title' => 'LL.M. Admission (Code 112)', 'url' => '/llm-admission-ipu.php', 'desc' => '1-year master of law via CLAT-PG at USLLS Dwarka'],
-  ['title' => 'M.Tech Admission IPU 2026', 'url' => '/mtech-admission-ipu.php', 'desc' => 'M.Tech specialisations, GATE eligibility and fee structure at GGSIPU'],
-  ['title' => 'IPU Admission Guide 2026', 'url' => '/ipu-admission-guide.php', 'desc' => 'Master guide for all IPU UG and PG courses 2026']
+  ['title' => 'M.Tech Admission IPU 2027', 'url' => '/mtech-admission-ipu.php', 'desc' => 'M.Tech specialisations, GATE eligibility and fee structure at GGSIPU'],
+  ['title' => 'IPU Admission Guide 2027', 'url' => '/ipu-admission-guide.php', 'desc' => 'Master guide for all IPU UG and PG courses 2026']
 ];
 include 'include/components/related-pages.php';
 ?>

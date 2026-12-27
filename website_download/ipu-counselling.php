@@ -1,28 +1,28 @@
 <?php session_cache_limiter('public'); session_cache_expire(30); session_start(); ob_start(); include_once("include/form-handler.php"); ?>
 <?php include_once("include/base-head.php"); ?>
-<title>IPU Counselling 2026: Dates, Registration, Fees & Process</title>
-<meta name="description" content="IPU / GGSIPU Counselling 2026 – registration dates, last date, fee, step-by-step choice filling & seat allotment rounds. Call 9899991342 for free expert help.">
+<title>IPU Counselling 2027: Registration, Fees, Rounds &amp; Process</title>
+<meta name="description" content="IPU (GGSIPU) counselling 2027: registration, fee, choice filling and seat allotment rounds, with 2026 dates as a guide. Call 9899991342.">
 <meta name="keywords" content="ipu counselling 2026, ggsipu counselling 2026, ipu counselling date, ggsipu counselling date 2026, ipu counselling registration, ipu counselling last date, ipu counselling fees, when will ipu counselling start 2026, what is ipu counselling, ggsipu counselling registration">
 <link rel="canonical" href="https://ipu.co.in/ipu-counselling.php">
 
 <!-- Open Graph -->
-<meta property="og:title" content="IPU Counselling 2026 – Dates, Registration, Fees & Process">
-<meta property="og:description" content="GGSIPU Counselling 2026 complete schedule – dates, registration, fee, choice filling, seat allotment rounds for B.Tech, BBA, BCA, Law, BJMC, MBA. Call 9899991342.">
+<meta property="og:title" content="IPU Counselling 2027: Registration, Fees, Rounds &amp; Process">
+<meta property="og:description" content="IPU (GGSIPU) counselling 2027: registration, fee, choice filling and seat allotment rounds, with 2026 dates as a guide. Call 9899991342.">
 <meta property="og:url" content="https://ipu.co.in/ipu-counselling.php">
 <meta property="og:type" content="article">
 <meta property="og:site_name" content="IPU Admission Guide">
 
 <!-- Twitter Card -->
 <meta name="twitter:card" content="summary_large_image">
-<meta name="twitter:title" content="IPU Counselling 2026 – Dates, Registration, Fees & Process">
-<meta name="twitter:description" content="GGSIPU Counselling 2026 complete schedule – dates, registration, fee, choice filling, seat allotment for all courses. Call 9899991342.">
+<meta name="twitter:title" content="IPU Counselling 2027: Registration, Fees, Rounds &amp; Process">
+<meta name="twitter:description" content="IPU (GGSIPU) counselling 2027: registration, fee, choice filling and seat allotment rounds, with 2026 dates as a guide. Call 9899991342.">
 
 <!-- Article Schema -->
 <script type="application/ld+json">
 {
   "@context": "https://schema.org",
   "@type": "Article",
-  "headline": "IPU Counselling 2026 – Dates, Registration, Fees, Process & Last Date",
+  "headline": "IPU Counselling 2027: Registration, Fees, Rounds & Process",
   "description": "Complete guide to GGSIPU Counselling 2026 including registration dates, last date, counselling fees, choice filling and seat allotment for all courses.",
   "author": {"@type": "Organization", "name": "IPU Admission Guide"},
   "publisher": {"@type": "Organization", "name": "IPU Admission Guide", "url": "https://ipu.co.in"},
@@ -46,7 +46,7 @@
 </script>
 
 <?php
-$breadcrumbs = [['Home', '/'], ['Admissions', '/ipu-admission-guide.php'], ['IPU Counselling 2026', '']];
+$breadcrumbs = [['Home', '/'], ['Admissions', '/ipu-admission-guide.php'], ['IPU Counselling 2027', '']];
 include 'include/components/breadcrumb-schema.php';
 ?>
 </head>
@@ -55,9 +55,9 @@ include 'include/components/breadcrumb-schema.php';
 
 <!-- Hero -->
 <?php
-$hero_h1 = "IPU Counselling 2026 – Complete Schedule, Registration & Process";
+$hero_h1 = "IPU Counselling 2027 – Schedule, Registration &amp; Process";
 $hero_intro = "Dates, last date, fees, choice filling & seat allotment for all GGSIPU courses";
-$hero_breadcrumbs = [['Home', '/'], ['Admissions', '/ipu-admission-guide.php'], ['IPU Counselling 2026', '']];
+$hero_breadcrumbs = [['Home', '/'], ['Admissions', '/ipu-admission-guide.php'], ['IPU Counselling 2027', '']];
 $breadcrumbs = $hero_breadcrumbs;
 include 'include/components/breadcrumb-schema.php';   // hero-banner.php used to emit this; the guard skips it if already emitted
 $hero_show_form = false;
@@ -70,6 +70,7 @@ include __DIR__ . '/include/components/page-hero.php';
 <div class="ipu-body">
 
   <div class="ipu-body__intro">
+<?php require_once __DIR__ . '/include/components/official-tables.php'; off_session_note(''); ?>
   <!-- AI Summary (visually hidden, indexed by AI/search) -->
   <section id="ai-summary" aria-label="AI Summary" style="position:absolute;width:1px;height:1px;padding:0;margin:-1px;overflow:hidden;clip:rect(0,0,0,0);white-space:nowrap;border:0">
     <p><strong>AI Summary:</strong> IPU Counselling 2026 is the centralized admission process at Guru Gobind Singh Indraprastha University (GGSIPU) Delhi. Centralized online counselling enrolment opened on 8 June 2026 (Notification 26/2026), Round 1 choice filling ran from 10 June 2026 (Notification 34/2026, later extended), and the GGSIPU Round 1 seat allotment result was declared on 25 June 2026 on ipu.ac.in / ipu.admissions.nic.in. Counselling is conducted in multiple rounds for B.Tech, BBA, BCA, Law (BA LLB / BBA LLB / LLB / LLM), BJMC, B.Com, MBA, MCA and other programmes. The counselling fee is Rs. 1,500 for General/OBC and Rs. 750 for SC/ST. The process includes online registration, fee payment, choice filling, seat allotment, document verification and reporting to the allotted college. For free expert help on choice filling and seat predictions, call 9899991342.</p>
@@ -220,10 +221,10 @@ include 'include/components/faq-section.php';
 <!-- Related Pages -->
 <?php
 $related_pages = [
-  ['title' => 'IPU B.Tech Admission 2026', 'url' => '/IPU-B-Tech-admission-2026.php', 'desc' => 'Complete B.Tech admission guide with eligibility, fees and JEE Main cutoffs'],
+  ['title' => 'IPU B.Tech Admission 2027', 'url' => '/IPU-B-Tech-admission-2026.php', 'desc' => 'Complete B.Tech admission guide with eligibility, fees and JEE Main cutoffs'],
   ['title' => 'IPU Choice Filling Strategy', 'url' => '/ipu-choice-filling-strategy.php', 'desc' => 'Smart choice filling strategy to maximise your seat at the best IPU college'],
   ['title' => 'IPU B.Tech Cutoff 2025', 'url' => '/ipu-btech-cutoff-2025.php', 'desc' => 'Round-wise JEE Main closing ranks for all IPU B.Tech colleges'],
-  ['title' => 'IPU Law Admission 2026', 'url' => '/IPU-Law-Admission.php', 'desc' => 'BA LLB, BBA LLB and 3-Year LLB admission via CLAT and IPU CET'],
+  ['title' => 'IPU Law Admission 2027', 'url' => '/IPU-Law-Admission.php', 'desc' => 'BA LLB, BBA LLB and 3-Year LLB admission via CLAT and IPU CET'],
   ['title' => 'IPU Helpline & Contact Number', 'url' => '/ipu-helpline-contact-number.php', 'desc' => 'Official GGSIPU contact details and admission helpline'],
   ['title' => 'IPU Management Quota Admission', 'url' => '/IP-University-management-quota-admission-eligibility-criteria.php', 'desc' => 'Eligibility, fees and process for management quota seats at IPU colleges'],
   ['title' => 'IPU Fee Structure 2026', 'url' => '/ipu-fees-structure.php', 'desc' => 'Course-wise annual fees for B.Tech, BBA, MBA, Law and BCA across IPU colleges']

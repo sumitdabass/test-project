@@ -8,15 +8,15 @@ include_once("include/base-head.php");
 include_once("include/form-handler.php");
 ?>
 
-<title>BPIT Rohini 2026 | B.Tech Admission, Courses & Placements – IPU</title>
-<meta name="description" content="BPIT (Bhagwan Parshuram Institute of Technology) Rohini – B.Tech CSE, IT, ECE, BBA, MBA. Cutoff, fees & placements. Call 9899991342 for free IPU admission help.">
+<title>BPIT Rohini 2027 | B.Tech Admission, Courses &amp; Placements – IPU</title>
+<meta name="description" content="BPIT Rohini admission 2027 under IPU: 660 B.Tech seats, BBA and MBA. Fees, JEE Main closing ranks and admission process. Call 9899991342.">
 <link rel="canonical" href="https://ipu.co.in/BPIT.php">
-<meta property="og:title" content="BPIT Rohini 2026 | B.Tech Admission, Courses &amp; Placements – IPU">
-<meta property="og:description" content="BPIT (Bhagwan Parshuram Institute of Technology) Rohini – B.Tech CSE, IT, ECE, BBA, MBA. Cutoff, fees &amp; placements. Call 9899991342 for free IPU admission help.">
+<meta property="og:title" content="BPIT Rohini 2027 | B.Tech Admission, Courses &amp; Placements – IPU">
+<meta property="og:description" content="BPIT Rohini admission 2027 under IPU: 660 B.Tech seats, BBA and MBA. Fees, JEE Main closing ranks and admission process. Call 9899991342.">
 <meta property="og:url" content="https://ipu.co.in/BPIT.php">
 <meta property="og:type" content="website">
-<meta name="twitter:title" content="BPIT Rohini 2026 | B.Tech Admission, Courses &amp; Placements – IPU">
-<meta name="twitter:description" content="BPIT (Bhagwan Parshuram Institute of Technology) Rohini – B.Tech CSE, IT, ECE, BBA, MBA. Cutoff, fees &amp; placements. Call 9899991342 for free IPU admission help.">
+<meta name="twitter:title" content="BPIT Rohini 2027 | B.Tech Admission, Courses &amp; Placements – IPU">
+<meta name="twitter:description" content="BPIT Rohini admission 2027 under IPU: 660 B.Tech seats, BBA and MBA. Fees, JEE Main closing ranks and admission process. Call 9899991342.">
 
 
 <?php

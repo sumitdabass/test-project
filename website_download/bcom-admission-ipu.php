@@ -1,27 +1,27 @@
 <?php session_cache_limiter('public'); session_cache_expire(30); session_start(); ob_start(); include_once("include/form-handler.php"); ?>
 <?php include_once("include/base-head.php"); ?>
-<title>IPU B.Com (Hons) Admission 2026 | Fees, CUET Cutoff, Best Colleges</title>
-<meta name="description" content="IP University B.Com (Hons) 2026 via CUET – eligibility, fees Rs.40K-1.5L, top colleges (MAIMS/VIPS/MSI/Trinity). Call 9899991342 for free help.">
+<title>IPU B.Com (Hons) Admission 2027 | Fees, CET Cutoff, Best Colleges</title>
+<meta name="description" content="IP University B.Com (Hons) admission 2027: GGSIPU CET first, then CUET. Eligibility, fees and top colleges (VIPS, MSI, MAIMS). Call 9899991342.">
 <link rel="canonical" href="https://ipu.co.in/bcom-admission-ipu.php">
 
 <!-- Open Graph -->
-<meta property="og:title" content="IPU B.Com (Hons) Admission 2026 | Fees, CUET Cutoff, Best Colleges">
-<meta property="og:description" content="IP University B.Com (Hons) 2026 via CUET – eligibility, fees Rs.40K-1.5L, top colleges (MAIMS/VIPS/MSI/Trinity). Call 9899991342 for free help.">
+<meta property="og:title" content="IPU B.Com (Hons) Admission 2027 | Fees, CET Cutoff, Best Colleges">
+<meta property="og:description" content="IP University B.Com (Hons) admission 2027: GGSIPU CET first, then CUET. Eligibility, fees and top colleges (VIPS, MSI, MAIMS). Call 9899991342.">
 <meta property="og:url" content="https://ipu.co.in/bcom-admission-ipu.php">
 <meta property="og:type" content="article">
 <meta property="og:site_name" content="IPU Admission Guide">
 
 <!-- Twitter Card -->
 <meta name="twitter:card" content="summary_large_image">
-<meta name="twitter:title" content="IPU B.Com (Hons) Admission 2026 | Fees, CUET Cutoff, Best Colleges">
-<meta name="twitter:description" content="IP University B.Com (Hons) 2026 via CUET – eligibility, fees Rs.40K-1.5L, top colleges (MAIMS/VIPS/MSI/Trinity). Call 9899991342 for free help.">
+<meta name="twitter:title" content="IPU B.Com (Hons) Admission 2027 | Fees, CET Cutoff, Best Colleges">
+<meta name="twitter:description" content="IP University B.Com (Hons) admission 2027: GGSIPU CET first, then CUET. Eligibility, fees and top colleges (VIPS, MSI, MAIMS). Call 9899991342.">
 
 <!-- Article Schema -->
 <script type="application/ld+json">
 {
   "@context": "https://schema.org",
   "@type": "Article",
-  "headline": "IPU B.Com Admission 2026 – Colleges, Fees & CUET Cutoff",
+  "headline": "IPU B.Com (Hons) Admission 2027 | Fees, CET Cutoff, Best Colleges",
   "description": "B.Com (Hons) in GGSIPU: eligibility, GGSIPU CET and CUET, fees, 2026 cutoff and colleges.",
   "author": {"@type": "Organization", "name": "IPU Admission Guide"},
   "publisher": {"@type": "Organization", "name": "IPU Admission Guide", "url": "https://ipu.co.in"},
@@ -41,7 +41,7 @@ include 'include/components/breadcrumb-schema.php';
 
 <!-- Hero -->
 <?php
-$hero_h1 = "IPU B.Com Admission 2026 – Colleges, Fees & Cutoff";
+$hero_h1 = "IPU B.Com Admission 2027 – Colleges, Fees &amp; Cutoff";
 $hero_breadcrumbs = [['Home', '/'], ['Admissions', '/ipu-admission-guide.php'], ['B.Com Admission', '']];
 $breadcrumbs = $hero_breadcrumbs;
 include 'include/components/breadcrumb-schema.php';   // hero-banner.php used to emit this; the guard skips it if already emitted

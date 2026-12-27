@@ -1,27 +1,27 @@
 <?php session_cache_limiter('public'); session_cache_expire(30); session_start(); ob_start(); include_once("include/form-handler.php"); ?>
 <?php include_once("include/base-head.php"); ?>
-<title>Top 10 B.Com (Hons) Colleges in IPU 2026 | Fees, Cutoff, Placements</title>
-<meta name="description" content="Top 10 B.Com Hons colleges IP University 2026 ranked: MAIMS, VIPS, MSI, JIMS, DIAS. Fees Rs.40K-1.5L, CUET cutoff, placements. Call 9899991342.">
+<title>Top 10 B.Com (Hons) Colleges in IPU 2027 | Fees, Cutoff, Seats</title>
+<meta name="description" content="Top 10 B.Com (Hons) colleges in IPU for 2027 compared on official seats, fees and 2026 CET closing ranks. Call 9899991342.">
 <link rel="canonical" href="https://ipu.co.in/top-bcom-colleges-ipu.php">
 
 <!-- Open Graph -->
-<meta property="og:title" content="Top 10 B.Com (Hons) Colleges in IPU 2026 – Ranking & Fees">
-<meta property="og:description" content="Compare the top 10 B.Com Hons colleges under IP University with official 2026 CET cutoffs, seats and fees. MAIMS, VIPS, MSI, JIMS, DIAS and more.">
+<meta property="og:title" content="Top 10 B.Com (Hons) Colleges in IPU 2027 | Fees, Cutoff, Seats">
+<meta property="og:description" content="Top 10 B.Com (Hons) colleges in IPU for 2027 compared on official seats, fees and 2026 CET closing ranks. Call 9899991342.">
 <meta property="og:url" content="https://ipu.co.in/top-bcom-colleges-ipu.php">
 <meta property="og:type" content="article">
 <meta property="og:site_name" content="IPU Admission Guide">
 
 <!-- Twitter Card -->
 <meta name="twitter:card" content="summary_large_image">
-<meta name="twitter:title" content="Top 10 B.Com (Hons) Colleges in IPU 2026 – Ranking & Fees">
-<meta name="twitter:description" content="Compare the top 10 B.Com Hons colleges under IP University with official 2026 CET cutoffs, seats and fees.">
+<meta name="twitter:title" content="Top 10 B.Com (Hons) Colleges in IPU 2027 | Fees, Cutoff, Seats">
+<meta name="twitter:description" content="Top 10 B.Com (Hons) colleges in IPU for 2027 compared on official seats, fees and 2026 CET closing ranks. Call 9899991342.">
 
 <!-- Article Schema -->
 <script type="application/ld+json">
 {
   "@context": "https://schema.org",
   "@type": "Article",
-  "headline": "Top 10 B.Com (Hons) Colleges in IPU 2026 – Ranking, Fees, Cutoff & Placements",
+  "headline": "Top 10 B.Com (Hons) Colleges in IPU 2027 | Fees, Cutoff, Seats",
   "description": "Ranked list of the top 10 B.Com Hons colleges under GGSIPU 2026 including MAIMS, VIPS, MSI, JIMS Kalkaji, DIAS, Trinity, Tecnia, RDIAS, IITM and MERI.",
   "author": {"@type": "Organization", "name": "IPU Admission Guide"},
   "publisher": {"@type": "Organization", "name": "IPU Admission Guide", "url": "https://ipu.co.in"},
@@ -36,7 +36,7 @@
 {
   "@context": "https://schema.org",
   "@type": "ItemList",
-  "name": "Top 10 B.Com (Hons) Colleges in IPU 2026",
+  "name": "Top 10 B.Com (Hons) Colleges in IPU 2027",
   "itemListOrder": "https://schema.org/ItemListOrderDescending",
   "numberOfItems": 10,
   "itemListElement": [
@@ -66,7 +66,7 @@ include 'include/components/breadcrumb-schema.php';
 
 <!-- Hero -->
 <?php
-$hero_h1 = "Top 10 B.Com (Hons) Colleges in IPU 2026 – Ranking";
+$hero_h1 = "Top 10 B.Com (Hons) Colleges in IPU 2027 – Ranking";
 $hero_breadcrumbs = [['Home', '/'], ['Colleges', '/ipu-colleges-list.php'], ['Top B.Com Colleges', '']];
 $breadcrumbs = $hero_breadcrumbs;
 include 'include/components/breadcrumb-schema.php';   // hero-banner.php used to emit this; the guard skips it if already emitted

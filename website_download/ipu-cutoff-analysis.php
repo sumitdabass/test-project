@@ -1,28 +1,28 @@
 <?php session_cache_limiter('public'); session_cache_expire(30); session_start(); ob_start(); include_once("include/form-handler.php"); ?>
 <?php include_once("include/base-head.php"); ?>
-<title>IPU Cutoff 2025 | Course-wise GGSIPU Cutoff Analysis & Predictor</title>
-<meta name="description" content="IPU cutoff 2025 – complete course-wise GGSIPU cutoff analysis for B.Tech, BBA, Law (BA LLB/BBA LLB). JEE Main rank, CUET score & CLAT cutoffs. Call 9899991342 for free rank analysis.">
+<title>IPU Cutoff 2026: Course-wise GGSIPU Ranks for 2027 Admission</title>
+<meta name="description" content="IPU cutoff 2026, course by course: JEE Main, CET and CLAT closing ranks for B.Tech, BBA and law, to plan your 2027 admission. Call 9899991342.">
 <meta name="keywords" content="ipu cutoff, ggsipu cutoff, ipu cutoff 2025, ggsipu cutoff 2025, ipu admission cutoff, ipu college cutoff">
 <link rel="canonical" href="https://ipu.co.in/ipu-cutoff-analysis.php">
 
 <!-- Open Graph -->
-<meta property="og:title" content="IPU Cutoff 2025 – Course-wise GGSIPU Cutoff Analysis & Predictor">
-<meta property="og:description" content="Complete IPU cutoff hub – B.Tech, BBA, Law cutoff analysis with round-wise data for all top GGSIPU colleges.">
+<meta property="og:title" content="IPU Cutoff 2026: Course-wise GGSIPU Ranks for 2027 Admission">
+<meta property="og:description" content="IPU cutoff 2026, course by course: JEE Main, CET and CLAT closing ranks for B.Tech, BBA and law, to plan your 2027 admission. Call 9899991342.">
 <meta property="og:url" content="https://ipu.co.in/ipu-cutoff-analysis.php">
 <meta property="og:type" content="article">
 <meta property="og:site_name" content="IPU Admission Guide">
 
 <!-- Twitter Card -->
 <meta name="twitter:card" content="summary_large_image">
-<meta name="twitter:title" content="IPU Cutoff 2025 – Course-wise GGSIPU Cutoff Analysis">
-<meta name="twitter:description" content="Complete IPU cutoff hub – B.Tech, BBA, Law cutoff analysis with round-wise data.">
+<meta name="twitter:title" content="IPU Cutoff 2026: Course-wise GGSIPU Ranks for 2027 Admission">
+<meta name="twitter:description" content="IPU cutoff 2026, course by course: JEE Main, CET and CLAT closing ranks for B.Tech, BBA and law, to plan your 2027 admission. Call 9899991342.">
 
 <!-- Article Schema -->
 <script type="application/ld+json">
 {
   "@context": "https://schema.org",
   "@type": "Article",
-  "headline": "IPU Cutoff 2025 – Course-wise GGSIPU Cutoff Analysis & Predictor",
+  "headline": "IPU Cutoff 2026: Course-wise GGSIPU Ranks for 2027 Admission",
   "description": "Master cutoff hub for all IPU courses including B.Tech, BBA and Law with round-wise college-wise analysis.",
   "author": {"@type": "Organization", "name": "IPU Admission Guide"},
   "publisher": {"@type": "Organization", "name": "IPU Admission Guide", "url": "https://ipu.co.in"},
@@ -37,9 +37,9 @@
 
 <!-- Hero -->
 <?php
-$hero_h1 = "IPU Cutoff 2025 – Course-wise GGSIPU Cutoff Analysis";
+$hero_h1 = "IPU Cutoff 2026 – Course-wise GGSIPU Ranks for 2027 Admission";
 $hero_intro = "B.Tech, BBA & Law cutoff data for all major IPU colleges – Round 1 & Round 3";
-$hero_breadcrumbs = [['Home', '/'], ['Admissions', '/ipu-admission-guide.php'], ['IPU Cutoff 2025', '']];
+$hero_breadcrumbs = [['Home', '/'], ['Admissions', '/ipu-admission-guide.php'], ['IPU Cutoff 2026', '']];
 $breadcrumbs = $hero_breadcrumbs;
 include 'include/components/breadcrumb-schema.php';   // hero-banner.php used to emit this; the guard skips it if already emitted
 $hero_show_form = false;

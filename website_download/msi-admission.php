@@ -1,14 +1,14 @@
 <?php session_cache_limiter('public'); session_cache_expire(30); session_start(); ob_start(); include_once("include/form-handler.php"); ?>
 <?php include_once("include/base-head.php"); ?>
-<title>MSI Janakpuri Admission 2026 | BBA, BCA, B.Com Fees & Cutoff – IPU</title>
-<meta name="description" content="Maharaja Surajmal Institute (MSI) Janakpuri 2026 – BBA, BCA, B.Com, Law admission at GGSIPU. Fees, cutoff, placements. Call 9899991342 for expert guidance.">
+<title>MSI Janakpuri Admission 2027 | BBA, BCA, B.Com Fees &amp; Cutoff – IPU</title>
+<meta name="description" content="MSI Janakpuri admission 2027 under IPU: BBA, BCA, B.Com, MBA, BA LLB and BBA LLB. Seats, fees, closing ranks and process. Call 9899991342.">
 <link rel="canonical" href="https://ipu.co.in/msi-admission.php">
-<meta property="og:title" content="MSI Janakpuri Admission 2026 | BBA, BCA, B.Com Fees & Cutoff – IPU">
-<meta property="og:description" content="Maharaja Surajmal Institute (MSI) Janakpuri 2026 – BBA, BCA, B.Com, Law admission at GGSIPU. Fees, cutoff, placements. Call 9899991342 for expert guidance.">
+<meta property="og:title" content="MSI Janakpuri Admission 2027 | BBA, BCA, B.Com Fees &amp; Cutoff – IPU">
+<meta property="og:description" content="MSI Janakpuri admission 2027 under IPU: BBA, BCA, B.Com, MBA, BA LLB and BBA LLB. Seats, fees, closing ranks and process. Call 9899991342.">
 <meta property="og:url" content="https://ipu.co.in/msi-admission.php">
 <meta property="og:type" content="article">
 <meta name="twitter:card" content="summary_large_image">
-<meta name="twitter:title" content="MSI Janakpuri Admission 2026 | BBA, BCA, B.Com Fees & Cutoff – IPU">
+<meta name="twitter:title" content="MSI Janakpuri Admission 2027 | BBA, BCA, B.Com Fees &amp; Cutoff – IPU">
 <?php
 $breadcrumbs = [['Home', '/'], ['Admissions', '/ipu-admission-guide.php'], ['MSI Admission', '']];
 include 'include/components/breadcrumb-schema.php';
@@ -19,7 +19,7 @@ include 'include/components/breadcrumb-schema.php';
 <?php include_once("include/base-nav.php"); ?>
 
 <?php
-$hero_h1 = "MSI Janakpuri Admission 2026 &ndash; Commerce, BBA &amp; Humanities";
+$hero_h1 = "MSI Janakpuri Admission 2027 – Commerce, BBA &amp; Humanities";
 $hero_breadcrumbs = [['Home', '/'], ['Colleges', '/ipu-colleges-list.php'], ['MSI', '']];
 $breadcrumbs = $hero_breadcrumbs;
 include 'include/components/breadcrumb-schema.php';   // hero-banner.php used to emit this; the guard skips it if already emitted

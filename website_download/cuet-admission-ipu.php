@@ -220,7 +220,7 @@ $related_pages = [
     ['title' => 'IPU B.Com Admission Through CUET', 'url' => '/cuet-bcom-admission-ipu.php', 'desc' => 'B.Com Hons via CUET — eligibility, subjects, top colleges'],
     ['title' => 'IPU Law Admission Through CUET', 'url' => '/cuet-law-admission-ipu.php', 'desc' => 'BA-LLB and BBA-LLB via CUET — Legal Studies subject paper'],
     ['title' => 'IPU Management Quota Admission', 'url' => '/IP-University-management-quota-admission-eligibility-criteria.php', 'desc' => '10% reserved seats at every unaided IPU college — CUET qualifier route'],
-    ['title' => 'All IPU Colleges List 2026', 'url' => '/ipu-colleges-list.php', 'desc' => 'Complete list of 60+ IPU affiliated colleges in Delhi NCR'],
+    ['title' => 'All IPU Colleges List 2027', 'url' => '/ipu-colleges-list.php', 'desc' => 'Complete list of 60+ IPU affiliated colleges in Delhi NCR'],
     ['title' => 'IPU BJMC Admission Through CUET', 'url' => '/cuet-bjmc-admission-ipu.php', 'desc' => 'BA(JMC)/BJMC via CUET — Mass Media + General Aptitude papers'],
     ['title' => 'IPU BA Economics Admission Through CUET', 'url' => '/cuet-ba-economics-admission-ipu.php', 'desc' => 'BA Economics Hons via CUET — Economics and Maths domain papers'],
     ['title' => 'IPU BCA Admission Through CUET', 'url' => '/cuet-bca-admission-ipu.php', 'desc' => 'BCA via CUET — Maths + CS/Informatics papers'],

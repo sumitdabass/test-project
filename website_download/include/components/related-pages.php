@@ -4,7 +4,7 @@
  *
  * Usage:
  *   $related_pages = [
- *     ['title' => 'B.Tech Admission 2026', 'url' => '/IPU-B-Tech-admission-2026.php', 'desc' => 'Complete guide to B.Tech admission at IPU'],
+ *     ['title' => 'B.Tech Admission 2027', 'url' => '/IPU-B-Tech-admission-2026.php', 'desc' => 'Complete guide to B.Tech admission at IPU'],
  *     ['title' => 'Top B.Tech Colleges', 'url' => '/best-btech-colleges-ipu.php', 'desc' => 'Compare the best engineering colleges under IPU'],
  *   ];
  *   include 'include/components/related-pages.php';

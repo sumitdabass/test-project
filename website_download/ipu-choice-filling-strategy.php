@@ -5,9 +5,9 @@ include_once("include/base-head.php");
 include_once("include/form-handler.php");
 ?>
 
-<title>IPU Choice Filling Strategy 2026 | B.Tech, BBA, Law, MBA, MCA Counselling Guide</title>
+<title>IPU Choice Filling Strategy 2027 | B.Tech, BBA, Law, MBA, MCA Guide</title>
 
-<meta name="description" content="Complete IP University choice filling strategy for B.Tech, BBA, BA LL.B, BBA LL.B, B.Com, BA Economics, MBA and MCA. Learn freeze vs float, branch priority and counselling strategy.">
+<meta name="description" content="IP University choice filling strategy for 2027 counselling: freeze vs float, branch or college first, for B.Tech, BBA, Law, MBA, MCA. Call 9899991342.">
 
 <meta name="keywords" content="ipu choice filling strategy, ipu counselling strategy, freeze vs float ipu counselling, ggsipu counselling guide">
 
@@ -214,7 +214,7 @@ include 'include/components/faq-details.php';
 <?php
 $related_pages = [
     ['title' => 'GGSIPU Counselling Process', 'url' => '/GGSIPU-counselling-for-B-Tech-admission.php', 'desc' => 'Step-by-step registration, choice filling & seat allotment guide'],
-    ['title' => 'IPU Cutoff Analysis 2025', 'url' => '/ipu-cutoff-analysis.php', 'desc' => 'Course-wise GGSIPU cutoff data for B.Tech, BBA, Law, MBA & more'],
+    ['title' => 'IPU Cutoff Analysis 2026', 'url' => '/ipu-cutoff-analysis.php', 'desc' => 'Course-wise GGSIPU cutoff data for B.Tech, BBA, Law, MBA & more'],
     ['title' => 'IPU Helpline – Call 9899991342', 'url' => '/ipu-helpline-contact-number.php', 'desc' => 'Free admission guidance from our expert team. Mon-Sat 9AM-7PM'],
 ];
 include 'include/components/related-pages.php';

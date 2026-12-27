@@ -12,9 +12,9 @@ include_once("include/form-handler.php");
 ?>
 
 <!--====== Title ======-->
-<title>MSIT & MSI Janakpuri 2026 | B.Tech, BBA Admission & Placements</title>
+<title>MSIT &amp; MSI Janakpuri 2027 | B.Tech, BBA Admission &amp; Cutoff</title>
 
-<meta name="description" content="MSIT Janakpuri B.Tech admission guide 2026. Explore B.Tech, BBA, Law & MSI programs under GGSIPU. 820 placements, management quota & counselling support. Call 9899991342.">
+<meta name="description" content="MSIT and MSI Janakpuri for 2027 admission: which has B.Tech, BBA or law, with seats, fees, closing ranks and management quota. Call 9899991342.">
 <meta name="keywords" content="MSIT B.Tech, MSI Janakpuri, MSIT admission 2026, MSIT engineering college, MSI BBA, law program MSIT, MSIT placement data, GGSIPU engineering, MSIT management quota, MSIT JEE Main">
 
 <!-- Canonical URL -->
@@ -23,15 +23,15 @@ include_once("include/form-handler.php");
 <!-- Open Graph Tags -->
 <meta property="og:type" content="article">
 <meta property="og:url" content="https://ipu.co.in/explore-MSIT-and-MSI-janakpuri.php">
-<meta property="og:title" content="MSIT & MSI Janakpuri: B.Tech, BBA, Law Programs | IP University">
-<meta property="og:description" content="MSIT B.Tech admission guide with placement data, cutoffs, management quota & counselling. MSI offers BBA, Law, MBA programs. Call 9899991342.">
+<meta property="og:title" content="MSIT &amp; MSI Janakpuri 2027 | B.Tech, BBA Admission &amp; Cutoff">
+<meta property="og:description" content="MSIT and MSI Janakpuri for 2027 admission: which has B.Tech, BBA or law, with seats, fees, closing ranks and management quota. Call 9899991342.">
 <meta property="og:image" content="https://ipu.co.in/assets/images/explore-MSIT-and-MSI-janakpuri.jpg">
 <meta property="og:site_name" content="IPU Admission Guide">
 
 <!-- Twitter Card -->
 <meta name="twitter:card" content="summary_large_image">
-<meta name="twitter:title" content="MSIT & MSI Janakpuri: B.Tech, BBA, Law Programs">
-<meta name="twitter:description" content="MSIT B.Tech & MSI programs under GGSIPU. 820 placements. Call 9899991342 for counselling.">
+<meta name="twitter:title" content="MSIT &amp; MSI Janakpuri 2027 | B.Tech, BBA Admission &amp; Cutoff">
+<meta name="twitter:description" content="MSIT and MSI Janakpuri for 2027 admission: which has B.Tech, BBA or law, with seats, fees, closing ranks and management quota. Call 9899991342.">
 <meta name="twitter:image" content="https://ipu.co.in/assets/images/explore-MSIT-and-MSI-janakpuri.jpg">
 
 <!-- EducationalOrganization Schema -->

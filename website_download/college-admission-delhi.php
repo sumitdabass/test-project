@@ -1,27 +1,27 @@
 <?php session_cache_limiter('public'); session_cache_expire(30); session_start(); ob_start(); include_once("include/form-handler.php"); ?>
 <?php include_once("include/base-head.php"); ?>
-<title>College Admission in Delhi 2026 – IPU Courses & Process</title>
-<meta name="description" content="College admission in Delhi 2026 through IPU. B.Tech, MBA, Law, BBA, B.Com courses at 60+ colleges. Affordable fees. Call 9899991342 for free guidance.">
+<title>College Admission in Delhi 2027 – IPU Courses &amp; Process</title>
+<meta name="description" content="College admission in Delhi 2027 through IPU: B.Tech, MBA, Law, BBA and B.Com courses, entrance tests, colleges and process. Call 9899991342.">
 <link rel="canonical" href="https://ipu.co.in/college-admission-delhi.php">
 
 <!-- Open Graph -->
-<meta property="og:title" content="College Admission in Delhi 2026 – IPU Courses & Process">
-<meta property="og:description" content="Complete guide to college admissions in Delhi through GGSIPU. 60+ colleges, affordable fees and quality education.">
+<meta property="og:title" content="College Admission in Delhi 2027 – IPU Courses &amp; Process">
+<meta property="og:description" content="College admission in Delhi 2027 through IPU: B.Tech, MBA, Law, BBA and B.Com courses, entrance tests, colleges and process. Call 9899991342.">
 <meta property="og:url" content="https://ipu.co.in/college-admission-delhi.php">
 <meta property="og:type" content="article">
 <meta property="og:site_name" content="IPU Admission Guide">
 
 <!-- Twitter Card -->
 <meta name="twitter:card" content="summary_large_image">
-<meta name="twitter:title" content="College Admission in Delhi 2026 – IPU Courses & Process">
-<meta name="twitter:description" content="Complete guide to college admissions in Delhi through GGSIPU. 60+ colleges, affordable fees.">
+<meta name="twitter:title" content="College Admission in Delhi 2027 – IPU Courses &amp; Process">
+<meta name="twitter:description" content="College admission in Delhi 2027 through IPU: B.Tech, MBA, Law, BBA and B.Com courses, entrance tests, colleges and process. Call 9899991342.">
 
 <!-- Article Schema -->
 <script type="application/ld+json">
 {
   "@context": "https://schema.org",
   "@type": "Article",
-  "headline": "College Admission in Delhi 2026 – IPU Courses & Process",
+  "headline": "College Admission in Delhi 2027 – IPU Courses & Process",
   "description": "Complete guide to college admissions in Delhi through GGSIPU covering B.Tech, MBA, Law, BBA, B.Com and more.",
   "author": {"@type": "Organization", "name": "IPU Admission Guide"},
   "publisher": {"@type": "Organization", "name": "IPU Admission Guide", "url": "https://ipu.co.in"},
@@ -35,7 +35,7 @@
 
 <!-- Hero -->
 <?php
-$hero_h1 = "College Admission in Delhi 2026 Through IPU";
+$hero_h1 = "College Admission in Delhi 2027 Through IPU";
 $hero_breadcrumbs = [['Home', '/'], ['Admissions', '/ipu-admission-guide.php'], ['College Admission Delhi', '']];
 $breadcrumbs = $hero_breadcrumbs;
 include 'include/components/breadcrumb-schema.php';   // hero-banner.php used to emit this; the guard skips it if already emitted
@@ -48,6 +48,7 @@ include __DIR__ . '/include/components/page-hero.php';
 <div class="ipu-body">
 
   <div class="ipu-body__intro">
+<?php require_once __DIR__ . '/include/components/official-tables.php'; off_session_note(''); ?>
   <!-- AI Summary -->
   <section id="ai-summary" style="background:#f0f7ff;border-left:4px solid #1a3a9c;padding:20px 24px;border-radius:0 8px 8px 0;margin-bottom:32px">
     <p style="font-weight:700;color:#0d1b6e;margin-bottom:8px">AI Summary</p>
