@@ -4,17 +4,17 @@ $og_image    = 'https://ipu.co.in/assets/images/BBA.jpg';
 include_once("include/base-head.php");
 ?>
 
-<title>IPU BBA Cutoff — Latest Round-wise CUET Rank Cutoffs (2025 Session · 2026 Guide)</title>
-<meta name="description" content="GGSIPU BBA cutoff 2025 — round-wise CUET rank cutoffs for Delhi &amp; Outside-Delhi candidates across 38+ IPU-affiliated BBA colleges. Free admission help: 9899991342.">
+<title>IPU BBA Cutoff 2026: CET Ranks for 2027 Admission</title>
+<meta name="description" content="IPU BBA cutoff 2026: closing GGSIPU CET ranks by college, Delhi and outside Delhi, to plan your 2027 admission. Free help: 9899991342.">
 <meta name="keywords" content="ipu bba cutoff 2025, ipu bba cutoff, ggsipu bba cutoff, bba cutoff ipu, ipu bba cuet cutoff, ipu bba round 1 cutoff, ipu bba round 2 cutoff, ipu bba round 3 cutoff, bba colleges ipu cutoff, vips bba cutoff, msi bba cutoff, maims bba cutoff">
 <link rel="canonical" href="https://ipu.co.in/ipu-bba-cutoff.php">
 
 <meta property="og:type" content="article">
 <meta property="og:url" content="https://ipu.co.in/ipu-bba-cutoff.php">
-<meta property="og:title" content="IPU BBA Cutoff: round-wise CET ranks by college">
-<meta property="og:description" content="Round-wise GGSIPU CET rank cutoffs for IPU BBA colleges, Delhi vs Outside-Delhi. Free admission counselling: 9899991342.">
-<meta name="twitter:title" content="IPU BBA Cutoff 2025 — All Rounds, All Colleges">
-<meta name="twitter:description" content="Round-wise GGSIPU CET rank cutoffs for IPU BBA colleges. Free help: 9899991342.">
+<meta property="og:title" content="IPU BBA Cutoff 2026: CET Ranks for 2027 Admission">
+<meta property="og:description" content="IPU BBA cutoff 2026: closing GGSIPU CET ranks by college, Delhi and outside Delhi, to plan your 2027 admission. Free help: 9899991342.">
+<meta name="twitter:title" content="IPU BBA Cutoff 2026: CET Ranks for 2027 Admission">
+<meta name="twitter:description" content="IPU BBA cutoff 2026: closing GGSIPU CET ranks by college, Delhi and outside Delhi, to plan your 2027 admission. Free help: 9899991342.">
 
 <script type="application/ld+json">
 {
@@ -38,7 +38,7 @@ include_once("include/base-head.php");
   "itemListElement": [
     {"@type": "ListItem", "position": 1, "name": "Home", "item": "https://ipu.co.in/"},
     {"@type": "ListItem", "position": 2, "name": "BBA Admission", "item": "https://ipu.co.in/comprehensive-guide-to-bba-colleges-under-ip-university-top-10-institutions.php"},
-    {"@type": "ListItem", "position": 3, "name": "IPU BBA Cutoff 2025"}
+    {"@type": "ListItem", "position": 3, "name": "IPU BBA Cutoff 2026"}
   ]
 }
 </script>
@@ -56,7 +56,7 @@ include_once("include/base-head.php");
 <li aria-hidden="true">›</li>
 <li><a href="/comprehensive-guide-to-bba-colleges-under-ip-university-top-10-institutions.php" style="color:rgba(255,255,255,.85);text-decoration:none">BBA Admission</a></li>
 <li aria-hidden="true">›</li>
-<li aria-current="page" style="color:#f59e0b">IPU BBA Cutoff 2025</li>
+<li aria-current="page" style="color:#f59e0b">IPU BBA Cutoff 2026</li>
 </ol>
 </nav>
 
@@ -66,8 +66,7 @@ include_once("include/base-head.php");
 <p style="font-size:12px;letter-spacing:1px;text-transform:uppercase;color:rgba(255,255,255,.6);margin:0 0 8px">Round-wise CET ranks, 2026 lists with 2025 for comparison</p>
 
 <h1 style="font-size:clamp(1.7rem,4vw,2.6rem);line-height:1.18;margin:0 0 16px;color:#fff">
-IPU BBA Cutoff <span style="color:#f59e0b">2025</span>
-<span style="display:block;font-size:.55em;font-weight:500;color:rgba(255,255,255,.85);margin-top:6px">2025 Session · Round 1, 2 &amp; 3 · 38 Colleges · Guide for 2026 Admission</span>
+IPU BBA Cutoff <span style="color:#f59e0b">2026</span> &ndash; CET Ranks for 2027 Admission
 </h1>
 
 <?php $last_updated = '2026-12-27'; $last_updated_theme = 'dark'; include 'include/components/last-updated.php'; ?>

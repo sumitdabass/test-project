@@ -1,14 +1,14 @@
 <?php session_cache_limiter('public'); session_cache_expire(30); session_start(); ob_start(); include_once("include/form-handler.php"); ?>
 <?php include_once("include/base-head.php"); ?>
-<title>GTBIT Admission 2026 | IPU Govt-Aided B.Tech College</title>
-<meta name="description" content="GTBIT admission 2026 under IPU. Govt-aided B.Tech & MCA at low fees. Courses, placements & more. Call 9899991342 for free guidance.">
+<title>GTBIT Admission 2027 | IPU B.Tech College, Rajouri Garden</title>
+<meta name="description" content="GTBIT Rajouri Garden admission 2027 under IPU: B.Tech seats, fees, JEE Main cutoff and admission process. Call 9899991342 for free guidance.">
 <link rel="canonical" href="https://ipu.co.in/gtbit-admission.php">
-<meta property="og:title" content="GTBIT Admission 2026 | IPU Govt-Aided B.Tech College">
-<meta property="og:description" content="GTBIT admission 2026 under IPU. Govt-aided B.Tech & MCA at low fees. Call 9899991342 for free guidance.">
+<meta property="og:title" content="GTBIT Admission 2027 | IPU B.Tech College, Rajouri Garden">
+<meta property="og:description" content="GTBIT Rajouri Garden admission 2027 under IPU: B.Tech seats, fees, JEE Main cutoff and admission process. Call 9899991342 for free guidance.">
 <meta property="og:url" content="https://ipu.co.in/gtbit-admission.php">
 <meta property="og:type" content="article">
 <meta name="twitter:card" content="summary_large_image">
-<meta name="twitter:title" content="GTBIT Admission 2026 | IPU Govt-Aided B.Tech College">
+<meta name="twitter:title" content="GTBIT Admission 2027 | IPU B.Tech College, Rajouri Garden">
 <?php
 $breadcrumbs = [['Home', '/'], ['Admissions', '/ipu-admission-guide.php'], ['GTBIT Admission', '']];
 include 'include/components/breadcrumb-schema.php';
@@ -19,7 +19,7 @@ include 'include/components/breadcrumb-schema.php';
 <?php include_once("include/base-nav.php"); ?>
 
 <?php
-$hero_h1 = "GTBIT Admission 2026 &ndash; Government-Aided IPU College";
+$hero_h1 = "GTBIT Admission 2027 &ndash; IPU B.Tech College";
 $hero_breadcrumbs = [['Home', '/'], ['Colleges', '/ipu-colleges-list.php'], ['GTBIT', '']];
 $breadcrumbs = $hero_breadcrumbs;
 include 'include/components/breadcrumb-schema.php';   // hero-banner.php used to emit this; the guard skips it if already emitted
