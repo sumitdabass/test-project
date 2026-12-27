@@ -295,15 +295,14 @@ function off_quota_course(string $code, int $open = 12): void
             if (empty($c['btech'])) continue;
             $n = array_sum(array_map(fn($b) => (int) $b[1] + (int) $b[2], $c['btech']));
             $given = array_filter(array_column($c['btech'], 3), fn($v) => $v !== null);
-            $q = $given ? array_sum($given) : null; $part = $given && count($given) < count($c['btech']);
+            $q = $given ? array_sum($given) : null;
         } else {
-            $part = false;
             if (!isset($c['seats'][$code])) continue;
             $n = off_total($c['seats'][$code]); $q = $c['seats'][$code][2];
         }
         $name = htmlspecialchars($c['short']);
         if ($c['page']) $name = '<a href="' . $c['page'] . '">' . $name . '</a>';
-        $rows[] = [$q === null ? 0 : ($q > 0 ? 1 : -1), $q ?? $n, [$name, htmlspecialchars($c['area']), off_inr($n), $q === null ? 'Not printed; ask the college' : ($q ? $q . ($part ? ' (printed for some branches only)' : '') : 'None')]];
+        $rows[] = [$q === null ? 0 : ($q > 0 ? 1 : -1), $q ?? $n, [$name, htmlspecialchars($c['area']), off_inr($n), $q === null ? 'Not printed; ask the college' : ($q ?: 'None')]];
     }
     usort($rows, fn($a, $b) => [$b[0], $b[1]] <=> [$a[0], $a[1]]);
     off_long_table(['College', 'Area', 'Total seats', 'Management-quota seats'], array_column($rows, 2), 'Management-quota seats for ' . off_courses()[$code][0], $open);

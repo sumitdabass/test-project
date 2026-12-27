@@ -80,7 +80,7 @@ $pf = [
 <p>For a ranked comparison, see <a href="/top-law-colleges-ipu.php">top law colleges in IPU</a>.</p>
 <?php }],
     ['strip', 'Which law college can you get?', 'Tell us your CLAT rank and category, and we will check it against these lists', 'Call about BA LLB'],
-    ['management-quota', 'Management quota', 'BA LLB management quota in IPU', '<p>Private law colleges under IP University may fill up to 10% of their seats through the management quota, on a merit list made from Class 12 marks. For 2026-27, VIPS-TC has 30 BA LLB management seats, Fairfield 20, and MAIMS and CPJ 18 each. USLLS has none.</p>
+    ['management-quota', 'Management quota', 'BA LLB management quota in IPU', '<p>Private law colleges under IP University may fill up to 10% of their seats through the management quota, on a merit list made from Class 12 marks. For 2026-27, VIPS-TC has 30 BA LLB management seats, Fairfield 20, MAIMS, CPJ and DME 18 each, and GIBS and KCC 12 each. USLLS has none.</p>
 <p>The full steps are in <a href="/ballb-management-quota-ipu.php">BA LLB management quota in IPU</a>.</p>'],
     ['choose', null, 'BA LLB or BBA LLB?', '<p>Both are five years long, both lead to the same licence to practise, and both cost the same at a given college. BA LLB pairs law with political science, history, sociology and economics. It suits students thinking of litigation, the judiciary or the civil services. BBA LLB pairs law with management and suits company law and in-house work. See <a href="/comprehensive-guide-to-bballb-admission-in-ip-university.php">BBA LLB admission in IP University</a>.</p>'],
   ],

@@ -83,7 +83,7 @@ $pf = [
 <p>For a ranked comparison, see <a href="/top-law-colleges-ipu.php">top law colleges in IPU</a>.</p>
 <?php }],
     ['strip', 'Which law college can you get?', 'Tell us your CLAT rank and category, and we will check it against these lists', 'Call about BBA LLB'],
-    ['management-quota', 'Management quota', 'BBA LLB management quota in IPU', '<p>Private law colleges under IP University may fill up to 10% of their seats through the management quota, on a merit list made from Class 12 marks. For 2026-27, VIPS-TC has 24 BBA LLB management seats, MAIMS and Fairfield 12 each and CPJ 9. USLLS has none.</p>
+    ['management-quota', 'Management quota', 'BBA LLB management quota in IPU', '<p>Private law colleges under IP University may fill up to 10% of their seats through the management quota, on a merit list made from Class 12 marks. For 2026-27, VIPS-TC has 24 BBA LLB management seats, MAIMS, GIBS, DME and Fairfield 12 each, and CPJ 9. USLLS has none.</p>
 <p>The rules are the same as for BA LLB: see <a href="/ballb-management-quota-ipu.php">law management quota in IPU</a>.</p>'],
     ['after', null, 'Careers after BBA LLB', '<p>The degree gives you the same right to practise as any LLB once you enrol with a State Bar Council and clear the All India Bar Examination. The management half helps in company law, contracts, compliance, taxation and in-house legal teams. Internships in every year count for more than marks, so ask each college how it arranges them.</p>'],
   ],

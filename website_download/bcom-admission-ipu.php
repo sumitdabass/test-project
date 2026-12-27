@@ -98,7 +98,7 @@ $pf = [
 <p>For a ranked comparison, see <a href="/top-bcom-colleges-ipu.php">top B.Com colleges in IPU</a>.</p>
 <?php }],
     ['strip', 'Which B.Com college can you get?', 'Tell us your CET rank or Class 12 marks, and we will suggest colleges', 'Call about B.Com'],
-    ['management-quota', 'Management quota', 'B.Com management quota in IPU', '<p>Private colleges under IP University may fill up to 10% of their B.Com seats through the management quota, on a merit list made from Class 12 marks. For 2026-27, VIPS-TC and MAIMS have 24 such seats each and IITM has 12. USMS and minority colleges have none, and JIMS Kalkaji has none this session.</p>
+    ['management-quota', 'Management quota', 'B.Com management quota in IPU', '<p>Private colleges under IP University may fill up to 10% of their B.Com seats through the management quota, on a merit list made from Class 12 marks. For 2026-27, VIPS-TC and MAIMS have 24 such seats each, and IITM, IINTM, MSI and RDIAS have 12 each. USMS and minority colleges have none, and JIMS Kalkaji has none this session.</p>
 <p>Steps and dates: <a href="/IP-University-management-quota-admission-eligibility-criteria.php">management quota admission in IP University</a>.</p>'],
     ['after', null, 'What you can do after B.Com', '<ul>
 <li><strong>CA, CS or CMA.</strong> Many students start the foundation level while in college.</li>

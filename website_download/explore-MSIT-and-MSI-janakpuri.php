@@ -105,13 +105,13 @@ $pf = [
 <h3>MSI</h3>
 <?php off_cutoff_college('msi'); }],
     ['fees', 'Fees', 'MSIT and MSI fees', function () { off_table(['College', 'Course', 'Tuition a year (2025-26 order)'], [['MSIT', 'B.Tech', 'Rs. 1,23,600'], ['MSI', 'MBA', 'Rs. 1,37,500'], ['MSI', 'BA LLB and BBA LLB', 'Rs. 92,000'], ['MSI', 'BBA', 'Rs. 88,400'], ['MSI', 'BCA', 'Rs. 86,400'], ['MSI', 'B.Com (Hons)', 'Rs. 80,500']], 'Fees at MSIT and MSI'); off_fee_note(); off_src('fee'); }],
-    ['quota', 'Management quota', 'Management quota at MSIT and MSI', '<p>MSIT has 78 management-quota seats in the 2026-27 notice, and MSI has 12 for MBA. You still need a valid entrance score, and tuition is the same as for a counselling seat. The rules are in <a href="/IP-University-management-quota-admission-eligibility-criteria.php">management quota admission in IP University</a>.</p>'],
+    ['quota', 'Management quota', 'Management quota at MSIT and MSI', '<p>MSIT has 78 management-quota seats in the 2026-27 notice, all for B.Tech. MSI has 24 for BCA, 12 each for MBA and B.Com, and 6 each for BA LLB and BBA LLB. You still need a valid entrance score, and tuition is the same as for a counselling seat. The rules are in <a href="/IP-University-management-quota-admission-eligibility-criteria.php">management quota admission in IP University</a>.</p>'],
     ['strip', 'Not sure where your rank fits?', 'We will check it against the 2026 lists for both colleges', 'Call about MSIT and MSI'],
   ],
   'faqs' => [
     ['question' => 'What is the difference between MSIT and MSI?', 'answer' => 'MSIT runs only B.Tech. MSI runs BBA, B.Com, BCA, MBA and law. They belong to the same trust and are both in Janakpuri, but the seats and choice codes are separate.'],
     ['question' => 'What B.Tech branches does MSIT offer?', 'answer' => 'CSE, IT, Electronics & Communication, and Electrical & Electronics. The first three also run in a second shift.'],
-    ['question' => 'What is the cutoff rank for MSIT B.Tech CSE?', 'answer' => 'In 2026, MSIT CSE (first shift) closed at JEE Main rank 97,863 in round 1 and 1,30,100 in round 3 for Delhi general students.'],
+    ['question' => 'Is MSIT or MSI harder to get into?', 'answer' => 'You cannot compare them directly, because they use different entrance tests. In round 3 of 2026, MSIT CSE closed at JEE Main rank 1,30,100 and MSI BBA at GGSIPU CET rank 1,058, both first shift, Delhi general.'],
     ['question' => 'Does MSIT have a management quota?', 'answer' => 'Yes, 78 of its 780 seats in 2026-27, which is 10%. You still need an entrance score.'],
   ],
   'end' => ['Need help with MSIT or MSI admission?', 'Rank check, choice filling and management quota', 'Call about MSIT and MSI'],

@@ -46,7 +46,7 @@ include __DIR__ . '/include/components/page-hero.php';
 require_once 'include/components/official-tables.php';
 $pf = [
   'enquiry' => 'BA LLB',
-  'answer'  => 'Private law colleges in IP University (GGSIPU) may fill up to 10% of their BA LLB seats through the management quota. VIPS-TC has 30 such seats, Fairfield 20, and MAIMS and CPJ 18 each in the 2026-27 notice. You still need a CLAT or CUET score, and seats go by merit list. Tuition is the same as for counselling seats.',
+  'answer'  => 'Private law colleges in IP University (GGSIPU) may fill up to 10% of their BA LLB seats through the management quota. VIPS-TC has 30 such seats, Fairfield 20, MAIMS, CPJ and DME 18 each, and GIBS 12 in the 2026-27 notice. You still need a CLAT or CUET score, and seats go by merit list. Tuition is the same as for counselling seats.',
   'intro'   => '<p>For the rules that apply to every course, see <a href="/IP-University-management-quota-admission-eligibility-criteria.php">management quota admission in IP University</a>.</p>',
   'sections' => [
     ['seats', 'Seats', 'BA LLB management-quota seats by college', function () { ?>
@@ -58,6 +58,7 @@ $pf = [
     ['eligibility', 'Eligibility', 'Who can apply for BA LLB management quota', '<ul>
 <li>50% in Class 12 with English.</li>
 <li>A valid score in the entrance test: CLAT, or CUET UG. The college cannot waive this.</li>
+<li>The brochure quotes a Bar Council rule: if you took Class 12 or graduation directly through an open university, without the basic qualification before it, you are not eligible for law. Ask us or the college if this may apply to you.</li>
 <li>SC, ST, defence and PwD candidates get a 5% relaxation in marks. The brochure does not give it to OBC candidates.</li>
 </ul>'],
     ['process', 'How to apply', 'How to apply, step by step', '<ol>

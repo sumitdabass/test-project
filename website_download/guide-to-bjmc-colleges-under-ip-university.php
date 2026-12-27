@@ -74,7 +74,7 @@ $pf = [
 <p>VIPS-TC has the most seats (300), then BVICAM (240). MAIT and JIMS Rohini do not run BJMC: the nearest matches are MAIMS and JIMS Vasant Kunj.</p>
 <?php off_colleges('jmc'); }],
     ['strip', 'Which BJMC college can you get?', 'Tell us your CET rank or Class 12 marks, and we will suggest colleges', 'Call about BJMC'],
-    ['management-quota', 'Management quota', 'BJMC management quota in IPU', '<p>Private colleges under IP University may fill up to 10% of their BJMC seats through the management quota, on a merit list made from Class 12 marks. For 2026-27, VIPS-TC has 30 such seats, BVICAM 24, IITM 18 and MAIMS 12. USMC and JIMS Vasant Kunj have none: all their seats go through counselling.</p>
+    ['management-quota', 'Management quota', 'BJMC management quota in IPU', '<p>Private colleges under IP University may fill up to 10% of their BJMC seats through the management quota, on a merit list made from Class 12 marks. For 2026-27, VIPS-TC has 30 such seats, BVICAM 24, IITM 18, and MAIMS, MERI, Tecnia and TIPS 12 each. USMC and JIMS Vasant Kunj have none: all their seats go through counselling.</p>
 <p>Steps and dates: <a href="/IP-University-management-quota-admission-eligibility-criteria.php">management quota admission in IP University</a>.</p>'],
     ['choose', null, 'How to choose a BJMC college', '<ul>
 <li>Visit the studio and the editing lab, and ask how many hours a week students use them.</li>

@@ -83,7 +83,7 @@ $pf = [
 <h3>MAIMS</h3>
 <?php off_cutoff_college('maims'); }],
     ['fees', 'Fees', 'MAIT and MAIMS fees', function () { off_table(['College', 'Course', 'Tuition a year (2025-26 order)'], [['MAIT', 'MBA', 'Rs. 1,88,700'], ['MAIT', 'B.Tech', 'Rs. 1,53,500'], ['MAIT', 'BBA', 'Rs. 1,15,300'], ['MAIMS', 'BA LLB and BBA LLB', 'Rs. 1,15,000'], ['MAIMS', 'BBA and BJMC', 'Rs. 1,13,200'], ['MAIMS', 'BCA', 'Rs. 1,11,100'], ['MAIMS', 'B.Com (Hons) and BA Economics', 'Rs. 1,07,800']], 'Fees at MAIT and MAIMS'); off_fee_note(); off_src('fee'); }],
-    ['quota', 'Management quota', 'Management quota at MAIT and MAIMS', '<p>In the 2026-27 notice, MAIT has 144 management-quota seats for B.Tech and 18 for MBA. MAIMS has 24 for B.Com, 18 for BA LLB, and 12 each for BBA LLB, BJMC and BA Economics. You still need a valid entrance score, and tuition is the same as for a counselling seat. The rules are in <a href="/IP-University-management-quota-admission-eligibility-criteria.php">management quota admission in IP University</a>.</p>'],
+    ['quota', 'Management quota', 'Management quota at MAIT and MAIMS', '<p>In the 2026-27 notice, MAIT has 144 management-quota seats for B.Tech and 18 for MBA. MAIMS has 24 for B.Com, 18 for BA LLB, and 12 each for BBA LLB, BCA, BJMC and BA Economics. You still need a valid entrance score, and tuition is the same as for a counselling seat. The rules are in <a href="/IP-University-management-quota-admission-eligibility-criteria.php">management quota admission in IP University</a>.</p>'],
     ['strip', 'Not sure where your rank fits?', 'We will check it against the 2026 lists for both colleges', 'Call about MAIT and MAIMS'],
   ],
   'faqs' => [
@@ -91,7 +91,7 @@ $pf = [
     ['question' => 'Does MAIMS offer management and law courses?', 'answer' => 'Yes. MAIMS offers BBA, BA LLB and BBA LLB, along with B.Com, BCA, BJMC and BA Economics. The MBA of the Maharaja Agrasen group runs at MAIT, not MAIMS.'],
     ['question' => 'Is management quota available in MAIT?', 'answer' => 'Yes. MAIT has 144 management-quota seats for B.Tech and 18 for MBA in the 2026-27 notice. You still need an entrance score.'],
     ['question' => 'Where is MAIT located?', 'answer' => 'In Sector 22, Rohini, north-west Delhi. Rithala, on the Red Line, is the usual metro station.'],
-    ['question' => 'What is the cutoff rank for MAIT B.Tech CSE?', 'answer' => 'It goes by JEE Main rank. In round 3 of 2026, MAIT CSE closed at 97,331 for Delhi general students and 58,737 for students from outside Delhi.'],
+    ['question' => 'Do MAIT and MAIMS use the same cutoff?', 'answer' => 'No. MAIT B.Tech goes by JEE Main rank, MAIMS law by CLAT rank, and BBA at both by GGSIPU CET rank. The tables above give each one.'],
   ],
   'end' => ['Need help with MAIT or MAIMS admission?', 'Rank check, choice filling and management quota', 'Call about MAIT and MAIMS'],
   'related' => [
