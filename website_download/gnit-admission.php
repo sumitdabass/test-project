@@ -14,7 +14,7 @@ $college_data = [
     'accreditation' => 'AICTE',
     'total_seats' => 210,
     'last_updated' => '2026-04-06',
-    'ai_summary' => 'Greater Noida Institute of Technology (GNIT) is an AICTE-approved, IPU-affiliated engineering college in Knowledge Park II, Greater Noida, UP. GNIT offers B.Tech CSE (150 seats) and B.Tech AIML (60 seats) with 210 total seats under GGSIPU. The college provides a dedicated engineering environment in the Greater Noida knowledge hub with placements averaging 3-6 LPA. For free admission counselling, call 9899991342.',
+    'ai_summary' => 'Greater Noida Institute of Technology (GNIT) is an AICTE-approved, IPU-affiliated engineering college in Knowledge Park II, Greater Noida, UP. GNIT offers B.Tech CSE (150 seats) and B.Tech AIML (60 seats) with 210 total seats under GGSIPU. The college provides a dedicated engineering environment in the Greater Noida knowledge hub. For free admission counselling, call 9899991342.',
     'about_text' => '<h2>About GNIT – Greater Noida Institute of Technology</h2>
 <p>Greater Noida Institute of Technology (GNIT) is an AICTE-approved engineering college affiliated to Guru Gobind Singh Indraprastha University (GGSIPU), located in Knowledge Park II, Greater Noida, Uttar Pradesh. The institute focuses on computer science and technology education, offering B.Tech programmes in CSE and Artificial Intelligence & Machine Learning.</p>
 <p>GNIT offers a total of 210 B.Tech seats, with CSE being the primary programme at 150 seats and the newer AIML specialisation adding 60 seats. The Knowledge Park II location places GNIT in a dedicated educational zone alongside other universities and colleges, providing a campus-centric learning environment.</p>
@@ -37,9 +37,8 @@ $college_data = [
         ['branch' => 'B.Tech CSE (AIML)', 'round1' => '65-72', 'last_round' => '55-64'],
     ],
     'placements' => [
-        ['label' => 'Average Package', 'value' => '3-6 LPA'],
+        ['label' => 'Average Package', 'value' => 'We could not verify one from a dated college document, so we do not quote one. Ask the placement cell for last year\'s list for your course: students registered, students placed and the median offer.'],
         ['label' => 'Top Recruiters', 'value' => 'TCS, Infosys, Wipro, HCL, Tech Mahindra'],
-        ['label' => 'Placement Rate', 'value' => '75-82%'],
         ['label' => 'Key Sectors', 'value' => 'IT Services, Software Development, AI/ML, Data Analytics'],
     ],
     'campus_life' => [

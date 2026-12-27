@@ -101,20 +101,19 @@ include __DIR__ . '/include/components/page-hero.php';
                     </ul>
 
                     <!-- ===== Placements ===== -->
-                    <h3>Placements at MABS (First Batch)</h3>
+                    <h3>Placements at MABS (PGDM 2024–26 batch)</h3>
 
                     <div class="placement-box">
                         <ul>
-                            <li><strong>Minimum Package:</strong> ₹5 LPA</li>
-                            <li><strong>Average Package:</strong> ₹8 LPA</li>
-                            <li><strong>Highest Package:</strong> ₹15 LPA</li>
-                            <li><strong>Highest Offer:</strong> ₹22 LPA</li>
+                            <li><strong>Average package:</strong> ₹8.05 lakh a year</li>
+                            <li><strong>Median package:</strong> ₹7.1 lakh a year</li>
+                            <li><strong>Highest package:</strong> ₹13.96 lakh a year</li>
+                            <li><strong>Students placed:</strong> 76 of the 84 who were eligible and wanted placement (90.4%)</li>
                         </ul>
                     </div>
 
                     <p>
-                        These numbers are exceptionally strong for a first placement batch and validate
-                        the institute’s academic and training framework.
+                        These figures are published by the college on <a href="https://mabs.ac.in/placements/" rel="nofollow noopener" target="_blank">mabs.ac.in</a> (checked 27 December 2026).
                     </p>
 
                     <!-- ===== Group Legacy ===== -->
@@ -122,7 +121,7 @@ include __DIR__ . '/include/components/page-hero.php';
 
                     <ul>
                         <li>Consistent top placements for 3+ years</li>
-                        <li>Highest recorded package: ₹1.2 Crore</li>
+                        <li>Highest package at the group's engineering college, MAIT: ₹1.30 crore a year (2025 B.Tech batch, as published by <a href="https://mait.ac.in/images/placement/2021-25.pdf" rel="nofollow noopener" target="_blank">MAIT</a>)</li>
                         <li>Regular recruitment by global MNCs</li>
                     </ul>
 

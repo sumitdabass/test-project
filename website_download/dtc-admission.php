@@ -14,7 +14,7 @@ $college_data = [
     'accreditation' => 'AICTE Approved',
     'total_seats' => 1050,
     'last_updated' => '2026-04-07',
-    'ai_summary' => 'Delhi Technical Campus (DTC) is a large engineering college in Knowledge Park-III, Greater Noida, affiliated to GGSIPU. It offers 1000+ B.Tech seats across CSE, AIML, AI&DS, CST, Cyber Security and Applied Math branches. DTC is known for its massive CSE intake of 480 seats. Average placements range from 4-8 LPA with recruiters like TCS, Infosys, Wipro and HCL. For admission guidance, call 9899991342.',
+    'ai_summary' => 'Delhi Technical Campus (DTC) is a large engineering college in Knowledge Park-III, Greater Noida, affiliated to GGSIPU. It offers 1000+ B.Tech seats across CSE, AIML, AI&DS, CST, Cyber Security and Applied Math branches. DTC is known for its massive CSE intake of 480 seats. For admission guidance, call 9899991342.',
     'about_text' => '<h2>About DTC &ndash; Delhi Technical Campus, Greater Noida</h2>
 <p>Delhi Technical Campus (DTC) is one of the largest engineering colleges affiliated to Guru Gobind Singh Indraprastha University (GGSIPU), located in Knowledge Park-III, Greater Noida. The institute is approved by AICTE and offers a wide range of B.Tech programmes with a combined intake exceeding 1000 seats, making it one of the highest-capacity IPU engineering colleges in the NCR region.</p>
 <p>DTC has built a reputation for its strong focus on Computer Science and related disciplines. With 480 seats in B.Tech CSE alone, plus dedicated branches for AI & Machine Learning, AI & Data Science, Cyber Security, and Computer Science & Technology, the institute caters to the growing demand for technology professionals. The campus features modern laboratories, smart classrooms, and a well-stocked library to support academic excellence.</p>
@@ -50,10 +50,8 @@ $college_data = [
         ['branch' => 'B.Tech CSE (Cyber Security)', 'round1' => '65-72', 'last_round' => '55-64'],
     ],
     'placements' => [
-        ['label' => 'Average Package', 'value' => '4-8 LPA'],
+        ['label' => 'Average Package', 'value' => 'We could not verify one from a dated college document, so we do not quote one. Ask the placement cell for last year\'s list for your course: students registered, students placed and the median offer.'],
         ['label' => 'Top Recruiters', 'value' => 'TCS, Infosys, Wipro, HCL, Cognizant, Capgemini'],
-        ['label' => 'Placement Rate', 'value' => '70-80%'],
-        ['label' => 'Highest Package', 'value' => 'Up to 12 LPA (CSE/AIML branches)'],
     ],
     'campus_life' => [
         'Modern computer labs with high-speed internet',
@@ -75,7 +73,7 @@ $college_data = [
     'faqs' => [
         ['question' => 'How many B.Tech seats does DTC Greater Noida have under IPU?', 'answer' => 'DTC has over 1000 B.Tech seats across 8 branches including CSE, AIML, AI&DS, CST, and Cyber Security. It is one of the largest IPU engineering colleges by intake. Call 9899991342 for seat availability details.'],
         ['question' => 'What is the JEE Main cutoff for DTC CSE under IPU?', 'answer' => 'The JEE Main cutoff for B.Tech CSE at DTC typically ranges from 75-80 percentile in Round 1, dropping to 65-72 percentile in later rounds. Call 9899991342 for updated cutoff guidance.'],
-        ['question' => 'How are placements at Delhi Technical Campus?', 'answer' => 'DTC placements average 4-8 LPA with top recruiters including TCS, Infosys, Wipro, and HCL. CSE and AIML branches typically see the best placement outcomes. Call 9899991342 for placement details.'],
+        ['question' => 'How are placements at Delhi Technical Campus?', 'answer' => 'We could not verify an average package for Delhi Technical Campus from a dated college document, so we do not quote one. Ask the placement cell for last year\'s list for your course: students registered, students placed and the median offer. Call 9899991342 for help comparing colleges.'],
         ['question' => 'Where is DTC located and how to reach?', 'answer' => 'DTC is located at 28/1, Knowledge Park-III, Greater Noida, UP. It is well-connected via the Noida-Greater Noida Expressway and accessible from Delhi NCR. Call 9899991342 for campus visit arrangements.'],
         ['question' => 'Is DTC better than JEMTEC for B.Tech under IPU?', 'answer' => 'Both DTC and JEMTEC are located in Greater Noida with similar cutoff ranges. DTC has a larger CSE intake (480 seats) while JEMTEC offers multi-discipline options. Call 9899991342 for a personalised comparison.'],
     ],

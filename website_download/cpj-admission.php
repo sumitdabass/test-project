@@ -13,7 +13,7 @@ $college_data = [
     'accreditation' => 'AICTE Approved',
     'total_seats' => 575,
     'last_updated' => '2026-04-06',
-    'ai_summary' => 'Chandarprabhu Jain College of Higher Studies & School of Law (CPJ) is a law-focused IPU-affiliated college in Narela, Delhi. It offers BA-LLB (180 seats), BBA-LLB (90), LLB 3-year (60), LLM in Corporate, ADR and Criminal Law (90 total), BBA (135 seats across shifts including CAM), and BCA (120 seats). Known primarily for its law programmes with Delhi location advantage. Placements average 3-6 LPA. Call 9899991342.',
+    'ai_summary' => 'Chandarprabhu Jain College of Higher Studies & School of Law (CPJ) is a law-focused IPU-affiliated college in Narela, Delhi. It offers BA-LLB (180 seats), BBA-LLB (90), LLB 3-year (60), LLM in Corporate, ADR and Criminal Law (90 total), BBA (135 seats across shifts including CAM), and BCA (120 seats). Known primarily for its law programmes with Delhi location advantage. Call 9899991342.',
     'about_text' => '<h2>About CPJ &ndash; Chandarprabhu Jain College, Narela Delhi</h2>
 <p>Chandarprabhu Jain College of Higher Studies & School of Law (CPJ) is a well-known IPU-affiliated college located in Sector A-8, Narela, Delhi. The institute has established itself primarily as a destination for law education under Guru Gobind Singh Indraprastha University, while also offering management and computer application programmes.</p>
 <p>CPJ is particularly strong in law with a combined intake of 330 seats across BA-LLB (180), BBA-LLB (90), and LLB 3-year (60) programmes. The postgraduate law division offers LLM in Corporate Law, ADR, and Criminal Law with 90 total seats. The management wing offers BBA (135 seats) including a Computer Aided Management specialisation, while the BCA programme has 120 seats across two shifts.</p>
@@ -51,10 +51,8 @@ $college_data = [
         ['branch' => 'LLB (3 Year)', 'round1' => '62-70', 'last_round' => '52-62'],
     ],
     'placements' => [
-        ['label' => 'Average Package', 'value' => '3-6 LPA'],
+        ['label' => 'Average Package', 'value' => 'We could not verify one from a dated college document, so we do not quote one. Ask the placement cell for last year\'s list for your course: students registered, students placed and the median offer.'],
         ['label' => 'Top Recruiters', 'value' => 'Law firms, Corporate legal departments, Deloitte, ICICI, Wipro'],
-        ['label' => 'Placement Rate', 'value' => '60-70%'],
-        ['label' => 'Highest Package', 'value' => 'Up to 8 LPA (Law graduates)'],
     ],
     'campus_life' => [
         'Moot court hall with courtroom simulation',
@@ -78,7 +76,7 @@ $college_data = [
         ['question' => 'Is CPJ College good for law under IPU?', 'answer' => 'Yes, CPJ is one of the top law-focused IPU colleges with 330 law seats across BA-LLB, BBA-LLB, and LLB programmes, plus LLM options. The Delhi location provides access to courts and law firms. Call 9899991342 for law admission guidance.'],
         ['question' => 'What is the cutoff for CPJ BA-LLB under IPU?', 'answer' => 'The cutoff for BA-LLB at CPJ typically ranges from 68-75 percentile in Round 1, dropping to 58-66 percentile in later rounds. Call 9899991342 for updated cutoff trends and choice-filling strategy.'],
         ['question' => 'Does CPJ offer BBA and BCA programmes?', 'answer' => 'Yes, CPJ offers BBA (135 seats including BBA CAM specialisation) and BCA (120 seats) along with its law programmes. Call 9899991342 for BBA/BCA admission details at CPJ.'],
-        ['question' => 'How are placements at CPJ College Narela?', 'answer' => 'CPJ placements average 3-6 LPA. Law graduates find positions in law firms and corporate legal departments, while BBA/BCA students are placed in IT and consulting companies. Call 9899991342 for placement details.'],
+        ['question' => 'How are placements at CPJ College Narela?', 'answer' => 'We could not verify an average package for CPJ from a dated college document, so we do not quote one. Ask the placement cell for last year\'s list for your course: students registered, students placed and the median offer. Call 9899991342 for help comparing colleges.'],
         ['question' => 'Where is CPJ College located in Delhi?', 'answer' => 'CPJ is located in Sector A-8, Narela, Delhi-110040. It is accessible via Narela Delhi and connected by road to North Delhi. Call 9899991342 for campus visit arrangements.'],
     ],
     'related_pages' => [

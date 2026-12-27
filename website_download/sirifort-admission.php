@@ -13,7 +13,7 @@ $college_data = [
     'accreditation' => 'AICTE',
     'total_seats' => 300,
     'last_updated' => '2026-04-06',
-    'ai_summary' => 'Sirifort Institute of Management Studies is an IPU-affiliated college in Sector-25, Rohini, New Delhi. It offers BBA (120 seats), BCA (150 seats), and B.Com (30 seats) under GGSIPU. With 150 BCA seats across two shifts, Sirifort has a strong BCA focus. The institute provides placements averaging 3-5 LPA. For free admission counselling, call 9899991342.',
+    'ai_summary' => 'Sirifort Institute of Management Studies is an IPU-affiliated college in Sector-25, Rohini, New Delhi. It offers BBA (120 seats), BCA (150 seats), and B.Com (30 seats) under GGSIPU. With 150 BCA seats across two shifts, Sirifort has a strong BCA focus. For free admission counselling, call 9899991342.',
     'about_text' => '<h2>About Sirifort Institute of Management Studies</h2>
 <p>Sirifort Institute of Management Studies is an IPU-affiliated college located in Sector-25, Rohini, New Delhi. The institute offers undergraduate programmes in management, IT, and commerce under Guru Gobind Singh Indraprastha University (GGSIPU), with a particular strength in its BCA programme.</p>
 <p>Sirifort offers BCA with a combined intake of 150 seats across two shifts, making it one of the stronger BCA centres in the Rohini belt. The college also offers BBA (120 seats) and B.Com (30 seats), creating a total intake of 300 students. The Rohini Sector-25 location places the institute in a well-developed educational hub, near DIAS and other IPU colleges in the area.</p>
@@ -42,9 +42,8 @@ $college_data = [
         ['branch' => 'B.Com', 'round1' => '62-70', 'last_round' => '52-62'],
     ],
     'placements' => [
-        ['label' => 'Average Package', 'value' => '3-5 LPA'],
+        ['label' => 'Average Package', 'value' => 'We could not verify one from a dated college document, so we do not quote one. Ask the placement cell for last year\'s list for your course: students registered, students placed and the median offer.'],
         ['label' => 'Top Recruiters', 'value' => 'HCL, Wipro, HDFC, Bajaj Allianz, local IT firms'],
-        ['label' => 'Placement Rate', 'value' => '70-78%'],
         ['label' => 'Key Sectors', 'value' => 'IT Services, Banking, Marketing, Finance, BPO'],
     ],
     'campus_life' => [

@@ -19,6 +19,7 @@ function college_auto_pf(string $slug, array $cd): ?array
     foreach ($label as $code => $_) if (isset($c['seats'][$code])) $seats[$code] = off_total($c['seats'][$code]);
     if (!$seats) return null;
     $has = fn(string ...$x) => (bool) array_intersect($x, array_keys($seats));
+    $placed = college_placement_facts($key, $n) !== '';
     $list = function (array $p): string { $l = array_pop($p); return $p ? implode(', ', $p) . ' and ' . $l : $l; };
     $fees = fn(string $code) => $c['fee'][off_courses()[$code][3]] ?? null;
     $inr = fn(int $v) => 'Rs. ' . off_inr($v);
@@ -104,7 +105,8 @@ function college_auto_pf(string $slug, array $cd): ?array
     $s = college_sections([
         'key' => $key, 'name' => $h, 'exam' => $lead === 'btech' ? 'jee' : ($lead === 'ballb' ? 'clat' : 'cet'),
         'process' => $proc, 'quota' => $quota, 'campus' => $campus, 'similar' => array_column(array_slice($sim, 0, 4), 3),
-        'placements' => "<p>We could not verify an average package for $h from a dated college document, so we do not quote one. Ask the placement cell for last year's list for your course: students registered, students placed and the median offer.</p>",
+        'facts' => $placed ? $key : null,
+        'placements' => $placed ? '' : "<p>We could not verify an average package for $h from a dated college document, so we do not quote one. Ask the placement cell for last year's list for your course: students registered, students placed and the median offer.</p>",
     ]);
     $any = false; foreach ($cut as $course => $v) if ($course !== 'sources' && !empty($v[$key])) $any = true;
     if (!$any) $s = array_values(array_filter($s, fn($x) => $x[0] !== 'cutoff'));

@@ -13,7 +13,7 @@ $college_data = [
     'accreditation' => 'AICTE Approved',
     'total_seats' => 780,
     'last_updated' => '2026-04-06',
-    'ai_summary' => 'Delhi Metropolitan Education (DME) is a prominent management and law college in Sector 62, Noida, affiliated to GGSIPU. It offers BBA (300 seats across two shifts), integrated law programmes BA-LLB (180) and BBA-LLB (120), BA(JMC) in two shifts (120 total), and LLM in ADR, Corporate and Criminal Law (90 total). Strong in management and law with placements averaging 4-7 LPA. Call 9899991342.',
+    'ai_summary' => 'Delhi Metropolitan Education (DME) is a prominent management and law college in Sector 62, Noida, affiliated to GGSIPU. It offers BBA (300 seats across two shifts), integrated law programmes BA-LLB (180) and BBA-LLB (120), BA(JMC) in two shifts (120 total), and LLM in ADR, Corporate and Criminal Law (90 total). Strong in management and law. The college publishes an average package of Rs. 3.5 lakh a year for 2025-26. Call 9899991342.',
     'about_text' => '<h2>About DME &ndash; Delhi Metropolitan Education, Noida</h2>
 <p>Delhi Metropolitan Education (DME) is a well-regarded multi-discipline college affiliated to Guru Gobind Singh Indraprastha University (GGSIPU), located in Sector 62, Noida. Run by the Sunshine Education & Development Society, DME has established itself as a strong player in management, law, and media education within the IPU ecosystem.</p>
 <p>With 780 total seats across BBA, integrated law, journalism, and LLM programmes, DME offers a focused academic experience. The BBA programme alone has 300 seats across two shifts, while the law division offers both BA-LLB (180 seats) and BBA-LLB (120 seats) integrated programmes. The BA(JMC) programme adds a media dimension with 120 seats, and three LLM specialisations cater to postgraduate law aspirants.</p>
@@ -47,10 +47,10 @@ $college_data = [
         ['branch' => 'BA(JMC)', 'round1' => '65-74', 'last_round' => '55-66'],
     ],
     'placements' => [
-        ['label' => 'Average Package', 'value' => '4-7 LPA'],
+        ['label' => 'Average Package', 'value' => 'Rs. 3.5 lakh a year in 2025-26, as published by the college (dme.ac.in, checked 27 December 2026)'],
         ['label' => 'Top Recruiters', 'value' => 'Deloitte, EY, KPMG, ICICI, HDFC, Aaj Tak, NDTV'],
-        ['label' => 'Placement Rate', 'value' => '70-80%'],
-        ['label' => 'Highest Package', 'value' => 'Up to 10 LPA (BBA/Law programmes)'],
+        ['label' => 'Placement Rate', 'value' => '95% in 2025-26, as published by the college'],
+        ['label' => 'Highest Package', 'value' => 'Rs. 10 lakh a year in 2025-26, as published by the college'],
     ],
     'campus_life' => [
         'Modern classrooms with smart boards',
@@ -74,7 +74,7 @@ $college_data = [
         ['question' => 'What programmes does DME Noida offer under IPU?', 'answer' => 'DME offers BBA (300 seats), integrated law BA-LLB (180) and BBA-LLB (120), BA(JMC) (120 seats), and LLM in three specialisations (90 seats) under GGSIPU. Call 9899991342 for programme details.'],
         ['question' => 'What is the cutoff for DME BBA under IPU?', 'answer' => 'The IPU CET cutoff for BBA at DME ranges from 70-78 percentile in Round 1, dropping to 60-70 percentile in later rounds. Shift-II has slightly lower cutoffs. Call 9899991342 for updated trends.'],
         ['question' => 'Is DME good for law under IPU?', 'answer' => 'Yes, DME is one of the top IPU-affiliated colleges for integrated law with 300 seats across BA-LLB and BBA-LLB. It has a moot court hall and dedicated legal aid clinic. Call 9899991342 for law admission guidance.'],
-        ['question' => 'How are placements at DME Noida?', 'answer' => 'DME placements average 4-7 LPA with top recruiters from consulting, banking, media, and legal sectors including Deloitte, EY, KPMG, and ICICI. Call 9899991342 for detailed placement data.'],
+        ['question' => 'How are placements at DME Noida?', 'answer' => 'DME publishes an average package of Rs. 3.5 lakh a year, a highest package of Rs. 10 lakh and a 95% placement rate for 2025-26 on dme.ac.in. These are for the whole college, not one course. Ask the placement cell for the list for your course. Call 9899991342 for help comparing colleges.'],
         ['question' => 'Where is DME located?', 'answer' => 'DME is located at B-12, Sector 62, Noida, UP. The campus is well-connected via Noida Metro and close to major IT offices in Sector 62. Call 9899991342 for campus visit arrangements.'],
     ],
     'related_pages' => [

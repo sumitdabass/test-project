@@ -13,7 +13,7 @@ $college_data = [
     'accreditation' => 'AICTE',
     'total_seats' => 620,
     'last_updated' => '2026-04-06',
-    'ai_summary' => 'Trinity Institute of Professional Studies (TIPS) is an IPU-affiliated multi-discipline institute in Sector-9, Dwarka, New Delhi. TIPS offers BBA (240 seats), BA-LLB (60 seats), BCA (120 seats), B.Com (80 seats), and BA(JMC) (120 seats) under GGSIPU. The college is known for its diverse programme portfolio and Dwarka location with average placements of 3-6 LPA. For free admission counselling, call 9899991342.',
+    'ai_summary' => 'Trinity Institute of Professional Studies (TIPS) is an IPU-affiliated multi-discipline institute in Sector-9, Dwarka, New Delhi. TIPS offers BBA (240 seats), BA-LLB (60 seats), BCA (120 seats), B.Com (80 seats), and BA(JMC) (120 seats) under GGSIPU. The college is known for its diverse programme portfolio and Dwarka location. For free admission counselling, call 9899991342.',
     'about_text' => '<h2>About TIPS – Trinity Institute of Professional Studies</h2>
 <p>Trinity Institute of Professional Studies (TIPS) is a well-known multi-discipline college located in Sector-9, Dwarka, New Delhi. Affiliated to Guru Gobind Singh Indraprastha University (GGSIPU), TIPS offers a wide range of undergraduate programmes spanning management, law, computer applications, commerce, and journalism.</p>
 <p>TIPS stands out among IPU colleges for its diverse academic portfolio. The institute runs programmes in BBA, BA-LLB, BCA, B.Com, and BA(JMC), making it a one-stop destination for students with varied academic interests. The Dwarka campus benefits from excellent metro connectivity (Blue Line) and is easily accessible from Gurgaon, West Delhi, and South-West Delhi.</p>
@@ -46,9 +46,8 @@ $college_data = [
         ['branch' => 'BA(JMC)', 'round1' => '62-70', 'last_round' => '52-62'],
     ],
     'placements' => [
-        ['label' => 'Average Package', 'value' => '3-6 LPA'],
+        ['label' => 'Average Package', 'value' => 'We could not verify one from a dated college document, so we do not quote one. Ask the placement cell for last year\'s list for your course: students registered, students placed and the median offer.'],
         ['label' => 'Top Recruiters', 'value' => 'Infosys, HCL, ICICI Bank, Times Group, Jio'],
-        ['label' => 'Placement Rate', 'value' => '75-80%'],
         ['label' => 'Key Sectors', 'value' => 'IT, Banking, Media, Legal, Marketing'],
     ],
     'campus_life' => [
@@ -66,7 +65,7 @@ $college_data = [
         ['question' => 'What courses does TIPS Dwarka offer under IPU?', 'answer' => 'TIPS offers BBA, BA-LLB, BCA, B.Com, and BA(JMC) programmes with over 620 total seats under GGSIPU. Call 9899991342 for course details.'],
         ['question' => 'What is the TIPS BBA cutoff for IPU 2026?', 'answer' => 'TIPS BBA Shift-I cutoff typically ranges from 68-76 percentile in Round 1, settling around 58-68 in later rounds. Call 9899991342 for latest updates.'],
         ['question' => 'Does TIPS Dwarka offer a law programme?', 'answer' => 'Yes, TIPS offers a 5-year integrated BA-LLB programme with 60 seats under IPU. Admission is through CLAT or IPU CET. Call 9899991342 for law admission guidance.'],
-        ['question' => 'How are placements at TIPS Dwarka?', 'answer' => 'TIPS placements offer average packages of 3-6 LPA across IT, banking, media, and legal sectors. Call 9899991342 for detailed placement information.'],
+        ['question' => 'How are placements at TIPS Dwarka?', 'answer' => 'We could not verify an average package for TIPS from a dated college document, so we do not quote one. Ask the placement cell for last year\'s list for your course: students registered, students placed and the median offer. Call 9899991342 for help comparing colleges.'],
         ['question' => 'How to get admission in TIPS 2027?', 'answer' => 'Appear for IPU CET/CUET (or CLAT for law), register for GGSIPU counselling, and select TIPS in your preferences. Call 9899991342 for step-by-step guidance.'],
     ],
     'related_pages' => [

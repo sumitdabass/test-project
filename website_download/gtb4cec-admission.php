@@ -14,7 +14,7 @@ $college_data = [
     'accreditation' => 'AICTE',
     'total_seats' => 360,
     'last_updated' => '2026-04-06',
-    'ai_summary' => 'Guru Tegh Bahadur 4th Centenary Engineering College (GTB4CEC) is an AICTE-approved, IPU-affiliated engineering college in Rajouri Garden, West Delhi. It offers B.Tech in CSE (120 seats), CSE-AIML (60), CSE-DS (60), IT (60), and ECE (60) with 360 total seats. The college shares the campus area with GTBIT and provides placements averaging 4-7 LPA. For free admission counselling, call 9899991342.',
+    'ai_summary' => 'Guru Tegh Bahadur 4th Centenary Engineering College (GTB4CEC) is an AICTE-approved, IPU-affiliated engineering college in Rajouri Garden, West Delhi. It offers B.Tech in CSE (120 seats), CSE-AIML (60), CSE-DS (60), IT (60), and ECE (60) with 360 total seats. The college shares the campus area with GTBIT. For free admission counselling, call 9899991342.',
     'about_text' => '<h2>About GTB4CEC – Guru Tegh Bahadur 4th Centenary Engineering College</h2>
 <p>Guru Tegh Bahadur 4th Centenary Engineering College (GTB4CEC) is an AICTE-approved engineering institution affiliated to Guru Gobind Singh Indraprastha University (GGSIPU). Located in the G-8 Area of Rajouri Garden, West Delhi, GTB4CEC shares the campus neighbourhood with GTBIT, another prominent IPU engineering college.</p>
 <p>GTB4CEC offers a comprehensive range of B.Tech programmes with a total intake of 360 seats. The college has expanded its offerings to include specialisations in Artificial Intelligence & Machine Learning (AIML) and Data Science alongside traditional CSE, IT, and ECE branches. This forward-looking curriculum positions students for careers in emerging technology domains.</p>
@@ -43,9 +43,8 @@ $college_data = [
         ['branch' => 'B.Tech ECE', 'round1' => '60-68', 'last_round' => '50-60'],
     ],
     'placements' => [
-        ['label' => 'Average Package', 'value' => '4-7 LPA'],
+        ['label' => 'Average Package', 'value' => 'We could not verify one from a dated college document, so we do not quote one. Ask the placement cell for last year\'s list for your course: students registered, students placed and the median offer.'],
         ['label' => 'Top Recruiters', 'value' => 'TCS, Infosys, Wipro, HCL, Cognizant, Capgemini'],
-        ['label' => 'Placement Rate', 'value' => '80-85%'],
         ['label' => 'Key Sectors', 'value' => 'IT Services, Software Development, Data Analytics, Networking'],
     ],
     'campus_life' => [
@@ -63,7 +62,7 @@ $college_data = [
         ['question' => 'What B.Tech branches does GTB4CEC offer?', 'answer' => 'GTB4CEC offers B.Tech in CSE (120), CSE-AIML (60), CSE-Data Science (60), IT (60), and ECE (60) with 360 total seats under IPU. Call 9899991342 for details.'],
         ['question' => 'What is the CSE cutoff at GTB4CEC?', 'answer' => 'GTB4CEC B.Tech CSE cutoff ranges from 70-78 percentile in Round 1 and settles around 60-70 in later rounds. Call 9899991342 for latest updates.'],
         ['question' => 'Is GTB4CEC related to GTBIT?', 'answer' => 'GTB4CEC and GTBIT are separate colleges but share the Rajouri Garden campus area in West Delhi. Both are IPU-affiliated engineering colleges. Call 9899991342 for details.'],
-        ['question' => 'How are placements at GTB4CEC?', 'answer' => 'GTB4CEC placements offer average packages of 4-7 LPA with recruiters like TCS, Infosys, Wipro, and HCL. Call 9899991342 for placement data.'],
+        ['question' => 'How are placements at GTB4CEC?', 'answer' => 'We could not verify an average package for GTB4CEC from a dated college document, so we do not quote one. Ask the placement cell for last year\'s list for your course: students registered, students placed and the median offer. Call 9899991342 for help comparing colleges.'],
         ['question' => 'How to get admission in GTB4CEC 2027?', 'answer' => 'Appear for JEE Main or IPU CET B.Tech, register for GGSIPU counselling, and fill GTB4CEC branches in your preferences. Call 9899991342 for step-by-step guidance.'],
     ],
     'related_pages' => [

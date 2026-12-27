@@ -13,7 +13,7 @@ $college_data = [
     'accreditation' => 'AICTE',
     'total_seats' => 420,
     'last_updated' => '2026-04-06',
-    'ai_summary' => 'Don Bosco Institute of Technology (DBIT) is an IPU-affiliated college on Okhla Road, South Delhi. DBIT offers BBA (180 seats), BCA (120 seats), MCA (60 seats), and B.Com (60 seats) under GGSIPU. The institute is known for its strong BBA programme with the highest intake in its segment and consistent placements of 4-7 LPA. For free admission counselling, call 9899991342.',
+    'ai_summary' => 'Don Bosco Institute of Technology (DBIT) is an IPU-affiliated college on Okhla Road, South Delhi. DBIT offers BBA (180 seats), BCA (120 seats), MCA (60 seats), and B.Com (60 seats) under GGSIPU. The institute is known for its strong BBA programme with the highest intake in its segment. For free admission counselling, call 9899991342.',
     'about_text' => '<h2>About Don Bosco Institute of Technology (DBIT)</h2>
 <p>Don Bosco Institute of Technology (DBIT) is a well-regarded IPU-affiliated college located on Okhla Road in South Delhi. Run under the aegis of the Salesian Society, DBIT carries forward the educational philosophy of Don Bosco, emphasising discipline, values, and holistic student development alongside academic excellence.</p>
 <p>DBIT offers a strong portfolio of programmes including BBA (180 seats), BCA (120 seats), MCA (60 seats), and B.Com (60 seats). The BBA programme at DBIT is one of the largest single-college BBA intakes under IPU, attracting students from across Delhi-NCR. The institute also stands out for offering MCA alongside undergraduate programmes, providing a pathway for BCA graduates to pursue postgraduate studies at the same institution.</p>
@@ -40,9 +40,8 @@ $college_data = [
         ['branch' => 'B.Com', 'round1' => '65-72', 'last_round' => '55-65'],
     ],
     'placements' => [
-        ['label' => 'Average Package', 'value' => '4-7 LPA'],
+        ['label' => 'Average Package', 'value' => 'We could not verify one from a dated college document, so we do not quote one. Ask the placement cell for last year\'s list for your course: students registered, students placed and the median offer.'],
         ['label' => 'Top Recruiters', 'value' => 'Accenture, Wipro, ICICI Bank, Infosys, Cognizant'],
-        ['label' => 'Placement Rate', 'value' => '82-88%'],
         ['label' => 'Key Sectors', 'value' => 'IT, Banking, Finance, Consulting, FMCG'],
     ],
     'campus_life' => [
@@ -60,7 +59,7 @@ $college_data = [
         ['question' => 'What courses does Don Bosco Institute offer under IPU?', 'answer' => 'DBIT offers BBA (180 seats), BCA (120 seats), MCA (60 seats), and B.Com (60 seats) under GGSIPU with a total of 420 seats. Call 9899991342 for details.'],
         ['question' => 'What is the BBA cutoff at Don Bosco Institute?', 'answer' => 'DBIT BBA cutoff ranges from 72-80 percentile in Round 1 and settles around 62-72 in the last round. Call 9899991342 for latest cutoff updates.'],
         ['question' => 'Does Don Bosco offer MCA under IPU?', 'answer' => 'Yes, DBIT offers a 2-year MCA programme with 60 seats under IPU. BCA graduates can pursue MCA at the same campus. Call 9899991342 for MCA admission guidance.'],
-        ['question' => 'How are placements at Don Bosco Institute?', 'answer' => 'DBIT placements offer average packages of 4-7 LPA with top recruiters like Accenture, Wipro, and ICICI Bank. Call 9899991342 for placement data.'],
+        ['question' => 'How are placements at Don Bosco Institute?', 'answer' => 'We could not verify an average package for Don Bosco Institute from a dated college document, so we do not quote one. Ask the placement cell for last year\'s list for your course: students registered, students placed and the median offer. Call 9899991342 for help comparing colleges.'],
         ['question' => 'Where is Don Bosco Institute located?', 'answer' => 'DBIT is located on Okhla Road, New Delhi-110025 in South Delhi, well-connected by metro and bus routes. Call 9899991342 for campus visit details.'],
     ],
     'related_pages' => [

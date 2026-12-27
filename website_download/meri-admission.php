@@ -13,7 +13,7 @@ $college_data = [
     'accreditation' => 'AICTE',
     'total_seats' => 600,
     'last_updated' => '2026-04-06',
-    'ai_summary' => 'Management Education & Research Institute (MERI) is an IPU-affiliated college in Janakpuri Institutional Area, West Delhi. MERI offers BBA (300 seats), BCA (120 seats), B.Com (60 seats), and BA(JMC) (120 seats) under GGSIPU. Known for strong management and media programmes with average placements of 4-6 LPA. For free admission counselling, call 9899991342.',
+    'ai_summary' => 'Management Education & Research Institute (MERI) is an IPU-affiliated college in Janakpuri Institutional Area, West Delhi. MERI offers BBA (300 seats), BCA (120 seats), B.Com (60 seats), and BA(JMC) (120 seats) under GGSIPU. Known for strong management and media programmes. For free admission counselling, call 9899991342.',
     'about_text' => '<h2>About MERI – Management Education & Research Institute</h2>
 <p>Management Education & Research Institute (MERI) is a prominent IPU-affiliated college located in the Institutional Area of Janakpuri, West Delhi. Established with the mission of providing quality education in management, IT, commerce, and media, MERI has grown into one of the well-regarded multi-discipline institutes under GGSIPU.</p>
 <p>MERI offers a strong portfolio of undergraduate programmes including BBA, BCA, B.Com, and BA(JMC). With a total intake of approximately 600 students across both shifts, MERI is among the larger IPU-affiliated colleges. The BBA programme alone accounts for 300 seats, making it one of the highest BBA intakes in the university system.</p>
@@ -44,9 +44,8 @@ $college_data = [
         ['branch' => 'BA(JMC)', 'round1' => '68-75', 'last_round' => '58-68'],
     ],
     'placements' => [
-        ['label' => 'Average Package', 'value' => '4-6 LPA'],
+        ['label' => 'Average Package', 'value' => 'We could not verify one from a dated college document, so we do not quote one. Ask the placement cell for last year\'s list for your course: students registered, students placed and the median offer.'],
         ['label' => 'Top Recruiters', 'value' => 'TCS, Wipro, HDFC Bank, Zee Media, India Today Group'],
-        ['label' => 'Placement Rate', 'value' => '78-85%'],
         ['label' => 'Key Sectors', 'value' => 'IT, Banking, Media, Marketing, Finance'],
     ],
     'campus_life' => [
@@ -64,7 +63,7 @@ $college_data = [
         ['question' => 'What courses does MERI Janakpuri offer?', 'answer' => 'MERI offers BBA (300 seats), BCA (120 seats), B.Com (60 seats), and BA(JMC) (120 seats) across both shifts under GGSIPU. Call 9899991342 for details.'],
         ['question' => 'What is the MERI BBA cutoff for IPU?', 'answer' => 'MERI BBA Shift-I cutoff ranges from 70-78 percentile in Round 1 and settles around 60-70 in later rounds. Call 9899991342 for latest cutoff updates.'],
         ['question' => 'Is MERI good for BA(JMC) journalism?', 'answer' => 'Yes, MERI has a well-regarded BA(JMC) programme with a media lab and production studio. It is one of the preferred BJMC colleges under IPU. Call 9899991342 for guidance.'],
-        ['question' => 'How are placements at MERI?', 'answer' => 'MERI placements offer average packages of 4-6 LPA with recruiters from IT, banking, media, and marketing sectors. Call 9899991342 for placement data.'],
+        ['question' => 'How are placements at MERI?', 'answer' => 'We could not verify an average package for MERI from a dated college document, so we do not quote one. Ask the placement cell for last year\'s list for your course: students registered, students placed and the median offer. Call 9899991342 for help comparing colleges.'],
         ['question' => 'Where is MERI college located?', 'answer' => 'MERI is located at 53-54, Institutional Area, Janakpuri, New Delhi-110058, near the Blue Line Metro. Call 9899991342 for directions.'],
     ],
     'related_pages' => [

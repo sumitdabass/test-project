@@ -14,7 +14,7 @@ $college_data = [
     'accreditation' => 'AICTE Approved, Jain Minority Status',
     'total_seats' => 1014,
     'last_updated' => '2026-04-07',
-    'ai_summary' => 'Echelon Institute of Technology is a Jain Minority institution in Faridabad, Haryana, affiliated to GGSIPU. It offers B.Tech in CSE (240 seats), AI&ML, Data Science, Cyber Security, ECE, ME, Civil, Robotics & AI, and 3D Modelling. Also offers BBA (240 seats with Digital Marketing and Financial specialisations), MCA (60), and BCA (180 with Data Science). Placements average 3-6 LPA. Call 9899991342.',
+    'ai_summary' => 'Echelon Institute of Technology is a Jain Minority institution in Faridabad, Haryana, affiliated to GGSIPU. It offers B.Tech in CSE (240 seats), AI&ML, Data Science, Cyber Security, ECE, ME, Civil, Robotics & AI, and 3D Modelling. Also offers BBA (240 seats with Digital Marketing and Financial specialisations), MCA (60), and BCA (180 with Data Science). Call 9899991342.',
     'about_text' => '<h2>About Echelon Institute of Technology, Faridabad</h2>
 <p>Echelon Institute of Technology is a relatively new multi-discipline college affiliated to Guru Gobind Singh Indraprastha University (GGSIPU), located in Village Kabulpur, Faridabad, Haryana. The institute holds Jain Minority status and is approved by AICTE, offering a wide spectrum of programmes in engineering, management, computer applications, and emerging technologies.</p>
 <p>With nearly 1000 total seats across B.Tech, BBA, BCA, and MCA programmes, Echelon has quickly scaled its operations to become one of the larger IPU-affiliated colleges in the Haryana belt. The B.Tech division includes traditional branches like CSE, ECE, ME, and Civil, alongside modern specialisations in AI & Machine Learning, Data Science, Cyber Security, Robotics & AI, and 3D Modelling &ndash; making it one of the most future-oriented IPU colleges.</p>
@@ -56,10 +56,8 @@ $college_data = [
         ['branch' => 'BBA', 'round1' => '62-70', 'last_round' => '52-62'],
     ],
     'placements' => [
-        ['label' => 'Average Package', 'value' => '3-6 LPA'],
+        ['label' => 'Average Package', 'value' => 'We could not verify one from a dated college document, so we do not quote one. Ask the placement cell for last year\'s list for your course: students registered, students placed and the median offer.'],
         ['label' => 'Top Recruiters', 'value' => 'TCS, Infosys, Wipro, HCL, Tech Mahindra'],
-        ['label' => 'Placement Rate', 'value' => '60-70%'],
-        ['label' => 'Highest Package', 'value' => 'Up to 8 LPA (CSE branch)'],
     ],
     'campus_life' => [
         'Modern computing labs and engineering workshops',
@@ -82,7 +80,7 @@ $college_data = [
         ['question' => 'Is Echelon Institute a Jain Minority college under IPU?', 'answer' => 'Yes, Echelon Institute of Technology in Faridabad holds Jain Minority status. This provides additional quota seats for eligible Jain community candidates. Call 9899991342 for minority quota admission guidance.'],
         ['question' => 'What unique courses does Echelon offer under IPU?', 'answer' => 'Echelon offers unique B.Tech specialisations in Robotics & AI and 3D Modelling, along with BBA in Digital Marketing and Financial specialisations. It is one of the most course-diverse IPU colleges. Call 9899991342 for details.'],
         ['question' => 'What is the cutoff for Echelon B.Tech CSE?', 'answer' => 'The JEE Main cutoff for B.Tech CSE at Echelon ranges from 65-72 percentile in Round 1, dropping to 55-65 percentile in later rounds. Call 9899991342 for updated cutoff trends.'],
-        ['question' => 'How are placements at Echelon Institute Faridabad?', 'answer' => 'Echelon placements average 3-6 LPA with recruiters like TCS, Infosys, and Wipro. The institute is building its placement record as a newer entrant. Call 9899991342 for latest placement data.'],
+        ['question' => 'How are placements at Echelon Institute Faridabad?', 'answer' => 'We could not verify an average package for Echelon from a dated college document, so we do not quote one. Ask the placement cell for last year\'s list for your course: students registered, students placed and the median offer. Call 9899991342 for help comparing colleges.'],
         ['question' => 'Where is Echelon Institute located?', 'answer' => 'Echelon Institute is located in Village Kabulpur, Faridabad, Haryana. It is accessible from Delhi NCR via Faridabad bypass road. Call 9899991342 for campus visit information.'],
     ],
     'related_pages' => [

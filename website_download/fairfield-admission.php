@@ -14,7 +14,7 @@ $college_data = [
     'accreditation' => 'AICTE Approved',
     'total_seats' => 935,
     'last_updated' => '2026-04-06',
-    'ai_summary' => 'Fairfield Institute of Management & Technology (FIMT) is the most versatile IPU-affiliated college, appearing in 9+ programme categories. Located in Kapashera, New Delhi, it offers B.Tech (CSE 60, AIML 30, IT 60, ECE 30), BBA (120), integrated law BA-LLB (200) and BBA-LLB (120), BCA (90), B.Com (30), BA(JMC) (30), BA English (30), B.Ed (100), and LLM in IPR, Corporate and Criminal Law (90). Placements average 3-5 LPA. Call 9899991342.',
+    'ai_summary' => 'Fairfield Institute of Management & Technology (FIMT) is the most versatile IPU-affiliated college, appearing in 9+ programme categories. Located in Kapashera, New Delhi, it offers B.Tech (CSE 60, AIML 30, IT 60, ECE 30), BBA (120), integrated law BA-LLB (200) and BBA-LLB (120), BCA (90), B.Com (30), BA(JMC) (30), BA English (30), B.Ed (100), and LLM in IPR, Corporate and Criminal Law (90). Call 9899991342.',
     'about_text' => '<h2>About FIMT &ndash; Fairfield Institute of Management & Technology</h2>
 <p>Fairfield Institute of Management & Technology (FIMT) is one of the most versatile colleges affiliated to Guru Gobind Singh Indraprastha University (GGSIPU), located in Kapashera, New Delhi. With offerings spanning engineering, management, law, computer applications, commerce, journalism, English, education, and postgraduate law, FIMT appears in more IPU programme categories than almost any other college.</p>
 <p>The institute has a combined intake of over 935 seats across its diverse programmes. The law division is particularly significant with 200 BA-LLB and 120 BBA-LLB seats, making it one of the largest law intakes under IPU. The engineering wing offers B.Tech in CSE, AIML, IT, and ECE, while the management wing covers BBA across two shifts. Additionally, FIMT is one of the few IPU colleges offering B.Ed (100 seats) and BA English (30 seats).</p>
@@ -58,10 +58,8 @@ $college_data = [
         ['branch' => 'BCA Shift-I', 'round1' => '55-65', 'last_round' => '45-58'],
     ],
     'placements' => [
-        ['label' => 'Average Package', 'value' => '3-5 LPA'],
+        ['label' => 'Average Package', 'value' => 'We could not verify one from a dated college document, so we do not quote one. Ask the placement cell for last year\'s list for your course: students registered, students placed and the median offer.'],
         ['label' => 'Top Recruiters', 'value' => 'TCS, Wipro, HCL, Law firms, Media houses, Schools'],
-        ['label' => 'Placement Rate', 'value' => '55-65%'],
-        ['label' => 'Highest Package', 'value' => 'Up to 7 LPA'],
     ],
     'campus_life' => [
         'Multi-discipline campus with dedicated wings',
@@ -86,7 +84,7 @@ $college_data = [
         ['question' => 'Why is FIMT called the most versatile IPU college?', 'answer' => 'FIMT appears in 9+ IPU programme categories offering B.Tech, BBA, Law, BCA, B.Com, BJMC, BA English, B.Ed, and LLM. No other IPU college offers this breadth of courses. Call 9899991342 for programme guidance.'],
         ['question' => 'Is FIMT good for law under IPU?', 'answer' => 'FIMT has one of the largest law intakes under IPU with 200 BA-LLB and 120 BBA-LLB seats (320 total). It offers moot court facilities and three LLM specialisations. Call 9899991342 for law admission guidance.'],
         ['question' => 'What is the cutoff for FIMT B.Tech CSE?', 'answer' => 'The JEE Main cutoff for B.Tech CSE at FIMT typically ranges from 60-68 percentile in Round 1, dropping to 50-60 percentile in later rounds. Call 9899991342 for updated cutoff information.'],
-        ['question' => 'How are placements at Fairfield Institute?', 'answer' => 'FIMT placements average 3-5 LPA across programmes. The diverse course portfolio means placements span IT, law, media, education, and management sectors. Call 9899991342 for placement details.'],
+        ['question' => 'How are placements at Fairfield Institute?', 'answer' => 'We could not verify an average package for Fairfield from a dated college document, so we do not quote one. Ask the placement cell for last year\'s list for your course: students registered, students placed and the median offer. Call 9899991342 for help comparing colleges.'],
         ['question' => 'Does FIMT offer B.Ed under IPU?', 'answer' => 'Yes, FIMT is one of the few IPU colleges offering B.Ed with 100 seats. It is a 2-year programme ideal for aspiring teachers. Call 9899991342 for B.Ed admission guidance at FIMT.'],
     ],
     'related_pages' => [

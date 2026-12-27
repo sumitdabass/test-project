@@ -13,10 +13,10 @@ $college_data = [
     'accreditation' => 'AICTE Approved',
     'total_seats' => 240,
     'last_updated' => '2026-04-06',
-    'ai_summary' => 'Jagannath International Management School Kalkaji (JIMS Kalkaji) is an established management school in South Delhi affiliated to GGSIPU. It offers BBA across two shifts (120 seats) and B.Com across two shifts (120 seats). JIMS Kalkaji is known for high cutoffs (75-82 percentile for BBA) and strong placements averaging 5-8 LPA, making it one of the top BBA colleges under IPU. South Delhi location adds to its appeal. Call 9899991342.',
+    'ai_summary' => 'Jagannath International Management School Kalkaji (JIMS Kalkaji) is an established management school in South Delhi affiliated to GGSIPU. It offers BBA across two shifts (120 seats) and B.Com across two shifts (120 seats). JIMS Kalkaji is known for high cutoffs (75-82 percentile for BBA), making it one of the top BBA colleges under IPU. South Delhi location adds to its appeal. Call 9899991342.',
     'about_text' => '<h2>About JIMS Kalkaji &ndash; Jagannath International Management School</h2>
 <p>Jagannath International Management School, Kalkaji (JIMS Kalkaji) is one of the most reputed management institutes affiliated to Guru Gobind Singh Indraprastha University (GGSIPU), located in the heart of South Delhi at MOR Pocket-105, Kalkaji. The institute has earned a strong reputation for delivering quality management and commerce education with consistently high placement outcomes.</p>
-<p>With 240 total seats across BBA (120 seats in two shifts) and B.Com (120 seats in two shifts), JIMS Kalkaji maintains a focused, boutique approach to management education. This smaller batch size allows for personalised attention and better student-faculty interaction, which reflects in its strong placement numbers averaging 5-8 LPA &ndash; among the highest for BBA programmes under IPU.</p>
+<p>With 240 total seats across BBA (120 seats in two shifts) and B.Com (120 seats in two shifts), JIMS Kalkaji maintains a focused, boutique approach to management education. This smaller batch size allows for personalised attention and better student-faculty interaction.</p>
 <p>The South Delhi location is a significant advantage, providing students with access to corporate offices, internship opportunities, and excellent metro connectivity. JIMS Kalkaji is consistently ranked among the top 5 BBA colleges under IPU. For expert admission guidance, call <a href="tel:+919899991342">9899991342</a> today.</p>',
     'courses' => [
         ['name' => 'BBA Shift-I', 'duration' => '3 Years', 'seats' => '60'],
@@ -40,10 +40,8 @@ $college_data = [
         ['branch' => 'B.Com Shift-II', 'round1' => '70-78', 'last_round' => '60-70'],
     ],
     'placements' => [
-        ['label' => 'Average Package', 'value' => '5-8 LPA'],
+        ['label' => 'Average Package', 'value' => 'We could not verify one from a dated college document, so we do not quote one. Ask the placement cell for last year\'s list for your course: students registered, students placed and the median offer.'],
         ['label' => 'Top Recruiters', 'value' => 'Deloitte, EY, KPMG, PwC, ICICI, HDFC, Amazon, Flipkart'],
-        ['label' => 'Placement Rate', 'value' => '80-90%'],
-        ['label' => 'Highest Package', 'value' => 'Up to 12 LPA'],
     ],
     'campus_life' => [
         'Modern classrooms with interactive learning tools',
@@ -59,9 +57,9 @@ $college_data = [
         ['course' => 'B.Com Shift-II', 'fee' => 'Rs. 57,750', 'seats' => '60'],
     ],
     'faqs' => [
-        ['question' => 'Is JIMS Kalkaji a top BBA college under IPU?', 'answer' => 'Yes, JIMS Kalkaji is consistently ranked among the top 5 BBA colleges under IPU. It has high cutoffs (75-82 percentile), strong placements (5-8 LPA average), and a prime South Delhi location. Call 9899991342 for admission guidance.'],
+        ['question' => 'Is JIMS Kalkaji a top BBA college under IPU?', 'answer' => 'Yes, JIMS Kalkaji is consistently ranked among the top 5 BBA colleges under IPU. It has high cutoffs (75-82 percentile) and a prime South Delhi location. Call 9899991342 for admission guidance.'],
         ['question' => 'What is the cutoff for JIMS Kalkaji BBA?', 'answer' => 'The IPU CET cutoff for BBA Shift-I at JIMS Kalkaji ranges from 75-82 percentile in Round 1, dropping to 65-75 in later rounds. It is one of the highest BBA cutoffs under IPU. Call 9899991342 for updated trends.'],
-        ['question' => 'How are placements at JIMS Kalkaji?', 'answer' => 'JIMS Kalkaji has excellent placements with 5-8 LPA average and 80-90% placement rate. Big 4 firms (Deloitte, EY, KPMG, PwC) and top banks recruit regularly. Call 9899991342 for detailed placement data.'],
+        ['question' => 'How are placements at JIMS Kalkaji?', 'answer' => 'We could not verify an average package for the GGSIPU courses at JIMS Kalkaji from a dated college document, so we do not quote one. Ask the placement cell for last year\'s list for your course: students registered, students placed and the median offer. Call 9899991342 for help comparing colleges.'],
         ['question' => 'Does JIMS Kalkaji offer B.Com under IPU?', 'answer' => 'Yes, JIMS Kalkaji offers B.Com with 120 seats across two shifts. It is one of the better B.Com options under IPU given the overall quality of the institute. Call 9899991342 for B.Com admission details.'],
         ['question' => 'How does JIMS Kalkaji compare to JIMS Vasant Kunj?', 'answer' => 'Both are Jagannath group colleges under IPU. JIMS Kalkaji focuses on BBA and B.Com only (240 seats), while JIMS Vasant Kunj also offers BCA and BJMC (480 seats). Kalkaji generally has higher cutoffs. Call 9899991342 for a comparison.'],
     ],

@@ -13,7 +13,7 @@ $college_data = [
     'accreditation' => 'AICTE',
     'total_seats' => 250,
     'last_updated' => '2026-04-06',
-    'ai_summary' => 'Kasturi Ram College of Higher Education (KRCHE) is an IPU-affiliated college in Narela, North Delhi. It offers BBA (90 seats), BCA (30 seats), B.Com (30 seats), and B.Ed (100 seats) under GGSIPU. The college provides affordable education in a developing North Delhi area with placements averaging 3-5 LPA. For free admission counselling, call 9899991342.',
+    'ai_summary' => 'Kasturi Ram College of Higher Education (KRCHE) is an IPU-affiliated college in Narela, North Delhi. It offers BBA (90 seats), BCA (30 seats), B.Com (30 seats), and B.Ed (100 seats) under GGSIPU. The college provides affordable education in a developing North Delhi area. For free admission counselling, call 9899991342.',
     'about_text' => '<h2>About Kasturi Ram College of Higher Education</h2>
 <p>Kasturi Ram College of Higher Education (KRCHE) is an IPU-affiliated institution situated in Narela, North Delhi. The college offers undergraduate and professional programmes in management, IT, commerce, and education, catering to students from North Delhi and the surrounding NCR region.</p>
 <p>KRCHE is notable for offering a B.Ed programme alongside its management and commerce courses, making it one of the few IPU colleges with a teacher education component. The BBA programme is offered in two shifts with a combined intake of 90 seats. The Narela campus provides a spacious, green environment conducive to learning, away from the congestion of central Delhi.</p>
@@ -42,9 +42,8 @@ $college_data = [
         ['branch' => 'B.Ed', 'round1' => '60-68', 'last_round' => '50-60'],
     ],
     'placements' => [
-        ['label' => 'Average Package', 'value' => '3-5 LPA'],
+        ['label' => 'Average Package', 'value' => 'We could not verify one from a dated college document, so we do not quote one. Ask the placement cell for last year\'s list for your course: students registered, students placed and the median offer.'],
         ['label' => 'Top Recruiters', 'value' => 'Infosys BPO, HDFC, Bajaj Finserv, local IT firms'],
-        ['label' => 'Placement Rate', 'value' => '70-75%'],
         ['label' => 'Key Sectors', 'value' => 'Banking, IT Services, Education, Marketing'],
     ],
     'campus_life' => [
@@ -63,7 +62,7 @@ $college_data = [
         ['question' => 'Does Kasturi Ram College offer B.Ed under IPU?', 'answer' => 'Yes, Kasturi Ram College is one of the IPU-affiliated colleges offering a 2-year B.Ed programme with 100 seats. Call 9899991342 for B.Ed admission guidance.'],
         ['question' => 'What is the BBA cutoff at Kasturi Ram College?', 'answer' => 'BBA cutoff at Kasturi Ram ranges from 60-68 percentile in Round 1 and settles around 50-60 in later rounds. Call 9899991342 for latest updates.'],
         ['question' => 'Where is Kasturi Ram College located?', 'answer' => 'Kasturi Ram College is in Village Kureni, Narela, Delhi-110040 in North Delhi. Call 9899991342 for campus visit information.'],
-        ['question' => 'How are placements at Kasturi Ram College?', 'answer' => 'Placements at Kasturi Ram College offer average packages of 3-5 LPA in banking, IT, education, and marketing sectors. Call 9899991342 for placement details.'],
+        ['question' => 'How are placements at Kasturi Ram College?', 'answer' => 'We could not verify an average package for Kasturi Ram College from a dated college document, so we do not quote one. Ask the placement cell for last year\'s list for your course: students registered, students placed and the median offer. Call 9899991342 for help comparing colleges.'],
     ],
     'related_pages' => [
         ['title' => 'SGTBIMIT College Profile', 'url' => '/sgtbimit-admission.php', 'desc' => 'BBA, BCA & B.Com at SGTBIMIT North Delhi'],

@@ -231,7 +231,7 @@ include __DIR__ . '/include/components/page-hero.php';
     <li><strong>Landscape architect:</strong> Design outdoor spaces, parks, gardens, and campus landscapes.</li>
     <li><strong>Higher studies:</strong> Pursue M.Arch, M.Plan, or MBA in Construction Management from top universities in India or abroad.</li>
     <li><strong>Government jobs:</strong> Roles in CPWD, state PWDs, NBCC, DDA, and other government agencies.</li>
-    <li><strong>Typical salary:</strong> Starting packages for B.Arch graduates range from 4&ndash;8 LPA, with experienced architects earning significantly more.</li>
+    <li><strong>Salary:</strong> we could not find a dated GGSIPU figure for B.Arch, so we do not quote one. Ask each college for last year's list of students placed and the median offer.</li>
   </ul>
 
   <p>B.Arch at IPU gives you a Council of Architecture-approved degree in the national capital, with excellent exposure to both heritage and contemporary architecture. For personalised admission guidance, call <a href="tel:+919899991342"><strong>9899991342</strong></a> for free expert counselling.</p>

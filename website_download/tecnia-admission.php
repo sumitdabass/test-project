@@ -13,7 +13,7 @@ $college_data = [
     'accreditation' => 'AICTE Approved',
     'total_seats' => 690,
     'last_updated' => '2026-04-06',
-    'ai_summary' => 'Tecnia Institute of Advanced Studies is a multi-discipline IPU-affiliated college at Madhuban Chowk, Rohini, Delhi. It offers BBA (240 seats in two shifts), MCA (60 seats in two shifts), BCA (240 seats in two shifts), B.Com (30 seats), and BA(JMC) (120 seats in two shifts). With 690 total seats covering management, IT, commerce, and media, Tecnia provides diverse options in a prime Rohini location. Placements average 3-6 LPA. Call 9899991342.',
+    'ai_summary' => 'Tecnia Institute of Advanced Studies is a multi-discipline IPU-affiliated college at Madhuban Chowk, Rohini, Delhi. It offers BBA (240 seats in two shifts), MCA (60 seats in two shifts), BCA (240 seats in two shifts), B.Com (30 seats), and BA(JMC) (120 seats in two shifts). With 690 total seats covering management, IT, commerce, and media, Tecnia provides diverse options in a prime Rohini location. Call 9899991342.',
     'about_text' => '<h2>About Tecnia &ndash; Tecnia Institute of Advanced Studies, Rohini</h2>
 <p>Tecnia Institute of Advanced Studies is a well-established multi-discipline college affiliated to Guru Gobind Singh Indraprastha University (GGSIPU), located at Madhuban Chowk, Rohini, Delhi. The institute has built a solid reputation for providing diverse professional education across management, information technology, commerce, and mass communication.</p>
 <p>With 690 total seats across five programme categories, Tecnia offers one of the widest academic portfolios among Rohini-based IPU colleges. The BCA programme has the largest intake at 240 seats (two shifts), followed by BBA at 240 seats (two shifts), and BA(JMC) at 120 seats (two shifts). The MCA programme adds postgraduate IT education with 60 seats, while B.Com offers 30 seats in commerce.</p>
@@ -47,10 +47,8 @@ $college_data = [
         ['branch' => 'MCA', 'round1' => '60-68', 'last_round' => '50-60'],
     ],
     'placements' => [
-        ['label' => 'Average Package', 'value' => '3-6 LPA'],
+        ['label' => 'Average Package', 'value' => 'We could not verify one from a dated college document, so we do not quote one. Ask the placement cell for last year\'s list for your course: students registered, students placed and the median offer.'],
         ['label' => 'Top Recruiters', 'value' => 'TCS, Wipro, HCL, Infosys, Media houses, ICICI'],
-        ['label' => 'Placement Rate', 'value' => '60-70%'],
-        ['label' => 'Highest Package', 'value' => 'Up to 8 LPA (MCA/BCA students)'],
     ],
     'campus_life' => [
         'Modern computer labs with high-speed internet',
@@ -73,7 +71,7 @@ $college_data = [
         ['question' => 'What courses does Tecnia Institute offer under IPU?', 'answer' => 'Tecnia offers BBA (240 seats), MCA (60 seats), BCA (240 seats), B.Com (30 seats), and BA(JMC) (120 seats) under GGSIPU. Total intake is 690 seats across management, IT, commerce, and media. Call 9899991342 for course details.'],
         ['question' => 'What is the cutoff for Tecnia BBA under IPU?', 'answer' => 'The IPU CET cutoff for BBA Shift-I at Tecnia ranges from 68-76 percentile in Round 1, dropping to 58-68 in later rounds. Call 9899991342 for updated cutoff guidance.'],
         ['question' => 'Is Tecnia good for BCA and MCA under IPU?', 'answer' => 'Yes, Tecnia has a strong IT education setup with 240 BCA seats and 60 MCA seats. The modern computer labs and experienced faculty make it a good choice for IT students. Call 9899991342 for BCA/MCA admission guidance.'],
-        ['question' => 'How are placements at Tecnia Rohini?', 'answer' => 'Tecnia placements average 3-6 LPA with recruiters from IT, banking, and media sectors including TCS, Wipro, HCL, and media houses. MCA/BCA graduates often secure IT roles. Call 9899991342 for placement details.'],
+        ['question' => 'How are placements at Tecnia Rohini?', 'answer' => 'We could not verify an average package for Tecnia from a dated college document, so we do not quote one. Ask the placement cell for last year\'s list for your course: students registered, students placed and the median offer. Call 9899991342 for help comparing colleges.'],
         ['question' => 'How does Tecnia compare to RDIAS and GIBS in Rohini?', 'answer' => 'All three are Rohini-based IPU colleges. RDIAS focuses on BBA only, GIBS adds law programmes, while Tecnia offers the widest range including BCA, MCA, and BJMC. Call 9899991342 for a personalised comparison.'],
     ],
     'related_pages' => [

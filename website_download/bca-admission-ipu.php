@@ -210,7 +210,7 @@ include __DIR__ . '/include/components/page-hero.php';
     <li><strong>Higher studies:</strong> Pursue MCA from top universities or MBA in IT management.</li>
     <li><strong>Government jobs:</strong> Eligible for SSC, bank, and other competitive exams that require a graduation degree.</li>
     <li><strong>Freelancing &amp; startups:</strong> Use your programming skills to freelance or build your own tech product.</li>
-    <li><strong>Typical salary:</strong> Starting packages for BCA graduates range from 3&ndash;6 LPA depending on skills and the recruiting company.</li>
+    <li><strong>Salary:</strong> we could not find a dated GGSIPU figure for BCA, so we do not quote one. Ask each college for last year's list of students placed and the median offer.</li>
   </ul>
 
   <p>The BCA programme at IPU gives you a solid foundation in computer science without the rigour of a 4-year B.Tech. If you are good at coding and interested in IT, this is an excellent choice. For personalised admission guidance, call <a href="tel:+919899991342"><strong>9899991342</strong></a>.</p>

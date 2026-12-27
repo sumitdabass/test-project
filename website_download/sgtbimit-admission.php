@@ -13,7 +13,7 @@ $college_data = [
     'accreditation' => 'AICTE',
     'total_seats' => 570,
     'last_updated' => '2026-04-06',
-    'ai_summary' => 'Sri Guru Tegh Bahadur Institute of Management & IT (SGTBIMIT) is a Sikh Minority IPU-affiliated college on GTK Road, North Delhi. SGTBIMIT offers BBA (180 seats), BBA B&I (120 seats), BCA (240 seats), and B.Com (30 seats) under GGSIPU. With 240 BCA seats, it has one of the largest BCA intakes among IPU colleges. Placements average 3-6 LPA. For free admission counselling, call 9899991342.',
+    'ai_summary' => 'Sri Guru Tegh Bahadur Institute of Management & IT (SGTBIMIT) is a Sikh Minority IPU-affiliated college on GTK Road, North Delhi. SGTBIMIT offers BBA (180 seats), BBA B&I (120 seats), BCA (240 seats), and B.Com (30 seats) under GGSIPU. With 240 BCA seats, it has one of the largest BCA intakes among IPU colleges. For free admission counselling, call 9899991342.',
     'about_text' => '<h2>About SGTBIMIT – Sri Guru Tegh Bahadur Institute of Management & IT</h2>
 <p>Sri Guru Tegh Bahadur Institute of Management & IT (SGTBIMIT) is a Sikh Minority institution affiliated to Guru Gobind Singh Indraprastha University (GGSIPU), located at Gurudwara Nanak Piao on GTK Road in North Delhi. The institute was established to provide quality education in management, IT, and commerce under the IPU framework.</p>
 <p>SGTBIMIT is notable for its large BCA programme with a combined intake of 240 seats across two shifts, making it one of the biggest BCA centres under IPU. The college also offers BBA (180 seats), BBA Banking & Insurance (120 seats), and B.Com (30 seats), creating a total intake of approximately 570 students. As a Sikh Minority institution, SGTBIMIT reserves a portion of seats for minority category students while remaining open to all communities.</p>
@@ -46,9 +46,8 @@ $college_data = [
         ['branch' => 'B.Com', 'round1' => '62-70', 'last_round' => '52-62'],
     ],
     'placements' => [
-        ['label' => 'Average Package', 'value' => '3-6 LPA'],
+        ['label' => 'Average Package', 'value' => 'We could not verify one from a dated college document, so we do not quote one. Ask the placement cell for last year\'s list for your course: students registered, students placed and the median offer.'],
         ['label' => 'Top Recruiters', 'value' => 'Infosys, TCS, Axis Bank, ICICI Prudential, Genpact'],
-        ['label' => 'Placement Rate', 'value' => '72-80%'],
         ['label' => 'Key Sectors', 'value' => 'IT Services, Banking, Insurance, Finance, BPO'],
     ],
     'campus_life' => [

@@ -294,5 +294,21 @@
       "as_of": "2026-09-30",
       "note": "2025 B.Tech batch, Clay Construction Group (USA); the college lists 1,375 offers across 159 companies and drives"
     }
+  },
+  "dme": {
+    "short": "DME",
+    "name": "Delhi Metropolitan Education",
+    "avg_package_lpa": {
+      "v": 3.5,
+      "source": "https://dme.ac.in/placement/highlights/",
+      "as_of": "2026-12-27",
+      "note": "2025-26 placements as published by the college for all courses together, with a 95% placement rate"
+    },
+    "highest_package_lpa": {
+      "v": 10,
+      "source": "https://dme.ac.in/placement/highlights/",
+      "as_of": "2026-12-27",
+      "note": "2025-26 placements as published by the college"
+    }
   }
 }

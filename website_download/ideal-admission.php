@@ -13,7 +13,7 @@ $college_data = [
     'accreditation' => 'AICTE Approved',
     'total_seats' => 320,
     'last_updated' => '2026-04-06',
-    'ai_summary' => 'Ideal Institute of Management and Technology is an East Delhi IPU-affiliated college at Karkardooma, Vivek Vihar. It offers BBA (120 seats in two shifts), BA-LLB (80 seats), BCA (90 seats in two shifts), and LLM in Corporate Law and IPR (30 total). The institute provides multi-discipline education covering management, law, and computer applications. Placements average 3-6 LPA. Call 9899991342 for admission guidance.',
+    'ai_summary' => 'Ideal Institute of Management and Technology is an East Delhi IPU-affiliated college at Karkardooma, Vivek Vihar. It offers BBA (120 seats in two shifts), BA-LLB (80 seats), BCA (90 seats in two shifts), and LLM in Corporate Law and IPR (30 total). The institute provides multi-discipline education covering management, law, and computer applications. Call 9899991342 for admission guidance.',
     'about_text' => '<h2>About Ideal Institute &ndash; Ideal Institute of Management and Technology</h2>
 <p>Ideal Institute of Management and Technology is a multi-discipline college affiliated to Guru Gobind Singh Indraprastha University (GGSIPU), located at 16X Karkardooma, Vivek Vihar, in East Delhi. The institute offers a balanced mix of management, law, and computer application programmes, serving students from the East Delhi and surrounding NCR region.</p>
 <p>With 320 total seats across BBA (120), BA-LLB (80), BCA (90), and LLM (30) programmes, Ideal Institute provides a compact yet diverse academic portfolio. The BA-LLB programme adds a law dimension that many management-focused institutes lack, making Ideal a good option for students who want to keep both management and law options open during IPU counselling.</p>
@@ -44,10 +44,8 @@ $college_data = [
         ['branch' => 'BCA Shift-I', 'round1' => '60-68', 'last_round' => '50-60'],
     ],
     'placements' => [
-        ['label' => 'Average Package', 'value' => '3-6 LPA'],
+        ['label' => 'Average Package', 'value' => 'We could not verify one from a dated college document, so we do not quote one. Ask the placement cell for last year\'s list for your course: students registered, students placed and the median offer.'],
         ['label' => 'Top Recruiters', 'value' => 'TCS, Wipro, ICICI, Law firms, Consulting companies'],
-        ['label' => 'Placement Rate', 'value' => '60-70%'],
-        ['label' => 'Highest Package', 'value' => 'Up to 7 LPA'],
     ],
     'campus_life' => [
         'Modern classrooms with projector facilities',
@@ -69,7 +67,7 @@ $college_data = [
         ['question' => 'What programmes does Ideal Institute offer under IPU?', 'answer' => 'Ideal Institute offers BBA (120 seats), BA-LLB (80 seats), BCA (90 seats), and LLM in Corporate Law and IPR (30 seats). It is a multi-discipline IPU college in East Delhi. Call 9899991342 for programme details.'],
         ['question' => 'What is the cutoff for Ideal Institute BBA?', 'answer' => 'The IPU CET cutoff for BBA Shift-I at Ideal Institute ranges from 68-76 percentile in Round 1, dropping to 58-68 in later rounds. Call 9899991342 for updated cutoff guidance.'],
         ['question' => 'Is Ideal Institute good for law under IPU?', 'answer' => 'Ideal Institute offers BA-LLB with 80 seats and LLM in Corporate Law and IPR. While not the largest law intake, the East Delhi location and multi-discipline campus make it a reasonable option. Call 9899991342 for law admission guidance.'],
-        ['question' => 'How are placements at Ideal Institute?', 'answer' => 'Ideal Institute placements average 3-6 LPA with recruiters from IT, banking, law, and consulting sectors. Call 9899991342 for detailed placement information.'],
+        ['question' => 'How are placements at Ideal Institute?', 'answer' => 'We could not verify an average package for Ideal Institute from a dated college document, so we do not quote one. Ask the placement cell for last year\'s list for your course: students registered, students placed and the median offer. Call 9899991342 for help comparing colleges.'],
         ['question' => 'Where is Ideal Institute located?', 'answer' => 'Ideal Institute is at 16X Karkardooma, Vivek Vihar, Delhi-110092, in East Delhi. It is well-connected to Anand Vihar ISBT and the Delhi Metro network. Call 9899991342 for campus visit details.'],
     ],
     'related_pages' => [

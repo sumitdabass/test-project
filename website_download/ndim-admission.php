@@ -13,7 +13,7 @@ $college_data = [
     'accreditation' => 'AICTE',
     'total_seats' => 330,
     'last_updated' => '2026-04-06',
-    'ai_summary' => 'New Delhi Institute of Management (NDIM) is an AICTE-approved, IPU-affiliated management institute in Tughlakabad Institutional Area, South Delhi. NDIM offers BBA (Shift-I & II, 300 seats) and BCA (30 seats) under GGSIPU. The institute is known for its management-focused curriculum, industry exposure, and consistent placement record with average packages of 4-7 LPA. For free admission counselling, call 9899991342.',
+    'ai_summary' => 'New Delhi Institute of Management (NDIM) is an AICTE-approved, IPU-affiliated management institute in Tughlakabad Institutional Area, South Delhi. NDIM offers BBA (Shift-I & II, 300 seats) and BCA (30 seats) under GGSIPU. The institute is known for its management-focused curriculum and industry exposure. For free admission counselling, call 9899991342.',
     'about_text' => '<h2>About NDIM – New Delhi Institute of Management</h2>
 <p>New Delhi Institute of Management (NDIM) is a well-established management institute located in the Tughlakabad Institutional Area of South Delhi. Affiliated to Guru Gobind Singh Indraprastha University (GGSIPU) and approved by AICTE, NDIM has built a strong reputation for delivering quality management education with a practical, industry-oriented approach.</p>
 <p>NDIM is one of the largest BBA colleges under IPU with a combined intake of 300 seats across two shifts. The institute also offers a BCA programme. The campus is situated in a dedicated institutional zone, providing a focused academic environment. NDIM emphasises experiential learning through case studies, industry visits, live projects, and guest lectures from corporate leaders.</p>
@@ -38,9 +38,8 @@ $college_data = [
         ['branch' => 'BCA', 'round1' => '60-68', 'last_round' => '50-60'],
     ],
     'placements' => [
-        ['label' => 'Average Package', 'value' => '4-7 LPA'],
+        ['label' => 'Average Package', 'value' => 'We could not verify one from a dated college document, so we do not quote one. Ask the placement cell for last year\'s list for your course: students registered, students placed and the median offer.'],
         ['label' => 'Top Recruiters', 'value' => 'Deloitte, KPMG, ICICI Bank, Kotak Mahindra, Wipro'],
-        ['label' => 'Placement Rate', 'value' => '80-85%'],
         ['label' => 'Key Sectors', 'value' => 'Banking, Finance, Marketing, IT Services, Consulting'],
     ],
     'campus_life' => [
@@ -57,7 +56,7 @@ $college_data = [
     'faqs' => [
         ['question' => 'What courses does NDIM offer under IPU?', 'answer' => 'NDIM offers BBA (Shift-I & Shift-II) with 300 total seats and BCA with 30 seats, all affiliated to GGSIPU. Call 9899991342 for course details.'],
         ['question' => 'What is the NDIM BBA cutoff for IPU admission?', 'answer' => 'NDIM BBA Shift-I cutoff typically ranges from 70-78 percentile in Round 1 and settles around 60-70 in the last round. Call 9899991342 for latest cutoff updates.'],
-        ['question' => 'How are placements at NDIM Delhi?', 'answer' => 'NDIM placements offer average packages of 4-7 LPA with recruiters from banking, finance, IT, and consulting sectors. Call 9899991342 for detailed placement data.'],
+        ['question' => 'How are placements at NDIM Delhi?', 'answer' => 'We could not verify an average package for the GGSIPU courses at NDIM from a dated college document, so we do not quote one. Ask the placement cell for last year\'s list for your course: students registered, students placed and the median offer. Call 9899991342 for help comparing colleges.'],
         ['question' => 'Where is NDIM located?', 'answer' => 'NDIM is located at 60 & 61, Tughlakabad Institutional Area, New Delhi-110062 in South Delhi. Call 9899991342 for campus visit arrangements.'],
         ['question' => 'How to get admission in NDIM 2027?', 'answer' => 'Appear for IPU CET or CUET, register for GGSIPU counselling, and fill NDIM in your preferences. Management quota seats may also be available. Call 9899991342 for step-by-step guidance.'],
     ],

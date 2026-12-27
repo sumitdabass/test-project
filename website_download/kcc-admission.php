@@ -13,7 +13,7 @@ $college_data = [
     'accreditation' => 'AICTE Approved',
     'total_seats' => 630,
     'last_updated' => '2026-04-06',
-    'ai_summary' => 'KCC Institute of Legal & Higher Education is a large IPU-affiliated college in Knowledge Park III, Greater Noida. It offers BBA (240 seats), integrated law BA-LLB (120) and BBA-LLB (60), BCA (120 seats), B.Com (60 seats), and BA(JMC) (30 seats). With 630 total seats, KCC is one of the largest multi-discipline IPU colleges in Greater Noida. Known for strong law and BBA programmes. Placements average 3-5 LPA. Call 9899991342.',
+    'ai_summary' => 'KCC Institute of Legal & Higher Education is a large IPU-affiliated college in Knowledge Park III, Greater Noida. It offers BBA (240 seats), integrated law BA-LLB (120) and BBA-LLB (60), BCA (120 seats), B.Com (60 seats), and BA(JMC) (30 seats). With 630 total seats, KCC is one of the largest multi-discipline IPU colleges in Greater Noida. Known for strong law and BBA programmes. Call 9899991342.',
     'about_text' => '<h2>About KCC &ndash; KCC Institute of Legal & Higher Education</h2>
 <p>KCC Institute of Legal & Higher Education is a large multi-discipline college affiliated to Guru Gobind Singh Indraprastha University (GGSIPU), located in Knowledge Park III, Greater Noida. The institute has carved a niche in law and management education, with a significant presence across multiple IPU programme categories.</p>
 <p>With 630 total seats, KCC is one of the largest IPU-affiliated institutes in the Greater Noida belt. The BBA programme alone has 240 seats, making it one of the biggest BBA intakes under IPU. The law division offers BA-LLB (120 seats) and BBA-LLB (60 seats), while BCA (120 seats), B.Com (60 seats), and BA(JMC) (30 seats) round out the academic portfolio.</p>
@@ -44,10 +44,8 @@ $college_data = [
         ['branch' => 'B.Com', 'round1' => '60-68', 'last_round' => '50-60'],
     ],
     'placements' => [
-        ['label' => 'Average Package', 'value' => '3-5 LPA'],
+        ['label' => 'Average Package', 'value' => 'We could not verify one from a dated college document, so we do not quote one. Ask the placement cell for last year\'s list for your course: students registered, students placed and the median offer.'],
         ['label' => 'Top Recruiters', 'value' => 'TCS, Wipro, HCL, ICICI, Law firms, Media houses'],
-        ['label' => 'Placement Rate', 'value' => '55-65%'],
-        ['label' => 'Highest Package', 'value' => 'Up to 6 LPA'],
     ],
     'campus_life' => [
         'Modern classrooms and computer labs',
@@ -69,7 +67,7 @@ $college_data = [
         ['question' => 'Is KCC good for BBA under IPU?', 'answer' => 'KCC has one of the largest BBA intakes under IPU with 240 seats. The Greater Noida location offers affordable education with decent placement support. Call 9899991342 for BBA admission guidance at KCC.'],
         ['question' => 'What is the cutoff for KCC BBA under IPU?', 'answer' => 'The IPU CET cutoff for BBA at KCC ranges from 65-72 percentile in Round 1, dropping to 55-65 in later rounds. KCC has moderate cutoffs due to its large intake. Call 9899991342 for updated cutoff information.'],
         ['question' => 'Does KCC offer law programmes?', 'answer' => 'Yes, KCC offers BA-LLB (120 seats) and BBA-LLB (60 seats) integrated law programmes. It has a moot court hall and active legal education initiatives. Call 9899991342 for law admission details.'],
-        ['question' => 'How are placements at KCC Greater Noida?', 'answer' => 'KCC placements average 3-5 LPA with recruiters from IT, banking, law, and media sectors. The institute has a placement cell that organises campus drives regularly. Call 9899991342 for placement details.'],
+        ['question' => 'How are placements at KCC Greater Noida?', 'answer' => 'We could not verify an average package for KCC from a dated college document, so we do not quote one. Ask the placement cell for last year\'s list for your course: students registered, students placed and the median offer. Call 9899991342 for help comparing colleges.'],
     ],
     'related_pages' => [
         ['title' => 'JEMTEC Admission 2027', 'url' => '/jemtec-admission.php', 'desc' => 'Explore JEMTEC for multi-discipline courses in Greater Noida'],

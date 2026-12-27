@@ -13,7 +13,7 @@ $college_data = [
     'accreditation' => 'NAAC, AICTE',
     'total_seats' => 180,
     'last_updated' => '2026-04-07',
-    'ai_summary' => 'Delhi Institute of Advanced Studies (DIAS) is a NAAC-accredited, IPU-affiliated management college in Sector-25, Rohini, New Delhi. DIAS offers BBA (80 seats), B.Com (40 seats) and MBA (60 seats) under GGSIPU. Known for its NAAC accreditation, strong management focus, and consistent placement record with average packages of 4-7 LPA. For free admission counselling, call 9899991342.',
+    'ai_summary' => 'Delhi Institute of Advanced Studies (DIAS) is a NAAC-accredited, IPU-affiliated management college in Sector-25, Rohini, New Delhi. DIAS offers BBA (80 seats), B.Com (40 seats) and MBA (60 seats) under GGSIPU. Known for its NAAC accreditation and strong management focus. For free admission counselling, call 9899991342.',
     'about_text' => '<h2>About DIAS – Delhi Institute of Advanced Studies</h2>
 <p>Delhi Institute of Advanced Studies (DIAS) is a well-established management and professional studies institution located in Sector-25, Rohini, New Delhi. Affiliated to Guru Gobind Singh Indraprastha University (GGSIPU) and accredited by the National Assessment and Accreditation Council (NAAC), DIAS has positioned itself as one of the trusted names for management education in Delhi.</p>
 <p>Founded with the objective of nurturing future business leaders and professionals, DIAS offers a blend of academic rigour and industry-oriented learning. The institute maintains close ties with the corporate world through regular guest lectures, industry visits, live projects, and internship programmes. The NAAC accreditation is a testament to the quality standards maintained by the institution across teaching, research, and infrastructure.</p>
@@ -37,9 +37,8 @@ $college_data = [
         ['branch' => 'B.Com', 'round1' => '68-75', 'last_round' => '58-68'],
     ],
     'placements' => [
-        ['label' => 'Average Package', 'value' => '4-7 LPA'],
+        ['label' => 'Average Package', 'value' => 'We could not verify one from a dated college document, so we do not quote one. Ask the placement cell for last year\'s list for your course: students registered, students placed and the median offer.'],
         ['label' => 'Top Recruiters', 'value' => 'Deloitte, KPMG, ICICI Bank, HDFC, Kotak Mahindra'],
-        ['label' => 'Placement Rate', 'value' => '82-88%'],
         ['label' => 'Key Sectors', 'value' => 'Banking, Finance, Consulting, IT Services, FMCG'],
     ],
     'campus_life' => [
@@ -61,7 +60,7 @@ $college_data = [
         ['question' => 'What courses does DIAS Rohini offer?', 'answer' => 'DIAS offers BBA (80 seats) and B.Com (40 seats), both affiliated to GGSIPU. Call 9899991342 for course details and admission guidance.'],
         ['question' => 'How to get admission in DIAS 2027?', 'answer' => 'Appear for IPU CET or CUET, register for GGSIPU counselling, and fill DIAS in your preferences. Management quota may also be available. Call 9899991342 for detailed guidance.'],
         ['question' => 'What is the BBA cutoff at DIAS?', 'answer' => 'DIAS BBA cutoff ranges from 72-78 percentile in Round 1 and settles around 62-70 in the last round. Call 9899991342 for latest cutoff updates.'],
-        ['question' => 'How are placements at DIAS Rohini?', 'answer' => 'DIAS placements offer average packages of 4-7 LPA with recruiters from banking, finance, consulting, and IT sectors. Call 9899991342 for placement data.'],
+        ['question' => 'How are placements at DIAS Rohini?', 'answer' => 'We could not verify an average package for DIAS from a dated college document, so we do not quote one. Ask the placement cell for last year\'s list for your course: students registered, students placed and the median offer. Call 9899991342 for help comparing colleges.'],
     ],
     'related_pages' => [
         ['title' => 'Sirifort Institute Profile', 'url' => '/sirifort-admission.php', 'desc' => 'BBA, BCA & B.Com at Sirifort Rohini Sector-25'],

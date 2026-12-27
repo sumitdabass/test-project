@@ -106,7 +106,7 @@ include __DIR__ . '/include/components/page-hero.php';
   <!-- AI Summary -->
   <section id="ai-summary" class="ai-summary-box">
     <p class="label">AI Summary</p>
-    <p class="body">The top 10 MBA colleges under IP University (GGSIPU) in 2027 are led by <strong>USMS</strong> (the university's own management school in Dwarka), followed by <strong>MAIT</strong>, <strong>RDIAS</strong>, <strong>MSI</strong> and <strong>GIBS</strong>. Fees range from Rs 1.10 lakh (smaller affiliated colleges) to <strong>Rs 1.93 lakh at USMS</strong> per PG Brochure 2026-27 §14.1H — still roughly one-third of private B-schools. Admission priority per Table 1.1 (Code 101): <strong>1. CAT 2025 &rarr; 2. CMAT 2026 &rarr; 3. CET &rarr; 4. CUET#</strong>. Placements range from 4-18 LPA with USMS leading. Call <a href="tel:+919899991342">9899991342</a> for free MBA college selection guidance.</p>
+    <p class="body">The top 10 MBA colleges under IP University (GGSIPU) in 2027 are led by <strong>USMS</strong> (the university's own management school in Dwarka), followed by <strong>MAIT</strong>, <strong>RDIAS</strong>, <strong>MSI</strong> and <strong>GIBS</strong>. Fees range from Rs 1.10 lakh (smaller affiliated colleges) to <strong>Rs 1.93 lakh at USMS</strong> per PG Brochure 2026-27 §14.1H — still roughly one-third of private B-schools. Admission priority per Table 1.1 (Code 101): <strong>1. CAT 2025 &rarr; 2. CMAT 2026 &rarr; 3. CET &rarr; 4. CUET#</strong>. Call <a href="tel:+919899991342">9899991342</a> for free MBA college selection guidance.</p>
   </section>
 
   <h2 style="color:#0d1b6e;font-size:32px;margin-bottom:16px">Top 10 MBA Colleges in IPU 2027</h2>
@@ -133,23 +133,23 @@ include __DIR__ . '/include/components/page-hero.php';
         <th>Location</th>
         <th>Fees/Year</th>
         <th>MBA seats vacant, 12.09.2026</th>
-        <th>Avg Placement</th>
       </tr>
     </thead>
     <tbody>
-      <tr><td><strong>1</strong></td><td><a href="#usms" style="color:#0d1b6e;font-weight:700">USMS</a></td><td>Dwarka Sec 16C</td><td>Rs 1,93,600</td><td>1</td><td>8-18 LPA</td></tr>
-      <tr><td><strong>2</strong></td><td><a href="#mait" style="color:#0d1b6e;font-weight:700">MAIT</a></td><td>Rohini</td><td>Rs 1.74-2.04L (yr 1, affiliated; confirm with MAIT)</td><td>2</td><td>6-10 LPA</td></tr>
-      <tr><td><strong>3</strong></td><td><a href="#rdias" style="color:#0d1b6e;font-weight:700">RDIAS</a></td><td>Rohini</td><td>Rs 1,40,000</td><td>58</td><td>5-10 LPA</td></tr>
-      <tr><td><strong>4</strong></td><td><a href="#msi" style="color:#0d1b6e;font-weight:700">MSI</a></td><td>Janakpuri</td><td>Per 6th SFRC; confirm with college</td><td>0</td><td>Not verified</td></tr>
-      <tr><td><strong>5</strong></td><td><a href="#gibs" style="color:#0d1b6e;font-weight:700">GIBS</a></td><td>Rohini (Madhuban Chowk)</td><td>Rs 1,30,000</td><td>101</td><td>4-7 LPA</td></tr>
-      <tr><td><strong>6</strong></td><td><a href="#tecnia" style="color:#0d1b6e;font-weight:700">Tecnia Institute</a></td><td>Rohini</td><td>Rs 1,25,000</td><td>47</td><td>5-8 LPA</td></tr>
-      <tr><td><strong>7</strong></td><td><a href="#bpit" style="color:#0d1b6e;font-weight:700">BPIT</a></td><td>Rohini</td><td>Per 6th SFRC; confirm with college</td><td>43</td><td>Not verified</td></tr>
-      <tr><td><strong>8</strong></td><td><a href="#hmr" style="color:#0d1b6e;font-weight:700">HMR Institute</a></td><td>Hameedpur</td><td>Rs 1,20,000</td><td>Not on the list</td><td>4-7 LPA</td></tr>
-      <tr><td><strong>9</strong></td><td><a href="#dias" style="color:#0d1b6e;font-weight:700">DIAS</a></td><td>Rohini</td><td>Rs 1,25,000</td><td>84</td><td>4-8 LPA</td></tr>
-      <tr><td><strong>10</strong></td><td><a href="#donbosco" style="color:#0d1b6e;font-weight:700">Don Bosco Institute</a></td><td>Okhla</td><td>Rs 1,20,000</td><td>2</td><td>4-7 LPA</td></tr>
+      <tr><td><strong>1</strong></td><td><a href="#usms" style="color:#0d1b6e;font-weight:700">USMS</a></td><td>Dwarka Sec 16C</td><td>Rs 1,93,600</td><td>1</td></tr>
+      <tr><td><strong>2</strong></td><td><a href="#mait" style="color:#0d1b6e;font-weight:700">MAIT</a></td><td>Rohini</td><td>Rs 1.74-2.04L (yr 1, affiliated; confirm with MAIT)</td><td>2</td></tr>
+      <tr><td><strong>3</strong></td><td><a href="#rdias" style="color:#0d1b6e;font-weight:700">RDIAS</a></td><td>Rohini</td><td>Rs 1,40,000</td><td>58</td></tr>
+      <tr><td><strong>4</strong></td><td><a href="#msi" style="color:#0d1b6e;font-weight:700">MSI</a></td><td>Janakpuri</td><td>Per 6th SFRC; confirm with college</td><td>0</td></tr>
+      <tr><td><strong>5</strong></td><td><a href="#gibs" style="color:#0d1b6e;font-weight:700">GIBS</a></td><td>Rohini (Madhuban Chowk)</td><td>Rs 1,30,000</td><td>101</td></tr>
+      <tr><td><strong>6</strong></td><td><a href="#tecnia" style="color:#0d1b6e;font-weight:700">Tecnia Institute</a></td><td>Rohini</td><td>Rs 1,25,000</td><td>47</td></tr>
+      <tr><td><strong>7</strong></td><td><a href="#bpit" style="color:#0d1b6e;font-weight:700">BPIT</a></td><td>Rohini</td><td>Per 6th SFRC; confirm with college</td><td>43</td></tr>
+      <tr><td><strong>8</strong></td><td><a href="#hmr" style="color:#0d1b6e;font-weight:700">HMR Institute</a></td><td>Hameedpur</td><td>Rs 1,20,000</td><td>Not on the list</td></tr>
+      <tr><td><strong>9</strong></td><td><a href="#dias" style="color:#0d1b6e;font-weight:700">DIAS</a></td><td>Rohini</td><td>Rs 1,25,000</td><td>84</td></tr>
+      <tr><td><strong>10</strong></td><td><a href="#donbosco" style="color:#0d1b6e;font-weight:700">Don Bosco Institute</a></td><td>Okhla</td><td>Rs 1,20,000</td><td>2</td></tr>
     </tbody>
   </table>
   </div>
+  <p class="body"><strong>Placements:</strong> we do not list an average package for these MBA courses, because we could not verify one from a dated college document. Before you choose, ask each college how many MBA students registered for placement last year, how many were placed, and the median offer.</p>
 <?php require_once __DIR__ . '/include/components/mba-tables.php'; ?>
   <p style="font-size:13px;color:#64748b">Vacant seats add up all MBA programmes of an institute after the online rounds, from GGSIPU's list of 12.09.2026 (<?= mba_src_link(mba_official()['source_urls']['vacancy_2026'], 'official PDF') ?>). Fewer vacant seats means the college filled up.</p>
 
@@ -162,21 +162,21 @@ include __DIR__ . '/include/components/page-hero.php';
   <div class="college-block" id="usms">
     <h3><span class="rank-badge">1</span>USMS – University School of Management Studies</h3>
     <p><strong>Location:</strong> Sector 16C, Dwarka &nbsp;|&nbsp; <strong>Type:</strong> Government (Constituent School of GGSIPU)</p>
-    <p><strong>Seats:</strong> MBA 60 + MBA International Business 60 &nbsp;|&nbsp; <strong>Fees:</strong> Rs 1,93,600/year tuition (Total Y1 Rs 2,29,100 per PG Brochure 2026-27 §14.1H) &nbsp;|&nbsp; <strong>Placement:</strong> 8-18 LPA average</p>
+    <p><strong>Seats:</strong> MBA 60 + MBA International Business 60 &nbsp;|&nbsp; <strong>Fees:</strong> Rs 1,93,600/year tuition (Total Y1 Rs 2,29,100 per PG Brochure 2026-27 §14.1H)</p>
     <p>USMS is the flagship management school of GGSIPU and consistently ranks as the <strong>best MBA college in IPU</strong>. Located on the Dwarka campus alongside USICT, it offers two flagship MBA programmes — general MBA and MBA in International Business. Entry priority follows CAT 2025 &rarr; CMAT 2026 &rarr; IPU CET PG. Top recruiters include Deloitte, KPMG, ICICI Bank, HDFC, TCS and Infosys. With its government status, low fees and strong faculty, USMS offers unmatched value for money.</p>
   </div>
 
   <div class="college-block" id="mait">
     <h3><span class="rank-badge">2</span>MAIT – Maharaja Agrasen Institute of Technology (MBA)</h3>
     <p><strong>Location:</strong> Rohini, Delhi &nbsp;|&nbsp; <strong>Seats:</strong> MBA 60 (via MAIT campus)</p>
-    <p><strong>Fees:</strong> Rs 1.74-2.04 lakh in year 1 at affiliated MBA colleges (BPIT / ADGIPS notices; confirm with MAIT) &nbsp;|&nbsp; <strong>Placement:</strong> 6-10 LPA</p>
+    <p><strong>Fees:</strong> Rs 1.74-2.04 lakh in year 1 at affiliated MBA colleges (BPIT / ADGIPS notices; confirm with MAIT)</p>
     <p>MAIT's MBA programme benefits from the engineering college's strong corporate network and infrastructure. Many B.Tech + MBA dual opportunities exist, making it popular with tech-focused MBA aspirants. Placements are solid in IT services, analytics and consulting roles.</p>
   </div>
 
   <div class="college-block" id="rdias">
     <h3><span class="rank-badge">3</span>RDIAS – Rukmini Devi Institute of Advanced Studies</h3>
     <p><strong>Location:</strong> Rohini, Delhi &nbsp;|&nbsp; <strong>Seats:</strong> MBA 120</p>
-    <p><strong>Fees:</strong> Rs 1,40,000/year &nbsp;|&nbsp; <strong>Placement:</strong> 5-10 LPA</p>
+    <p><strong>Fees:</strong> Rs 1,40,000/year</p>
     <p>RDIAS is a reputed IPU-affiliated B-school with a focused MBA programme, excellent infrastructure and an experienced faculty. The college has a good industry interface with regular guest lectures, case-study sessions and live projects. Known for its placements in HR, marketing and finance domains.</p>
   </div>
 
@@ -189,14 +189,14 @@ include __DIR__ . '/include/components/page-hero.php';
   <div class="college-block" id="gibs">
     <h3><span class="rank-badge">5</span><a href="/gibs-admission.php" style="color:#0d1b6e">GIBS – Gitarattan International Business School</a></h3>
     <p><strong>Location:</strong> Madhuban Chowk, Rohini, Delhi &nbsp;|&nbsp; <strong>Seats:</strong> MBA 120</p>
-    <p><strong>Fees:</strong> Rs 1,30,000/year &nbsp;|&nbsp; <strong>Placement:</strong> 4-7 LPA</p>
-    <p>GIBS is a GGSIPU-affiliated, NAAC 'A' grade and AICTE-approved B-school with over 20 years of standing. It offers MBA in two shifts plus MBA-IB (International Business) and a flagship 5-year integrated BBA-MBA programme with dual specialisation. Backed by strong corporate MoUs and an active placement cell at Madhuban Chowk, Rohini, placements range 4-7 LPA (up to ~10 LPA for integrated BBA-MBA graduates) with recruiters such as Deloitte, EY, ICICI, HDFC and Axis Bank.</p>
+    <p><strong>Fees:</strong> Rs 1,30,000/year</p>
+    <p>GIBS is a GGSIPU-affiliated, NAAC 'A' grade and AICTE-approved B-school with over 20 years of standing. It offers MBA in two shifts plus MBA-IB (International Business) and a flagship 5-year integrated BBA-MBA programme with dual specialisation. It has corporate MoUs and an active placement cell at Madhuban Chowk, Rohini, with recruiters such as Deloitte, EY, ICICI, HDFC and Axis Bank.</p>
   </div>
 
   <div class="college-block" id="tecnia">
     <h3><span class="rank-badge">6</span>Tecnia Institute of Advanced Studies</h3>
     <p><strong>Location:</strong> Rohini, Delhi &nbsp;|&nbsp; <strong>Seats:</strong> MBA 120</p>
-    <p><strong>Fees:</strong> Rs 1,25,000/year &nbsp;|&nbsp; <strong>Placement:</strong> 5-8 LPA</p>
+    <p><strong>Fees:</strong> Rs 1,25,000/year</p>
     <p>Tecnia Institute offers a well-rounded MBA programme with affordable fees and decent placement records. The college focuses on holistic development, soft skills training and entrepreneurship. Popular specialisations include Marketing, HR and Finance.</p>
   </div>
 
@@ -213,21 +213,21 @@ include __DIR__ . '/include/components/page-hero.php';
   <div class="college-block" id="hmr">
     <h3><span class="rank-badge">8</span>HMR Institute of Technology & Management</h3>
     <p><strong>Location:</strong> Hameedpur, Delhi &nbsp;|&nbsp; <strong>Seats:</strong> MBA 60</p>
-    <p><strong>Fees:</strong> Rs 1,20,000/year &nbsp;|&nbsp; <strong>Placement:</strong> 4-7 LPA</p>
+    <p><strong>Fees:</strong> Rs 1,20,000/year</p>
     <p>HMR Institute is a budget-friendly choice for IPU MBA with a small batch size that ensures personalised attention. The college has a dedicated placement cell and focuses on building practical business skills through live projects and internships.</p>
   </div>
 
   <div class="college-block" id="dias">
     <h3><span class="rank-badge">9</span>DIAS – Delhi Institute of Advanced Studies</h3>
     <p><strong>Location:</strong> Rohini, Delhi &nbsp;|&nbsp; <strong>Seats:</strong> MBA 60</p>
-    <p><strong>Fees:</strong> Rs 1,25,000/year &nbsp;|&nbsp; <strong>Placement:</strong> 4-8 LPA</p>
-    <p>DIAS offers a quality MBA programme at reasonable fees with a focus on finance, marketing and IT specialisations. It is a good choice for students targeting BFSI sector roles with average placements in the 4-8 LPA range.</p>
+    <p><strong>Fees:</strong> Rs 1,25,000/year</p>
+    <p>DIAS offers a quality MBA programme at reasonable fees with a focus on finance, marketing and IT specialisations. It is a good choice for students targeting BFSI sector roles.</p>
   </div>
 
   <div class="college-block" id="donbosco">
     <h3><span class="rank-badge">10</span>Don Bosco Institute of Technology</h3>
     <p><strong>Location:</strong> Okhla, New Delhi &nbsp;|&nbsp; <strong>Seats:</strong> MBA 60</p>
-    <p><strong>Fees:</strong> Rs 1,20,000/year &nbsp;|&nbsp; <strong>Placement:</strong> 4-7 LPA</p>
+    <p><strong>Fees:</strong> Rs 1,20,000/year</p>
     <p>Don Bosco Institute's MBA programme is affordable and offers a solid academic base. The college has industry tie-ups for internships and placements, and is conveniently located in South Delhi with excellent metro connectivity.</p>
   </div>
 
@@ -260,10 +260,10 @@ include __DIR__ . '/include/components/page-hero.php';
 <!-- FAQ Section -->
 <?php
 $faqs = [
-  ['question' => 'Which is the best MBA college in IPU?', 'answer' => 'USMS (University School of Management Studies), Dwarka is the best MBA college under IP University. As a constituent school of GGSIPU, it offers the lowest fees, best faculty and highest placements (8-18 LPA). MAIT, MSI and RDIAS are the next options to compare. Call 9899991342 for personalised MBA college recommendations.'],
+  ['question' => 'Which is the best MBA college in IPU?', 'answer' => 'USMS (University School of Management Studies), Dwarka is the best MBA college under IP University. As a constituent school of GGSIPU, it offers the lowest fees and best faculty. MAIT, MSI and RDIAS are the next options to compare. Call 9899991342 for personalised MBA college recommendations.'],
   ['question' => 'What is the MBA fee at USMS?', 'answer' => 'USMS MBA (Programme Code 101) tuition is Rs 1,93,600 per year per PG Brochure 2026-27 §14.1H (Total Y1 ~Rs 2,29,100 incl. university charges). That is competitive vs private B-schools (Rs 10-20 lakh/year). Affiliated MBA colleges charge per the 6th SFRC Notification dated 14.07.2025. Call 9899991342 for the exact fee breakdown.'],
   ['question' => 'Is CAT mandatory for IPU MBA 2026?', 'answer' => 'CAT is not mandatory but is given the highest priority in IPU MBA admissions. The priority order is CAT 2025 → CMAT 2026 → IPU CET PG 2026. Students with valid scores in any of these exams can apply for IPU MBA.'],
-  ['question' => 'What are placements at USMS MBA?', 'answer' => 'USMS MBA placements range from 8-18 LPA with an average around 10-12 LPA. Top recruiters include Deloitte, KPMG, ICICI Bank, HDFC, TCS, Infosys and Genpact. Finance, consulting and analytics roles dominate the placement scene.'],
+  ['question' => 'What are placements at USMS MBA?', 'answer' => 'We could not find an official GGSIPU report with an average package for the USMS MBA, so we do not quote one. Ask the placement cell for the last batch: students registered, students placed and the median offer. A summer internship is part of the MBA.'],
   ['question' => 'Do MAIMS and JIMS offer an IPU MBA?', 'answer' => 'No. The Maharaja Agrasen group runs its IPU MBA at MAIT, not MAIMS. JIMS Rohini offers a PGDM, which is an AICTE-approved diploma with its own admission process, not an IPU MBA.'],
   ['question' => 'What is the MBA admission process in IPU 2026?', 'answer' => 'IPU MBA admission is through centralised counselling. Steps: (1) Register online on ipu.ac.in, (2) Enter CAT/CMAT/CET scores, (3) Pay counselling fee, (4) Document verification, (5) Choice filling, (6) Seat allotment, (7) Fee payment and reporting. Call 9899991342 for step-by-step help.'],
   ['question' => 'What is the CAT cutoff for USMS?', 'answer' => 'GGSIPU publishes ranks, not percentiles. In 2025 the closing CAT rank at USMS was 371 for MBA, 702 for MBA (Analytics) and 560 for MBA (Financial Analysis). Past ranks do not promise a seat next year.'],
