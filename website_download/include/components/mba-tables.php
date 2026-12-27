@@ -133,4 +133,60 @@ function mba_closing_ranks_2025(?string $institute = null): void
         . mba_src_link($d['source_urls']['cutoff_2025'], 'official list (PDF)') . '. Every other MBA row on that list showed &ldquo;Not Applicable&rdquo; (no closing rank).</p>';
 }
 
+/**
+ * GGSIPU 2026-27 closing ranks, general category, from include/data/cutoffs-2026.php.
+ * $route: 'mbacat', 'mbacet' or 'mbacmat'.
+ */
+function mba_closing_ranks_2026(string $route): void
+{
+    require_once __DIR__ . '/official-tables.php';
+    $exam = ['mbacat' => 'CAT', 'mbacet' => 'IPU CET', 'mbacmat' => 'CMAT'][$route];
+    $rows = [];
+    foreach (off_cut()[$route] as $k => $progs) foreach ($progs as $p => $e) {
+        if (!array_filter([$e['d'][0], $e['d'][2], $e['o'][0], $e['o'][2]])) continue;
+        $c = off_data()['colleges'][$k];
+        $name = htmlspecialchars($c['short']);
+        if (!empty($c['page'])) $name = '<a href="' . $c['page'] . '">' . $name . '</a>';
+        $extra = trim(preg_replace('/^MBA( –)?/u', '', $p));
+        $rows[] = [($k === 'usms' ? '0' : '1') . strtolower($c['short'] . $extra), [$name . ($extra !== '' ? ' ' . htmlspecialchars($extra) : ''), mba_rank_cell($e['d'][0]), mba_rank_cell($e['d'][2]), mba_rank_cell($e['o'][0]), mba_rank_cell($e['o'][2])]];
+    }
+    usort($rows, fn($a, $b) => $a[0] <=> $b[0]);
+    mba_rank_table(['College', 'Delhi, round 1', 'Delhi, round 3', 'Outside Delhi, round 1', 'Outside Delhi, round 3'], array_column($rows, 1), 'MBA closing ' . $exam . ' ranks 2026-27');
+    echo '<p style="font-size:13px;color:#64748b;margin-top:8px">General category. A dash means the list shows no general-category rank there. * Only one rank is listed there, so it says little about how hard the college is to get into. Source: GGSIPU MBA (' . $exam . ') cutoff lists 2026-27, ' . off_cut_src($route) . ".</p>\n";
+}
+
+/** Closing-rank table in the same look as the other MBA tables, tight enough for a phone. */
+function mba_rank_table(array $head, array $rows, string $label): void
+{
+    echo '<div class="ipu-tablewrap"><table class="ipu-table" aria-label="' . htmlspecialchars($label) . '" style="width:100%;border-collapse:collapse;font-size:14px"><thead><tr style="background:#0d1b6e;color:#fff">';
+    foreach ($head as $h) echo '<th scope="col" style="padding:10px 6px;text-align:left;background:#0d1b6e;color:#fff">' . $h . '</th>';
+    echo "</tr></thead><tbody>\n";
+    foreach ($rows as $i => $r) {
+        echo '<tr style="border-bottom:1px solid #e2e8f0' . ($i % 2 ? ';background:#f8faff' : '') . '">';
+        foreach ($r as $c) echo '<td style="padding:10px 6px">' . $c . '</td>';
+        echo "</tr>\n";
+    }
+    echo "</tbody></table></div>\n";
+}
+
+/** Closing rank, with * when the list shows one single rank (opening = closing). */
+function mba_rank_cell(?array $r): string
+{
+    return off_closing($r) . ($r && $r[0] === $r[1] ? '*' : '');
+}
+
+/** Round 3 closing ranks of the main MBA programme for a short list of colleges. */
+function mba_closing_ranks_2026_short(array $keys): void
+{
+    require_once __DIR__ . '/official-tables.php';
+    $rows = [];
+    foreach ($keys as $k) {
+        $row = [htmlspecialchars(off_data()['colleges'][$k]['short'])];
+        foreach (['mbacat', 'mbacet'] as $route) foreach (['d', 'o'] as $q) $row[] = mba_rank_cell(off_cut()[$route][$k]['MBA'][$q][2] ?? null);
+        $rows[] = $row;
+    }
+    mba_rank_table(['College', 'CAT, Delhi', 'CAT, outside Delhi', 'IPU CET, Delhi', 'IPU CET, outside Delhi'], $rows, 'MBA closing ranks in round 3, 2026-27');
+    echo '<p style="font-size:13px;color:#64748b;margin-top:8px">General category, round 3, main MBA programme (first shift where a college has two). A dash means the list shows no general-category rank there. * Only one rank is listed there, so it says little about how hard the college is to get into. Source: GGSIPU cutoff lists 2026-27, CAT ' . off_cut_src('mbacat') . '; IPU CET ' . off_cut_src('mbacet') . ".</p>\n";
+}
+
 }

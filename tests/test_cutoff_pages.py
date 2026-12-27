@@ -115,3 +115,20 @@ def test_ba_llb_cutoff_leads_with_official_2026_ranks():
     assert "latest complete set" not in t and "Age limit" not in t and "Top 5 Law Cutoffs" not in t
     for r in ("4,267", "5,091", "17,957", "22,934", "31,327", "33,240", "52,251", "2,194", "4,346", "7,508", "6,420"):
         assert r in t and re.search(r"\b%s\b" % r.replace(",", ""), data), r
+
+
+def test_mba_pages_show_official_2026_ranks():
+    import pathlib
+    import re
+    site = pathlib.Path(__file__).resolve().parents[1] / "website_download"
+    data = (site / "include/data/cutoffs-2026.php").read_text()
+    cut = (site / "ipu-mba-cutoff-2025.php").read_text()
+    top = (site / "top-mba-colleges-ipu.php").read_text()
+    for route in ("mbacat", "mbacet", "mbacmat"):
+        assert "mba_closing_ranks_2026('%s')" % route in cut
+    assert "mba_closing_ranks_2026_short(" in top
+    assert "could not locate" not in cut and "no closing-rank list" not in cut
+    for t in (cut, top):
+        assert "not all-India CAT ranks" in t
+    for r in ("304", "188", "515", "517", "520", "522", "357", "359"):
+        assert re.search(r",\s*%s\]" % r, data), r

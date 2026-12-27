@@ -28,7 +28,7 @@
   "author": {"@type": "Organization", "name": "IPU Admission Guide"},
   "publisher": {"@type": "Organization", "name": "IPU Admission Guide", "url": "https://ipu.co.in"},
   "datePublished": "2026-04-07",
-  "dateModified": "2026-12-26",
+  "dateModified": "2026-12-27",
   "mainEntityOfPage": {"@type": "WebPage", "@id": "https://ipu.co.in/top-mba-colleges-ipu.php"}
 }
 </script>
@@ -95,7 +95,7 @@ $breadcrumbs = $hero_breadcrumbs;
 include 'include/components/breadcrumb-schema.php';   // hero-banner.php used to emit this; the guard skips it if already emitted
 $hero_show_form = false;
 $hero_show_enquire = true;
-$last_updated = '2026-12-26';
+$last_updated = '2026-12-27';
 include __DIR__ . '/include/components/page-hero.php';
 ?>
 
@@ -154,8 +154,10 @@ include __DIR__ . '/include/components/page-hero.php';
 <?php require_once __DIR__ . '/include/components/mba-tables.php'; ?>
   <p style="font-size:13px;color:#64748b">Vacant seats add up all MBA programmes of an institute after the online rounds, from GGSIPU's list of 12.09.2026 (<?= mba_src_link(mba_official()['source_urls']['vacancy_2026'], 'official PDF') ?>). Fewer vacant seats means the college filled up.</p>
 
-  <h2 class="section-h2">Official MBA Closing Ranks (2025)</h2>
-  <p style="font-size:15px;line-height:1.8;color:#334155">GGSIPU publishes closing ranks, not percentiles, and in 2025 it gave them for only two colleges:</p>
+  <h2 class="section-h2">Official MBA Closing Ranks (2026)</h2>
+  <p style="font-size:15px;line-height:1.8;color:#334155">GGSIPU publishes closing ranks, not percentiles. The CAT ranks stop at about 524, so they are places among GGSIPU applicants who used CAT, not all-India CAT ranks. The CET ranks are places in GGSIPU's own entrance test.</p>
+<?php mba_closing_ranks_2026_short(['usms', 'mait', 'rdias', 'msi', 'gibs', 'tecnia', 'bpit', 'iitm', 'dias', 'donbosco']); ?>
+  <p style="font-size:15px;line-height:1.8;color:#334155">See the <a href="/ipu-mba-cutoff-2025.php">IPU MBA cutoff page</a> for round 1, second shifts, other MBA programmes and CMAT ranks. For comparison, the 2025 list gave ranks for only two colleges:</p>
 <?php mba_closing_ranks_2025(); ?>
 
   <h2 class="section-h2">Individual College Rankings – Top 10 IPU MBA Colleges</h2>
@@ -267,7 +269,7 @@ $faqs = [
   ['question' => 'What are placements at USMS MBA?', 'answer' => 'We could not find an official GGSIPU report with an average package for the USMS MBA, so we do not quote one. Ask the placement cell for the last batch: students registered, students placed and the median offer. A summer internship is part of the MBA.'],
   ['question' => 'Do MAIMS and JIMS offer an IPU MBA?', 'answer' => 'No. The Maharaja Agrasen group runs its IPU MBA at MAIT, not MAIMS. JIMS Rohini offers a PGDM, which is an AICTE-approved diploma with its own admission process, not an IPU MBA.'],
   ['question' => 'What is the MBA admission process in IPU 2026?', 'answer' => 'IPU MBA admission is through centralised counselling. Steps: (1) Register online on ipu.ac.in, (2) Enter CAT/CMAT/CET scores, (3) Pay counselling fee, (4) Document verification, (5) Choice filling, (6) Seat allotment, (7) Fee payment and reporting. Call 9899991342 for step-by-step help.'],
-  ['question' => 'What is the CAT cutoff for USMS?', 'answer' => 'GGSIPU publishes ranks, not percentiles. In 2025 the closing CAT rank at USMS was 371 for MBA, 702 for MBA (Analytics) and 560 for MBA (Financial Analysis). Past ranks do not promise a seat next year.'],
+  ['question' => 'What is the CAT cutoff for USMS?', 'answer' => 'GGSIPU publishes closing ranks, not percentiles. In round 3 of 2026-27, the general category closing CAT rank at USMS for MBA was 304 for Delhi candidates and 188 for candidates from outside Delhi. MBA (Analytics) closed at 517 and MBA (Financial Analysis) at 515 for Delhi. These are places in GGSIPU\'s CAT list, not all-India CAT ranks. Past ranks do not promise a seat next year.'],
   ['question' => 'Is IPU MBA worth it compared to private colleges?', 'answer' => 'It depends on the college and your score. Tuition is Rs 1,37,500 to Rs 1,88,700 a year at affiliated colleges (2025-26 fee order) and Rs 1,93,600 at USMS (2026-27), plus university charges. Compare that two-year total with the private college you are considering, and ask both for last year\'s placement list and median offer.']
 ];
 include 'include/components/faq-section.php';
@@ -277,7 +279,7 @@ include 'include/components/faq-section.php';
 <?php
 $related_pages = [
     ['title' => 'MBA Management Quota at IPU', 'url' => '/mba-management-quota-ipu.php', 'desc' => 'Management-quota seats, entrance score rules and fees for MBA at IPU'],
-  ['title' => 'IPU MBA Cutoff', 'url' => '/ipu-mba-cutoff-2025.php', 'desc' => 'Official 2025 MBA closing ranks and 2026 vacant seats, college by college'],
+  ['title' => 'IPU MBA Cutoff', 'url' => '/ipu-mba-cutoff-2025.php', 'desc' => 'Official 2026 MBA closing ranks and vacant seats, college by college'],
   ['title' => 'IPU MBA Admission 2027', 'url' => '/mba-admission-ip-university.php', 'desc' => 'Complete MBA admission guide with CAT/CMAT/CET eligibility'],
   ['title' => 'USMS Dwarka Admission Guide', 'url' => '/usms-admission.php', 'desc' => 'Admission guide for University School of Management Studies'],
   ['title' => 'IPU CET PG 2027', 'url' => '/ipu-cet-admit-card-exam-date-examination-schedule-and-admit-card.php', 'desc' => 'IPU CET PG exam dates, eligibility and syllabus'],
