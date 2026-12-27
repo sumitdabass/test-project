@@ -1,0 +1,9 @@
+# Paid landers (Google Ads final URLs). Keep out of Google's index and out of shared caches:
+# the hero swaps to "Request a Callback" outside Mon-Sat 9 AM-7 PM IST, so a cached copy goes stale.
+# Do NOT add Disallow: /lp/ to robots.txt - AdsBot and Googlebot must fetch these pages.
+<IfModule mod_headers.c>
+  <FilesMatch "\.php$">
+    Header set X-Robots-Tag "noindex, follow"
+    Header set Cache-Control "private, no-cache, max-age=0"
+  </FilesMatch>
+</IfModule>
