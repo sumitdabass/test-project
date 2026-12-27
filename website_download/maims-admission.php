@@ -1,10 +1,10 @@
 <?php session_cache_limiter('public'); session_cache_expire(30); session_start(); ob_start(); include_once("include/form-handler.php"); ?>
 <?php include_once("include/base-head.php"); ?>
 <title>MAIMS Delhi Admission 2026 | BBA, Law Fees & Cutoff – IPU</title>
-<meta name="description" content="MAIMS Rohini, Delhi 2026 — IPU's Maharaja Agrasen Institute of Management Studies. BBA, BA-LLB, BCA fees, cutoff, placements 5-10 LPA. Call 9899991342.">
+<meta name="description" content="MAIMS Rohini, Delhi 2026 — IPU's Maharaja Agrasen Institute of Management Studies. BBA, BA-LLB, BCA fees, cutoff & placements. Call 9899991342.">
 <link rel="canonical" href="https://ipu.co.in/maims-admission.php">
 <meta property="og:title" content="MAIMS Delhi Admission 2026 | BBA, Law Fees & Cutoff – IPU">
-<meta property="og:description" content="MAIMS Rohini, Delhi 2026 — IPU's Maharaja Agrasen Institute of Management Studies. BBA, BA-LLB, BCA fees, cutoff, placements 5-10 LPA. Call 9899991342.">
+<meta property="og:description" content="MAIMS Rohini, Delhi 2026 — IPU's Maharaja Agrasen Institute of Management Studies. BBA, BA-LLB, BCA fees, cutoff & placements. Call 9899991342.">
 <meta property="og:url" content="https://ipu.co.in/maims-admission.php">
 <meta property="og:type" content="article">
 <meta name="twitter:card" content="summary_large_image">
