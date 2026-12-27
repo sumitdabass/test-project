@@ -170,8 +170,8 @@ include __DIR__ . '/include/components/page-hero.php';
   <h3>BBA Counselling (GGSIPU CET, then CUET)</h3>
   <p>BBA seats go by GGSIPU CET rank first; CUET UG is used only for seats left vacant. Top BBA colleges: VIPS Pitampura, MAIMS Rohini, JIMS Vasant Kunj, TIPS Dwarka, FAIRFIELD Kapashera. See our <a href="/comprehensive-guide-to-bba-colleges-under-ip-university-top-10-institutions.php">BBA Admission Guide</a>.</p>
 
-  <h3>Law Counselling (CLAT / IPU CET based)</h3>
-  <p>BA LLB, BBA LLB and 3-Year LLB counselling at IPU is based on CLAT-UG / IPU CET scores. The flagship USLLS (University School of Law and Legal Studies) admits 240 students yearly. See our <a href="/IPU-Law-Admission.php">Law Admission Guide</a>.</p>
+  <h3>Law Counselling (CLAT, then CUET)</h3>
+  <p>BA LLB and BBA LLB seats go by CLAT UG rank first; CUET is used only for seats left vacant. The 3-year LLB, for graduates, uses the GGSIPU CET only. The flagship USLLS (University School of Law and Legal Studies) admits 240 students yearly. See our <a href="/IPU-Law-Admission.php">Law Admission Guide</a>.</p>
 
   <h3>BJMC, B.Com, BCA, BA Counselling</h3>
   <p>BJMC, B.Com (H), BA Economics, BA English and BCA admissions also use the GGSIPU CET first, then CUET UG for vacant seats. IPU counselling registration is the same portal — only the qualifying exam differs. Check eligibility and cutoffs in our course-wise guides.</p>

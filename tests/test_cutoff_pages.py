@@ -220,3 +220,10 @@ def test_main_counselling_pages_use_official_2026_dates():
         t = (site / n).read_text()
         assert not re.search(r"(?<!\d)8 June|25 June|2026-06-08|GMAT", t), n
         assert "30 June" in t and "2 July" in t and "29 June" in t, n
+
+
+def test_counselling_page_separates_the_law_exams():
+    import pathlib
+    t = (pathlib.Path(__file__).resolve().parents[1] / "website_download" / "ipu-counselling.php").read_text()
+    assert "CLAT-UG / IPU CET" not in t and "CLAT / IPU CET based" not in t
+    assert "BA LLB and BBA LLB seats go by CLAT UG rank first" in t
