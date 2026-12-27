@@ -33,3 +33,11 @@ def test_fees_and_closing_ranks_match_official_data():
     assert not re.search(r"[Tt]op \d+%", t)
     for old in ("1,70,000", "1.70 lakh", "Luthra", "Khaitan"):
         assert old not in t, old
+
+
+def test_law_faqs_follow_brochure_and_seat_notice():
+    # UG brochure table 1.1 (code 121: CLAT UG, then CUET); PG table 1.1 (code 112: CLAT-PG, then CUET);
+    # GGSIPU notification 67 of 25.06.2026 (code 238): GIBS 60, CPJ 60, USLLS 60, VIPS 30
+    t = PAGE.read_text()
+    assert "CLAT is mandatory" not in t and "3 colleges" not in t and "around 180" not in t
+    assert 60 + 60 + 60 + 30 == 210 and "210 seats" in t

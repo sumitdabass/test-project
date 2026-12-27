@@ -164,7 +164,7 @@ include 'include/components/hero-banner.php';
   <div class="college-block" id="vips">
     <h3><span class="rank-badge">2</span>VIPS Pitampura – Vivekananda Institute of Professional Studies</h3>
     <p><strong>Location:</strong> AU Block, Pitampura, Delhi &nbsp;|&nbsp; <strong>Largest law school under IPU</strong></p>
-    <p><strong>Seats:</strong> BA LLB 300 + BBA LLB 240 + LLM 60 &nbsp;|&nbsp; <strong>Tuition:</strong> Rs 1,17,200/year (2025-26 order) &nbsp;|&nbsp; <strong>CLAT closing rank 2026:</strong> BA LLB 17,957, BBA LLB 22,934</p>
+    <p><strong>Seats:</strong> BA LLB 300 + BBA LLB 240 + LLB 3yr 30 + LLM 60 &nbsp;|&nbsp; <strong>Tuition:</strong> Rs 1,17,200/year (2025-26 order) &nbsp;|&nbsp; <strong>CLAT closing rank 2026:</strong> BA LLB 17,957, BBA LLB 22,934</p>
     <p>VIPS Pitampura is the largest law school in the IPU ecosystem with 600+ law seats across BA LLB, BBA LLB and LLM. The college has a thriving moot court society, regular national-level legal conferences and excellent placements at law firms, corporate legal teams and judicial services. VIPS is also known for its disciplined environment and strong alumni network in Delhi High Court and Supreme Court practice.</p>
   </div>
 
@@ -177,7 +177,7 @@ include 'include/components/hero-banner.php';
 
   <div class="college-block" id="gibs">
     <h3><span class="rank-badge">4</span>GIBS – Gitarattan International Business School</h3>
-    <p><strong>Location:</strong> Madhuban Chowk, Rohini, Delhi &nbsp;|&nbsp; <strong>Seats:</strong> BA LLB 120 + BBA LLB 120 + LLM 60</p>
+    <p><strong>Location:</strong> Madhuban Chowk, Rohini, Delhi &nbsp;|&nbsp; <strong>Seats:</strong> BA LLB 120 + BBA LLB 120 + LLB 3yr 60 + LLM 60</p>
     <p><strong>Tuition:</strong> Rs 1,15,000/year (2025-26 order) &nbsp;|&nbsp; <strong>CLAT closing rank 2026:</strong> BA LLB 66,545, BBA LLB 69,629</p>
     <p>GIBS is a NAAC 'A'-accredited, BCI-approved IPU law college at Madhuban Chowk, Rohini, with 20+ years of academic experience. It offers both 5-year integrated BA LLB and BBA LLB programmes alongside three LLM specialisations — Criminal Law, Corporate Law and ADR. With a dedicated moot court hall, experienced faculty and strong industry linkages through its management wing, GIBS is a standout choice for integrated law-and-business education under GGSIPU. See the full <a href="/gibs-admission.php">GIBS admission guide</a>.</p>
   </div>
@@ -241,7 +241,7 @@ include 'include/components/hero-banner.php';
     </div>
     <div class="programme-card">
       <h4>LLB 3-Year</h4>
-      <p><strong>Code 238</strong> &mdash; After graduation. Available only at 3 colleges: USLLS, CPJ, VIPS. Entry via IPU CET.</p>
+      <p><strong>Code 238</strong> &mdash; After graduation. Available at 4 colleges: USLLS, GIBS, CPJ and VIPS. Entry via IPU CET.</p>
     </div>
     <div class="programme-card">
       <h4>LLM 1-Year</h4>
@@ -288,8 +288,8 @@ $faqs = [
   ['question' => 'Which is the best Law college in IPU?', 'answer' => 'USLLS (University School of Law & Legal Studies), Dwarka is the best law college in IPU. As a constituent school of GGSIPU, it had the tightest CLAT closing rank for BA LLB in 2026 (4,267 for Delhi general students in round 3). Tuition is Rs 1,45,200 in year 1. VIPS Pitampura, MAIMS and CPJ are the next best options. Call 9899991342 for personalised law college guidance.'],
   ['question' => 'Is USLLS or VIPS better for law?', 'answer' => 'USLLS is better for academic excellence and government-school credibility, while VIPS Pitampura is better for seat availability (600+ law seats — largest in IPU), campus life and diverse specialisations. USLLS is harder to get into: BA LLB closed at CLAT rank 4,267 there and 17,957 at VIPS for Delhi general students in round 3 of 2026. First-year tuition at USLLS is Rs 1,45,200; VIPS is at Rs 1,17,200 in the 2025-26 order. Both are top choices under IPU law.'],
   ['question' => 'What is the BA LLB fee in IPU?', 'answer' => 'At affiliated colleges, BA LLB tuition is Rs 92,000 to Rs 1,17,200 a year in the 2025-26 fee order. VIPS is the highest at Rs 1,17,200. At USLLS it is Rs 1,45,200 in year 1 (2026-27), rising to Rs 2,12,587 in year 5, about Rs 8.86 lakh in all. Yearly university charges are extra.'],
-  ['question' => 'Is CLAT mandatory for IPU law admission?', 'answer' => 'Yes, CLAT is mandatory for BA LLB and BBA LLB admissions at IPU law colleges. From 2022 onwards, IPU accepts CLAT UG scores for all 5-year integrated law programmes. For LLM, CLAT PG is required. Only the 3-year LLB programme uses IPU CET instead of CLAT.'],
-  ['question' => 'Does IPU offer LLB 3-year?', 'answer' => 'Yes, IPU offers a 3-year LLB programme (Code 238) for graduates. However, it is available at only 3 colleges: USLLS Dwarka, CPJ Narela and VIPS Pitampura. Admission is through IPU CET — not CLAT. Total seats are limited (around 180).'],
+  ['question' => 'Is CLAT mandatory for IPU law admission?', 'answer' => 'No, but it is the main route. For BA LLB and BBA LLB, seats go to CLAT UG candidates first. Seats left after that are filled on CUET UG scores. LLM works the same way, with CLAT PG first and then CUET. The 3-year LLB uses the GGSIPU CET, not CLAT or CUET.'],
+  ['question' => 'Does IPU offer LLB 3-year?', 'answer' => 'Yes. The 3-year LLB (Code 238) is for graduates and had 210 seats in 2026-27 at four colleges: USLLS Dwarka (60), GIBS Rohini (60), CPJ Narela (60) and VIPS Pitampura (30). Admission is through the GGSIPU CET, not CLAT.'],
   ['question' => 'What are the top law colleges under IPU for BA LLB?', 'answer' => 'The top BA LLB colleges under IPU are: (1) USLLS Dwarka, (2) VIPS Pitampura, (3) MAIMS Rohini, (4) GIBS Rohini, (5) CPJ College Narela, (6) DME Noida. Call 9899991342 for personalised recommendations based on your CLAT rank.'],
   ['question' => 'What is the placement of USLLS Dwarka?', 'answer' => 'We have not found an official salary figure for USLLS law graduates, so we do not quote one. Ask the school for its latest placement report before you decide.'],
   ['question' => 'What is the law admission process in IPU 2026?', 'answer' => 'IPU law admission process: (1) Appear in CLAT UG 2026 (for BA LLB/BBA LLB) or CLAT PG (for LLM), (2) Register on IPU counselling portal, (3) Import CLAT scores and pay counselling fee, (4) Document verification, (5) Choice filling — select colleges in order of preference, (6) Seat allotment, (7) Fee payment and reporting. Call 9899991342 for step-by-step guidance.']
