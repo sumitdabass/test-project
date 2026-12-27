@@ -38,3 +38,11 @@ def test_usar_uses_the_university_placement_report():
     t = (SITE / "usar-admission.php").read_text()
     assert "USARPlacrep2526.pdf" in t and t.count("252 USAR students") == 2
     assert not re.search(r"\d ?LPA|Siemens|Honeywell", t)
+
+
+def test_usar_cutoffs_are_official_ranks():
+    t = (SITE / "usar-admission.php").read_text()
+    data = (SITE / "include/data/cutoffs-2026.php").read_text()
+    assert "off_cut()['btech']['usar']" in t and "85-90" not in t and "72-90" not in t
+    for rank in ("1,45,022", "1,53,574", "2,29,858", "2,31,186", "77,234", "82,167", "1,02,273", "99,699"):
+        assert rank in t and rank.replace(",", "") in data, rank

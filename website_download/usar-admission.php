@@ -111,22 +111,26 @@ include 'include/components/hero-banner.php';
   </ol>
   <p>The PG Diploma in Cyber Security/Disaster/Block-Chain follows a separate admission process (CET / merit-based) per the brochure. Confused about whether to choose USAR or USICT? Call <a href="tel:+919899991342">9899991342</a> for free counselling.</p>
 
-  <h2>USAR JEE Main Cutoff Trends</h2>
-  <table style="width:100%;border-collapse:collapse;margin:16px 0">
+  <h2>USAR JEE Main Cutoff 2026: Closing Ranks</h2>
+  <p>GGSIPU publishes JEE Main ranks, not percentiles. These are the last ranks that got a general category seat in the 2026-27 counselling. A lower number is a better rank.</p>
+<?php require_once __DIR__ . '/include/components/official-tables.php'; $usar_cut = off_cut()['btech']['usar']; uasort($usar_cut, fn($a, $b) => $a['d'][2][1] <=> $b['d'][2][1]); ?>
+  <div style="overflow-x:auto">
+  <table class="usar-cut" aria-label="USAR closing JEE Main ranks, 2026-27" style="width:100%;border-collapse:collapse;margin:16px 0;font-size:14px">
     <thead>
       <tr style="background:#0d1b6e;color:#fff">
-        <th style="padding:10px 14px;text-align:left">Branch</th>
-        <th style="padding:10px 14px;text-align:left">Round 1 Cutoff (Percentile)</th>
-        <th style="padding:10px 14px;text-align:left">Last Round Cutoff</th>
+<?php foreach (['Branch', 'Delhi, round 1', 'Delhi, round 3', 'Outside Delhi, round 1', 'Outside Delhi, round 3'] as $th): ?>
+        <th scope="col" style="padding:10px 8px;text-align:left"><?= $th ?></th>
+<?php endforeach; ?>
       </tr>
     </thead>
     <tbody>
-      <tr style="border-bottom:1px solid #e2e8f0"><td style="padding:10px 14px">B.Tech/M.Tech DD (AI &amp; Data Science)</td><td style="padding:10px 14px">85-90</td><td style="padding:10px 14px">76-82</td></tr>
-      <tr style="border-bottom:1px solid #e2e8f0;background:#f8faff"><td style="padding:10px 14px">B.Tech/M.Tech DD (AI &amp; Machine Learning)</td><td style="padding:10px 14px">84-88</td><td style="padding:10px 14px">74-80</td></tr>
-      <tr style="border-bottom:1px solid #e2e8f0"><td style="padding:10px 14px">B.Tech/M.Tech DD (IIOT)</td><td style="padding:10px 14px">78-84</td><td style="padding:10px 14px">68-74</td></tr>
-      <tr style="border-bottom:1px solid #e2e8f0;background:#f8faff"><td style="padding:10px 14px">B.Tech/M.Tech DD (Automation &amp; Robotics)</td><td style="padding:10px 14px">80-84</td><td style="padding:10px 14px">72-76</td></tr>
+<?php foreach ($usar_cut as $branch => $e): ?>
+      <tr style="border-bottom:1px solid #e2e8f0"><td style="padding:10px 8px"><?= htmlspecialchars($branch) ?></td><?php foreach ([$e['d'][0], $e['d'][2], $e['o'][0], $e['o'][2]] as $c): ?><td style="padding:10px 8px"><?= off_inr($c[1]) ?></td><?php endforeach; ?></tr>
+<?php endforeach; ?>
     </tbody>
   </table>
+  </div>
+  <p>OBC, SC, ST, EWS and defence seats close at different ranks, given in the same lists. Last year's ranks do not promise a seat in 2027. Source: GGSIPU B.Tech cutoff lists 2026-27, <?= off_cut_src('btech') ?>.</p>
 
   <h2>Placements at USAR</h2>
   <p>The university's placement report for 2025-26 lists 252 USAR students placed with 30 companies. Infosys took 105 students and Accenture took 50. Other names on the list include Nagarro, Capgemini, OSTTRA, IBM Consulting and L&amp;T. Packages on the list run from Rs. 3.6 lakh to Rs. 11 lakh a year, and the highest is from Infosys. The report gives no overall average, so we do not quote one. Source: <a href="https://www.ipu.ac.in/Pubinfo2026/USARPlacrep2526.pdf" target="_blank" rel="noopener">GGSIPU report of placement 2025-26</a>.</p>
@@ -160,7 +164,7 @@ include 'include/components/hero-banner.php';
 $faqs = [
   ['question' => 'What courses does USAR IPU offer?', 'answer' => 'USAR (University School of Automation & Design) offers four 5-year B.Tech/M.Tech Dual-Degree programmes (132 seats each) per UG Brochure 2026-27 Ch 13 SN 14: (1) AI & Data Science, (2) AI & Machine Learning, (3) Industrial IoT (IIOT), (4) Automation & Robotics. It also offers a 1-year PG Diploma in Cyber Security, Cyber Disaster & Block-Chain Technology (60 seats).'],
   ['question' => 'What is the admission process for USAR?', 'answer' => 'Dual-Degree admission at USAR is through JEE Main Paper-I (Programme Code 131) per UG Brochure 2026-27 Table 1.1. CUET (UG) fills vacant seats per Important Instruction #37. Register on ipu.ac.in after JEE results, fill choices, and wait for seat allotment. Call 9899991342 for help.'],
-  ['question' => 'What is the JEE Main cutoff for USAR?', 'answer' => 'JEE Main cutoffs for USAR Dual-Degrees (2025 historical) typically ranged between 72-90 percentile for General category, with AI & Data Science being the most competitive (85-90) and IIOT/Automation & Robotics around 78-84. Cutoffs vary by counselling round.'],
+  ['question' => 'What is the JEE Main cutoff for USAR?', 'answer' => 'GGSIPU publishes ranks, not percentiles. In round 3 of 2026, the general category closing JEE Main ranks for Delhi candidates were 1,45,022 for AI & Machine Learning, 1,53,574 for AI & Data Science, 2,29,858 for Industrial IoT and 2,31,186 for Automation & Robotics. For candidates from outside Delhi they were 77,234, 82,167, 1,02,273 and 99,699 in the same order.'],
   ['question' => 'How are placements at USAR IPU?', 'answer' => 'The university report for 2025-26 lists 252 USAR students placed with 30 companies, with packages from Rs. 3.6 lakh to Rs. 11 lakh a year. Infosys took 105 students and Accenture took 50. The report gives no overall average. The Dual-Degree (5-yr B.Tech + M.Tech) format gives students an automatic master\'s qualification valued highly in research roles.'],
   ['question' => 'Is USAR located on the main IPU campus?', 'answer' => 'USAR is a constituent school located on the GGSIPU East Delhi campus (Surajmal Vihar), separate from the main Dwarka Sec 16C campus where USICT is.']
 ];
