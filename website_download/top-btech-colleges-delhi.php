@@ -106,8 +106,8 @@ include __DIR__ . '/include/components/page-hero.php';
   <h2>BVP (BVCOE) – Rank 5 (Paschim Vihar)</h2>
   <p>Bharati Vidyapeeth's College of Engineering in Paschim Vihar is known for its campus environment and extracurricular activities. CSE and IT branches perform well in placements, with averages around 6-10 LPA.</p>
 
-  <h2>GTBIT – Rank 6 (Government College)</h2>
-  <p>Guru Tegh Bahadur Institute of Technology is a government-aided college offering affordable B.Tech education. While cutoffs are relatively lower, it provides a solid academic foundation with growing placement opportunities.</p>
+  <h2>GTBIT – Rank 6 (Sikh minority college)</h2>
+  <p>Guru Tegh Bahadur Institute of Technology is a Sikh minority college in Rajouri Garden, run by the Delhi Sikh Gurdwara Management Committee. Tuition is Rs. 1,50,700 a year in the 2025-26 fee order. In 2026, CSE closed at JEE Main rank 2,33,716 for Delhi general students in round 3.</p>
 
   <h2>JEE Main Cutoff Comparison (General Category, CSE)</h2>
   <table style="width:100%;border-collapse:collapse;margin:16px 0">

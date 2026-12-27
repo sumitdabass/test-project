@@ -61,7 +61,7 @@ include_once("include/form-handler.php");
       "name": "What is the cutoff rank for MSIT B.Tech CSE?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "MSIT cutoff varies yearly based on JEE Main ranks. For CSE, typically top candidates score well in JEE Main and participate in GGSIPU counselling. Check latest IPU seat matrix for exact cutoff ranks or call our counsellors at 9899991342."
+        "text": "MSIT cutoff varies yearly based on JEE Main ranks. For CSE, typically top candidates score well in JEE Main and participate in GGSIPU counselling. Check latest IPU seat matrix for exact cutoff ranks or call us at 9899991342."
       }
     },
     {
@@ -85,7 +85,7 @@ include_once("include/form-handler.php");
       "name": "How can I get counselling for MSIT or MSI admission?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Call our admission counsellors at 9899991342 for personalized guidance on MSIT B.Tech, MSI BBA, Law programs, management quota, cutoff analysis, and admission strategy. We provide expert counselling for GGSIPU admissions."
+        "text": "Call our admission team at 9899991342 for personalized guidance on MSIT B.Tech, MSI BBA, Law programs, management quota, cutoff analysis, and admission strategy. We provide expert counselling for GGSIPU admissions."
       }
     }
   ]

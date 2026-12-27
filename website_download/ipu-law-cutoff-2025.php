@@ -30,6 +30,7 @@
   "dateModified": "2026-03-25"
 }
 </script>
+<?php include 'include/components/article-frame-css.php'; ?>
 </head>
 <body>
 <?php include_once("include/base-nav.php"); ?>
@@ -43,167 +44,47 @@ $breadcrumbs = $hero_breadcrumbs;
 include 'include/components/breadcrumb-schema.php';   // hero-banner.php used to emit this; the guard skips it if already emitted
 $hero_show_form = false;
 $hero_show_enquire = true;
+$hero_call_label = 'Call about law';
+$last_updated = '2026-12-27';
 include __DIR__ . '/include/components/page-hero.php';
 ?>
 
-<!-- Content -->
-<div class="ipu-body">
-
-  <div class="ipu-body__intro">
-  <!-- AI Summary -->
-  <section id="ai-summary" style="background:#f0f7ff;border-left:4px solid #1a3a9c;padding:20px 24px;border-radius:0 8px 8px 0;margin-bottom:32px">
-    <p style="font-weight:700;color:#0d1b6e;margin-bottom:8px">AI Summary</p>
-    <p style="margin:0;color:#4a5568;font-size:15px">IPU law admission is based on CLAT (Common Law Admission Test) scores processed through GGSIPU counselling. USLS (University School of Law & Legal Studies), also known as USLLS, is the most competitive with CLAT cutoffs around 75–85 marks in Round 1. VIPS Law and MAIMS Law follow with cutoffs in the 55–70 range. BA LLB is more competitive than BBA LLB at most colleges. For personalized guidance, call <a href="tel:+919899991342" style="color:#1a3a9c;font-weight:600">9899991342</a>.</p>
-  </section>
-
-  <p>Law admission at IP University (GGSIPU) is conducted through centralized counselling based on <strong>CLAT (Common Law Admission Test) scores</strong>. GGSIPU accepts CLAT scores for admission to BA LLB and BBA LLB integrated law programmes across its affiliated law colleges. USLS (also referred to as USLLS) on the main Dwarka campus is the most sought-after law school under IPU.</p>
-
-  <p style="background:#fff8e1;border-left:4px solid #f59e0b;padding:14px 18px;border-radius:0 8px 8px 0;font-size:14px;color:#4a5568;margin:20px 0"><strong>Note:</strong> Cutoffs shown below are for <strong>General Category (OPNO), Home State (Delhi) quota</strong>. CLAT scores are out of 150 marks. Outside Delhi and reserved category cutoffs differ.</p>
-
-  <!-- ===== BA LLB Cutoff Round 1 ===== -->
-  <h2>BA LLB Cutoff 2025 (Round 1) – CLAT Score</h2>
-  <p>BA LLB (5-year integrated) is the most popular law programme at IPU. USLS, being a constituent university school, attracts the highest cutoffs due to affordable fees and strong Delhi High Court/Supreme Court internship networks.</p>
-
-  <div style="overflow-x:auto;margin:20px 0">
-  <table style="width:100%;border-collapse:collapse;min-width:500px">
-    <thead>
-      <tr style="background:#0d1b6e;color:#fff">
-        <th style="padding:12px 14px;text-align:left;font-size:14px">College</th>
-        <th style="padding:12px 14px;text-align:center;font-size:14px">Opening Score</th>
-        <th style="padding:12px 14px;text-align:center;font-size:14px">Closing Score</th>
-      </tr>
-    </thead>
-    <tbody>
-      <tr style="border-bottom:1px solid #e2e8f0"><td style="padding:12px 14px;font-size:14px"><a href="/usls-admission.php" style="color:#1a3a9c;font-weight:600">USLS (USLLS) Dwarka</a></td><td style="padding:12px 14px;text-align:center;font-size:14px">~95</td><td style="padding:12px 14px;text-align:center;font-size:14px">~78</td></tr>
-      <tr style="border-bottom:1px solid #e2e8f0;background:#f8faff"><td style="padding:12px 14px;font-size:14px"><a href="/vips-admission.php" style="color:#1a3a9c;font-weight:600">VIPS Law (Pitampura)</a></td><td style="padding:12px 14px;text-align:center;font-size:14px">~80</td><td style="padding:12px 14px;text-align:center;font-size:14px">~65</td></tr>
-      <tr style="border-bottom:1px solid #e2e8f0"><td style="padding:12px 14px;font-size:14px"><a href="/maims-admission.php" style="color:#1a3a9c;font-weight:600">MAIMS Law (Rohini)</a></td><td style="padding:12px 14px;text-align:center;font-size:14px">~72</td><td style="padding:12px 14px;text-align:center;font-size:14px">~58</td></tr>
-      <tr style="border-bottom:1px solid #e2e8f0;background:#f8faff"><td style="padding:12px 14px;font-size:14px"><a href="/trinity-law-admission.php" style="color:#1a3a9c;font-weight:600">Trinity Law College</a></td><td style="padding:12px 14px;text-align:center;font-size:14px">~60</td><td style="padding:12px 14px;text-align:center;font-size:14px">~42</td></tr>
-      <tr style="border-bottom:1px solid #e2e8f0"><td style="padding:12px 14px;font-size:14px">JIMS Law</td><td style="padding:12px 14px;text-align:center;font-size:14px">~55</td><td style="padding:12px 14px;text-align:center;font-size:14px">~38</td></tr>
-      <tr style="border-bottom:1px solid #e2e8f0;background:#f8faff"><td style="padding:12px 14px;font-size:14px">IITM Law</td><td style="padding:12px 14px;text-align:center;font-size:14px">~50</td><td style="padding:12px 14px;text-align:center;font-size:14px">~35</td></tr>
-    </tbody>
-  </table>
-  </div>
-
-  <!-- ===== BA LLB Cutoff Round 3 ===== -->
-  
-  </div>
-
-  <div class="ipu-body__aside">
-    <?php include __DIR__ . '/include/components/sidebar-enquiry.php'; ?>
-  </div>
-
-  <div class="ipu-body__rest">
-<?php $cta_card = true; include 'include/components/cta-strip.php'; ?>
-<h2>BA LLB Cutoff 2025 (Round 3 – Final)</h2>
-  <p>Round 3 cutoffs drop as students who secured seats at NLUs or other universities vacate their IPU seats. This creates opportunities for students with moderate CLAT scores.</p>
-
-  <div style="overflow-x:auto;margin:20px 0">
-  <table style="width:100%;border-collapse:collapse;min-width:500px">
-    <thead>
-      <tr style="background:#0d1b6e;color:#fff">
-        <th style="padding:12px 14px;text-align:left;font-size:14px">College</th>
-        <th style="padding:12px 14px;text-align:center;font-size:14px">Opening Score</th>
-        <th style="padding:12px 14px;text-align:center;font-size:14px">Closing Score</th>
-      </tr>
-    </thead>
-    <tbody>
-      <tr style="border-bottom:1px solid #e2e8f0"><td style="padding:12px 14px;font-size:14px">USLS (USLLS) Dwarka</td><td style="padding:12px 14px;text-align:center;font-size:14px">~92</td><td style="padding:12px 14px;text-align:center;font-size:14px">~70</td></tr>
-      <tr style="border-bottom:1px solid #e2e8f0;background:#f8faff"><td style="padding:12px 14px;font-size:14px">VIPS Law (Pitampura)</td><td style="padding:12px 14px;text-align:center;font-size:14px">~75</td><td style="padding:12px 14px;text-align:center;font-size:14px">~55</td></tr>
-      <tr style="border-bottom:1px solid #e2e8f0"><td style="padding:12px 14px;font-size:14px">MAIMS Law (Rohini)</td><td style="padding:12px 14px;text-align:center;font-size:14px">~65</td><td style="padding:12px 14px;text-align:center;font-size:14px">~48</td></tr>
-      <tr style="border-bottom:1px solid #e2e8f0;background:#f8faff"><td style="padding:12px 14px;font-size:14px">Trinity Law College</td><td style="padding:12px 14px;text-align:center;font-size:14px">~52</td><td style="padding:12px 14px;text-align:center;font-size:14px">~32</td></tr>
-      <tr style="border-bottom:1px solid #e2e8f0"><td style="padding:12px 14px;font-size:14px">JIMS Law</td><td style="padding:12px 14px;text-align:center;font-size:14px">~48</td><td style="padding:12px 14px;text-align:center;font-size:14px">~28</td></tr>
-      <tr style="border-bottom:1px solid #e2e8f0;background:#f8faff"><td style="padding:12px 14px;font-size:14px">IITM Law</td><td style="padding:12px 14px;text-align:center;font-size:14px">~45</td><td style="padding:12px 14px;text-align:center;font-size:14px">~25</td></tr>
-    </tbody>
-  </table>
-  </div>
-
-  <!-- ===== BBA LLB Cutoff ===== -->
-  <h2>BBA LLB Cutoff 2025 (Round 1) – CLAT Score</h2>
-  <p>BBA LLB is offered at fewer colleges compared to BA LLB. USLS and VIPS are the primary choices. BBA LLB cutoffs are generally slightly more relaxed than BA LLB at the same college.</p>
-
-  <div style="overflow-x:auto;margin:20px 0">
-  <table style="width:100%;border-collapse:collapse;min-width:500px">
-    <thead>
-      <tr style="background:#0d1b6e;color:#fff">
-        <th style="padding:12px 14px;text-align:left;font-size:14px">College</th>
-        <th style="padding:12px 14px;text-align:center;font-size:14px">Opening Score</th>
-        <th style="padding:12px 14px;text-align:center;font-size:14px">Closing Score</th>
-      </tr>
-    </thead>
-    <tbody>
-      <tr style="border-bottom:1px solid #e2e8f0"><td style="padding:12px 14px;font-size:14px">USLS (USLLS) Dwarka</td><td style="padding:12px 14px;text-align:center;font-size:14px">~88</td><td style="padding:12px 14px;text-align:center;font-size:14px">~72</td></tr>
-      <tr style="border-bottom:1px solid #e2e8f0;background:#f8faff"><td style="padding:12px 14px;font-size:14px">VIPS Law (Pitampura)</td><td style="padding:12px 14px;text-align:center;font-size:14px">~74</td><td style="padding:12px 14px;text-align:center;font-size:14px">~58</td></tr>
-      <tr style="border-bottom:1px solid #e2e8f0"><td style="padding:12px 14px;font-size:14px">MAIMS Law (Rohini)</td><td style="padding:12px 14px;text-align:center;font-size:14px">~65</td><td style="padding:12px 14px;text-align:center;font-size:14px">~50</td></tr>
-      <tr style="border-bottom:1px solid #e2e8f0;background:#f8faff"><td style="padding:12px 14px;font-size:14px">Trinity Law College</td><td style="padding:12px 14px;text-align:center;font-size:14px">~55</td><td style="padding:12px 14px;text-align:center;font-size:14px">~38</td></tr>
-    </tbody>
-  </table>
-  </div>
-
-  <!-- ===== USLS Detailed Section ===== -->
-  <h2>USLS (USLLS) – Most Competitive IPU Law College</h2>
-  <p><a href="/usls-admission.php" style="color:#1a3a9c;font-weight:600">USLS (University School of Law & Legal Studies)</a>, also commonly searched as USLLS, is the constituent law school of GGSIPU located on the main Dwarka campus. It consistently has the highest CLAT cutoff among all IPU law colleges due to:</p>
-  <ul>
-    <li><strong>Government college fees:</strong> Approximately Rs 1–1.5 lakh per year, significantly cheaper than private law colleges.</li>
-    <li><strong>Bar Council of India approval:</strong> Fully recognized BCI-approved law school.</li>
-    <li><strong>Delhi location advantage:</strong> Proximity to Supreme Court, Delhi High Court, and major law firms.</li>
-    <li><strong>Strong moot court culture:</strong> Regular participation in national and international moot courts.</li>
-    <li><strong>Internship networks:</strong> Access to chambers of senior advocates, top law firms (Trilegal, AZB, Cyril Amarchand).</li>
-  </ul>
-  <p>Students targeting USLS should aim for a CLAT score above 78 (BA LLB) or 72 (BBA LLB) in Round 1 for Delhi quota General category. Call <a href="tel:+919899991342" style="color:#1a3a9c;font-weight:600">9899991342</a> for detailed USLS admission guidance.</p>
-
-  <!-- ===== Factors Affecting Cutoff ===== -->
-  <h2>Factors Affecting IPU Law Cutoff</h2>
-  <ul>
-    <li><strong>CLAT difficulty level:</strong> A harder exam leads to lower scores overall and relaxed cutoffs.</li>
-    <li><strong>NLU allotment:</strong> When more students get NLU seats, they vacate IPU law seats, relaxing later-round cutoffs.</li>
-    <li><strong>Category:</strong> SC/ST/OBC/EWS/Defence/PWD categories have separate, more relaxed cutoffs.</li>
-    <li><strong>Delhi vs Outside Delhi:</strong> Delhi quota students have more seats and lower cutoffs.</li>
-    <li><strong>Programme choice:</strong> BA LLB is generally more competitive than BBA LLB at the same college.</li>
-    <li><strong>Counselling round:</strong> Round 1 is tightest; cutoffs relax progressively through Round 2 and Round 3.</li>
-  </ul>
-
-  <!-- ===== Important Notes ===== -->
-  <h2>Important Notes</h2>
-  <div style="background:#fff8e1;border:1px solid #f59e0b;border-radius:8px;padding:20px;margin:20px 0">
-    <ul style="margin:0;padding-left:18px">
-      <li style="margin-bottom:10px">These are <strong>approximate figures</strong> based on official GGSIPU data. For exact cutoffs, refer to the official portal.</li>
-      <li style="margin-bottom:10px">Official cutoff data: <a href="https://ipu.admissions.nic.in/create-cut-off-2025-2026/" target="_blank" rel="noopener" style="color:#1a3a9c;font-weight:600">ipu.admissions.nic.in/create-cut-off-2025-2026/</a></li>
-      <li style="margin-bottom:10px">Cutoff data is approximate and based on official GGSIPU records. Always verify from the official portal.</li>
-      <li style="margin-bottom:10px">CLAT scores are out of 150 marks. Score ranges shown are for the most recent admission cycle.</li>
-      <li style="margin-bottom:0">For personalized CLAT score analysis and college prediction, call <a href="tel:+919899991342" style="color:#1a3a9c;font-weight:600">9899991342</a>.</li>
-    </ul>
-  </div>
-  </div>
-
-</div>
-
-<!-- CTA Strip -->
-<?php $cta_heading = "Need Help with Law Cutoff Analysis?"; $cta_subtext = "Get free CLAT score analysis and college prediction for IPU law admission"; include 'include/components/cta-strip.php'; ?>
-
-<!-- FAQ Section -->
 <?php
-$faqs = [
-  ['question' => 'What is the USLLS CLAT cut off for BA LLB?', 'answer' => 'USLS (USLLS) BA LLB cutoff for General category Delhi quota is approximately 78 CLAT score in Round 1 and 70 in Round 3. USLS is the most competitive law college under IPU. For updated cutoff analysis, call <a href="tel:+919899991342">9899991342</a>.'],
-  ['question' => 'What CLAT score is needed for IPU law admission?', 'answer' => 'For top IPU law colleges like USLS, you need a CLAT score of 70+ (Delhi quota, General). For VIPS Law, 55+ is typically sufficient. Lower-ranked colleges accept scores in the 25–40 range. The exact cutoff varies by year, round, and category.'],
-  ['question' => 'Is CLAT compulsory for IPU law admission?', 'answer' => 'CLAT is the primary entrance exam for BA LLB and BBA LLB admission at IPU. Some seats may also be filled through IPU CET (if applicable for a given year). Always check the current year official admission notification.'],
-  ['question' => 'Which is better for IPU law – BA LLB or BBA LLB?', 'answer' => 'Both are 5-year integrated law programmes. BA LLB combines law with humanities subjects while BBA LLB combines law with management. BA LLB has higher cutoffs and more seats. BBA LLB is ideal for students interested in corporate law and business. Both lead to the same LLB degree recognized by BCI.'],
-  ['question' => 'How does IPU law cutoff compare to NLU cutoffs?', 'answer' => 'IPU law cutoffs (especially USLS) are lower than top NLUs but higher than most state-level law colleges. USLS offers an excellent cost-to-value ratio with its government fee structure and Delhi location. Many students who miss top NLU cutoffs choose USLS as a strong alternative.']
+require_once 'include/components/official-tables.php';
+$pf = [
+  'enquiry' => 'BA LLB',
+  'answer'  => 'In 2026, BA LLB at USLLS closed at CLAT rank 4,267 in round 3 for Delhi general students, and BBA LLB at 5,091. VIPS-TC closed at 17,957 for BA LLB, MSI at 31,327 and MAIMS at 33,240. GGSIPU publishes CLAT ranks, not marks. The tables below give every law college, from the official lists.',
+  'intro'   => '<p>GGSIPU publishes closing ranks. Tables of CLAT marks you may see elsewhere are guesses.</p>',
+  'sections' => [
+    ['ba-llb', 'BA LLB', 'BA LLB cutoff 2026 by college', function () { off_cutoff_course('llb', 'CLAT rank', 'BA LLB', 20); }],
+    ['bba-llb', 'BBA LLB', 'BBA LLB cutoff 2026 by college', function () { off_cutoff_course('llb', 'CLAT rank', 'BBA LLB', 20); }],
+    ['strip', 'Not sure where your rank fits?', 'Tell us your rank and category, and we will check it against these lists', 'Call about law cutoff'],
+    ['use', 'How to use it', 'How to use these ranks for 2027 admission', '<ol>
+<li>Find your CLAT rank when the 2027 result is out. Use the rank, not the marks or the percentile.</li>
+<li>Pick the right column. Delhi students (Class 12 from a Delhi school) and students from outside Delhi have separate lists.</li>
+<li>Put the colleges you want most at the top, then add some where the round 1 closing rank is later than yours.</li>
+<li>Expect some movement. Ranks change every year with the number of candidates and seats, so treat this list as a guide.</li>
+</ol>
+<p>The rounds are explained in <a href="/ipu-counselling.php">IPU counselling</a>.</p>'],
+    ['next', null, 'Fees, seats and eligibility', '<p>Eligibility, fees and seats are in <a href="/ultimate-guide-to-ballb-admission-in-ip-university.php">BA LLB admission</a> and <a href="/comprehensive-guide-to-bballb-admission-in-ip-university.php">BBA LLB admission in IP University</a>. For all categories, see <a href="/ipu-ba-llb-cutoff.php">IPU BA LLB cutoff</a>.</p>'],
+  ],
+  'faqs' => [
+    ['question' => 'What is the USLLS CLAT cutoff for BA LLB?', 'answer' => 'In 2026, USLLS BA LLB closed at CLAT rank 3,431 in round 1 and 4,267 in round 3 for Delhi general students. For students from outside Delhi it closed at 2,194.'],
+    ['question' => 'Is CLAT compulsory for IPU law admission?', 'answer' => 'CLAT comes first for BA LLB and BBA LLB. CUET UG is used only for seats left vacant. There is no GGSIPU CET for the five-year courses; it is only for the three-year LLB.'],
+    ['question' => 'Which is easier to get in IPU, BA LLB or BBA LLB?', 'answer' => 'At USLLS, VIPS-TC, MSI and MAIMS, BBA LLB closed at a later rank than BA LLB in 2026, so it was a little easier to get.'],
+    ['question' => 'Where is the 2025 cutoff?', 'answer' => 'GGSIPU keeps the 2025-26 lists on its admission site, ipu.admissions.nic.in. This page shows the newer 2026-27 lists, which are the better guide for 2027.'],
+  ],
+  'end' => ['Need help reading the law cutoff?', 'Rank check, college choice and choice filling', 'Call about law cutoff'],
+  'related' => [
+      ['title' => 'IPU Law Admission', 'url' => '/IPU-Law-Admission.php', 'desc' => 'BA LLB, BBA LLB and LLB'],
+      ['title' => 'Top Law Colleges in IPU', 'url' => '/top-law-colleges-ipu.php', 'desc' => 'Compare the leading colleges'],
+      ['title' => 'BA LLB Management Quota', 'url' => '/ballb-management-quota-ipu.php', 'desc' => 'How the 10% management seats are filled'],
+      ['title' => 'USLS Admission', 'url' => '/usls-admission.php', 'desc' => 'The university law school'],
+    ],
 ];
-include 'include/components/faq-section.php';
 ?>
 
-<!-- Related Pages -->
-<?php
-$related_pages = [
-  ['title' => 'USLS IPU Admission 2026', 'url' => '/usls-admission.php', 'desc' => 'Complete guide to USLS – courses, CLAT admission, moot courts & career'],
-  ['title' => 'IPU Law Admission 2026', 'url' => '/IPU-Law-Admission.php', 'desc' => 'Complete guide to BA LLB and BBA LLB admission at IPU'],
-  ['title' => 'BA LLB Management Quota', 'url' => '/ballb-management-quota-ipu.php', 'desc' => 'Direct law admission without CLAT cutoff – process & fees'],
-  ['title' => 'Trinity Law Admission', 'url' => '/trinity-law-admission.php', 'desc' => 'Trinity Institute of Professional Studies – law courses & admission'],
-  ['title' => 'IPU Cutoff Analysis Hub', 'url' => '/ipu-cutoff-analysis.php', 'desc' => 'Course-wise cutoff analysis for B.Tech, BBA, Law and more at IPU'],
-  ['title' => 'IPU Colleges List', 'url' => '/ipu-colleges-list.php', 'desc' => 'Complete list of all 60+ colleges affiliated to GGSIPU Delhi']
-];
-include 'include/components/related-pages.php';
-?>
+<?php include 'include/templates/page-frame.php'; ?>
 
 <?php include_once("include/base-footer.php"); ?>
 </body>

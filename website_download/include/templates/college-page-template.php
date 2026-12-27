@@ -47,6 +47,8 @@ $page_url    = 'https://ipu.co.in/' . $slug . '.php';
 $last_updated = $cd['last_updated'] ?? date('Y-m-d');
 $layout       = $cd['layout']       ?? 'v1';                  // 'v1' (legacy) or 'v2' (unified shell)
 $crumb_label  = preg_match('/\bCollege$/i', $short_name) ? $short_name : $short_name . ' College';  // v2 breadcrumb leaf, used by schema AND hero
+// Colleges with a record in include/data/college-official-2026.php get the approved reading order from official figures.
+if (empty($cd['pf']) && $layout === 'v2') { require_once __DIR__ . '/college-auto-pf.php'; if ($auto = college_auto_pf($slug, $cd)) $cd['pf'] = $auto; }
 
 // ── Head ─────────────────────────────────────────────────────────────────────
 include_once("include/base-head.php");
@@ -304,7 +306,7 @@ unset($faqs);
 
 <?php else: include 'include/templates/college-page-v2.php'; endif; ?><!-- B.Tech Cutoff Rounds Table (renders only if cutoff_institute matches dataset) -->
 <?php
-if (!empty($cd['cutoff_institute'])) {
+if (!empty($cd['cutoff_institute']) && empty($cd['pf'])) {
   $cutoff_institute = $cd['cutoff_institute'];
   include 'include/components/btech-cutoff-rounds-table.php';
 }
@@ -312,7 +314,7 @@ if (!empty($cd['cutoff_institute'])) {
 
 <!-- Related Pages -->
 <?php
-$related_pages = $cd['related_pages'] ?? [];
+$related_pages = empty($cd['pf']) || empty($cd['pf']['related']) ? ($cd['related_pages'] ?? []) : [];
 include 'include/components/related-pages.php';
 unset($related_pages);
 ?>

@@ -182,7 +182,7 @@ include __DIR__ . '/include/components/page-hero.php';
         <td style="padding:10px 14px">Well-established campus, good faculty, active coding culture</td>
       </tr>
       <tr style="border-bottom:1px solid #e2e8f0">
-        <td style="padding:10px 14px"><a href="/ipu-colleges-list.php#iitm">IITM (International Institute of Technology &amp; Management)</a></td>
+        <td style="padding:10px 14px"><a href="/ipu-colleges-list.php#iitm">IITM (Institute of Information Technology &amp; Management)</a></td>
         <td style="padding:10px 14px">Janakpuri</td>
         <td style="padding:10px 14px">Practical-oriented approach, decent placement record</td>
       </tr>
@@ -228,7 +228,7 @@ $faqs = [
   ['question' => 'What is the BCA fee at IPU colleges 2026-27?', 'answer' => 'BCA is offered <strong>only at affiliated colleges</strong> (not at the IPU campus). Per the 6th SFRC Delhi Gazette Notification (14.07.2025) referenced in Chapter 14 of the brochure, BCA tuition typically ranges from <strong>Rs. 70,000 to Rs. 1,20,000 per year</strong>, plus university charges (Rs. 20,000), exam fee (Rs. 3,000), innovation fee (Rs. 500), one-time alumni contribution (Rs. 2,000), and student welfare fee (Rs. 1,000) — adding ~Rs. 25,000-30,000 per year.'],
   ['question' => 'What is the eligibility & entrance for IPU BCA 2026?', 'answer' => 'Class 12 (10+2) pass with <strong>Mathematics OR Computer Science OR any subject related to Computer Science</strong> (e.g. Informatics Practices) as one subject and minimum 50% aggregate with English pass (45% for SC/ST/OBC/PwD) per UG Brochure 2026-27 Ch 2 p.35. The programme is 4 years (Code 114) under NEP 2020. Admission priority: <strong>1. GGSIPU CET</strong> / <strong>2. CUET#</strong> (Table 1.1) — CUET fills vacant seats per Important Instruction #37, followed by centralised online counselling at ipu.ac.in. Marks are not rounded off (Important Instruction #28).'],
   ['question' => 'Does IPU itself offer BCA at the university campus?', 'answer' => 'No — BCA is not offered at any University School of Studies (USS) on the GGSIPU Dwarka or East Delhi campus. It runs only at affiliated colleges. The on-campus equivalent is the integrated B.Tech/M.Tech (CSE/IT) at USIC&T (USICT) which requires JEE Main.'],
-  ['question' => 'Which is the most affordable BCA college under IPU?', 'answer' => 'Government-aided BCA seats are limited; most affiliated colleges fall in the Rs. 80,000-1,20,000 tuition band per year. Smaller colleges in Narela / Najafgarh / outer NCR (e.g., Kasturi Ram, Chanderprabhu Jain, Kalka Institute) tend to be on the lower end. Call 9899991342 for college-wise fee comparisons updated to the 2026-27 SFRC notification.']
+  ['question' => 'Which is the most affordable BCA college under IPU?', 'answer' => 'Kalka Institute and Kamal Institute have the lowest BCA tuition in the 2025-26 fee order, Rs. 67,300 a year. MSI, MERI, DSPSR and Kasturi Ram charge Rs. 86,400. Most other colleges charge Rs. 1,11,100 to Rs. 1,13,200. Call 9899991342 for college-wise fee comparisons updated to the 2026-27 SFRC notification.']
 ];
 include 'include/components/faq-section.php';
 ?>

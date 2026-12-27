@@ -75,7 +75,7 @@ A B.Com aspirant who only has a CUET score (and not IPU CET) is still admissible
 <li>Indian School Certificate Examination (12 years) conducted by the Council for the Indian School Certificate Examination, New Delhi (Pass in five written subjects).</li>
 <li>Examination of a foreign University / Board recognized as equivalent to 10+2 CBSE / Indian University.</li>
 </ul></li>
-<li>Reserved categories (SC/ST/OBC/PwD) get the standard 5% relaxation per university policy.</li>
+<li>SC, ST, defence and PwD candidates get a 5% relaxation. The brochure does not give it to OBC candidates.</li>
 <li>Marks are <strong>not rounded off</strong> &mdash; 49.99% will not become 50% (Important Instruction #28).</li>
 </ul>
 

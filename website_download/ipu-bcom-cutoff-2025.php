@@ -43,6 +43,7 @@
   ]
 }
 </script>
+<?php include 'include/components/article-frame-css.php'; ?>
 </head>
 <body>
 <?php include_once("include/base-nav.php"); ?>
@@ -56,151 +57,46 @@ $breadcrumbs = $hero_breadcrumbs;
 include 'include/components/breadcrumb-schema.php';   // hero-banner.php used to emit this; the guard skips it if already emitted
 $hero_show_form = false;
 $hero_show_enquire = true;
+$hero_call_label = 'Call about B.Com';
+$last_updated = '2026-12-27';
 include __DIR__ . '/include/components/page-hero.php';
 ?>
 
-<!-- Content -->
-<div class="ipu-body">
-
-  <div class="ipu-body__intro">
-  <!-- AI Summary -->
-  <section id="ai-summary" style="background:#f0f7ff;border-left:4px solid #1a3a9c;padding:20px 24px;border-radius:0 8px 8px 0;margin-bottom:32px">
-    <p style="font-weight:700;color:#0d1b6e;margin-bottom:8px">AI Summary</p>
-    <p style="margin:0;color:#4a5568;font-size:15px">IPU B.Com admission is based on CUET scores processed through GGSIPU centralized counselling. Top colleges like VIPS require CUET percentiles of 78+ in Round 1. Cutoffs relax by 8–12 percentile points by Round 3. B.Com is a solid choice for students aiming for careers in accounting, finance, and commerce. For personalized college prediction based on your CUET score, call <a href="tel:+919899991342" style="color:#1a3a9c;font-weight:600">9899991342</a>.</p>
-  </section>
-
-  <p>B.Com (Bachelor of Commerce) admission at IP University (GGSIPU) is conducted through centralized counselling based on <strong>CUET (Common University Entrance Test) scores</strong>. The cutoff represents the minimum CUET percentile at which the last seat is allotted in each counselling round. B.Com is a popular undergraduate programme for students seeking a strong foundation in commerce, accounting, taxation, and finance.</p>
-
-  <p style="background:#fff8e1;border-left:4px solid #f59e0b;padding:14px 18px;border-radius:0 8px 8px 0;font-size:14px;color:#4a5568;margin:20px 0"><strong>Note:</strong> Cutoffs shown below are for <strong>General Category (OPNO), Home State (Delhi) quota</strong>. Values represent approximate CUET percentile ranges. Outside Delhi and reserved category cutoffs differ.</p>
-
-  <!-- ===== B.Com Cutoff Round 1 ===== -->
-  <h2>IPU B.Com Cutoff 2025 (Round 1) — CUET Percentile</h2>
-  <p>Round 1 cutoffs are the most competitive as top-ranking students are allotted seats first. Colleges with strong commerce departments and CA-oriented programmes attract the highest cutoffs.</p>
-
-  <div style="overflow-x:auto;margin:20px 0">
-  <table style="width:100%;border-collapse:collapse;min-width:500px">
-    <thead>
-      <tr style="background:#0d1b6e;color:#fff">
-        <th style="padding:12px 14px;text-align:left;font-size:14px">College</th>
-        <th style="padding:12px 14px;text-align:center;font-size:14px">Opening Percentile</th>
-        <th style="padding:12px 14px;text-align:center;font-size:14px">Closing Percentile</th>
-      </tr>
-    </thead>
-    <tbody>
-      <tr style="border-bottom:1px solid #e2e8f0"><td style="padding:12px 14px;font-size:14px"><a href="/vips-admission.php" style="color:#1a3a9c;font-weight:600">VIPS Pitampura</a></td><td style="padding:12px 14px;text-align:center;font-size:14px">~88</td><td style="padding:12px 14px;text-align:center;font-size:14px">~78</td></tr>
-      <tr style="border-bottom:1px solid #e2e8f0;background:#f8faff"><td style="padding:12px 14px;font-size:14px"><a href="/msi-admission.php" style="color:#1a3a9c;font-weight:600">MSI Janakpuri</a></td><td style="padding:12px 14px;text-align:center;font-size:14px">~85</td><td style="padding:12px 14px;text-align:center;font-size:14px">~72</td></tr>
-      <tr style="border-bottom:1px solid #e2e8f0"><td style="padding:12px 14px;font-size:14px"><a href="/maims-admission.php" style="color:#1a3a9c;font-weight:600">MAIMS Rohini</a></td><td style="padding:12px 14px;text-align:center;font-size:14px">~82</td><td style="padding:12px 14px;text-align:center;font-size:14px">~68</td></tr>
-      <tr style="border-bottom:1px solid #e2e8f0;background:#f8faff"><td style="padding:12px 14px;font-size:14px">IITM Janakpuri</td><td style="padding:12px 14px;text-align:center;font-size:14px">~75</td><td style="padding:12px 14px;text-align:center;font-size:14px">~60</td></tr>
-    </tbody>
-  </table>
-  </div>
-
-  <!-- ===== B.Com Cutoff Round 3 ===== -->
-  
-  </div>
-
-  <div class="ipu-body__aside">
-    <?php include __DIR__ . '/include/components/sidebar-enquiry.php'; ?>
-  </div>
-
-  <div class="ipu-body__rest">
-<?php $cta_card = true; include 'include/components/cta-strip.php'; ?>
-<h2>IPU B.Com Cutoff 2025 (Round 3 – Final)</h2>
-  <p>Round 3 cutoffs relax as students vacate seats to join other universities or upgrade to better colleges within IPU. This round is crucial for students in the 50–68 percentile range.</p>
-
-  <div style="overflow-x:auto;margin:20px 0">
-  <table style="width:100%;border-collapse:collapse;min-width:500px">
-    <thead>
-      <tr style="background:#0d1b6e;color:#fff">
-        <th style="padding:12px 14px;text-align:left;font-size:14px">College</th>
-        <th style="padding:12px 14px;text-align:center;font-size:14px">Opening Percentile</th>
-        <th style="padding:12px 14px;text-align:center;font-size:14px">Closing Percentile</th>
-      </tr>
-    </thead>
-    <tbody>
-      <tr style="border-bottom:1px solid #e2e8f0"><td style="padding:12px 14px;font-size:14px">VIPS Pitampura</td><td style="padding:12px 14px;text-align:center;font-size:14px">~80</td><td style="padding:12px 14px;text-align:center;font-size:14px">~70</td></tr>
-      <tr style="border-bottom:1px solid #e2e8f0;background:#f8faff"><td style="padding:12px 14px;font-size:14px">MSI Janakpuri</td><td style="padding:12px 14px;text-align:center;font-size:14px">~77</td><td style="padding:12px 14px;text-align:center;font-size:14px">~63</td></tr>
-      <tr style="border-bottom:1px solid #e2e8f0"><td style="padding:12px 14px;font-size:14px">MAIMS Rohini</td><td style="padding:12px 14px;text-align:center;font-size:14px">~74</td><td style="padding:12px 14px;text-align:center;font-size:14px">~58</td></tr>
-      <tr style="border-bottom:1px solid #e2e8f0;background:#f8faff"><td style="padding:12px 14px;font-size:14px">IITM Janakpuri</td><td style="padding:12px 14px;text-align:center;font-size:14px">~68</td><td style="padding:12px 14px;text-align:center;font-size:14px">~50</td></tr>
-    </tbody>
-  </table>
-  </div>
-
-  <!-- ===== How to Use B.Com Cutoff Data ===== -->
-  <h2>How to Use B.Com Cutoff Data for 2026 Admission</h2>
-  <p>Understanding cutoff patterns helps you make smart choices during IPU counselling:</p>
-  <ul>
-    <li><strong>Compare your CUET percentile</strong> against the closing percentile of each college. If your score is above the Round 1 closing cutoff, you are likely to get admission in the first round itself.</li>
-    <li><strong>Target Round 3 cutoffs:</strong> If your percentile is between Round 1 and Round 3 closing cutoff, you have a realistic chance in later rounds.</li>
-    <li><strong>Fill choices strategically:</strong> List 1–2 aspirational colleges, 1–2 realistic ones, and 1–2 safe backups in your choice filling.</li>
-    <li><strong>Consider B.Com (Hons) vs B.Com:</strong> Some colleges offer B.Com (Hons) with a more rigorous curriculum. Cutoffs for Honours programmes may be slightly higher.</li>
-  </ul>
-  <p>Need help with B.Com college prediction? Call <a href="tel:+919899991342" style="color:#1a3a9c;font-weight:600">9899991342</a> for free expert guidance.</p>
-
-  <!-- ===== Factors Affecting B.Com Cutoff ===== -->
-  <h2>Factors Affecting IPU B.Com Cutoff</h2>
-  <ul>
-    <li><strong>CUET difficulty level:</strong> Easier papers lead to higher scores and tighter cutoffs.</li>
-    <li><strong>Category:</strong> General (OPNO), OBC, SC, ST, EWS have separate cutoffs.</li>
-    <li><strong>Delhi vs Outside Delhi:</strong> Delhi quota has more seats and more relaxed cutoffs.</li>
-    <li><strong>College reputation:</strong> VIPS and MSI consistently have the highest B.Com cutoffs due to strong commerce departments.</li>
-    <li><strong>Total registrations:</strong> More applicants increase competition and tighten cutoffs.</li>
-    <li><strong>Seat intake changes:</strong> Increase in approved intake can relax cutoffs for specific colleges.</li>
-  </ul>
-
-  <!-- ===== Career Scope After B.Com ===== -->
-  <h2>Career Scope After B.Com from IPU</h2>
-  <p>B.Com graduates from IPU colleges have strong career prospects in the commerce and finance sectors:</p>
-  <ul>
-    <li><strong>Chartered Accountancy (CA):</strong> Many B.Com students pursue CA alongside their degree for a lucrative accounting career.</li>
-    <li><strong>Banking & Finance:</strong> Roles in banking, financial analysis, and investment management.</li>
-    <li><strong>Taxation:</strong> Tax consultancy and GST advisory roles in accounting firms.</li>
-    <li><strong>Corporate Finance:</strong> Financial planning, budgeting, and audit roles in corporations.</li>
-    <li><strong>Higher Studies:</strong> M.Com, MBA (Finance), CMA, or CS after B.Com for advanced career growth.</li>
-  </ul>
-  <p>For career guidance after B.Com, call <a href="tel:+919899991342" style="color:#1a3a9c;font-weight:600">9899991342</a> for free rank analysis and college recommendation.</p>
-
-  <!-- ===== Important Notes ===== -->
-  <h2>Important Notes</h2>
-  <div style="background:#fff8e1;border:1px solid #f59e0b;border-radius:8px;padding:20px;margin:20px 0">
-    <ul style="margin:0;padding-left:18px">
-      <li style="margin-bottom:10px">These are <strong>approximate figures</strong> based on official GGSIPU data. For exact cutoffs, refer to the official portal.</li>
-      <li style="margin-bottom:10px">Official cutoff data: <a href="https://ipu.admissions.nic.in/create-cut-off-2025-2026/" target="_blank" rel="noopener" style="color:#1a3a9c;font-weight:600">ipu.admissions.nic.in/create-cut-off-2025-2026/</a></li>
-      <li style="margin-bottom:10px">Cutoff data is approximate and based on official GGSIPU records. Always verify from the official portal.</li>
-      <li style="margin-bottom:0">For personalized college prediction and counselling strategy, call <a href="tel:+919899991342" style="color:#1a3a9c;font-weight:600">9899991342</a>.</li>
-    </ul>
-  </div>
-  </div>
-
-</div>
-
-<!-- CTA Strip -->
-<?php $cta_heading = "Need Help with B.Com Cutoff Analysis?"; $cta_subtext = "Get free college prediction based on your CUET score – call our experts, available Mon-Sat"; include 'include/components/cta-strip.php'; ?>
-
-<!-- FAQ Section -->
 <?php
-$faqs = [
-  ['question' => 'What CUET percentile is needed for B.Com at VIPS IPU?', 'answer' => 'VIPS Pitampura typically requires a CUET percentile of 78+ in Round 1 for B.Com (General category, Delhi quota). In Round 3, the cutoff may relax to around 70 percentile. For updated prediction based on your score, call <a href="tel:+919899991342">9899991342</a>.'],
-  ['question' => 'Is IPU B.Com admission based on CUET or IPU CET?', 'answer' => 'IPU B.Com admission is now based on CUET scores. The university transitioned from IPU CET to CUET in recent years. Always verify the current year\'s admission notification on the official IPU portal.'],
-  ['question' => 'Which is the best B.Com college under IPU based on cutoff?', 'answer' => 'Based on cutoff trends, VIPS Pitampura has the highest B.Com cutoff, followed by MSI Janakpuri and MAIMS Rohini. These colleges are preferred for their strong commerce faculty, CA coaching support, and placement records.'],
-  ['question' => 'What is the difference between B.Com and BBA at IPU?', 'answer' => 'B.Com focuses on accounting, taxation, finance and commerce fundamentals while BBA emphasizes management, marketing and business administration. B.Com cutoffs are generally slightly lower than BBA. Both use CUET scores for IPU admission.'],
-  ['question' => 'Can I get B.Com at IPU with a CUET percentile of 60?', 'answer' => 'With a CUET percentile of 60 (Delhi quota, General category), you can target IITM Janakpuri in Round 1. In Round 3, colleges like MAIMS may also become available. Call <a href="tel:+919899991342">9899991342</a> for a complete college list based on your score.']
+require_once 'include/components/official-tables.php';
+$pf = [
+  'enquiry' => 'B.Com',
+  'answer'  => 'In 2026, B.Com (Hons) at USMS closed at GGSIPU CET rank 202 in round 3 for Delhi general students. VIPS-TC closed at 538, MSI at 576 and MAIMS at 982 (first shift). B.Com seats go by CET rank first; CUET is used only for vacant seats. The table below gives every college, from the official lists.',
+  'intro'   => '<p>GGSIPU publishes closing ranks, not percentiles. Percentile tables you may see elsewhere are guesses.</p>',
+  'sections' => [
+    ['cutoff', 'Cutoff 2026', 'B.Com cutoff 2026 by college', function () { off_cutoff_course('bcom', 'CET rank', null, 20); }],
+    ['strip', 'Not sure where your rank fits?', 'Tell us your rank and category, and we will check it against these lists', 'Call about B.Com cutoff'],
+    ['use', 'How to use it', 'How to use these ranks for 2027 admission', '<ol>
+<li>Find your GGSIPU CET rank when the 2027 result is out. Use the rank, not the marks or the percentile.</li>
+<li>Pick the right column. Delhi students (Class 12 from a Delhi school) and students from outside Delhi have separate lists.</li>
+<li>Put the colleges you want most at the top, then add some where the round 1 closing rank is later than yours.</li>
+<li>Expect some movement. Ranks change every year with the number of candidates and seats, so treat this list as a guide.</li>
+</ol>
+<p>The rounds are explained in <a href="/ipu-counselling.php">IPU counselling</a>.</p>'],
+    ['next', null, 'Fees, seats and eligibility', '<p>Eligibility, fees and seats are in <a href="/bcom-admission-ipu.php">B.Com admission in IP University</a>. For a comparison, see <a href="/top-bcom-colleges-ipu.php">top B.Com colleges in IPU</a>.</p>'],
+  ],
+  'faqs' => [
+    ['question' => 'What rank is needed for B.Com at VIPS?', 'answer' => 'In 2026, VIPS-TC B.Com (first shift) closed at CET rank 221 in round 1 and 538 in round 3 for Delhi general students. For students from outside Delhi it closed at 135 and 364.'],
+    ['question' => 'Is IPU B.Com admission based on CUET or IPU CET?', 'answer' => 'The GGSIPU CET comes first. CUET UG scores are used only for seats left vacant after the CET merit list.'],
+    ['question' => 'Which B.Com college in IPU has the highest cutoff?', 'answer' => 'USMS, the university\'s own school, closed first in 2026. VIPS-TC, MSI and MAIMS followed.'],
+    ['question' => 'Where is the 2025 cutoff?', 'answer' => 'GGSIPU keeps the 2025-26 lists on its admission site, ipu.admissions.nic.in. This page shows the newer 2026-27 lists, which are the better guide for 2027.'],
+  ],
+  'end' => ['Need help reading the B.Com cutoff?', 'Rank check, college choice and choice filling', 'Call about B.Com cutoff'],
+  'related' => [
+      ['title' => 'IPU B.Com Admission', 'url' => '/bcom-admission-ipu.php', 'desc' => 'Eligibility, fees, cutoff and colleges'],
+      ['title' => 'Top B.Com Colleges in IPU', 'url' => '/top-bcom-colleges-ipu.php', 'desc' => 'Compare the leading colleges'],
+      ['title' => 'IPU BBA Cutoff', 'url' => '/ipu-bba-cutoff.php', 'desc' => 'Closing ranks by college'],
+      ['title' => 'Management Quota in IPU', 'url' => '/IP-University-management-quota-admission-eligibility-criteria.php', 'desc' => 'Rules, seats and steps'],
+    ],
 ];
-include 'include/components/faq-section.php';
 ?>
 
-<!-- Related Pages -->
-<?php
-$related_pages = [
-  ['title' => 'B.Com Admission at IPU', 'url' => '/bcom-admission-ipu.php', 'desc' => 'Complete guide to B.Com admission at IPU – eligibility, fees & process'],
-  ['title' => 'IPU Cutoff Analysis Hub', 'url' => '/ipu-cutoff-analysis.php', 'desc' => 'Course-wise cutoff analysis for B.Tech, BBA, B.Com, Law and more at IPU'],
-  ['title' => 'IPU BBA Cutoff 2025', 'url' => '/ipu-bba-cutoff.php', 'desc' => 'Round-wise BBA cutoff for top IPU colleges with CUET percentile analysis'],
-  ['title' => 'IPU Counselling Guide', 'url' => '/GGSIPU-counselling-for-B-Tech-admission.php', 'desc' => 'Step-by-step IPU counselling process – choice filling & seat allotment'],
-  ['title' => 'IPU B.Tech Cutoff 2025', 'url' => '/ipu-btech-cutoff-2025.php', 'desc' => 'College-wise B.Tech cutoff for all branches at IPU'],
-  ['title' => 'IPU Helpline', 'url' => '/ipu-helpline-contact-number.php', 'desc' => 'Get expert guidance on IPU admission – call 9899991342']
-];
-include 'include/components/related-pages.php';
-?>
+<?php include 'include/templates/page-frame.php'; ?>
 
 <?php include_once("include/base-footer.php"); ?>
 </body>

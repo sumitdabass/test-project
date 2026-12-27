@@ -452,7 +452,7 @@ include __DIR__ . '/include/components/page-hero.php';
         <td style="padding:10px 14px">B.Com, BA Economics, BCA</td>
       </tr>
       <tr style="border-bottom:1px solid #e2e8f0;background:#f8faff">
-        <td style="padding:10px 14px"><a href="/iitm-admission.php">IITM (International Institute of Technology &amp; Management)</a></td>
+        <td style="padding:10px 14px"><a href="/iitm-admission.php">IITM (Institute of Information Technology &amp; Management)</a></td>
         <td style="padding:10px 14px">Janakpuri</td>
         <td style="padding:10px 14px">B.Com, BCA</td>
       </tr>

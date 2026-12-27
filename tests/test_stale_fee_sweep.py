@@ -23,7 +23,7 @@ def test_college_fee_tables_use_2026_27_figures():
     for n, cell in (("BPIT", "Rs. 1,65,770 for B.Tech"), ("BVP", "Rs. 1,65,770"), ("adgitm-admission", "Rs. 1,60,100 (year 1)"),
                     # MAIT and MSIT publish no 2026-27 notice: their pages use their own row in the 2025-26 fee order
                     ("msit-admission", "Rs. 1,23,600 a year"),
-                    ("gtbit-admission", "Rs. 1,60,100 - 1,65,770 (year 1; confirm with college)")):
+                    ("gtbit-admission", "college_auto_pf('gtbit-admission'")):   # official fee-order row, rendered by the shared builder
         t = read(n)
         assert cell in t, n
         assert "Rs. 1,55,700" not in t, n
@@ -41,7 +41,7 @@ def test_range_sentences_cite_the_colleges_notices():
     for n in ("IPU-B-Tech-admission-2026", "btech-management-quota-ipu", "cuet-btech-admission-ipu", "ipu-btech-via-cuet"):
         t = read(n)
         assert "1,60,100" in t and "1,65,770" in t, n
-    assert "1,60,100" in read("mait-delhi-fees-courses-placements")
+    assert "Rs. 1,53,500 a year in the 2025-26" in read("mait-delhi-fees-courses-placements")   # MAIT's own row in the fee order
     assert "7.17 lakh" not in read("mait-delhi-fees-courses-placements")   # derived from the old figure
 
 

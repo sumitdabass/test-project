@@ -93,7 +93,7 @@ def test_sourced_facts_render_on_college_pages(server):
     expect = {
         "msit-admission.php": ["8-acre campus", "NAAC A grade"],
         "maims-admission.php": ["A++"],
-        "msi-admission.php": ["What accreditation does MSI have?", "Category 'A' by SFRC"],
+        "msi-admission.php": ["Rs. 88,400", "does not run BA Economics or BA English"],
         "BPIT.php": ["about 6 acres", "53.35 lakh", "7.7 lakh"],
         "BVP.php": ["NIRF 2024 engineering band 201-300"],
     }

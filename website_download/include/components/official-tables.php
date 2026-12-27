@@ -93,7 +93,7 @@ function off_seats(string $key): void
     $dual = ($c['uss'] ?? false);
     foreach (off_rows($key) as [$label, $s, $code, $y]) {
         $yrs = $dual && $code === 'btech' ? '4 + 1 years' : $y . ($y === 1 ? ' year' : ' years');
-        $rows[] = [htmlspecialchars($label) . ($code === 'bba' ? '*' : ''), $yrs, off_seat_text($s)];
+        $rows[] = [htmlspecialchars($label) . (str_starts_with($label, 'BBA') && $code === 'bba' ? '*' : ''), $yrs, off_seat_text($s)];
     }
     off_table(['Course', 'Duration', 'Seats 2026-27'], $rows, 'Courses and seats at ' . $c['short']);
     $bba = isset($c['seats']['bba']);
@@ -114,7 +114,8 @@ function off_fees(string $key): void
         return;
     }
     $names = ['btech' => 'B.Tech, all branches', 'mba' => 'MBA', 'bba' => 'BBA', 'bcom' => 'B.Com (Hons)', 'bca' => 'BCA', 'jmc' => 'BA (JMC)', 'eco' => 'BA Economics', 'eng' => 'BA English', 'llb' => 'BA LLB and BBA LLB', 'mca' => 'MCA'];
-    foreach ($names as $code => $n) if (isset($c['fee'][$code])) $rows[] = [$n, 'Rs. ' . off_inr($c['fee'][$code]), 'Rs. ' . off_inr($c['fee'][$code] + 24500)];
+    $runs = fn($code) => $code === 'btech' ? !empty($c['btech']) : ($code === 'llb' ? isset($c['seats']['ballb']) || isset($c['seats']['bballb']) || $key === 'ideal' : isset($c['seats'][$code]));
+    foreach ($names as $code => $n) if (isset($c['fee'][$code]) && $runs($code)) $rows[] = [$n, 'Rs. ' . off_inr($c['fee'][$code]), 'Rs. ' . off_inr($c['fee'][$code] + 24500)];
     off_table(['Course', 'Tuition a year (2025-26 order)', 'With yearly university charges'], $rows, 'Fees at ' . $c['short']);
     off_fee_note();
     off_src(($c['ncr'] ?? false) ? 'feencr' : 'fee');
@@ -126,7 +127,7 @@ function off_fee_note(): void
        . 'Tuition goes up each year under the same order. For 2026-27, BPIT and BVCOE charged 10% more than their 2025-26 figure, so ask the college for its 2027-28 fee before you pay.</p>' . "\n";
 }
 
-function off_closing(?array $r): string { return $r ? number_format($r[1]) : '&ndash;'; }
+function off_closing(?array $r): string { return $r ? off_inr($r[1]) : '&ndash;'; }
 
 function off_cut_src(string $course): string
 {

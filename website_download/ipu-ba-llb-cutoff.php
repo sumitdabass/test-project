@@ -682,7 +682,7 @@ Free CLAT Rank Counselling: 9899991342
 <!-- Eligibility recap -->
 <h2 style="font-size:22px;color:#0d1b6e;margin:36px 0 12px">BA-LLB / BBA-LLB Eligibility — Quick Recap</h2>
 <p style="color:#334155;font-size:15px;line-height:1.7">
-For 2026 admission, GGSIPU integrated Law (BA-LLB / BBA-LLB) requires: <strong>Class 12 with 50% aggregate</strong> (best of 4 subjects including English; SC/ST/OBC/PwD: 45%) plus a valid <strong>CLAT (UG) 2026 score</strong>. The cutoff tables above show 2025 ranks as a planning reference. Age limit: 20 years for general category, 22 for SC/ST/OBC/PwD as on 1 August 2026. For full eligibility + application process, see the <a href="/ultimate-guide-to-ballb-admission-in-ip-university.php" style="color:#1a3a9c;font-weight:600">BA-LLB admission guide</a> and <a href="/comprehensive-guide-to-bballb-admission-in-ip-university.php" style="color:#1a3a9c;font-weight:600">BBA-LLB admission guide</a>.
+For 2026 admission, GGSIPU integrated Law (BA-LLB / BBA-LLB) requires: <strong>Class 12 with 50% aggregate</strong> (best of 4 subjects including English; SC, ST, defence and PwD: 45%) plus a valid <strong>CLAT (UG) 2026 score</strong>. The cutoff tables above show 2025 ranks as a planning reference. Age limit: 20 years for general category, 22 for SC/ST/OBC/PwD as on 1 August 2026. For full eligibility + application process, see the <a href="/ultimate-guide-to-ballb-admission-in-ip-university.php" style="color:#1a3a9c;font-weight:600">BA-LLB admission guide</a> and <a href="/comprehensive-guide-to-bballb-admission-in-ip-university.php" style="color:#1a3a9c;font-weight:600">BBA-LLB admission guide</a>.
 </p>
 
 <!-- Management Quota CTA -->
