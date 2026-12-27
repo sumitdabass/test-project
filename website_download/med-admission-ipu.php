@@ -26,7 +26,7 @@
   "author": {"@type": "Organization", "name": "IPU Admission Guide"},
   "publisher": {"@type": "Organization", "name": "IPU Admission Guide", "url": "https://ipu.co.in"},
   "datePublished": "2026-04-07",
-  "dateModified": "2026-04-07"
+  "dateModified": "2026-12-27"
 }
 </script>
 
@@ -61,7 +61,7 @@ $breadcrumbs = $hero_breadcrumbs;
 include 'include/components/breadcrumb-schema.php';   // hero-banner.php used to emit this; the guard skips it if already emitted
 $hero_show_form = false;
 $hero_show_enquire = true;
-$last_updated = '2026-04-07';
+$last_updated = '2026-12-27';
 include __DIR__ . '/include/components/page-hero.php';
 ?>
 
@@ -73,7 +73,7 @@ include __DIR__ . '/include/components/page-hero.php';
   <!-- AI Summary -->
   <section id="ai-summary" style="background:#f0f7ff;border-left:4px solid #1a3a9c;padding:20px 24px;border-radius:0 8px 8px 0;margin-bottom:32px">
     <p style="font-weight:700;color:#0d1b6e;margin-bottom:8px">AI Summary</p>
-    <p style="margin:0;color:#4a5568;font-size:15px">M.Ed admission IPU 2026 is offered under Programme Code 120 as a 2-year PG programme at the University School of Education (USE) and several affiliated B.Ed colleges. Eligibility requires a B.Ed degree with 50% aggregate (45% SC/ST). Admission is via IPU CET PG 2026 or CUET PG. M.Ed fees at USE range Rs 65,000 to Rs 80,000 per year, while B.Ed at affiliated colleges is Rs 60,000 to Rs 1,20,000 per year. Call 9899991342 for free counselling.</p>
+    <p style="margin:0;color:#4a5568;font-size:15px">M.Ed admission IPU 2026 is offered under Programme Code 120 as a 2-year PG programme at the University School of Education (USE) and several affiliated B.Ed colleges. Eligibility requires a B.Ed degree with 50% aggregate (45% SC/ST). Admission is via IPU CET PG 2026 or CUET PG. M.Ed at USE costs Rs 1,32,300 in year 1 (2026-27), of which tuition is Rs 96,800. B.Ed tuition at affiliated colleges is Rs 56,500 to Rs 98,100 a year in the 2025-26 fee order. Call 9899991342 for free counselling.</p>
   </section>
   <h2>M.Ed Admission IPU 2026 &ndash; Programme Code 120 Complete Guide</h2>
 
@@ -151,9 +151,13 @@ include __DIR__ . '/include/components/page-hero.php';
 
   <h2>M.Ed Fee Structure 2026-27</h2>
   <ul>
-    <li><strong>M.Ed at USE:</strong> approximately <strong>Rs 65,000 &ndash; Rs 80,000 per year</strong>.</li>
-    <li><strong>B.Ed at affiliated colleges:</strong> approximately <strong>Rs 60,000 &ndash; Rs 1,20,000 per year</strong> depending on the institute.</li>
+    <li><strong>M.Ed at USE, year 1:</strong> tuition Rs 96,800, or <strong>Rs 1,32,300</strong> with all charges.</li>
+    <li><strong>M.Ed at USE, year 2:</strong> tuition Rs 1,06,480, or <strong>Rs 1,39,980</strong> with all charges.</li>
+    <li><strong>B.Ed at affiliated colleges:</strong> tuition <strong>Rs 56,500 to Rs 98,100 a year</strong> (2025-26 fee order).</li>
+    <li><strong>B.Ed Special Education at affiliated colleges:</strong> tuition <strong>Rs 1,00,800 to Rs 1,85,200 a year</strong> (2025-26 fee order).</li>
   </ul>
+  <p>Affiliated colleges add Rs 24,500 a year in university charges, and the order raises tuition each year. Ask the college for its fee for your batch.</p>
+  <p>Source: <a href="https://www.ipu.ac.in/adm2026/adm2026br/br280126pgprg/ch14.pdf" target="_blank" rel="noopener">GGSIPU PG Brochure 2026-27, Chapter 14</a>; <?php echo off_link(off_data()['sources']['fee']) . '; ' . off_link(off_data()['sources']['feencr']); ?>.</p>
 
   <h2>Admission Process 2026 &ndash; Step by Step</h2>
   <ol>
@@ -192,7 +196,7 @@ $faqs = [
   ['question' => 'Which entrance exam is needed for M.Ed admission?', 'answer' => 'M.Ed admission IPU 2026 is primarily through IPU CET PG 2026, with CUET PG also accepted where applicable. Call 9899991342 for entrance preparation guidance.'],
   ['question' => 'Which colleges offer M.Ed under IPU?', 'answer' => 'University School of Education (USE) is the flagship M.Ed institution under IPU with 50 seats. B.Ed is offered at 19 affiliated colleges including MSI, Army Institute of Education, Fairfield, Kasturi Ram, Kalka, Lingayas and SCERT. Call 9899991342 for college recommendations.'],
   ['question' => 'What is the difference between M.Ed and B.Ed?', 'answer' => 'B.Ed is the basic 2-year teacher-training degree required to become a school teacher, while M.Ed is the 2-year postgraduate education degree for those who want to specialise further, become teacher educators, school leaders, education researchers or pursue M.Phil/PhD. Call 9899991342 to discuss your career path.'],
-  ['question' => 'What is the M.Ed fee at IPU?', 'answer' => 'M.Ed at USE costs approximately Rs 65,000 to Rs 80,000 per year, while B.Ed at affiliated colleges ranges from Rs 60,000 to Rs 1,20,000 per year depending on the institute. Call 9899991342 for the latest fee details.']
+  ['question' => 'What is the M.Ed fee at IPU?', 'answer' => 'M.Ed tuition at USE is Rs 96,800 in year 1 (2026-27) and Rs 1,06,480 in year 2. With all charges it comes to Rs 1,32,300 and Rs 1,39,980. B.Ed tuition at affiliated colleges is Rs 56,500 to Rs 98,100 a year in the 2025-26 fee order. Call 9899991342 for the latest fee details.']
 ];
 include 'include/components/faq-section.php';
 ?>
