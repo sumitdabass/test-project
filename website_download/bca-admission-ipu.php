@@ -147,7 +147,7 @@ include __DIR__ . '/include/components/page-hero.php';
   </div>
 
   <h2>Refund Policy (UGC Norms)</h2>
-  <p>GGSIPU follows the UGC refund policy. Withdrawal of admission with refund of entire fees (after deduction of Rs. 1,000 processing charges) is permitted up to 15 days before commencement of classes. After class commencement: 100% refund before classes start, 80% within 15 days, 50% within 30 days, and 0% after 30 days.</p>
+<?php $refund_brochure = 'ug'; include __DIR__ . '/include/components/refund-rules.php'; ?>
 
   <p style="font-size:13px;color:#666;margin-top:8px"><em>Source: Official GGSIPU UG Admission Brochure 2026-27 (Ch 2 p.35 eligibility, Table 1.1 entrance priority, Ch 14 fee structure). Call <a href="tel:+919899991342"><strong>9899991342</strong></a> for free BCA admission guidance.</em></p>
 

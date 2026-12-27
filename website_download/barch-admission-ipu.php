@@ -160,7 +160,7 @@ include __DIR__ . '/include/components/page-hero.php';
   <p>Plus University Charges of Rs. 20,000/year and other charges (Examination, Innovation &amp; Incubation, Development &amp; Infrastructure). <strong>Total Year 1 (approx):</strong> Rs. 2,04,900.</p>
 
   <h2>Refund Policy (UGC Norms)</h2>
-  <p>GGSIPU follows the UGC refund policy. Refund of entire fees (less Rs. 1,000 processing) is permitted up to 15 days before commencement of classes. After commencement: 100% refund before classes start, 80% within 15 days, 50% within 30 days, 0% after 30 days.</p>
+<?php $refund_brochure = 'ug'; include __DIR__ . '/include/components/refund-rules.php'; ?>
 
   <p style="font-size:13px;color:#666;margin-top:8px"><em>Source: Official GGSIPU UG Admission Brochure 2026-27 (Ch 2 p.31, Ch 14 fee structure). Call <a href="tel:+919899991342"><strong>9899991342</strong></a> for free B.Arch admission guidance.</em></p>
 

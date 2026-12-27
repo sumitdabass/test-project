@@ -205,7 +205,7 @@ include __DIR__ . '/include/components/page-hero.php';
   </ul>
 
   <h2>Refund Policy</h2>
-  <p>GGSIPU follows the standard UGC refund policy: <strong>100% refund</strong> before classes start, <strong>80%</strong> within 15 days, <strong>50%</strong> within 30 days, and <strong>0%</strong> after 30 days from the start of classes.</p>
+<?php $refund_brochure = 'pg'; include __DIR__ . '/include/components/refund-rules.php'; ?>
 
   <p>For end-to-end guidance on MCA admission IPU 2026 &mdash; from NIMCET strategy to final seat allotment &mdash; call <a href="tel:+919899991342"><strong>9899991342</strong></a>.</p>
 

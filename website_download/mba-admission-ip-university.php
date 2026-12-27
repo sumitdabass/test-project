@@ -293,27 +293,7 @@ GGSIPU <strong>does</strong> conduct its own CET for Programme Code 101 (after C
 <?php $cta_card = true; $cta_heading = 'Questions about MBA fees?'; $cta_subtext = 'Ask us what each college will cost for both years'; $cta_label = 'Call about MBA fees'; include 'include/components/cta-strip.php'; ?>
 
 <h2>Refund Policy (UGC Norms)</h2>
-
-<p>
-GGSIPU follows the standard UGC refund policy for fee withdrawal. Withdrawal of admission with refund of the entire fees (after deduction of Rs. 1,000 as processing charges) is permitted up to <strong>15 days before the commencement of classes</strong>. After commencement of classes, fees are refunded as per UGC slabs:
-</p>
-
-<div class="ipu-tablewrap">
-<table class="ipu-table">
-<thead>
-<tr>
-<th>Cancellation Period</th>
-<th>Refund</th>
-</tr>
-</thead>
-<tbody>
-<tr><td>Before classes start</td><td>100% refund</td></tr>
-<tr><td>Within 15 days of class commencement</td><td>80% refund</td></tr>
-<tr><td>Within 30 days of class commencement</td><td>50% refund</td></tr>
-<tr><td>After 30 days</td><td>No refund</td></tr>
-</tbody>
-</table>
-</div>
+<?php $refund_brochure = 'pg'; include __DIR__ . '/include/components/refund-rules.php'; ?>
 
 <p style="font-size:13px;color:#666;margin-top:8px"><em>Source: Official GGSIPU PG Admission Brochure 2026-27. Call <a href="tel:+919899991342"><strong>9899991342</strong></a> for free MBA admission guidance.</em></p>
 

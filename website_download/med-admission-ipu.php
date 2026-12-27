@@ -173,7 +173,7 @@ include __DIR__ . '/include/components/page-hero.php';
   </ul>
 
   <h2>Refund Policy</h2>
-  <p>UGC refund slabs apply: <strong>100%</strong> before classes start, <strong>80%</strong> within 15 days, <strong>50%</strong> within 30 days and <strong>0%</strong> thereafter.</p>
+<?php $refund_brochure = 'pg'; include __DIR__ . '/include/components/refund-rules.php'; ?>
 
   <p>For complete M.Ed admission guidance &mdash; from CET PG strategy to choice filling at USE and other affiliated colleges &mdash; call <a href="tel:+919899991342"><strong>9899991342</strong></a>.</p>
 

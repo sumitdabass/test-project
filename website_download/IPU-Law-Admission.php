@@ -200,10 +200,7 @@ The following 14 colleges are affiliated to GGSIPU for law programmes:
 <!-- ===== REFUND POLICY ===== -->
 
 <h2>Refund Policy (UGC Norms)</h2>
-
-<p>
-GGSIPU follows the UGC refund policy. Refund of entire fees (after deduction of Rs. 1,000 processing charges) is permitted up to 15 days before commencement of classes. After classes start, refunds follow UGC slabs &mdash; 100% before classes start, 80% within 15 days of commencement, 50% within 30 days, and 0% after 30 days.
-</p>
+<?php $refund_brochure = 'ug'; include __DIR__ . '/include/components/refund-rules.php'; ?>
 
 <p style="font-size:13px;color:#666;margin-top:8px"><em>Source: Official GGSIPU PG Admission Brochure 2026-27. Call <a href="tel:+919899991342"><strong>9899991342</strong></a> for free Law admission guidance.</em></p>
 

@@ -26,7 +26,7 @@
   "author": {"@type": "Organization", "name": "IPU Admission Guide"},
   "publisher": {"@type": "Organization", "name": "IPU Admission Guide", "url": "https://ipu.co.in"},
   "datePublished": "2026-04-07",
-  "dateModified": "2026-04-07"
+  "dateModified": "2026-12-27"
 }
 </script>
 
@@ -61,7 +61,7 @@ $breadcrumbs = $hero_breadcrumbs;
 include 'include/components/breadcrumb-schema.php';   // hero-banner.php used to emit this; the guard skips it if already emitted
 $hero_show_form = false;
 $hero_show_enquire = true;
-$last_updated = '2026-04-07';
+$last_updated = '2026-12-27';
 include __DIR__ . '/include/components/page-hero.php';
 ?>
 
@@ -73,7 +73,7 @@ include __DIR__ . '/include/components/page-hero.php';
   <!-- AI Summary -->
   <section id="ai-summary" style="background:#f0f7ff;border-left:4px solid #1a3a9c;padding:20px 24px;border-radius:0 8px 8px 0;margin-bottom:32px">
     <p style="font-weight:700;color:#0d1b6e;margin-bottom:8px">AI Summary</p>
-    <p style="margin:0;color:#4a5568;font-size:15px">M.Tech admission IPU GATE 2026 is offered as a 2-year full-time PG programme at USICT, USAR, USCT and USBT with specialisations in CSE, IT, ECE, AI & DS, Robotics & AI, VLSI, Information Security, Chemical Engineering and Biotechnology. Eligibility requires B.Tech/B.E. with 60% aggregate (55% SC/ST) and a valid GATE 2026 score. First-year fees at USS schools are around Rs 2,04,900. Call 9899991342 for free expert counselling.</p>
+    <p style="margin:0;color:#4a5568;font-size:15px">M.Tech admission IPU GATE 2026 is offered as a 2-year full-time PG programme at USICT, USAR, USCT and USBT with specialisations in CSE, IT, ECE, AI & DS, Robotics & AI, VLSI, Information Security, Chemical Engineering and Biotechnology. Eligibility requires B.Tech/B.E. with 60% aggregate (55% SC/ST) and a valid GATE 2026 score. The first-year fee at the University Schools is Rs 1,80,700 (2026-27). Call 9899991342 for free expert counselling.</p>
   </section>
   <h2>M.Tech Admission IPU GATE 2026 &ndash; Specialisations, Eligibility &amp; Fees</h2>
 
@@ -163,11 +163,11 @@ include __DIR__ . '/include/components/page-hero.php';
   </div>
 
   <h2>M.Tech Fee Structure 2026-27</h2>
-  <p>For University School of Studies (USS) such as USICT, USAR and USCT, the M.Tech (Regular) fee structure is approximately as follows:</p>
+  <p>For University School of Studies (USS) such as USICT, USAR and USCT, the M.Tech (Regular) fee for students who joined in 2026-27 is:</p>
   <ul>
     <li><strong>Year 1 components:</strong>
       <ul>
-        <li>Tuition: Rs 1,69,400</li>
+        <li>Tuition: Rs 1,45,200</li>
         <li>University charges: Rs 20,000</li>
         <li>Examination fee: Rs 3,000</li>
         <li>Innovation fee: Rs 500</li>
@@ -175,9 +175,10 @@ include __DIR__ . '/include/components/page-hero.php';
         <li>Alumni fee (one-time): Rs 2,000</li>
       </ul>
     </li>
-    <li><strong>Total Year 1:</strong> approximately <strong>Rs 2,04,900</strong></li>
-    <li><strong>Year 2:</strong> approximately <strong>Rs 2,18,840</strong></li>
+    <li><strong>Total Year 1:</strong> <strong>Rs 1,80,700</strong></li>
+    <li><strong>Year 2:</strong> <strong>Rs 1,93,220</strong> (tuition Rs 1,59,720)</li>
   </ul>
+  <p>M.Tech in Industrial Biotechnology has its own fee: Rs 60,500 in year 1 and Rs 58,500 in year 2. Source: <a href="https://www.ipu.ac.in/adm2026/adm2026br/br280126pgprg/ch14.pdf" target="_blank" rel="noopener">GGSIPU PG Brochure 2026-27, Chapter 14</a>.</p>
 
   <h2>Admission Process 2026 &ndash; Step by Step</h2>
   <ol>
@@ -198,7 +199,7 @@ include __DIR__ . '/include/components/page-hero.php';
   </ul>
 
   <h2>Refund Policy</h2>
-  <p>UGC refund slabs apply: <strong>100%</strong> before classes start, <strong>80%</strong> within 15 days, <strong>50%</strong> within 30 days and <strong>0%</strong> thereafter.</p>
+<?php $refund_brochure = 'pg'; include __DIR__ . '/include/components/refund-rules.php'; ?>
 
   <p>For detailed M.Tech admission guidance &mdash; from GATE strategy to choice filling at USICT, USAR or USCT &mdash; call <a href="tel:+919899991342"><strong>9899991342</strong></a>.</p>
 
@@ -216,7 +217,7 @@ $faqs = [
   ['question' => 'What is the eligibility for M.Tech at IPU?', 'answer' => 'You need a B.Tech/B.E. in a relevant discipline with minimum 60% aggregate (55% for SC/ST), or M.Sc in a relevant subject with 60%, plus a valid GATE 2026 score. Final-year students can apply provisionally. For free eligibility check call 9899991342.'],
   ['question' => 'Is GATE mandatory for M.Tech admission at IPU?', 'answer' => 'GATE 2026 is the primary entrance for most M.Tech specialisations but the priority list varies by Programme Code per PG Brochure 2026-27 Table 1.1: Codes 139/140/156 = GATE &rarr; CET &rarr; CUET#; Codes 147/148 = GATE &rarr; CET &rarr; Last Qualifying Degree %; Code 152 = GATE &rarr; CET (no CUET); Code 141 (AI&DS) = GATE &rarr; Merit of qualifying Exam (no CET / CUET); Code 151 (Industrial Biotech) = GAT-B Score only (no GATE). Plan your strategy by Programme Code. Call 9899991342 for guidance.'],
   ['question' => 'Which specializations are offered under M.Tech at IPU?', 'answer' => 'IPU offers M.Tech in CSE & IT (Code 139), ECE (140), AI & DS (141), Food Processing (147), Biotechnology (148), Industrial Biotech (151), Chemical Engineering (152), the new Robotics & AI (156), VLSI Design and Information Security. Call 9899991342 for specialisation guidance.'],
-  ['question' => 'What is the M.Tech fee at IPU 2026?', 'answer' => 'For USS schools (USICT/USAR/USCT), M.Tech (Regular) Year 1 fees total approximately Rs 2,04,900 (tuition Rs 1,69,400 + university Rs 20,000 + exam Rs 3,000 + innovation Rs 500 + development Rs 10,000 + alumni Rs 2,000). Year 2 is around Rs 2,18,840. Call 9899991342 for the latest fees.'],
+  ['question' => 'What is the M.Tech fee at IPU 2026?', 'answer' => 'For USS schools (USICT/USAR/USCT), M.Tech (Regular) Year 1 fees total Rs 1,80,700 in 2026-27 (tuition Rs 1,45,200 + university Rs 20,000 + exam Rs 3,000 + innovation Rs 500 + development Rs 10,000 + alumni Rs 2,000). Year 2 is Rs 1,93,220. Call 9899991342 for the latest fees.'],
   ['question' => 'Can I get M.Tech admission without GATE?', 'answer' => 'Depends on Programme Code per PG Brochure 2026-27 Table 1.1. Codes 139/140/147/148/152/156 accept IPU CET as priority 2 (and Codes 139/140/156 also accept CUET# as priority 3, vacant seats only) after the GATE merit list is exhausted. Code 141 (AI&DS) has NO CET / CUET fallback — its second priority is &lsquo;Merit of qualifying Exam&rsquo;. Code 151 (Industrial Biotech) requires GAT-B Score and does NOT accept GATE, CET or CUET at all. Call 9899991342 to plan by Programme Code.']
 ];
 include 'include/components/faq-section.php';
