@@ -419,7 +419,7 @@ $ty_user_data_json = $ty_user_data ? json_encode($ty_user_data, JSON_HEX_TAG | J
       <a href="comprehensive-guide-to-bba-colleges-under-ip-university-top-10-institutions.php" class="ty-course-card">
         <span class="ty-icon">&#127891;</span>
         BBA
-        <span class="ty-exam">via CUET</span>
+        <span class="ty-exam">via IPU CET / CUET</span>
       </a>
       <a href="ipu-admission-guide.php" class="ty-course-card">
         <span class="ty-icon">&#128187;</span>
@@ -429,7 +429,7 @@ $ty_user_data_json = $ty_user_data ? json_encode($ty_user_data, JSON_HEX_TAG | J
       <a href="ipu-admission-guide.php" class="ty-course-card">
         <span class="ty-icon">&#128240;</span>
         BJMC
-        <span class="ty-exam">via CUET</span>
+        <span class="ty-exam">via IPU CET / CUET</span>
       </a>
       <a href="IP-University-management-quota-admission-eligibility-criteria.php" class="ty-course-card">
         <span class="ty-icon">&#127942;</span>

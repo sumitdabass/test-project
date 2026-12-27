@@ -32,9 +32,9 @@ $college_data = [
     'admission_text' => '<p>Admission to DME is conducted through the centralised GGSIPU counselling process based on respective entrance exam scores:</p>
 <ol>
 <li>BBA: IPU CET (BBA) score + IPU counselling registration</li>
-<li>BA-LLB/BBA-LLB: CLAT or IPU CET (Law) score + counselling</li>
+<li>BA-LLB/BBA-LLB: CLAT UG score first, then CUET for vacant seats + counselling</li>
 <li>BA(JMC): IPU CET score + counselling registration</li>
-<li>LLM: IPU CET (LLM) or equivalent + counselling</li>
+<li>LLM: CLAT PG score first, then CUET PG for vacant seats + counselling</li>
 <li>Fill DME programmes as preferences during choice filling</li>
 <li>Accept allotted seat and report to campus with documents</li>
 </ol>

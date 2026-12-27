@@ -23,7 +23,7 @@
   "@context": "https://schema.org",
   "@type": "Article",
   "headline": "IPU B.Com Cutoff 2026: CET Ranks for 2027 Admission",
-  "description": "College-wise B.Com cutoff analysis for GGSIPU 2025 based on CUET percentile scores.",
+  "description": "College-wise B.Com closing ranks in GGSIPU counselling 2026, based on GGSIPU CET ranks.",
   "author": {"@type": "Organization", "name": "IPU Admission Guide"},
   "publisher": {"@type": "Organization", "name": "IPU Admission Guide", "url": "https://ipu.co.in"},
   "datePublished": "2025-10-15",
@@ -51,7 +51,7 @@
 <!-- Hero -->
 <?php
 $hero_h1 = "IPU B.Com Cutoff 2026 – CET Ranks for 2027 Admission";
-$hero_intro = "College-wise CUET percentile cutoffs for top B.Com colleges under GGSIPU";
+$hero_intro = "College-wise GGSIPU CET closing ranks for B.Com colleges under GGSIPU";
 $hero_breadcrumbs = [['Home', '/'], ['Cutoff Analysis', '/ipu-cutoff-analysis.php'], ['B.Com Cutoff 2026', '']];
 $breadcrumbs = $hero_breadcrumbs;
 include 'include/components/breadcrumb-schema.php';   // hero-banner.php used to emit this; the guard skips it if already emitted

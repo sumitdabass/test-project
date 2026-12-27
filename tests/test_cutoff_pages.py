@@ -183,3 +183,13 @@ def test_cet_page_entrance_exams_match_brochure_order():
     assert rows["131"].startswith("1. JEE Main") and "CUET" in rows["131"]
     assert rows["121"].startswith("1. CLAT") and "CUET" in rows["121"]
     assert rows["101"].endswith("4. CUET PG") and "CET," not in rows["112"] and rows["100"] == "NATA"
+
+
+def test_no_page_offers_law_through_ipu_cet():
+    import pathlib, re
+    site = pathlib.Path(__file__).resolve().parents[1] / "website_download"
+    for p in site.glob("*.php"):
+        t = p.read_text(errors="ignore")
+        for bad in ("CLAT or IPU CET", "IPU CET (Law)", "IPU CET (LLM)", "IPU CET / CLAT + 10+2", "CLAT/IPU CET for", "CUET percentile"):
+            assert bad not in t, (p.name, bad)
+    assert not re.search(r'(BBA|BJMC)\s*<span class="ty-exam">via CUET', (site / "thank-you.php").read_text())

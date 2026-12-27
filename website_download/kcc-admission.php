@@ -29,7 +29,7 @@ $college_data = [
     'admission_text' => '<p>Admission to KCC Institute is through the centralised GGSIPU counselling process:</p>
 <ol>
 <li>BBA/BCA/B.Com: IPU CET score + counselling registration</li>
-<li>BA-LLB/BBA-LLB: CLAT or IPU CET (Law) score + counselling</li>
+<li>BA-LLB/BBA-LLB: CLAT UG score first, then CUET for vacant seats + counselling</li>
 <li>BA(JMC): IPU CET score + counselling registration</li>
 <li>Fill KCC programmes as preferences during choice filling</li>
 <li>Attend counselling rounds and accept the allotted seat</li>

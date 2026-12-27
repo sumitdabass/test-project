@@ -29,9 +29,9 @@ $college_data = [
         ['name' => 'BA(JMC) (Shift-I)', 'duration' => '3 Years', 'seats' => '60'],
         ['name' => 'BA(JMC) (Shift-II)', 'duration' => '3 Years', 'seats' => '60'],
     ],
-    'admission_text' => '<p>Admission to TIPS is conducted through the centralised GGSIPU counselling process. Candidates must appear for the relevant entrance exam (IPU CET/CUET for UG, CLAT/IPU CET for Law) and register on the GGSIPU counselling portal.</p>
+    'admission_text' => '<p>Admission to TIPS is conducted through the centralised GGSIPU counselling process. Candidates must appear for the relevant entrance exam (IPU CET/CUET for UG, CLAT, then CUET, for law) and register on the GGSIPU counselling portal.</p>
 <ol>
-<li>Appear for IPU CET, CUET, or CLAT (for law programme)</li>
+<li>Appear for IPU CET or CUET, or CLAT UG for the law programme</li>
 <li>Register on the GGSIPU online counselling portal</li>
 <li>Fill in TIPS as a preference during choice filling</li>
 <li>Attend document verification upon seat allotment</li>
@@ -64,7 +64,7 @@ $college_data = [
     'faqs' => [
         ['question' => 'What courses does TIPS Dwarka offer under IPU?', 'answer' => 'TIPS offers BBA, BA-LLB, BCA, B.Com, and BA(JMC) programmes with over 620 total seats under GGSIPU. Call 9899991342 for course details.'],
         ['question' => 'What is the TIPS BBA cutoff for IPU 2026?', 'answer' => 'TIPS BBA Shift-I cutoff typically ranges from 68-76 percentile in Round 1, settling around 58-68 in later rounds. Call 9899991342 for latest updates.'],
-        ['question' => 'Does TIPS Dwarka offer a law programme?', 'answer' => 'Yes, TIPS offers a 5-year integrated BA-LLB programme with 60 seats under IPU. Admission is through CLAT or IPU CET. Call 9899991342 for law admission guidance.'],
+        ['question' => 'Does TIPS Dwarka offer a law programme?', 'answer' => 'Yes, TIPS offers a 5-year integrated BA-LLB programme with 60 seats under IPU. Admission is through CLAT UG first, then CUET for vacant seats. Call 9899991342 for law admission guidance.'],
         ['question' => 'How are placements at TIPS Dwarka?', 'answer' => 'We could not verify an average package for TIPS from a dated college document, so we do not quote one. Ask the placement cell for last year\'s list for your course: students registered, students placed and the median offer. Call 9899991342 for help comparing colleges.'],
         ['question' => 'How to get admission in TIPS 2027?', 'answer' => 'Appear for IPU CET/CUET (or CLAT for law), register for GGSIPU counselling, and select TIPS in your preferences. Call 9899991342 for step-by-step guidance.'],
     ],

@@ -30,9 +30,9 @@ $college_data = [
     'admission_text' => '<p>Admission to Ideal Institute is through the centralised GGSIPU counselling process:</p>
 <ol>
 <li>BBA: IPU CET (BBA) score + counselling registration</li>
-<li>BA-LLB: CLAT or IPU CET (Law) score + counselling</li>
+<li>BA-LLB: CLAT UG score first, then CUET for vacant seats + counselling</li>
 <li>BCA: IPU CET score + counselling registration</li>
-<li>LLM: IPU CET (LLM) or equivalent + counselling</li>
+<li>LLM: CLAT PG score first, then CUET PG for vacant seats + counselling</li>
 <li>Fill Ideal Institute programmes as preferences during choice filling</li>
 <li>Accept allotted seat and report to campus with documents</li>
 </ol>

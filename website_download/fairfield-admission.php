@@ -43,10 +43,10 @@ $college_data = [
 <ol>
 <li>B.Tech: JEE Main score + IPU counselling registration</li>
 <li>BBA/BCA/B.Com: IPU CET score + counselling registration</li>
-<li>BA-LLB/BBA-LLB: CLAT or IPU CET (Law) + counselling</li>
+<li>BA-LLB/BBA-LLB: CLAT UG score first, then CUET for vacant seats + counselling</li>
 <li>BA(JMC)/BA English: IPU CET score + counselling</li>
 <li>B.Ed: IPU CET (B.Ed) + counselling</li>
-<li>LLM: IPU CET (LLM) or equivalent + counselling</li>
+<li>LLM: CLAT PG score first, then CUET PG for vacant seats + counselling</li>
 <li>Fill FIMT programmes as preferences and accept allotted seat</li>
 </ol>
 <p>Call <a href="tel:+919899991342">9899991342</a> for programme-specific admission guidance at FIMT.</p>',

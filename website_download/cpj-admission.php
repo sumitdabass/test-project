@@ -34,11 +34,11 @@ $college_data = [
     ],
     'admission_text' => '<p>Admission to CPJ College is conducted through the centralised GGSIPU counselling process:</p>
 <ol>
-<li>BA-LLB/BBA-LLB: CLAT or IPU CET (Law) score + counselling registration</li>
-<li>LLB (3 Year): IPU CET (Law) or CLAT score + counselling</li>
+<li>BA-LLB/BBA-LLB: CLAT UG score first, then CUET for vacant seats + counselling registration</li>
+<li>LLB (3 Year): IPU CET (LLB) score + counselling</li>
 <li>BBA/BBA CAM: IPU CET (BBA) score + counselling registration</li>
 <li>BCA: IPU CET score + counselling registration</li>
-<li>LLM: IPU CET (LLM) or equivalent + counselling</li>
+<li>LLM: CLAT PG score first, then CUET PG for vacant seats + counselling</li>
 <li>Fill CPJ programmes as preferences during choice filling</li>
 <li>Accept allotted seat and report to campus</li>
 </ol>

@@ -35,7 +35,7 @@ $college_data = [
 <ol>
 <li>B.Tech: JEE Main score + IPU counselling registration</li>
 <li>BBA/BCA/B.Com: IPU CET score + counselling registration</li>
-<li>BA-LLB/BBA-LLB: CLAT or IPU CET (Law) + counselling</li>
+<li>BA-LLB/BBA-LLB: CLAT UG score first, then CUET for vacant seats + counselling</li>
 <li>Fill JEMTEC as a preference during choice filling</li>
 <li>Accept allotted seat and report to campus with documents</li>
 </ol>

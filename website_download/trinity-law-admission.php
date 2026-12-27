@@ -62,8 +62,8 @@ include __DIR__ . '/include/components/page-hero.php';
 <table class="table table-bordered table-striped">
 <thead><tr><th>Programme</th><th>Duration</th><th>Eligibility</th><th>Approved By</th></tr></thead>
 <tbody>
-<tr><td>BA LLB (Integrated)</td><td>5 Years</td><td>IPU CET / CLAT + 10+2 passed</td><td>BCI &amp; GGSIPU</td></tr>
-<tr><td>BBA LLB (Integrated)</td><td>5 Years</td><td>IPU CET / CLAT + 10+2 passed</td><td>BCI &amp; GGSIPU</td></tr>
+<tr><td>BA LLB (Integrated)</td><td>5 Years</td><td>CLAT UG, then CUET + 10+2 passed</td><td>BCI &amp; GGSIPU</td></tr>
+<tr><td>BBA LLB (Integrated)</td><td>5 Years</td><td>CLAT UG, then CUET + 10+2 passed</td><td>BCI &amp; GGSIPU</td></tr>
 </tbody>
 </table>
 
@@ -77,7 +77,7 @@ include __DIR__ . '/include/components/page-hero.php';
 
 <h2>Trinity Law Admission Process 2026</h2>
 
-<p>Admission to the BA LLB and BBA LLB programmes at Trinity Institute is conducted through the centralised GGSIPU counselling process. Candidates must appear for the IPU CET (Law) entrance exam or CLAT and register on the GGSIPU counselling portal. Seat allotment is based on entrance exam rank, category, and the preference order submitted during counselling.</p>
+<p>Admission to the BA LLB and BBA LLB programmes at Trinity Institute is conducted through the centralised GGSIPU counselling process. Candidates must appear for CLAT UG and register on the GGSIPU counselling portal. Seats left vacant after CLAT are filled on CUET scores. Seat allotment is based on entrance exam rank, category, and the preference order submitted during counselling.</p>
 
 <p>The minimum eligibility is a pass in 10+2 (any stream) from a recognised board. There is no specific subject requirement for law programmes, making them accessible to students from all academic backgrounds. Management quota seats may also be available for eligible candidates. For complete admission support, call 9899991342.</p>
 
@@ -122,7 +122,7 @@ include __DIR__ . '/include/components/page-hero.php';
 $faqs = [
   ['question' => 'Is Trinity Institute good for law under IPU?', 'answer' => 'Yes, Trinity Institute is a recognised IPU-affiliated law college in Dwarka with BCI approval, experienced faculty, moot court facilities, and a structured approach to legal education.'],
   ['question' => 'What law courses does Trinity offer?', 'answer' => 'Trinity offers two integrated law programmes under IPU: BA LLB (5 years) and BBA LLB (5 years), both approved by the Bar Council of India.'],
-  ['question' => 'How to get admission in Trinity law college 2027?', 'answer' => 'Appear for IPU CET (Law) or CLAT, then register for GGSIPU counselling and fill Trinity in your preference list. Call 9899991342 for step-by-step admission guidance.'],
+  ['question' => 'How to get admission in Trinity law college 2027?', 'answer' => 'Appear for CLAT UG (CUET is used for seats left vacant), then register for GGSIPU counselling and fill Trinity in your preference list. Call 9899991342 for step-by-step admission guidance.'],
   ['question' => 'Can I practise law after BA LLB from Trinity?', 'answer' => 'Yes. After completing the BA LLB or BBA LLB programme, you can enrol with the Bar Council of India and practise as an advocate in any court in India.'],
   ['question' => 'Where is Trinity Institute located?', 'answer' => 'Trinity Institute is located in Sector-9, Dwarka, New Delhi-110075, near the Dwarka Sector 9 Metro Station on the Blue Line.'],
 ];
