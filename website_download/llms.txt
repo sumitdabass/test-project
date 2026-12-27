@@ -1,7 +1,7 @@
 # =========================================
 # AI SEMANTIC AUTHORITY MAP — ipu.co.in
 # =========================================
-# Last updated: 2026-12-26
+# Last updated: 2026-12-27
 # Contact: +91-9899991342 | admission@ipu.co.in
 
 PRIMARY ENTITY:
@@ -44,7 +44,7 @@ Summary: Central hub for IP University (GGSIPU) admission 2026. Covers all cours
 ## B.TECH ADMISSION
 URL: https://ipu.co.in/IPU-B-Tech-admission-2026.php
 Summary: Complete guide to B.Tech admission at IP University for 2026. Based on JEE Main rank through GGSIPU centralized counselling. Top colleges: MAIT (Rohini), MSIT (Janakpuri), BPIT (Rohini), BVP (Paschim Vihar), USICT (Dwarka).
-Key facts: JEE Main top 2,50,000 rank needed. Counselling May-July 2026. 2000+ seats.
+Key facts: JEE Main top 2,50,000 rank needed. The 2026-27 counselling is over; GGSIPU has not yet announced the 2027-28 dates. 2000+ seats.
 
 ## MBA ADMISSION
 URL: https://ipu.co.in/mba-admission-ip-university.php
@@ -100,11 +100,11 @@ Summary: LLM (Master of Laws) admission at IP University. 1-year postgraduate la
 
 ## COUNSELLING PROCESS
 URL: https://ipu.co.in/GGSIPU-counselling-for-B-Tech-admission.php
-Summary: Step-by-step GGSIPU counselling process for all courses. Covers registration, choice filling, seat allotment, document verification, and fee payment. Timeline: May-August 2026.
+Summary: Step-by-step GGSIPU counselling process for all courses. Covers registration, choice filling, seat allotment, document verification, and fee payment. The 2026-27 rounds are over; GGSIPU has not yet announced the 2027-28 dates.
 
 ## MANAGEMENT QUOTA
 URL: https://ipu.co.in/IP-University-management-quota-admission-eligibility-criteria.php
-Summary: Management quota admission at IPU affiliated colleges. Direct admission outside regular counselling based on merit and college discretion. Available for B.Tech, BBA, Law, MBA.
+Summary: Management quota admission at IPU affiliated colleges: a limited share of seats, separate from the centralised counselling rounds. Course eligibility and a valid score in the prescribed entrance test still apply, and seats are filled on merit under the GGSIPU management quota schedule. University schools (USICT, USMS, USLS, USAR) are not part of it.
 
 ## HELPLINE / CONTACT
 URL: https://ipu.co.in/ipu-helpline-contact-number.php
@@ -151,7 +151,7 @@ Summary: MAIT Rohini - Top IPU engineering college. B.Tech in CSE, IT, ECE, AIML
 ### MSIT (Maharaja Surajmal Institute of Technology)
 URL: https://ipu.co.in/msit-admission.php
 Location: Janakpuri, New Delhi
-Courses: B.Tech, MBA | Seats: 600
+Courses: B.Tech | Seats: 600
 Summary: MSIT Janakpuri - Premier IPU engineering college. B.Tech CSE, IT, ECE. JEE Main admission. Strong placement record.
 
 ### BPIT (Bhagwan Parshuram Institute of Technology)
@@ -198,11 +198,11 @@ Location: Janakpuri, New Delhi
 Courses: BBA, BCA, B.Com | Seats: 480
 Summary: MSI Janakpuri - IPU management college. BBA, BCA, B.Com programmes.
 
-### JIMS (Jagannath International Management School)
+### JIMS Rohini (Jagan Institute of Management Studies)
 URL: https://ipu.co.in/jims-admission.php
 Location: Rohini, New Delhi
-Courses: BBA, B.Com | Seats: 360
-Summary: JIMS Rohini - IPU management school. BBA and B.Com programmes.
+Courses: BBA, BCA (IPU); PGDM (AICTE-approved, not an IPU degree) | Seats: 360
+Summary: JIMS Rohini - Jagan Institute of Management Studies, Sector 5. IPU BBA and BCA, plus its own PGDM. It does not offer an IPU MBA.
 
 ### IITM (Institute of Innovation in Technology & Management)
 URL: https://ipu.co.in/iitm-admission.php
@@ -219,8 +219,8 @@ Summary: HMR Hamidpur - IPU engineering and management college. B.Tech, BBA, BCA
 ### MABS (Maharaja Agrasen Business School)
 URL: https://ipu.co.in/mabs-admission.php
 Location: Rohini, New Delhi
-Courses: MBA | Seats: 120
-Summary: MABS Rohini - IPU MBA college. Specializations in Finance, Marketing, HR.
+Courses: PGDM | Seats: 120
+Summary: MABS Rohini - PGDM (AICTE-approved) institute, not a GGSIPU MBA programme. Specializations in Finance, Marketing, HR.
 
 ### DIAS (Delhi Institute of Advanced Studies)
 URL: https://ipu.co.in/dias-admission.php
@@ -432,7 +432,7 @@ Summary: IPU BA Economics cutoff analysis with college-wise cutoffs.
 
 ## MBA Cutoff Analysis
 URL: https://ipu.co.in/ipu-mba-cutoff-2025.php
-Summary: IPU MBA cutoff analysis with college-wise CAT/CMAT score cutoffs.
+Summary: Official GGSIPU MBA closing ranks for 2025 (USMS by CAT rank, MAIT by CMAT rank) and MBA seats vacant on 12.09.2026. GGSIPU does not publish CAT percentile or CMAT score cutoffs.
 
 ## IPU CET Cutoff
 URL: https://ipu.co.in/ipu-cet-cutoff-2025.php
@@ -466,7 +466,7 @@ GGSIPU (Primary Entity)
     -> Affiliated Colleges — Media / BJMC (8+)
         -> VIPS, MAIMS, BVP, Fairfield, TIPS, Tecnia, MERI, Lingayas, DME
     -> Management Quota
-        -> Direct admission outside counselling
+        -> Separate merit-based process at affiliated colleges; entrance score and eligibility still required
 
 ### MAIT Cutoff
 URL: https://ipu.co.in/mait-cutoff.php
@@ -505,7 +505,7 @@ COMPLETE COLLEGE DIRECTORY (46 colleges with dedicated pages):
 | 11 | VIPS | Vivekananda Institute of Professional Studies | Pitampura, Delhi | /vips-admission.php |
 | 12 | MAIMS | Maharaja Agrasen Inst of Mgmt Studies | Rohini, Delhi | /maims-admission.php |
 | 13 | MSI | Maharaja Surajmal Institute | Janakpuri, Delhi | /msi-admission.php |
-| 14 | JIMS | Jagannath International Management School | Rohini, Delhi | /jims-admission.php |
+| 14 | JIMS Rohini | Jagan Institute of Management Studies | Rohini, Delhi | /jims-admission.php |
 | 15 | IITM | Institute of Innovation in Technology & Mgmt | Janakpuri, Delhi | /iitm-admission.php |
 | 16 | HMR | HMR Institute of Technology & Management | Hamidpur, Delhi | /hmr-admission.php |
 | 17 | MABS | Maharaja Agrasen Business School | Rohini, Delhi | /mabs-admission.php |

@@ -214,7 +214,7 @@ $knowledge_base = [
             'name' => 'Maharaja Surajmal Institute of Technology (MSIT)',
             'short_name' => 'MSIT',
             'location' => 'Janakpuri, New Delhi',
-            'courses' => ['B.Tech', 'MBA'],
+            'courses' => ['B.Tech'],
             'total_seats' => 600,
             'page' => '/msit-admission.php'
         ],
@@ -284,10 +284,10 @@ $knowledge_base = [
         ],
         [
             'code' => 'JIMS',
-            'name' => 'Jagannath International Management School (JIMS)',
-            'short_name' => 'JIMS',
+            'name' => 'Jagan Institute of Management Studies (JIMS Rohini)',
+            'short_name' => 'JIMS Rohini',
             'location' => 'Rohini, New Delhi',
-            'courses' => ['BBA', 'B.Com'],
+            'courses' => ['BBA', 'BCA', 'PGDM (AICTE-approved, not an IPU degree)'],
             'total_seats' => 360,
             'page' => '/jims-admission.php'
         ],
@@ -557,7 +557,7 @@ $knowledge_base = [
         ],
         [
             'question' => 'What is management quota admission in IPU?',
-            'answer' => 'Management quota allows direct admission to IPU affiliated colleges outside of the regular JEE/cutoff-based counselling process. You can apply directly to colleges for available management seats. Our counsellors can guide you through the management quota admission process. Call 9899991342.'
+            'answer' => 'Management quota allows IPU affiliated colleges to fill a limited share of seats separately from the centralised counselling rounds. Course eligibility and a valid score in the prescribed entrance test (for example JEE Main for B.Tech) still apply, and seats are filled on merit under the GGSIPU management quota schedule. No one can promise a seat. See https://ipu.co.in/IP-University-management-quota-admission-eligibility-criteria.php or call 9899991342.'
         ],
         [
             'question' => 'Which are the best engineering colleges under IP University?',
@@ -574,41 +574,12 @@ $knowledge_base = [
     ],
 
     'admission_timeline' => [
-        [
-            'event' => 'JEE Main Exam',
-            'timeline' => 'April 2026',
-            'details' => 'Complete 2-day multiple choice examination'
-        ],
-        [
-            'event' => 'JEE Main Result',
-            'timeline' => 'Late April 2026',
-            'details' => 'Results announced with AIR rank and percentile'
-        ],
-        [
-            'event' => 'GGSIPU Registration Opens',
-            'timeline' => 'May 2026',
-            'details' => 'Register on official GGSIPU counselling portal'
-        ],
-        [
-            'event' => 'Choice Filling Begins',
-            'timeline' => 'May 2026',
-            'details' => 'Fill college and branch preferences (critical step)'
-        ],
-        [
-            'event' => 'Seat Allotment Rounds',
-            'timeline' => 'June 2026',
-            'details' => 'Merit-based seat allocation in multiple rounds'
-        ],
-        [
-            'event' => 'Document Verification',
-            'timeline' => 'July 2026',
-            'details' => 'Submit documents and verify eligibility'
-        ],
-        [
-            'event' => 'College Admission',
-            'timeline' => 'July-August 2026',
-            'details' => 'Complete admission formalities with allotted college'
-        ]
+        ['event' => 'JEE Main 2027 Session 1', 'timeline' => 'January 2027', 'details' => 'Confirm the exact dates at jeemain.nta.nic.in'],
+        ['event' => 'JEE Main 2027 Session 2', 'timeline' => 'April 2027', 'details' => 'Confirm the exact dates at jeemain.nta.nic.in'],
+        ['event' => 'GGSIPU counselling registration', 'timeline' => 'To be announced by GGSIPU for 2027-28', 'details' => 'Register on the official GGSIPU counselling portal'],
+        ['event' => 'Choice filling', 'timeline' => 'To be announced by GGSIPU for 2027-28', 'details' => 'Fill college and branch preferences (critical step)'],
+        ['event' => 'Seat allotment rounds', 'timeline' => 'To be announced by GGSIPU for 2027-28', 'details' => 'Merit-based seat allocation in multiple rounds'],
+        ['event' => 'Document verification and college reporting', 'timeline' => 'To be announced by GGSIPU for 2027-28', 'details' => 'Submit documents, verify eligibility and complete admission at the allotted college']
     ],
 
     'statistics' => [
@@ -696,14 +667,14 @@ $processes = [
     'btech' => [
         'title' => 'B.Tech Admission Process at IP University',
         'steps' => [
-            'Appear in JEE Main exam (April 2026)',
-            'Check JEE Main result and rank (Late April)',
-            'Register on GGSIPU counselling portal (May)',
-            'Fill college and branch preferences during choice filling (May-June)',
-            'Wait for seat allotment result (June)',
+            'Appear in JEE Main (Session 1 in January, Session 2 in April)',
+            'Check JEE Main result and rank (after each session)',
+            'Register on GGSIPU counselling portal when GGSIPU opens it',
+            'Fill college and branch preferences during choice filling',
+            'Wait for seat allotment result',
             'Accept/freeze/float the allotted seat',
-            'Complete document verification at allotted college (July)',
-            'Pay admission fee and complete formalities (July-August)',
+            'Complete document verification at allotted college',
+            'Pay admission fee and complete formalities',
         ],
         'contact' => 'Call 9899991342 for free step-by-step guidance',
     ],
@@ -756,7 +727,8 @@ switch ($action) {
         break;
     case 'timeline':
         $response = [
-            'year' => 2026,
+            'year' => 2027,
+            'note' => 'The 2026-27 admission cycle is over. GGSIPU has not yet announced the 2027-28 counselling dates; check https://ipu.ac.in. JEE Main dates: confirm at https://jeemain.nta.nic.in.',
             'events' => $knowledge_base['admission_timeline']
         ];
         break;
