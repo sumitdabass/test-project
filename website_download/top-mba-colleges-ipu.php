@@ -24,7 +24,7 @@
   "@context": "https://schema.org",
   "@type": "Article",
   "headline": "Top 10 MBA Colleges in IPU 2027 – Ranking, Fees & Placements",
-  "description": "Ranking and comparison of top 10 MBA colleges under Guru Gobind Singh Indraprastha University (GGSIPU) including USMS, MAIT, RDIAS, MSI and Tecnia Institute with official closing ranks, fees and placement data.",
+  "description": "Ranking and comparison of top 10 MBA colleges under Guru Gobind Singh Indraprastha University (GGSIPU) including USMS, MAIT, RDIAS, MSI and Tecnia Institute with official closing ranks, fees and vacant seats.",
   "author": {"@type": "Organization", "name": "IPU Admission Guide"},
   "publisher": {"@type": "Organization", "name": "IPU Admission Guide", "url": "https://ipu.co.in"},
   "datePublished": "2026-04-07",
@@ -50,7 +50,7 @@
     {"@type": "ListItem", "position": 5, "name": "GIBS (Gitarattan International Business School)", "url": "https://ipu.co.in/top-mba-colleges-ipu.php#gibs"},
     {"@type": "ListItem", "position": 6, "name": "Tecnia Institute of Advanced Studies", "url": "https://ipu.co.in/top-mba-colleges-ipu.php#tecnia"},
     {"@type": "ListItem", "position": 7, "name": "BPIT (Bhagwan Parshuram Institute of Technology)", "url": "https://ipu.co.in/top-mba-colleges-ipu.php#bpit"},
-    {"@type": "ListItem", "position": 8, "name": "HMR Institute of Technology & Management", "url": "https://ipu.co.in/top-mba-colleges-ipu.php#hmr"},
+    {"@type": "ListItem", "position": 8, "name": "IITM Janakpuri (Institute of Information Technology and Management)", "url": "https://ipu.co.in/top-mba-colleges-ipu.php#iitm"},
     {"@type": "ListItem", "position": 9, "name": "DIAS (Delhi Institute of Advanced Studies)", "url": "https://ipu.co.in/top-mba-colleges-ipu.php#dias"},
     {"@type": "ListItem", "position": 10, "name": "Don Bosco Institute of Technology", "url": "https://ipu.co.in/top-mba-colleges-ipu.php#donbosco"}
   ]
@@ -111,7 +111,7 @@ include __DIR__ . '/include/components/page-hero.php';
 
   <h2 style="color:#0d1b6e;font-size:32px;margin-bottom:16px">Top 10 MBA Colleges in IPU 2027</h2>
 
-  <p style="font-size:16px;line-height:1.8;color:#334155">Guru Gobind Singh Indraprastha University (GGSIPU) hosts some of the most affordable and career-focused MBA programmes in Delhi-NCR. Tuition is Rs 1,37,500 to Rs 1,88,700 a year at affiliated colleges in the 2025-26 fee order, and Rs 1,93,600 at USMS for 2026-27. University charges are extra. This guide ranks the <strong>top 10 MBA colleges under IP University</strong> for 2026 admissions based on placements, faculty, alumni network and fees. Call <a href="tel:+919899991342" style="color:#0d1b6e;font-weight:700">9899991342</a> for free expert MBA counselling.</p>
+  <p style="font-size:16px;line-height:1.8;color:#334155">Guru Gobind Singh Indraprastha University (GGSIPU) hosts some of the most affordable and career-focused MBA programmes in Delhi-NCR. Tuition is Rs 1,37,500 to Rs 1,88,700 a year at affiliated colleges in the 2025-26 fee order, and Rs 1,93,600 at USMS for 2026-27. University charges are extra. The order of these <strong>top 10 MBA colleges under IP University</strong> is our own suggestion, not an official ranking. Compare the official tuition and vacant seats in the table below, then visit the colleges you like. Call <a href="tel:+919899991342" style="color:#0d1b6e;font-weight:700">9899991342</a> for free expert MBA counselling.</p>
   <p style="font-size:16px;line-height:1.8;color:#334155;margin-top:12px">First-timer to GGSIPU admissions? Read the <a href="/GGSIPU-counselling-for-B-Tech-admission.php">IPU PG Counselling &mdash; Round-by-Round Guide</a> for the full walkthrough.</p>
 
   
@@ -143,7 +143,7 @@ include __DIR__ . '/include/components/page-hero.php';
       <tr><td><strong>5</strong></td><td><a href="#gibs" style="color:#0d1b6e;font-weight:700">GIBS</a></td><td>Rohini (Madhuban Chowk)</td><td>Rs 1,85,200</td><td>101</td></tr>
       <tr><td><strong>6</strong></td><td><a href="#tecnia" style="color:#0d1b6e;font-weight:700">Tecnia Institute</a></td><td>Rohini</td><td>Rs 1,37,500</td><td>47</td></tr>
       <tr><td><strong>7</strong></td><td><a href="#bpit" style="color:#0d1b6e;font-weight:700">BPIT</a></td><td>Rohini</td><td>Rs 1,85,200</td><td>43</td></tr>
-      <tr><td><strong>8</strong></td><td><a href="#hmr" style="color:#0d1b6e;font-weight:700">HMR Institute</a></td><td>Hameedpur</td><td>No MBA fee in the order</td><td>Not on the list</td></tr>
+      <tr><td><strong>8</strong></td><td><a href="#iitm" style="color:#0d1b6e;font-weight:700">IITM</a></td><td>Janakpuri</td><td>Rs 1,85,200</td><td>7</td></tr>
       <tr><td><strong>9</strong></td><td><a href="#dias" style="color:#0d1b6e;font-weight:700">DIAS</a></td><td>Rohini</td><td>Rs 1,37,500</td><td>84</td></tr>
       <tr><td><strong>10</strong></td><td><a href="#donbosco" style="color:#0d1b6e;font-weight:700">Don Bosco Institute</a></td><td>Okhla</td><td>Rs 1,85,200</td><td>2</td></tr>
     </tbody>
@@ -164,7 +164,7 @@ include __DIR__ . '/include/components/page-hero.php';
     <h3><span class="rank-badge">1</span>USMS – University School of Management Studies</h3>
     <p><strong>Location:</strong> Sector 16C, Dwarka &nbsp;|&nbsp; <strong>Type:</strong> Government (Constituent School of GGSIPU)</p>
     <p><strong>Seats:</strong> MBA 60 + MBA International Business 60 &nbsp;|&nbsp; <strong>Fees:</strong> Rs 1,93,600/year tuition (Total Y1 Rs 2,29,100 per PG Brochure 2026-27 §14.1H)</p>
-    <p>USMS is the flagship management school of GGSIPU and consistently ranks as the <strong>best MBA college in IPU</strong>. Located on the Dwarka campus alongside USICT, it offers two flagship MBA programmes — general MBA and MBA in International Business. Entry priority follows CAT 2025 &rarr; CMAT 2026 &rarr; IPU CET PG. Top recruiters include Deloitte, KPMG, ICICI Bank, HDFC, TCS and Infosys. USMS is the university's own school. Its tuition is higher than the affiliated colleges on this page, so compare it on faculty, batch and location as well as cost.</p>
+    <p>USMS is the flagship management school of GGSIPU and our first choice for an <strong>MBA in IPU</strong>. Located on the Dwarka campus alongside USICT, it offers two flagship MBA programmes — general MBA and MBA in International Business. Entry priority follows CAT 2025 &rarr; CMAT 2026 &rarr; IPU CET PG. Top recruiters include Deloitte, KPMG, ICICI Bank, HDFC, TCS and Infosys. USMS is the university's own school. Its tuition is higher than the affiliated colleges on this page, so compare it on faculty, batch and location as well as cost.</p>
   </div>
 
   <div class="college-block" id="mait">
@@ -211,11 +211,11 @@ include __DIR__ . '/include/components/page-hero.php';
     <p>BPIT is an IPU-affiliated institute in Rohini that offers an MBA alongside its engineering programmes. See the <a href="/BPIT.php">BPIT college page</a> for the campus and admission details.</p>
   </div>
 
-  <div class="college-block" id="hmr">
-    <h3><span class="rank-badge">8</span>HMR Institute of Technology & Management</h3>
-    <p><strong>Location:</strong> Hameedpur, Delhi &nbsp;|&nbsp; <strong>Seats:</strong> MBA 60</p>
-    <p><strong>Fees:</strong> we found no MBA fee for HMR in the 2025-26 fee order, so ask the college whether its MBA runs under GGSIPU before you apply</p>
-    <p>HMR Institute is in Hameedpur, Delhi. The college has a dedicated placement cell and focuses on building practical business skills through live projects and internships.</p>
+  <div class="college-block" id="iitm">
+    <h3><span class="rank-badge">8</span>IITM – Institute of Information Technology and Management</h3>
+    <p><strong>Location:</strong> D-29, Institutional Area, Janakpuri, Delhi &nbsp;|&nbsp; <strong>Seats:</strong> MBA 60, of which 6 are management quota (2026-27)</p>
+    <p><strong>Fees:</strong> Rs 1,85,200 a year tuition, 2025-26 fee order</p>
+    <p>IITM is a private college under GGSIPU that runs an MBA alongside MCA, BBA, BCA, B.Com and BJMC. IINTM, next to it, is a separate college with a similar name, so check the full name when you fill your choices. See <a href="/iitm-admission.php">IITM admission</a> for seats, fees and the process.</p>
   </div>
 
   <div class="college-block" id="dias">

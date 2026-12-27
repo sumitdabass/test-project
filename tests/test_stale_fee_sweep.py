@@ -74,3 +74,10 @@ def test_top_mba_fees_match_the_official_order():
         row = re.search(r'<tr>.*?href="#%s".*?</tr>' % anchor, mba).group(0)
         assert shown in row, (anchor, shown)
     assert "lowest fees" not in mba and "1.10 lakh" not in mba and "10-20 lakh" not in mba
+
+
+def test_top_mba_lists_only_colleges_with_an_official_mba():
+    # PG brochure 2026-27 ch 13 lists HMR for B.Tech only. Owner OK 2026-12-27
+    mba = read("top-mba-colleges-ipu")
+    assert "HMR" not in mba and 'id="iitm"' in mba and "not an official ranking" in mba
+    assert "based on placements" not in mba
