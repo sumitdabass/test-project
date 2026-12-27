@@ -39,13 +39,6 @@ $college_data = [
 <li>Report to Tecnia campus in Rohini with documents and fee</li>
 </ol>
 <p>Management quota seats may be available for select programmes. Call <a href="tel:+919899991342">9899991342</a> for complete Tecnia admission support.</p>',
-    'cutoffs' => [
-        ['branch' => 'BBA Shift-I', 'round1' => '68-76', 'last_round' => '58-68'],
-        ['branch' => 'BBA Shift-II', 'round1' => '64-72', 'last_round' => '54-64'],
-        ['branch' => 'BCA Shift-I', 'round1' => '62-70', 'last_round' => '52-62'],
-        ['branch' => 'BA(JMC) Shift-I', 'round1' => '65-73', 'last_round' => '55-65'],
-        ['branch' => 'MCA', 'round1' => '60-68', 'last_round' => '50-60'],
-    ],
     'placements' => [
         ['label' => 'Average Package', 'value' => 'We could not verify one from a dated college document, so we do not quote one. Ask the placement cell for last year\'s list for your course: students registered, students placed and the median offer.'],
         ['label' => 'Top Recruiters', 'value' => 'TCS, Wipro, HCL, Infosys, Media houses, ICICI'],
@@ -69,7 +62,7 @@ $college_data = [
     ],
     'faqs' => [
         ['question' => 'What courses does Tecnia Institute offer under IPU?', 'answer' => 'Tecnia offers BBA (240 seats), MCA (60 seats), BCA (240 seats), B.Com (30 seats), and BA(JMC) (120 seats) under GGSIPU. Total intake is 690 seats across management, IT, commerce, and media. Call 9899991342 for course details.'],
-        ['question' => 'What is the cutoff for Tecnia BBA under IPU?', 'answer' => 'The IPU CET cutoff for BBA Shift-I at Tecnia ranges from 68-76 percentile in Round 1, dropping to 58-68 in later rounds. Call 9899991342 for updated cutoff guidance.'],
+        ['question' => 'What is the cutoff for Tecnia BBA under IPU?', 'answer' => 'In 2026, BBA closed at GGSIPU CET rank 5,071 in round 1 and 11,984 in round 3 for Delhi general students, and at 3,062 and 7,958 for students from outside Delhi. GGSIPU publishes closing ranks, not percentiles. Call 9899991342 to check your rank.'],
         ['question' => 'Is Tecnia good for BCA and MCA under IPU?', 'answer' => 'Yes, Tecnia has a strong IT education setup with 240 BCA seats and 60 MCA seats. The modern computer labs and experienced faculty make it a good choice for IT students. Call 9899991342 for BCA/MCA admission guidance.'],
         ['question' => 'How are placements at Tecnia Rohini?', 'answer' => 'We could not verify an average package for Tecnia from a dated college document, so we do not quote one. Ask the placement cell for last year\'s list for your course: students registered, students placed and the median offer. Call 9899991342 for help comparing colleges.'],
         ['question' => 'How does Tecnia compare to RDIAS and GIBS in Rohini?', 'answer' => 'All three are Rohini-based IPU colleges. RDIAS focuses on BBA only, GIBS adds law programmes, while Tecnia offers the widest range including BCA, MCA, and BJMC. Call 9899991342 for a personalised comparison.'],

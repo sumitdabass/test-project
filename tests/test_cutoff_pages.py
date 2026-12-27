@@ -193,3 +193,12 @@ def test_no_page_offers_law_through_ipu_cet():
         for bad in ("CLAT or IPU CET", "IPU CET (Law)", "IPU CET (LLM)", "IPU CET / CLAT + 10+2", "CLAT/IPU CET for", "CUET percentile"):
             assert bad not in t, (p.name, bad)
     assert not re.search(r'(BBA|BJMC)\s*<span class="ty-exam">via CUET', (site / "thank-you.php").read_text())
+
+
+def test_college_pages_have_no_percentile_cutoffs():
+    import pathlib, re
+    site = pathlib.Path(__file__).resolve().parents[1] / "website_download"
+    for p in site.glob("*.php"):
+        t = p.read_text(errors="ignore")
+        assert not re.search(r"\d+ ?(-|–|&ndash;|to) ?\d+(th)? percentile", t), p.name
+        assert "'round1' =>" not in t and "top 5 BBA colleges" not in t, p.name

@@ -35,13 +35,6 @@ $college_data = [
 <li>Pay the admission fee to confirm your seat</li>
 </ol>
 <p>Management quota seats may also be available. For complete admission support, call <a href="tel:+919899991342">9899991342</a>.</p>',
-    'cutoffs' => [
-        ['branch' => 'BBA (Shift-I)', 'round1' => '65-72', 'last_round' => '55-65'],
-        ['branch' => 'BCA', 'round1' => '58-65', 'last_round' => '48-58'],
-        ['branch' => 'B.Com', 'round1' => '60-68', 'last_round' => '50-60'],
-        ['branch' => 'BA(JMC)', 'round1' => '62-70', 'last_round' => '52-62'],
-        ['branch' => 'B.Ed', 'round1' => '58-65', 'last_round' => '48-58'],
-    ],
     'placements' => [
         ['label' => 'Average Package', 'value' => 'We could not verify one from a dated college document, so we do not quote one. Ask the placement cell for last year\'s list for your course: students registered, students placed and the median offer.'],
         ['label' => 'Top Recruiters', 'value' => 'Infosys BPO, Axis Bank, BYJU\'S, local media houses'],
@@ -61,7 +54,7 @@ $college_data = [
     'faqs' => [
         ['question' => 'What courses does Lingayas offer under IPU?', 'answer' => 'Lingayas offers BBA, BCA, B.Com, BA(JMC), and B.Ed programmes with approximately 415 total seats under GGSIPU. Call 9899991342 for course details.'],
         ['question' => 'Does Lingayas offer B.Ed under IPU?', 'answer' => 'Yes, Lingayas offers a 2-year B.Ed programme with 100 seats under IPU. Admission is through the IPU B.Ed CET. Call 9899991342 for B.Ed admission guidance.'],
-        ['question' => 'What is the BBA cutoff at Lingayas?', 'answer' => 'Lingayas BBA cutoff ranges from 65-72 percentile in Round 1 and settles around 55-65 in the last round. Call 9899991342 for latest cutoff updates.'],
+        ['question' => 'What is the BBA cutoff at Lingayas?', 'answer' => 'In 2026, BBA closed at GGSIPU CET rank 9,393 in round 1 and 11,402 in round 3 for Delhi general students, and at 3,499 and 8,210 for students from outside Delhi. GGSIPU publishes closing ranks, not percentiles. Call 9899991342 to check your rank.'],
         ['question' => 'Where is Lingayas college located?', 'answer' => 'Lingayas is located at 847-848, Mandi Road, Village Mandi, New Delhi-110047 in South Delhi. Call 9899991342 for campus visit details.'],
         ['question' => 'How are placements at Lingayas Delhi?', 'answer' => 'We could not verify an average package for Lingaya\'s from a dated college document, so we do not quote one. Ask the placement cell for last year\'s list for your course: students registered, students placed and the median offer. Call 9899991342 for help comparing colleges.'],
     ],

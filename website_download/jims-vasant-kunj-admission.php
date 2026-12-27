@@ -36,14 +36,6 @@ $college_data = [
 <li>Report to campus in Vasant Kunj with documents and fee</li>
 </ol>
 <p>Management quota seats may be available. Call <a href="tel:+919899991342">9899991342</a> for complete admission guidance at JIMS Vasant Kunj.</p>',
-    'cutoffs' => [
-        ['branch' => 'BBA Shift-I', 'round1' => '72-80', 'last_round' => '62-72'],
-        ['branch' => 'BBA Shift-II', 'round1' => '68-76', 'last_round' => '58-68'],
-        ['branch' => 'BCA Shift-I', 'round1' => '68-76', 'last_round' => '58-68'],
-        ['branch' => 'BCA Shift-II', 'round1' => '64-72', 'last_round' => '54-64'],
-        ['branch' => 'BA(JMC) Shift-I', 'round1' => '70-78', 'last_round' => '60-70'],
-        ['branch' => 'BA(JMC) Shift-II', 'round1' => '66-74', 'last_round' => '56-66'],
-    ],
     'placements' => [
         ['label' => 'Average Package', 'value' => 'We could not verify one from a dated college document, so we do not quote one. Ask the placement cell for last year\'s list for your course: students registered, students placed and the median offer.'],
         ['label' => 'Top Recruiters', 'value' => 'Deloitte, EY, ICICI, HDFC, Aaj Tak, India Today, TCS'],
@@ -65,7 +57,7 @@ $college_data = [
     ],
     'faqs' => [
         ['question' => 'What courses does JIMS Vasant Kunj offer under IPU?', 'answer' => 'JIMS Vasant Kunj offers BBA (240 seats), BCA (120 seats), and BA(JMC) (120 seats) across two shifts each. Total intake is 480 seats under GGSIPU. Call 9899991342 for course details.'],
-        ['question' => 'What is the cutoff for JIMS Vasant Kunj BBA?', 'answer' => 'The IPU CET cutoff for BBA Shift-I at JIMS Vasant Kunj ranges from 72-80 percentile in Round 1, dropping to 62-72 in later rounds. Call 9899991342 for updated cutoff guidance.'],
+        ['question' => 'What is the cutoff for JIMS Vasant Kunj BBA?', 'answer' => 'In 2026, BBA closed at GGSIPU CET rank 1,834 in round 1 and 3,941 in round 3 for Delhi general students, and at 1,006 and 2,242 for students from outside Delhi. GGSIPU publishes closing ranks, not percentiles. Call 9899991342 to check your rank.'],
         ['question' => 'Is JIMS Vasant Kunj good for BJMC under IPU?', 'answer' => 'Yes, JIMS Vasant Kunj is a good option for BA(JMC) under IPU with 120 seats and a dedicated media lab. The South Delhi location provides access to leading media houses. Call 9899991342 for BJMC admission guidance.'],
         ['question' => 'How are placements at JIMS Vasant Kunj?', 'answer' => 'We could not verify an average package for JIMS Vasant Kunj from a dated college document, so we do not quote one. Ask the placement cell for last year\'s list for your course: students registered, students placed and the median offer. Call 9899991342 for help comparing colleges.'],
         ['question' => 'How does JIMS Vasant Kunj compare to JIMS Kalkaji?', 'answer' => 'JIMS Kalkaji focuses on BBA and B.Com (240 seats) with slightly higher cutoffs, while JIMS Vasant Kunj offers BBA, BCA, and BJMC (480 seats) with more diversity. Both are in South Delhi. Call 9899991342 for a personalised comparison.'],

@@ -33,12 +33,6 @@ $college_data = [
 <li>Pay the admission fee to confirm your seat</li>
 </ol>
 <p>Management quota seats may also be available. For complete admission support, call <a href="tel:+919899991342">9899991342</a>.</p>',
-    'cutoffs' => [
-        ['branch' => 'BBA', 'round1' => '72-80', 'last_round' => '62-72'],
-        ['branch' => 'BCA', 'round1' => '65-72', 'last_round' => '55-65'],
-        ['branch' => 'MCA', 'round1' => '68-75', 'last_round' => '58-68'],
-        ['branch' => 'B.Com', 'round1' => '65-72', 'last_round' => '55-65'],
-    ],
     'placements' => [
         ['label' => 'Average Package', 'value' => 'We could not verify one from a dated college document, so we do not quote one. Ask the placement cell for last year\'s list for your course: students registered, students placed and the median offer.'],
         ['label' => 'Top Recruiters', 'value' => 'Accenture, Wipro, ICICI Bank, Infosys, Cognizant'],
@@ -57,7 +51,7 @@ $college_data = [
     'fees' => [],
     'faqs' => [
         ['question' => 'What courses does Don Bosco Institute offer under IPU?', 'answer' => 'DBIT offers BBA (180 seats), BCA (120 seats), MCA (60 seats), and B.Com (60 seats) under GGSIPU with a total of 420 seats. Call 9899991342 for details.'],
-        ['question' => 'What is the BBA cutoff at Don Bosco Institute?', 'answer' => 'DBIT BBA cutoff ranges from 72-80 percentile in Round 1 and settles around 62-72 in the last round. Call 9899991342 for latest cutoff updates.'],
+        ['question' => 'What is the BBA cutoff at Don Bosco Institute?', 'answer' => 'In 2026, BBA closed at GGSIPU CET rank 9,005 in round 1 and 11,989 in round 3 for Delhi general students, and at 4,353 and 7,937 for students from outside Delhi. GGSIPU publishes closing ranks, not percentiles. Call 9899991342 to check your rank.'],
         ['question' => 'Does Don Bosco offer MCA under IPU?', 'answer' => 'Yes, DBIT offers a 2-year MCA programme with 60 seats under IPU. BCA graduates can pursue MCA at the same campus. Call 9899991342 for MCA admission guidance.'],
         ['question' => 'How are placements at Don Bosco Institute?', 'answer' => 'We could not verify an average package for Don Bosco Institute from a dated college document, so we do not quote one. Ask the placement cell for last year\'s list for your course: students registered, students placed and the median offer. Call 9899991342 for help comparing colleges.'],
         ['question' => 'Where is Don Bosco Institute located?', 'answer' => 'DBIT is located on Okhla Road, New Delhi-110025 in South Delhi, well-connected by metro and bus routes. Call 9899991342 for campus visit details.'],

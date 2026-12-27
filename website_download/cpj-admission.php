@@ -43,13 +43,6 @@ $college_data = [
 <li>Accept allotted seat and report to campus</li>
 </ol>
 <p>Management quota seats may be available. Call <a href="tel:+919899991342">9899991342</a> for complete admission support at CPJ.</p>',
-    'cutoffs' => [
-        ['branch' => 'BA-LLB', 'round1' => '68-75', 'last_round' => '58-66'],
-        ['branch' => 'BBA-LLB', 'round1' => '65-72', 'last_round' => '55-64'],
-        ['branch' => 'BBA Shift-I', 'round1' => '65-73', 'last_round' => '55-65'],
-        ['branch' => 'BCA Shift-I', 'round1' => '60-68', 'last_round' => '50-60'],
-        ['branch' => 'LLB (3 Year)', 'round1' => '62-70', 'last_round' => '52-62'],
-    ],
     'placements' => [
         ['label' => 'Average Package', 'value' => 'We could not verify one from a dated college document, so we do not quote one. Ask the placement cell for last year\'s list for your course: students registered, students placed and the median offer.'],
         ['label' => 'Top Recruiters', 'value' => 'Law firms, Corporate legal departments, Deloitte, ICICI, Wipro'],
@@ -74,7 +67,7 @@ $college_data = [
     ],
     'faqs' => [
         ['question' => 'Is CPJ College good for law under IPU?', 'answer' => 'Yes, CPJ is one of the top law-focused IPU colleges with 330 law seats across BA-LLB, BBA-LLB, and LLB programmes, plus LLM options. The Delhi location provides access to courts and law firms. Call 9899991342 for law admission guidance.'],
-        ['question' => 'What is the cutoff for CPJ BA-LLB under IPU?', 'answer' => 'The cutoff for BA-LLB at CPJ typically ranges from 68-75 percentile in Round 1, dropping to 58-66 percentile in later rounds. Call 9899991342 for updated cutoff trends and choice-filling strategy.'],
+        ['question' => 'What is the cutoff for CPJ BA-LLB under IPU?', 'answer' => 'In 2026, BA LLB closed at CLAT rank 69,850 in round 1 and 69,977 in round 3 for Delhi general students, and at 7,879 and 18,075 for students from outside Delhi. GGSIPU publishes closing ranks, not percentiles. Call 9899991342 to check your rank.'],
         ['question' => 'Does CPJ offer BBA and BCA programmes?', 'answer' => 'Yes, CPJ offers BBA (135 seats including BBA CAM specialisation) and BCA (120 seats) along with its law programmes. Call 9899991342 for BBA/BCA admission details at CPJ.'],
         ['question' => 'How are placements at CPJ College Narela?', 'answer' => 'We could not verify an average package for CPJ from a dated college document, so we do not quote one. Ask the placement cell for last year\'s list for your course: students registered, students placed and the median offer. Call 9899991342 for help comparing colleges.'],
         ['question' => 'Where is CPJ College located in Delhi?', 'answer' => 'CPJ is located in Sector A-8, Narela, Delhi-110040. It is accessible via Narela Delhi and connected by road to North Delhi. Call 9899991342 for campus visit arrangements.'],

@@ -32,10 +32,6 @@ $college_data = [
 <li>Pay the admission fee to confirm your seat</li>
 </ol>
 <p>Management quota seats may also be available. For complete admission support, call <a href="tel:+919899991342">9899991342</a>.</p>',
-    'cutoffs' => [
-        ['branch' => 'B.Tech CSE', 'round1' => '68-75', 'last_round' => '58-66'],
-        ['branch' => 'B.Tech CSE (AIML)', 'round1' => '65-72', 'last_round' => '55-64'],
-    ],
     'placements' => [
         ['label' => 'Average Package', 'value' => 'We could not verify one from a dated college document, so we do not quote one. Ask the placement cell for last year\'s list for your course: students registered, students placed and the median offer.'],
         ['label' => 'Top Recruiters', 'value' => 'TCS, Infosys, Wipro, HCL, Tech Mahindra'],
@@ -54,7 +50,7 @@ $college_data = [
     'fees' => [],
     'faqs' => [
         ['question' => 'What B.Tech courses does GNIT offer?', 'answer' => 'GNIT offers B.Tech CSE (150 seats) and B.Tech CSE-AIML (60 seats) with 210 total seats under IPU. Call 9899991342 for details.'],
-        ['question' => 'What is the CSE cutoff at GNIT?', 'answer' => 'GNIT B.Tech CSE cutoff ranges from 68-75 percentile in Round 1 and settles around 58-66 in later rounds. Call 9899991342 for latest updates.'],
+        ['question' => 'What is the CSE cutoff at GNIT?', 'answer' => 'In 2026, B.Tech CSE closed at JEE Main rank 4,35,498 in round 1 and 8,14,714 in round 3 for Delhi general students, and at 1,35,258 and 2,10,886 for students from outside Delhi. GGSIPU publishes closing ranks, not percentiles. Call 9899991342 to check your rank.'],
         ['question' => 'Is GNIT located in Greater Noida?', 'answer' => 'Yes, GNIT is in Knowledge Park II, Greater Noida, UP. Despite being outside Delhi, it is fully affiliated to IPU for admission and examinations. Call 9899991342 for details.'],
         ['question' => 'Does GNIT offer hostel facilities?', 'answer' => 'Yes, GNIT provides hostel facilities for outstation students at its Greater Noida campus. Call 9899991342 for hostel and accommodation information.'],
         ['question' => 'How to get admission in GNIT 2027?', 'answer' => 'Appear for JEE Main or IPU CET B.Tech, register for GGSIPU counselling, and fill GNIT in your preferences. Call 9899991342 for step-by-step guidance.'],

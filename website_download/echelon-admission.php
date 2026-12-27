@@ -48,13 +48,6 @@ $college_data = [
 <li>Accept allotted seat and report to campus</li>
 </ol>
 <p>Call <a href="tel:+919899991342">9899991342</a> for complete guidance on Echelon admission and minority quota process.</p>',
-    'cutoffs' => [
-        ['branch' => 'B.Tech CSE', 'round1' => '65-72', 'last_round' => '55-65'],
-        ['branch' => 'B.Tech CSE (AI & ML)', 'round1' => '62-70', 'last_round' => '52-62'],
-        ['branch' => 'B.Tech CSE (Data Science)', 'round1' => '60-68', 'last_round' => '50-60'],
-        ['branch' => 'B.Tech Robotics & AI', 'round1' => '55-65', 'last_round' => '45-58'],
-        ['branch' => 'BBA', 'round1' => '62-70', 'last_round' => '52-62'],
-    ],
     'placements' => [
         ['label' => 'Average Package', 'value' => 'We could not verify one from a dated college document, so we do not quote one. Ask the placement cell for last year\'s list for your course: students registered, students placed and the median offer.'],
         ['label' => 'Top Recruiters', 'value' => 'TCS, Infosys, Wipro, HCL, Tech Mahindra'],
@@ -79,7 +72,7 @@ $college_data = [
     'faqs' => [
         ['question' => 'Is Echelon Institute a Jain Minority college under IPU?', 'answer' => 'Yes, Echelon Institute of Technology in Faridabad holds Jain Minority status. This provides additional quota seats for eligible Jain community candidates. Call 9899991342 for minority quota admission guidance.'],
         ['question' => 'What unique courses does Echelon offer under IPU?', 'answer' => 'Echelon offers unique B.Tech specialisations in Robotics & AI and 3D Modelling, along with BBA in Digital Marketing and Financial specialisations. It is one of the most course-diverse IPU colleges. Call 9899991342 for details.'],
-        ['question' => 'What is the cutoff for Echelon B.Tech CSE?', 'answer' => 'The JEE Main cutoff for B.Tech CSE at Echelon ranges from 65-72 percentile in Round 1, dropping to 55-65 percentile in later rounds. Call 9899991342 for updated cutoff trends.'],
+        ['question' => 'What is the cutoff for Echelon B.Tech CSE?', 'answer' => 'In 2026, B.Tech CSE closed at JEE Main rank 5,75,397 in round 1 and 10,13,585 in round 3 for Delhi general students, and at 1,56,269 and 2,31,001 for students from outside Delhi. GGSIPU publishes closing ranks, not percentiles. Call 9899991342 to check your rank.'],
         ['question' => 'How are placements at Echelon Institute Faridabad?', 'answer' => 'We could not verify an average package for Echelon from a dated college document, so we do not quote one. Ask the placement cell for last year\'s list for your course: students registered, students placed and the median offer. Call 9899991342 for help comparing colleges.'],
         ['question' => 'Where is Echelon Institute located?', 'answer' => 'Echelon Institute is located in Village Kabulpur, Faridabad, Haryana. It is accessible from Delhi NCR via Faridabad bypass road. Call 9899991342 for campus visit information.'],
     ],

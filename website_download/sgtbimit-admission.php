@@ -37,14 +37,6 @@ $college_data = [
 <li>Pay the admission fee to confirm your seat</li>
 </ol>
 <p>Management quota seats may also be available. For complete admission support, call <a href="tel:+919899991342">9899991342</a>.</p>',
-    'cutoffs' => [
-        ['branch' => 'BBA (Shift-I)', 'round1' => '65-72', 'last_round' => '55-65'],
-        ['branch' => 'BBA (Shift-II)', 'round1' => '60-68', 'last_round' => '50-60'],
-        ['branch' => 'BBA B&I', 'round1' => '60-68', 'last_round' => '50-60'],
-        ['branch' => 'BCA (Shift-I)', 'round1' => '58-65', 'last_round' => '48-58'],
-        ['branch' => 'BCA (Shift-II)', 'round1' => '52-60', 'last_round' => '42-52'],
-        ['branch' => 'B.Com', 'round1' => '62-70', 'last_round' => '52-62'],
-    ],
     'placements' => [
         ['label' => 'Average Package', 'value' => 'We could not verify one from a dated college document, so we do not quote one. Ask the placement cell for last year\'s list for your course: students registered, students placed and the median offer.'],
         ['label' => 'Top Recruiters', 'value' => 'Infosys, TCS, Axis Bank, ICICI Prudential, Genpact'],
@@ -64,7 +56,7 @@ $college_data = [
     'faqs' => [
         ['question' => 'Is SGTBIMIT a Sikh Minority college under IPU?', 'answer' => 'Yes, SGTBIMIT is a Sikh Minority institution affiliated to GGSIPU. It reserves seats for minority candidates while admitting students from all communities. Call 9899991342 for details.'],
         ['question' => 'How many BCA seats does SGTBIMIT have?', 'answer' => 'SGTBIMIT offers 240 BCA seats across two shifts, one of the largest BCA intakes among IPU-affiliated colleges. Call 9899991342 for BCA admission guidance.'],
-        ['question' => 'What is the BBA cutoff at SGTBIMIT?', 'answer' => 'SGTBIMIT BBA cutoff ranges from 65-72 percentile in Round 1 and settles around 55-65 in later rounds. Call 9899991342 for latest cutoff updates.'],
+        ['question' => 'What is the BBA cutoff at SGTBIMIT?', 'answer' => 'In 2026, BBA closed at GGSIPU CET rank 5,338 in round 1 and 11,602 in round 3 for Delhi general students, and at 3,116 and 8,525 for students from outside Delhi. GGSIPU publishes closing ranks, not percentiles. Call 9899991342 to check your rank.'],
         ['question' => 'What is BBA B&I at SGTBIMIT?', 'answer' => 'BBA Banking & Insurance (B&I) is a specialised BBA programme focusing on banking and insurance sectors with 120 seats. Call 9899991342 for programme details.'],
         ['question' => 'How to get admission in SGTBIMIT 2027?', 'answer' => 'Appear for IPU CET/CUET, register for GGSIPU counselling, and fill SGTBIMIT in preferences. Minority candidates should carry relevant documentation. Call 9899991342 for step-by-step guidance.'],
     ],

@@ -40,13 +40,6 @@ $college_data = [
 <li>Accept allotted seat and report to campus with documents</li>
 </ol>
 <p>Management quota seats may be available for select programmes. Call <a href="tel:+919899991342">9899991342</a> for step-by-step admission assistance.</p>',
-    'cutoffs' => [
-        ['branch' => 'B.Tech CSE', 'round1' => '72-78', 'last_round' => '62-70'],
-        ['branch' => 'B.Tech AIML', 'round1' => '68-74', 'last_round' => '58-66'],
-        ['branch' => 'B.Tech AI & Data Science', 'round1' => '65-72', 'last_round' => '55-64'],
-        ['branch' => 'B.Tech CST', 'round1' => '62-70', 'last_round' => '52-62'],
-        ['branch' => 'BBA', 'round1' => '68-75', 'last_round' => '58-66'],
-    ],
     'placements' => [
         ['label' => 'Average Package', 'value' => 'We could not verify one from a dated college document, so we do not quote one. Ask the placement cell for last year\'s list for your course: students registered, students placed and the median offer.'],
         ['label' => 'Top Recruiters', 'value' => 'TCS, Infosys, Wipro, HCL, Cognizant, Accenture'],
@@ -70,7 +63,7 @@ $college_data = [
     ],
     'faqs' => [
         ['question' => 'What courses does JEMTEC Greater Noida offer under IPU?', 'answer' => 'JEMTEC offers B.Tech (CSE, AIML, AI&DS, CST), BBA, BCA, B.Com, and integrated law programmes (BA-LLB, BBA-LLB) under GGSIPU. Total intake exceeds 1100 seats. Call 9899991342 for course-wise details.'],
-        ['question' => 'What is the cutoff for JEMTEC B.Tech CSE?', 'answer' => 'The JEE Main cutoff for B.Tech CSE at JEMTEC typically ranges from 72-78 percentile in Round 1, dropping to 62-70 percentile in later rounds. Call 9899991342 for updated cutoff information.'],
+        ['question' => 'What is the cutoff for JEMTEC B.Tech CSE?', 'answer' => 'In 2026, B.Tech CSE closed at JEE Main rank 4,71,721 in round 1 and 8,84,140 in round 3 for Delhi general students, and at 1,45,308 and 2,16,185 for students from outside Delhi. GGSIPU publishes closing ranks, not percentiles. Call 9899991342 to check your rank.'],
         ['question' => 'How are placements at JEMTEC?', 'answer' => 'We could not verify an average package for JEMTEC from a dated college document, so we do not quote one. Ask the placement cell for last year\'s list for your course: students registered, students placed and the median offer. Call 9899991342 for help comparing colleges.'],
         ['question' => 'Is JEMTEC good for BBA under IPU?', 'answer' => 'Yes, JEMTEC offers 180 BBA seats with a strong management faculty. The multi-discipline campus provides holistic exposure. Call 9899991342 for BBA admission guidance at JEMTEC.'],
         ['question' => 'How does JEMTEC compare to DTC Greater Noida?', 'answer' => 'Both are large IPU colleges in Greater Noida. DTC focuses purely on engineering with 1000+ B.Tech seats, while JEMTEC offers multi-discipline options including BBA, BCA, and law. Call 9899991342 for a personalised comparison.'],

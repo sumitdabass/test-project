@@ -33,12 +33,6 @@ $college_data = [
 <li>Pay the admission fee to confirm your seat</li>
 </ol>
 <p>Management quota seats may also be available. For complete admission support, call <a href="tel:+919899991342">9899991342</a>.</p>',
-    'cutoffs' => [
-        ['branch' => 'BBA (Shift-I)', 'round1' => '68-76', 'last_round' => '58-68'],
-        ['branch' => 'BBA (Shift-II)', 'round1' => '62-70', 'last_round' => '52-62'],
-        ['branch' => 'BCA (BCIT)', 'round1' => '58-65', 'last_round' => '48-58'],
-        ['branch' => 'MCA (BCIT)', 'round1' => '62-70', 'last_round' => '52-62'],
-    ],
     'placements' => [
         ['label' => 'Average Package', 'value' => 'We could not verify one from a dated college document, so we do not quote one. Ask the placement cell for last year\'s list for your course: students registered, students placed and the median offer.'],
         ['label' => 'Top Recruiters', 'value' => 'Wipro, HCL, HDFC Bank, Bajaj Finserv, Genpact'],
@@ -58,7 +52,7 @@ $college_data = [
     'faqs' => [
         ['question' => 'What courses does BCIPS Dwarka offer?', 'answer' => 'BCIPS Dwarka offers BBA in two shifts (120 total seats). The sister institute BCIT Kalkaji offers BCA and MCA. Call 9899991342 for complete details.'],
         ['question' => 'What is the difference between BCIPS and BCIT?', 'answer' => 'BCIPS (Dwarka) focuses on BBA and management studies. BCIT (Kalkaji) focuses on IT with BCA and MCA programmes. Both are under the Banarsidas Chandiwala group. Call 9899991342 for guidance.'],
-        ['question' => 'What is the BCIPS BBA cutoff for IPU?', 'answer' => 'BCIPS BBA Shift-I cutoff ranges from 68-76 percentile in Round 1 and settles around 58-68 in the last round. Call 9899991342 for latest cutoff updates.'],
+        ['question' => 'What is the BCIPS BBA cutoff for IPU?', 'answer' => 'In 2026, BBA closed at GGSIPU CET rank 4,522 in round 1 and 11,916 in round 3 for Delhi general students, and at 2,192 and 6,977 for students from outside Delhi. GGSIPU publishes closing ranks, not percentiles. Call 9899991342 to check your rank.'],
         ['question' => 'How are placements at BCIPS?', 'answer' => 'We could not verify an average package for BCIPS from a dated college document, so we do not quote one. Ask the placement cell for last year\'s list for your course: students registered, students placed and the median offer. Call 9899991342 for help comparing colleges.'],
         ['question' => 'How to get admission in BCIPS 2027?', 'answer' => 'Appear for IPU CET or CUET, register for GGSIPU counselling, and fill BCIPS Dwarka in your preferences. Management quota may also be available. Call 9899991342 for step-by-step guidance.'],
     ],

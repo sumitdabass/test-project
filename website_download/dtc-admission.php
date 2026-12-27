@@ -39,16 +39,6 @@ $college_data = [
 <li>Report to DTC campus with required documents and fee payment</li>
 </ol>
 <p>Management quota seats may also be available. Call <a href="tel:+919899991342">9899991342</a> for complete guidance on DTC admission.</p>',
-    'cutoffs' => [
-        ['branch' => 'B.Tech CSE', 'round1' => '75-80', 'last_round' => '65-72'],
-        ['branch' => 'B.Tech AIML', 'round1' => '70-75', 'last_round' => '60-68'],
-        ['branch' => 'B.Tech AI & Data Science', 'round1' => '68-73', 'last_round' => '58-66'],
-        ['branch' => 'B.Tech CST', 'round1' => '65-72', 'last_round' => '55-64'],
-        ['branch' => 'B.Tech CSE (AI & ML)', 'round1' => '68-74', 'last_round' => '58-66'],
-        ['branch' => 'B.Tech CSE (Data Science)', 'round1' => '65-72', 'last_round' => '55-64'],
-        ['branch' => 'B.Tech CS & Applied Math', 'round1' => '60-68', 'last_round' => '50-60'],
-        ['branch' => 'B.Tech CSE (Cyber Security)', 'round1' => '65-72', 'last_round' => '55-64'],
-    ],
     'placements' => [
         ['label' => 'Average Package', 'value' => 'We could not verify one from a dated college document, so we do not quote one. Ask the placement cell for last year\'s list for your course: students registered, students placed and the median offer.'],
         ['label' => 'Top Recruiters', 'value' => 'TCS, Infosys, Wipro, HCL, Cognizant, Capgemini'],
@@ -72,7 +62,7 @@ $college_data = [
     ],
     'faqs' => [
         ['question' => 'How many B.Tech seats does DTC Greater Noida have under IPU?', 'answer' => 'DTC has over 1000 B.Tech seats across 8 branches including CSE, AIML, AI&DS, CST, and Cyber Security. It is one of the largest IPU engineering colleges by intake. Call 9899991342 for seat availability details.'],
-        ['question' => 'What is the JEE Main cutoff for DTC CSE under IPU?', 'answer' => 'The JEE Main cutoff for B.Tech CSE at DTC typically ranges from 75-80 percentile in Round 1, dropping to 65-72 percentile in later rounds. Call 9899991342 for updated cutoff guidance.'],
+        ['question' => 'What is the JEE Main cutoff for DTC CSE under IPU?', 'answer' => 'In 2026, B.Tech CSE closed at JEE Main rank 4,16,383 in round 1 and 7,44,687 in round 3 for Delhi general students, and at 1,29,321 and 1,99,464 for students from outside Delhi. GGSIPU publishes closing ranks, not percentiles. Call 9899991342 to check your rank.'],
         ['question' => 'How are placements at Delhi Technical Campus?', 'answer' => 'We could not verify an average package for Delhi Technical Campus from a dated college document, so we do not quote one. Ask the placement cell for last year\'s list for your course: students registered, students placed and the median offer. Call 9899991342 for help comparing colleges.'],
         ['question' => 'Where is DTC located and how to reach?', 'answer' => 'DTC is located at 28/1, Knowledge Park-III, Greater Noida, UP. It is well-connected via the Noida-Greater Noida Expressway and accessible from Delhi NCR. Call 9899991342 for campus visit arrangements.'],
         ['question' => 'Is DTC better than JEMTEC for B.Tech under IPU?', 'answer' => 'Both DTC and JEMTEC are located in Greater Noida with similar cutoff ranges. DTC has a larger CSE intake (480 seats) while JEMTEC offers multi-discipline options. Call 9899991342 for a personalised comparison.'],

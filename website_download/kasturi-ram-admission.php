@@ -34,13 +34,6 @@ $college_data = [
 <li>Pay the admission fee to confirm your seat</li>
 </ol>
 <p>Management quota seats may also be available. For complete admission support, call <a href="tel:+919899991342">9899991342</a>.</p>',
-    'cutoffs' => [
-        ['branch' => 'BBA (Shift-I)', 'round1' => '60-68', 'last_round' => '50-60'],
-        ['branch' => 'BBA (Shift-II)', 'round1' => '55-62', 'last_round' => '45-55'],
-        ['branch' => 'BCA', 'round1' => '55-62', 'last_round' => '45-55'],
-        ['branch' => 'B.Com', 'round1' => '58-65', 'last_round' => '48-58'],
-        ['branch' => 'B.Ed', 'round1' => '60-68', 'last_round' => '50-60'],
-    ],
     'placements' => [
         ['label' => 'Average Package', 'value' => 'We could not verify one from a dated college document, so we do not quote one. Ask the placement cell for last year\'s list for your course: students registered, students placed and the median offer.'],
         ['label' => 'Top Recruiters', 'value' => 'Infosys BPO, HDFC, Bajaj Finserv, local IT firms'],
@@ -60,7 +53,7 @@ $college_data = [
     'faqs' => [
         ['question' => 'What courses does Kasturi Ram College offer?', 'answer' => 'Kasturi Ram College offers BBA (90 seats), BCA (30 seats), B.Com (30 seats), and B.Ed (100 seats) under GGSIPU. Call 9899991342 for details.'],
         ['question' => 'Does Kasturi Ram College offer B.Ed under IPU?', 'answer' => 'Yes, Kasturi Ram College is one of the IPU-affiliated colleges offering a 2-year B.Ed programme with 100 seats. Call 9899991342 for B.Ed admission guidance.'],
-        ['question' => 'What is the BBA cutoff at Kasturi Ram College?', 'answer' => 'BBA cutoff at Kasturi Ram ranges from 60-68 percentile in Round 1 and settles around 50-60 in later rounds. Call 9899991342 for latest updates.'],
+        ['question' => 'What is the BBA cutoff at Kasturi Ram College?', 'answer' => 'In 2026, BBA closed at GGSIPU CET rank 8,640 in round 1 and 11,056 in round 3 for Delhi general students, and at 5,010 and 9,624 for students from outside Delhi. GGSIPU publishes closing ranks, not percentiles. Call 9899991342 to check your rank.'],
         ['question' => 'Where is Kasturi Ram College located?', 'answer' => 'Kasturi Ram College is in Village Kureni, Narela, Delhi-110040 in North Delhi. Call 9899991342 for campus visit information.'],
         ['question' => 'How are placements at Kasturi Ram College?', 'answer' => 'We could not verify an average package for Kasturi Ram College from a dated college document, so we do not quote one. Ask the placement cell for last year\'s list for your course: students registered, students placed and the median offer. Call 9899991342 for help comparing colleges.'],
     ],

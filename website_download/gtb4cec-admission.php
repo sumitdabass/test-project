@@ -35,13 +35,6 @@ $college_data = [
 <li>Pay the admission fee to confirm your seat</li>
 </ol>
 <p>Management quota seats may also be available. For complete admission support, call <a href="tel:+919899991342">9899991342</a>.</p>',
-    'cutoffs' => [
-        ['branch' => 'B.Tech CSE', 'round1' => '70-78', 'last_round' => '60-70'],
-        ['branch' => 'B.Tech CSE (AIML)', 'round1' => '68-76', 'last_round' => '58-68'],
-        ['branch' => 'B.Tech CSE (Data Science)', 'round1' => '66-74', 'last_round' => '56-66'],
-        ['branch' => 'B.Tech IT', 'round1' => '65-72', 'last_round' => '55-65'],
-        ['branch' => 'B.Tech ECE', 'round1' => '60-68', 'last_round' => '50-60'],
-    ],
     'placements' => [
         ['label' => 'Average Package', 'value' => 'We could not verify one from a dated college document, so we do not quote one. Ask the placement cell for last year\'s list for your course: students registered, students placed and the median offer.'],
         ['label' => 'Top Recruiters', 'value' => 'TCS, Infosys, Wipro, HCL, Cognizant, Capgemini'],
@@ -60,7 +53,7 @@ $college_data = [
     'fees' => [],
     'faqs' => [
         ['question' => 'What B.Tech branches does GTB4CEC offer?', 'answer' => 'GTB4CEC offers B.Tech in CSE (120), CSE-AIML (60), CSE-Data Science (60), IT (60), and ECE (60) with 360 total seats under IPU. Call 9899991342 for details.'],
-        ['question' => 'What is the CSE cutoff at GTB4CEC?', 'answer' => 'GTB4CEC B.Tech CSE cutoff ranges from 70-78 percentile in Round 1 and settles around 60-70 in later rounds. Call 9899991342 for latest updates.'],
+        ['question' => 'What is the CSE cutoff at GTB4CEC?', 'answer' => 'In 2026, B.Tech CSE closed at JEE Main rank 2,38,080 in round 1 and 3,39,474 in round 3 for Delhi general students, and at 93,052 and 1,32,101 for students from outside Delhi. GGSIPU publishes closing ranks, not percentiles. Call 9899991342 to check your rank.'],
         ['question' => 'Is GTB4CEC related to GTBIT?', 'answer' => 'GTB4CEC and GTBIT are separate colleges but share the Rajouri Garden campus area in West Delhi. Both are IPU-affiliated engineering colleges. Call 9899991342 for details.'],
         ['question' => 'How are placements at GTB4CEC?', 'answer' => 'We could not verify an average package for GTB4CEC from a dated college document, so we do not quote one. Ask the placement cell for last year\'s list for your course: students registered, students placed and the median offer. Call 9899991342 for help comparing colleges.'],
         ['question' => 'How to get admission in GTB4CEC 2027?', 'answer' => 'Appear for JEE Main or IPU CET B.Tech, register for GGSIPU counselling, and fill GTB4CEC branches in your preferences. Call 9899991342 for step-by-step guidance.'],

@@ -50,13 +50,6 @@ $college_data = [
 <li>Fill FIMT programmes as preferences and accept allotted seat</li>
 </ol>
 <p>Call <a href="tel:+919899991342">9899991342</a> for programme-specific admission guidance at FIMT.</p>',
-    'cutoffs' => [
-        ['branch' => 'B.Tech CSE', 'round1' => '60-68', 'last_round' => '50-60'],
-        ['branch' => 'BA-LLB', 'round1' => '65-72', 'last_round' => '55-64'],
-        ['branch' => 'BBA-LLB', 'round1' => '62-70', 'last_round' => '52-62'],
-        ['branch' => 'BBA Shift-I', 'round1' => '60-68', 'last_round' => '50-60'],
-        ['branch' => 'BCA Shift-I', 'round1' => '55-65', 'last_round' => '45-58'],
-    ],
     'placements' => [
         ['label' => 'Average Package', 'value' => 'We could not verify one from a dated college document, so we do not quote one. Ask the placement cell for last year\'s list for your course: students registered, students placed and the median offer.'],
         ['label' => 'Top Recruiters', 'value' => 'TCS, Wipro, HCL, Law firms, Media houses, Schools'],
@@ -83,7 +76,7 @@ $college_data = [
     'faqs' => [
         ['question' => 'Why is FIMT called the most versatile IPU college?', 'answer' => 'FIMT appears in 9+ IPU programme categories offering B.Tech, BBA, Law, BCA, B.Com, BJMC, BA English, B.Ed, and LLM. No other IPU college offers this breadth of courses. Call 9899991342 for programme guidance.'],
         ['question' => 'Is FIMT good for law under IPU?', 'answer' => 'FIMT has one of the largest law intakes under IPU with 200 BA-LLB and 120 BBA-LLB seats (320 total). It offers moot court facilities and three LLM specialisations. Call 9899991342 for law admission guidance.'],
-        ['question' => 'What is the cutoff for FIMT B.Tech CSE?', 'answer' => 'The JEE Main cutoff for B.Tech CSE at FIMT typically ranges from 60-68 percentile in Round 1, dropping to 50-60 percentile in later rounds. Call 9899991342 for updated cutoff information.'],
+        ['question' => 'What is the cutoff for FIMT B.Tech CSE?', 'answer' => 'In 2026, B.Tech CSE closed at JEE Main rank 4,36,577 in round 1 and 6,85,515 in round 3 for Delhi general students, and at 1,52,193 and 2,21,165 for students from outside Delhi. GGSIPU publishes closing ranks, not percentiles. Call 9899991342 to check your rank.'],
         ['question' => 'How are placements at Fairfield Institute?', 'answer' => 'We could not verify an average package for Fairfield from a dated college document, so we do not quote one. Ask the placement cell for last year\'s list for your course: students registered, students placed and the median offer. Call 9899991342 for help comparing colleges.'],
         ['question' => 'Does FIMT offer B.Ed under IPU?', 'answer' => 'Yes, FIMT is one of the few IPU colleges offering B.Ed with 100 seats. It is a 2-year programme ideal for aspiring teachers. Call 9899991342 for B.Ed admission guidance at FIMT.'],
     ],

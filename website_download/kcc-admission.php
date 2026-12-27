@@ -36,13 +36,6 @@ $college_data = [
 <li>Report to KCC campus in Greater Noida with documents</li>
 </ol>
 <p>Management quota seats may be available. Call <a href="tel:+919899991342">9899991342</a> for step-by-step admission assistance at KCC.</p>',
-    'cutoffs' => [
-        ['branch' => 'BBA', 'round1' => '65-72', 'last_round' => '55-65'],
-        ['branch' => 'BA-LLB', 'round1' => '62-70', 'last_round' => '52-62'],
-        ['branch' => 'BBA-LLB', 'round1' => '60-68', 'last_round' => '50-60'],
-        ['branch' => 'BCA', 'round1' => '58-66', 'last_round' => '48-58'],
-        ['branch' => 'B.Com', 'round1' => '60-68', 'last_round' => '50-60'],
-    ],
     'placements' => [
         ['label' => 'Average Package', 'value' => 'We could not verify one from a dated college document, so we do not quote one. Ask the placement cell for last year\'s list for your course: students registered, students placed and the median offer.'],
         ['label' => 'Top Recruiters', 'value' => 'TCS, Wipro, HCL, ICICI, Law firms, Media houses'],
@@ -65,7 +58,7 @@ $college_data = [
     'faqs' => [
         ['question' => 'What programmes does KCC Institute offer under IPU?', 'answer' => 'KCC offers BBA (240 seats), BA-LLB (120), BBA-LLB (60), BCA (120), B.Com (60), and BA(JMC) (30) under GGSIPU. Total intake is 630 seats. Call 9899991342 for programme-wise details.'],
         ['question' => 'Is KCC good for BBA under IPU?', 'answer' => 'KCC has one of the largest BBA intakes under IPU with 240 seats. The Greater Noida location offers affordable education with decent placement support. Call 9899991342 for BBA admission guidance at KCC.'],
-        ['question' => 'What is the cutoff for KCC BBA under IPU?', 'answer' => 'The IPU CET cutoff for BBA at KCC ranges from 65-72 percentile in Round 1, dropping to 55-65 in later rounds. KCC has moderate cutoffs due to its large intake. Call 9899991342 for updated cutoff information.'],
+        ['question' => 'What is the cutoff for KCC BBA under IPU?', 'answer' => 'In 2026, BBA closed at GGSIPU CET rank 11,929 in round 1 and 11,796 in round 3 for Delhi general students, and at 5,736 and 10,839 for students from outside Delhi. GGSIPU publishes closing ranks, not percentiles. Call 9899991342 to check your rank.'],
         ['question' => 'Does KCC offer law programmes?', 'answer' => 'Yes, KCC offers BA-LLB (120 seats) and BBA-LLB (60 seats) integrated law programmes. It has a moot court hall and active legal education initiatives. Call 9899991342 for law admission details.'],
         ['question' => 'How are placements at KCC Greater Noida?', 'answer' => 'We could not verify an average package for KCC from a dated college document, so we do not quote one. Ask the placement cell for last year\'s list for your course: students registered, students placed and the median offer. Call 9899991342 for help comparing colleges.'],
     ],

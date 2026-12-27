@@ -39,13 +39,6 @@ $college_data = [
 <li>Accept allotted seat and report to campus with documents</li>
 </ol>
 <p>Management quota seats may be available for select programmes. Call <a href="tel:+919899991342">9899991342</a> for complete DME admission support.</p>',
-    'cutoffs' => [
-        ['branch' => 'BBA Shift-I', 'round1' => '70-78', 'last_round' => '60-70'],
-        ['branch' => 'BBA Shift-II', 'round1' => '65-74', 'last_round' => '55-66'],
-        ['branch' => 'BA-LLB', 'round1' => '72-80', 'last_round' => '62-72'],
-        ['branch' => 'BBA-LLB', 'round1' => '68-76', 'last_round' => '58-68'],
-        ['branch' => 'BA(JMC)', 'round1' => '65-74', 'last_round' => '55-66'],
-    ],
     'placements' => [
         ['label' => 'Average Package', 'value' => 'Rs. 3.5 lakh a year in 2025-26, as published by the college (dme.ac.in, checked 27 December 2026)'],
         ['label' => 'Top Recruiters', 'value' => 'Deloitte, EY, KPMG, ICICI, HDFC, Aaj Tak, NDTV'],
@@ -72,7 +65,7 @@ $college_data = [
     ],
     'faqs' => [
         ['question' => 'What programmes does DME Noida offer under IPU?', 'answer' => 'DME offers BBA (300 seats), integrated law BA-LLB (180) and BBA-LLB (120), BA(JMC) (120 seats), and LLM in three specialisations (90 seats) under GGSIPU. Call 9899991342 for programme details.'],
-        ['question' => 'What is the cutoff for DME BBA under IPU?', 'answer' => 'The IPU CET cutoff for BBA at DME ranges from 70-78 percentile in Round 1, dropping to 60-70 percentile in later rounds. Shift-II has slightly lower cutoffs. Call 9899991342 for updated trends.'],
+        ['question' => 'What is the cutoff for DME BBA under IPU?', 'answer' => 'In 2026, BBA closed at GGSIPU CET rank 8,006 in round 1 and 11,962 in round 3 for Delhi general students, and at 4,093 and 7,441 for students from outside Delhi. GGSIPU publishes closing ranks, not percentiles. Call 9899991342 to check your rank.'],
         ['question' => 'Is DME good for law under IPU?', 'answer' => 'Yes, DME is one of the top IPU-affiliated colleges for integrated law with 300 seats across BA-LLB and BBA-LLB. It has a moot court hall and dedicated legal aid clinic. Call 9899991342 for law admission guidance.'],
         ['question' => 'How are placements at DME Noida?', 'answer' => 'DME publishes an average package of Rs. 3.5 lakh a year, a highest package of Rs. 10 lakh and a 95% placement rate for 2025-26 on dme.ac.in. These are for the whole college, not one course. Ask the placement cell for the list for your course. Call 9899991342 for help comparing colleges.'],
         ['question' => 'Where is DME located?', 'answer' => 'DME is located at B-12, Sector 62, Noida, UP. The campus is well-connected via Noida Metro and close to major IT offices in Sector 62. Call 9899991342 for campus visit arrangements.'],

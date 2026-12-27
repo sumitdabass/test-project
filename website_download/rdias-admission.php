@@ -32,11 +32,6 @@ $college_data = [
 <li>Report to RDIAS campus with required documents and fee payment</li>
 </ol>
 <p>Management quota seats may also be available. Call <a href="tel:+919899991342">9899991342</a> for step-by-step admission guidance at RDIAS.</p>',
-    'cutoffs' => [
-        ['branch' => 'BBA Shift-I', 'round1' => '72-80', 'last_round' => '62-72'],
-        ['branch' => 'BBA Shift-II', 'round1' => '68-76', 'last_round' => '58-68'],
-        ['branch' => 'B.Com', 'round1' => '70-78', 'last_round' => '60-70'],
-    ],
     'placements' => [
         ['label' => 'Average Package', 'value' => 'We could not verify one from a dated college document, so we do not quote one. Ask the placement cell for last year\'s list for your course: students registered, students placed and the median offer.'],
         ['label' => 'Top Recruiters', 'value' => 'Deloitte, EY, KPMG, ICICI, HDFC, Kotak, Amazon'],
@@ -55,7 +50,7 @@ $college_data = [
     ],
     'faqs' => [
         ['question' => 'Is RDIAS a good BBA college under IPU?', 'answer' => 'Yes, RDIAS is one of the top-ranked BBA colleges under IPU with 360 seats and a dedicated management focus. It consistently ranks among the best IPU BBA options. Call 9899991342 for admission guidance.'],
-        ['question' => 'What is the cutoff for RDIAS BBA under IPU?', 'answer' => 'The IPU CET cutoff for BBA Shift-I at RDIAS ranges from 72-80 percentile in Round 1, dropping to 62-72 in later rounds. Shift-II has slightly lower cutoffs. Call 9899991342 for updated cutoff trends.'],
+        ['question' => 'What is the cutoff for RDIAS BBA under IPU?', 'answer' => 'In 2026, BBA closed at GGSIPU CET rank 3,508 in round 1 and 7,111 in round 3 for Delhi general students, and at 1,793 and 4,787 for students from outside Delhi. GGSIPU publishes closing ranks, not percentiles. Call 9899991342 to check your rank.'],
         ['question' => 'How are placements at RDIAS Rohini?', 'answer' => 'We could not verify an average package for RDIAS from a dated college document, so we do not quote one. Ask the placement cell for last year\'s list for your course: students registered, students placed and the median offer. Call 9899991342 for help comparing colleges.'],
         ['question' => 'Where is RDIAS located in Delhi?', 'answer' => 'RDIAS is located at 2A & 2B, Phase I, Madhuban Chowk, Rohini, Delhi-110085. It is well-connected by Rohini West Metro Station on the Red Line. Call 9899991342 for campus visit details.'],
         ['question' => 'How does RDIAS compare to JIMS for BBA under IPU?', 'answer' => 'Both RDIAS and JIMS Kalkaji are top BBA colleges under IPU. RDIAS has 360 BBA seats in Rohini while JIMS Kalkaji has 120 seats in South Delhi. RDIAS has a larger intake while JIMS may have slightly higher cutoffs. Call 9899991342 for a personalised comparison.'],

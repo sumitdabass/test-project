@@ -37,12 +37,6 @@ $college_data = [
 <li>Accept allotted seat and report to campus with documents</li>
 </ol>
 <p>Management quota seats may be available. Call <a href="tel:+919899991342">9899991342</a> for step-by-step admission guidance at Ideal Institute.</p>',
-    'cutoffs' => [
-        ['branch' => 'BBA Shift-I', 'round1' => '68-76', 'last_round' => '58-68'],
-        ['branch' => 'BBA Shift-II', 'round1' => '64-72', 'last_round' => '54-64'],
-        ['branch' => 'BA-LLB', 'round1' => '65-73', 'last_round' => '55-65'],
-        ['branch' => 'BCA Shift-I', 'round1' => '60-68', 'last_round' => '50-60'],
-    ],
     'placements' => [
         ['label' => 'Average Package', 'value' => 'We could not verify one from a dated college document, so we do not quote one. Ask the placement cell for last year\'s list for your course: students registered, students placed and the median offer.'],
         ['label' => 'Top Recruiters', 'value' => 'TCS, Wipro, ICICI, Law firms, Consulting companies'],
@@ -65,7 +59,7 @@ $college_data = [
     ],
     'faqs' => [
         ['question' => 'What programmes does Ideal Institute offer under IPU?', 'answer' => 'Ideal Institute offers BBA (120 seats), BA-LLB (80 seats), BCA (90 seats), and LLM in Corporate Law and IPR (30 seats). It is a multi-discipline IPU college in East Delhi. Call 9899991342 for programme details.'],
-        ['question' => 'What is the cutoff for Ideal Institute BBA?', 'answer' => 'The IPU CET cutoff for BBA Shift-I at Ideal Institute ranges from 68-76 percentile in Round 1, dropping to 58-68 in later rounds. Call 9899991342 for updated cutoff guidance.'],
+        ['question' => 'What is the cutoff for Ideal Institute BBA?', 'answer' => 'In 2026, BBA closed at GGSIPU CET rank 12,009 in round 3 for Delhi general students, and at 7,642 for students from outside Delhi. GGSIPU publishes closing ranks, not percentiles. Call 9899991342 to check your rank.'],
         ['question' => 'Is Ideal Institute good for law under IPU?', 'answer' => 'Ideal Institute offers BA-LLB with 80 seats and LLM in Corporate Law and IPR. While not the largest law intake, the East Delhi location and multi-discipline campus make it a reasonable option. Call 9899991342 for law admission guidance.'],
         ['question' => 'How are placements at Ideal Institute?', 'answer' => 'We could not verify an average package for Ideal Institute from a dated college document, so we do not quote one. Ask the placement cell for last year\'s list for your course: students registered, students placed and the median offer. Call 9899991342 for help comparing colleges.'],
         ['question' => 'Where is Ideal Institute located?', 'answer' => 'Ideal Institute is at 16X Karkardooma, Vivek Vihar, Delhi-110092, in East Delhi. It is well-connected to Anand Vihar ISBT and the Delhi Metro network. Call 9899991342 for campus visit details.'],

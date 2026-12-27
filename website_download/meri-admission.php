@@ -36,13 +36,6 @@ $college_data = [
 <li>Pay the admission fee to confirm your seat</li>
 </ol>
 <p>Management quota seats may also be available. For complete admission support, call <a href="tel:+919899991342">9899991342</a>.</p>',
-    'cutoffs' => [
-        ['branch' => 'BBA (Shift-I)', 'round1' => '70-78', 'last_round' => '60-70'],
-        ['branch' => 'BBA (Shift-II)', 'round1' => '65-72', 'last_round' => '55-65'],
-        ['branch' => 'BCA', 'round1' => '62-70', 'last_round' => '52-62'],
-        ['branch' => 'B.Com', 'round1' => '65-72', 'last_round' => '55-65'],
-        ['branch' => 'BA(JMC)', 'round1' => '68-75', 'last_round' => '58-68'],
-    ],
     'placements' => [
         ['label' => 'Average Package', 'value' => 'We could not verify one from a dated college document, so we do not quote one. Ask the placement cell for last year\'s list for your course: students registered, students placed and the median offer.'],
         ['label' => 'Top Recruiters', 'value' => 'TCS, Wipro, HDFC Bank, Zee Media, India Today Group'],
@@ -61,7 +54,7 @@ $college_data = [
     'fees' => [],
     'faqs' => [
         ['question' => 'What courses does MERI Janakpuri offer?', 'answer' => 'MERI offers BBA (300 seats), BCA (120 seats), B.Com (60 seats), and BA(JMC) (120 seats) across both shifts under GGSIPU. Call 9899991342 for details.'],
-        ['question' => 'What is the MERI BBA cutoff for IPU?', 'answer' => 'MERI BBA Shift-I cutoff ranges from 70-78 percentile in Round 1 and settles around 60-70 in later rounds. Call 9899991342 for latest cutoff updates.'],
+        ['question' => 'What is the MERI BBA cutoff for IPU?', 'answer' => 'In 2026, BBA closed at GGSIPU CET rank 6,477 in round 1 and 11,922 in round 3 for Delhi general students, and at 3,656 and 9,019 for students from outside Delhi. GGSIPU publishes closing ranks, not percentiles. Call 9899991342 to check your rank.'],
         ['question' => 'Is MERI good for BA(JMC) journalism?', 'answer' => 'Yes, MERI has a well-regarded BA(JMC) programme with a media lab and production studio. It is one of the preferred BJMC colleges under IPU. Call 9899991342 for guidance.'],
         ['question' => 'How are placements at MERI?', 'answer' => 'We could not verify an average package for MERI from a dated college document, so we do not quote one. Ask the placement cell for last year\'s list for your course: students registered, students placed and the median offer. Call 9899991342 for help comparing colleges.'],
         ['question' => 'Where is MERI college located?', 'answer' => 'MERI is located at 53-54, Institutional Area, Janakpuri, New Delhi-110058, near the Blue Line Metro. Call 9899991342 for directions.'],
