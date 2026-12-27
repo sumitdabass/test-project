@@ -32,7 +32,7 @@
 .ipu-closed .ipu-page-hero__enquire{order:-1;background:#ff7a1a!important;border-color:#ff7a1a!important;color:#0d1b6e!important}
 .ipu-closed a.ipu-page-hero__call.ipu-page-hero__call{background:transparent!important;border:1.5px solid rgba(255,255,255,.5)!important;color:#fff!important;box-shadow:none!important}
 .ipu-closed .ipu-enquiry__phone-badge{display:none}
-.ipu-closed .ipu-page-hero__call svg{fill:#fff}
+.ipu-closed .ipu-page-hero__call svg{fill:#fff!important}
 @media(min-width:992px){.ipu-frame{grid-template-areas:"intro aside" "jump aside" "rest aside";grid-template-rows:auto 57px auto}.ipu-frame .ipu-jump{margin:0}.ipu-frame .ipu-jump ul{padding:8px 0}}
 @media(max-width:768px){html body a.go-top,html body a.go-top.active{display:none!important}}
 </style>
