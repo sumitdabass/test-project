@@ -58,13 +58,13 @@ include __DIR__ . '/include/components/page-hero.php';
       <div style="margin-bottom:32px;">
         <h2 style="color:#1a3a6b;font-size:1.5rem;font-weight:700;border-left:4px solid #f7b731;padding-left:12px;margin-bottom:14px;">What is GGSIPU B.Tech Counselling?</h2>
         <p style="color:#444;line-height:1.8;font-size:0.98rem;">Admission to B.Tech programmes at Guru Gobind Singh Indraprastha University (GGSIPU) affiliated colleges is done through an online counselling process. Candidates who qualify JEE Main or CUET are assigned a rank by GGSIPU. Based on this rank, candidates participate in multiple rounds of online counselling to fill choices and get seats allotted.</p>
-        <p style="color:#444;line-height:1.8;font-size:0.98rem;margin-top:10px;">The counselling process is completely online and managed by the GGSIPU admissions portal. There is no offline reporting until document verification at the allotted college.</p>
+        <p style="color:#444;line-height:1.8;font-size:0.98rem;margin-top:10px;">The main rounds are online, on the GGSIPU admissions portal. Seats still vacant after them are filled in offline rounds at the Dwarka campus, where you must be present.</p>
       </div>
 
-      <!-- Counselling Update Callout (Notification 26/2026, 03.06.2026) -->
+      <!-- Counselling status callout -->
       <div style="background:#fff8e6;border:1px solid #f7b731;border-left:5px solid #f7b731;border-radius:8px;padding:16px 18px;margin-bottom:32px;">
-        <p style="margin:0 0 6px;font-weight:700;color:#1a3a6b;font-size:1.02rem;">&#128226; Counselling Update &mdash; 3 June 2026</p>
-        <p style="margin:0;color:#444;line-height:1.7;font-size:0.96rem;">GGSIPU has notified (Notification No. 26/2026, dated 03.06.2026) that enrolment for <strong>Centralized Online Counselling 2026-27</strong> is <strong>likely to begin tentatively from 8 June 2026</strong>. B.Tech is listed under <strong>programme code 131</strong>. Exact registration, choice-filling and seat-allotment dates are yet to be notified on <a href="https://ipu.ac.in" target="_blank" rel="noopener">ipu.ac.in</a>. For real-time help, call our 24x7 admission helpline <a href="tel:+919899991342"><strong>9899991342</strong></a>.</p>
+        <p style="margin:0 0 6px;font-weight:700;color:#1a3a6b;font-size:1.02rem;">&#128226; Counselling status: 27 December 2026</p>
+        <p style="margin:0;color:#444;line-height:1.7;font-size:0.96rem;">B.Tech counselling for 2026-27 is over. It opened on <strong>10 June 2026</strong> and the last offline round was on <strong>14 September 2026</strong>. GGSIPU has not published the 2027-28 dates yet. Use the 2026 dates below to plan, and check <a href="https://ipu.ac.in" target="_blank" rel="noopener">ipu.ac.in</a> for the new schedule. For help, call <a href="tel:+919899991342"><strong>9899991342</strong></a>.</p>
       </div>
 
       <!-- Counselling Timeline -->
@@ -75,21 +75,24 @@ include __DIR__ . '/include/components/page-hero.php';
             <thead>
               <tr style="background:#1a3a6b;color:#fff;">
                 <th style="padding:12px 15px;text-align:left;">Event</th>
-                <th style="padding:12px 15px;text-align:left;">Expected Timeline</th>
+                <th style="padding:12px 15px;text-align:left;">Date in 2026</th>
               </tr>
             </thead>
             <tbody>
-              <tr style="background:#f8f9fa;"><td style="padding:11px 15px;border-bottom:1px solid #e0e0e0;">Online Counselling Enrolment Opens</td><td style="padding:11px 15px;border-bottom:1px solid #e0e0e0;"><strong>Tentatively 8 June 2026</strong> (Notification 26/2026)</td></tr>
-              <tr><td style="padding:11px 15px;border-bottom:1px solid #e0e0e0;">Choice Filling &amp; Locking</td><td style="padding:11px 15px;border-bottom:1px solid #e0e0e0;">To be notified</td></tr>
-              <tr style="background:#f8f9fa;"><td style="padding:11px 15px;border-bottom:1px solid #e0e0e0;">Round 1 Seat Allotment</td><td style="padding:11px 15px;border-bottom:1px solid #e0e0e0;">To be notified</td></tr>
-              <tr><td style="padding:11px 15px;border-bottom:1px solid #e0e0e0;">Round 2 &amp; 3 Seat Allotment</td><td style="padding:11px 15px;border-bottom:1px solid #e0e0e0;">To be notified</td></tr>
-              <tr style="background:#f8f9fa;"><td style="padding:11px 15px;border-bottom:1px solid #e0e0e0;">Spot Round (if applicable)</td><td style="padding:11px 15px;border-bottom:1px solid #e0e0e0;">To be notified</td></tr>
-              <tr><td style="padding:11px 15px;border-bottom:1px solid #e0e0e0;">Document Verification</td><td style="padding:11px 15px;border-bottom:1px solid #e0e0e0;">After Each Allotment Round</td></tr>
-              <tr style="background:#f8f9fa;"><td style="padding:11px 15px;">Final Admission Closure</td><td style="padding:11px 15px;">To be notified</td></tr>
+              <tr style="background:#f8f9fa;"><td style="padding:11px 15px;border-bottom:1px solid #e0e0e0;">Round 1 registration and enrolment</td><td style="padding:11px 15px;border-bottom:1px solid #e0e0e0;"><strong>10 to 29 June, after two extensions</strong><br><span style="font-size:0.82rem;color:#666">GGSIPU notice <a href="https://cdnbbsr.s3waas.gov.in/s3ea119a40c1592979f51819b0bd38d39d/uploads/2026/06/202606101924812726.pdf" target="_blank" rel="noopener">34/2026</a>, <a href="https://cdnbbsr.s3waas.gov.in/s3ea119a40c1592979f51819b0bd38d39d/uploads/2026/06/202606231420678533.pdf" target="_blank" rel="noopener">54/2026</a></span></td></tr>
+              <tr><td style="padding:11px 15px;border-bottom:1px solid #e0e0e0;">Round 1 choice filling</td><td style="padding:11px 15px;border-bottom:1px solid #e0e0e0;"><strong>11 to 29 June</strong><br><span style="font-size:0.82rem;color:#666">GGSIPU notice <a href="https://cdnbbsr.s3waas.gov.in/s3ea119a40c1592979f51819b0bd38d39d/uploads/2026/06/202606101924812726.pdf" target="_blank" rel="noopener">34/2026</a>, <a href="https://cdnbbsr.s3waas.gov.in/s3ea119a40c1592979f51819b0bd38d39d/uploads/2026/06/202606231420678533.pdf" target="_blank" rel="noopener">54/2026</a></span></td></tr>
+              <tr style="background:#f8f9fa;"><td style="padding:11px 15px;border-bottom:1px solid #e0e0e0;">Round 1 result</td><td style="padding:11px 15px;border-bottom:1px solid #e0e0e0;"><strong>2 July</strong><br><span style="font-size:0.82rem;color:#666">GGSIPU notice <a href="https://cdnbbsr.s3waas.gov.in/s3ea119a40c1592979f51819b0bd38d39d/uploads/2026/07/20260702853989357.pdf" target="_blank" rel="noopener">76/2026</a></span></td></tr>
+              <tr><td style="padding:11px 15px;border-bottom:1px solid #e0e0e0;">Round 2 registration and choices</td><td style="padding:11px 15px;border-bottom:1px solid #e0e0e0;"><strong>13 to 16 July. New registration closed on 15 July</strong><br><span style="font-size:0.82rem;color:#666">GGSIPU notice <a href="https://cdnbbsr.s3waas.gov.in/s3ea119a40c1592979f51819b0bd38d39d/uploads/2026/07/202607111540352304.pdf" target="_blank" rel="noopener">90/2026</a>, <a href="https://cdnbbsr.s3waas.gov.in/s3ea119a40c1592979f51819b0bd38d39d/uploads/2026/07/20260715230387130.pdf" target="_blank" rel="noopener">100/2026</a>, <a href="https://cdnbbsr.s3waas.gov.in/s3ea119a40c1592979f51819b0bd38d39d/uploads/2026/07/202607161469594490.pdf" target="_blank" rel="noopener">101/2026</a></span></td></tr>
+              <tr style="background:#f8f9fa;"><td style="padding:11px 15px;border-bottom:1px solid #e0e0e0;">Round 2 result</td><td style="padding:11px 15px;border-bottom:1px solid #e0e0e0;"><strong>17 July</strong><br><span style="font-size:0.82rem;color:#666">GGSIPU notice <a href="https://cdnbbsr.s3waas.gov.in/s3ea119a40c1592979f51819b0bd38d39d/uploads/2026/07/20260717436075304.pdf" target="_blank" rel="noopener">111/2026</a></span></td></tr>
+              <tr><td style="padding:11px 15px;border-bottom:1px solid #e0e0e0;">Round 3 registration and choices</td><td style="padding:11px 15px;border-bottom:1px solid #e0e0e0;"><strong>22 to 23 July. Result due by 24 July, then a sliding round</strong><br><span style="font-size:0.82rem;color:#666">GGSIPU notice <a href="https://cdnbbsr.s3waas.gov.in/s3ea119a40c1592979f51819b0bd38d39d/uploads/2026/07/20260722194972150.pdf" target="_blank" rel="noopener">124/2026</a></span></td></tr>
+              <tr style="background:#f8f9fa;"><td style="padding:11px 15px;border-bottom:1px solid #e0e0e0;">Online spot round</td><td style="padding:11px 15px;border-bottom:1px solid #e0e0e0;"><strong>Registration 4 to 5 August, then a sliding round</strong><br><span style="font-size:0.82rem;color:#666">GGSIPU notice <a href="https://cdnbbsr.s3waas.gov.in/s3ea119a40c1592979f51819b0bd38d39d/uploads/2026/08/202608031041552571.pdf" target="_blank" rel="noopener">145/2026</a></span></td></tr>
+              <tr><td style="padding:11px 15px;border-bottom:1px solid #e0e0e0;">Online spot round 2</td><td style="padding:11px 15px;border-bottom:1px solid #e0e0e0;"><strong>Registration and choices 14 to 18 August</strong><br><span style="font-size:0.82rem;color:#666">GGSIPU notice <a href="https://cdnbbsr.s3waas.gov.in/s3ea119a40c1592979f51819b0bd38d39d/uploads/2026/08/202608141687224035.pdf" target="_blank" rel="noopener">181/2026</a>, <a href="https://cdnbbsr.s3waas.gov.in/s3ea119a40c1592979f51819b0bd38d39d/uploads/2026/08/20260817560435642.pdf" target="_blank" rel="noopener">194/2026</a></span></td></tr>
+              <tr style="background:#f8f9fa;"><td style="padding:11px 15px;border-bottom:1px solid #e0e0e0;">Offline spot round 3, Dwarka campus</td><td style="padding:11px 15px;border-bottom:1px solid #e0e0e0;"><strong>25 August to 1 September, by JEE Main rank, then CUET</strong><br><span style="font-size:0.82rem;color:#666">GGSIPU notice <a href="https://cdnbbsr.s3waas.gov.in/s3ea119a40c1592979f51819b0bd38d39d/uploads/2026/08/202608221428135421.pdf" target="_blank" rel="noopener">22.08.2026</a></span></td></tr>
+              <tr><td style="padding:11px 15px;border-bottom:1px solid #e0e0e0;">Last offline round, Dwarka campus</td><td style="padding:11px 15px;border-bottom:1px solid #e0e0e0;"><strong>14 September</strong><br><span style="font-size:0.82rem;color:#666">GGSIPU notice <a href="https://cdnbbsr.s3waas.gov.in/s3ea119a40c1592979f51819b0bd38d39d/uploads/2026/09/202609131169792341.pdf" target="_blank" rel="noopener">248/2026</a></span></td></tr>
             </tbody>
           </table>
         </div>
-        <p style="font-size:0.82rem;color:#888;margin-top:8px;">* Enrolment start per GGSIPU Notification 26/2026 (03.06.2026) and stated as tentative. Remaining dates are yet to be notified &mdash; check ipu.ac.in for official updates.</p>
+        <p style="font-size:0.82rem;color:#888;margin-top:8px;">These are the dates GGSIPU notified for B.Tech (programme code 131). The 2027 dates may differ.</p>
       </div>
 
       <!-- Step-by-step Process -->
@@ -193,7 +196,7 @@ include __DIR__ . '/include/components/page-hero.php';
 
         <div style="border:1px solid #e5e7eb;border-radius:8px;padding:18px 20px;margin-bottom:12px;">
           <h3 style="color:#1a3a6b;font-size:1rem;font-weight:700;margin-bottom:7px;">How many rounds of counselling does GGSIPU conduct for B.Tech?</h3>
-          <p style="color:#555;font-size:0.93rem;line-height:1.7;margin:0;">GGSIPU typically conducts 3&ndash;4 rounds of B.Tech counselling including a spot round. Candidates must register once and can participate in all rounds using the same registration.</p>
+          <p style="color:#555;font-size:0.93rem;line-height:1.7;margin:0;">In 2026 there were three main online rounds, two online spot rounds and two offline rounds. One application covers the three main rounds. For each spot round you had to register again and pay Rs. 500.</p>
         </div>
 
         <div style="border:1px solid #e5e7eb;border-radius:8px;padding:18px 20px;margin-bottom:12px;">
@@ -257,17 +260,17 @@ include 'include/components/related-pages.php';
 
     <details style="background:#fff;border:1px solid #e5e7eb;border-radius:8px;padding:16px 20px;margin-bottom:12px">
       <summary style="font-weight:600;font-size:17px;color:#0d1b6e;cursor:pointer">When does GGSIPU counselling start in 2026?</summary>
-      <div style="margin-top:12px;line-height:1.7;color:#374151">As per GGSIPU Notification 26/2026 (03.06.2026), enrolment for centralized online B.Tech counselling 2026-27 is likely to begin tentatively from 8 June 2026. The university has stated this date is tentative; confirm on ipu.ac.in. For real-time updates and seat-confirmation assistance, call our 24/7 admission helpline at <a href="tel:+919899991342" style="color:#e65c00;font-weight:600">9899991342</a>.</div>
+      <div style="margin-top:12px;line-height:1.7;color:#374151">B.Tech counselling for 2026-27 started on 10 June 2026, when online enrolment opened. Choice filling opened on 11 June and the Round 1 result came on 2 July. GGSIPU has not published the 2027-28 dates yet. For help, call <a href="tel:+919899991342" style="color:#e65c00;font-weight:600">9899991342</a>.</div>
     </details>
 
     <details style="background:#fff;border:1px solid #e5e7eb;border-radius:8px;padding:16px 20px;margin-bottom:12px">
       <summary style="font-weight:600;font-size:17px;color:#0d1b6e;cursor:pointer">What is the GGSIPU counselling registration date for 2026?</summary>
-      <div style="margin-top:12px;line-height:1.7;color:#374151">GGSIPU counselling enrolment for B.Tech 2026 is scheduled to open tentatively from 8 June 2026 (Notification 26/2026). Candidates register online via the official portal with their JEE Main rank, enrol for counselling, and lock their preferences in choice-filling. Registration close dates are usually extended once — confirm the latest deadline by calling <a href="tel:+919899991342" style="color:#e65c00;font-weight:600">9899991342</a>.</div>
+      <div style="margin-top:12px;line-height:1.7;color:#374151">Round 1 registration for B.Tech ran from 10 to 29 June 2026, after two extensions. New candidates could also register for Round 2 from 13 to 15 July and for Round 3 on 22 and 23 July. The application fee was Rs. 2,500, non-refundable. For help, call <a href="tel:+919899991342" style="color:#e65c00;font-weight:600">9899991342</a>.</div>
     </details>
 
     <details style="background:#fff;border:1px solid #e5e7eb;border-radius:8px;padding:16px 20px;margin-bottom:12px">
       <summary style="font-weight:600;font-size:17px;color:#0d1b6e;cursor:pointer">What is the last date for GGSIPU counselling registration 2026?</summary>
-      <div style="margin-top:12px;line-height:1.7;color:#374151">With enrolment beginning tentatively from 8 June 2026 (Notification 26/2026), the last date for GGSIPU B.Tech counselling registration is yet to be officially notified. Late registration is occasionally permitted with a higher fee, but candidates miss preference-lock if they delay. To avoid missing deadlines, our admission team sends date alerts — call <a href="tel:+919899991342" style="color:#e65c00;font-weight:600">9899991342</a> to register.</div>
+      <div style="margin-top:12px;line-height:1.7;color:#374151">The last date for Round 1 was 29 June 2026. It was first 17 June, then 22 June, then 29 June. Online spot round 2 was the last online round open to new candidates, and its registration closed on 18 August. Do not count on extensions: register in the first few days. For help, call <a href="tel:+919899991342" style="color:#e65c00;font-weight:600">9899991342</a>.</div>
     </details>
 
     <details style="background:#fff;border:1px solid #e5e7eb;border-radius:8px;padding:16px 20px;margin-bottom:12px">
@@ -287,12 +290,12 @@ include 'include/components/related-pages.php';
 
     <details style="background:#fff;border:1px solid #e5e7eb;border-radius:8px;padding:16px 20px;margin-bottom:12px">
       <summary style="font-weight:600;font-size:17px;color:#0d1b6e;cursor:pointer">What is the GGSIPU counselling process for B.Tech?</summary>
-      <div style="margin-top:12px;line-height:1.7;color:#374151">Process in order: (1) JEE Main 2026 result declared. (2) GGSIPU notifies counselling schedule. (3) Online registration opens (7-10 days). (4) Candidates fill choice list + lock. (5) Round 1 allotment based on JEE rank + choice + category. (6) Candidates accept and report to allotted college. (7) Rounds 2 and 3 for vacant seats. (8) Internal sliding round between colleges. Total cycle: ~6-8 weeks from JEE Main result to final classes. Need round-by-round guidance? Call <a href="tel:+919899991342" style="color:#e65c00;font-weight:600">9899991342</a>.</div>
+      <div style="margin-top:12px;line-height:1.7;color:#374151">Process in order: (1) JEE Main 2026 result declared. (2) GGSIPU notifies counselling schedule. (3) Online registration opens (10 to 29 June in 2026). (4) Candidates fill choice list + lock. (5) Round 1 allotment based on JEE rank + choice + category. (6) Candidates accept and report to allotted college. (7) Rounds 2 and 3 for vacant seats. (8) Internal sliding round between colleges. In 2026 the rounds ran from 10 June to 14 September. Need round-by-round guidance? Call <a href="tel:+919899991342" style="color:#e65c00;font-weight:600">9899991342</a>.</div>
     </details>
 
     <details style="background:#fff;border:1px solid #e5e7eb;border-radius:8px;padding:16px 20px;margin-bottom:12px">
       <summary style="font-weight:600;font-size:17px;color:#0d1b6e;cursor:pointer">How many rounds are in GGSIPU counselling 2026?</summary>
-      <div style="margin-top:12px;line-height:1.7;color:#374151">GGSIPU B.Tech counselling 2026 will have 3 main rounds plus one internal sliding round. Round 1 is the largest allotment based on initial choice-fill. Round 2 fills seats vacated by candidates who didn't report. Round 3 is the spot-round for any remaining vacancies. The sliding round lets allotted candidates upgrade to a preferred college if vacancies exist. Counselling closes by mid-September typically. For round-wise seat alerts, call <a href="tel:+919899991342" style="color:#e65c00;font-weight:600">9899991342</a>.</div>
+      <div style="margin-top:12px;line-height:1.7;color:#374151">In 2026, B.Tech had three main online rounds, with a sliding round after Round 3. Two online spot rounds followed in August. An offline spot round ran from 25 August to 1 September, and a last offline round was held on 14 September 2026. For help, call <a href="tel:+919899991342" style="color:#e65c00;font-weight:600">9899991342</a>.</div>
     </details>
 
   </div>
@@ -307,14 +310,14 @@ include 'include/components/related-pages.php';
   "@context": "https://schema.org",
   "@type": "FAQPage",
   "mainEntity": [
-    {"@type":"Question","name":"When does GGSIPU counselling start in 2026?","acceptedAnswer":{"@type":"Answer","text":"As per GGSIPU Notification 26/2026 (03.06.2026), enrolment for centralized online B.Tech counselling 2026-27 is likely to begin tentatively from 8 June 2026. The university has stated this date is tentative; confirm on ipu.ac.in. For real-time updates and seat-confirmation assistance, call our 24/7 admission helpline at 9899991342."}},
-    {"@type":"Question","name":"What is the GGSIPU counselling registration date for 2026?","acceptedAnswer":{"@type":"Answer","text":"GGSIPU counselling enrolment for B.Tech 2026 is scheduled to open tentatively from 8 June 2026 (Notification 26/2026). Candidates register online via the official portal with their JEE Main rank, enrol for counselling, and lock their preferences in choice-filling. Confirm the latest deadline by calling 9899991342."}},
-    {"@type":"Question","name":"What is the last date for GGSIPU counselling registration 2026?","acceptedAnswer":{"@type":"Answer","text":"With enrolment beginning tentatively from 8 June 2026 (Notification 26/2026), the last date for GGSIPU B.Tech counselling registration is yet to be officially notified. Late registration is occasionally permitted with a higher fee, but candidates miss preference-lock if they delay; confirm the deadline on ipu.ac.in or call 9899991342."}},
+    {"@type":"Question","name":"When does GGSIPU counselling start in 2026?","acceptedAnswer":{"@type":"Answer","text":"B.Tech counselling for 2026-27 started on 10 June 2026, when online enrolment opened. Choice filling opened on 11 June and the Round 1 result came on 2 July. GGSIPU has not published the 2027-28 dates yet. For help, call 9899991342."}},
+    {"@type":"Question","name":"What is the GGSIPU counselling registration date for 2026?","acceptedAnswer":{"@type":"Answer","text":"Round 1 registration for B.Tech ran from 10 to 29 June 2026, after two extensions. New candidates could also register for Round 2 from 13 to 15 July and for Round 3 on 22 and 23 July. The application fee was Rs. 2,500, non-refundable. For help, call 9899991342."}},
+    {"@type":"Question","name":"What is the last date for GGSIPU counselling registration 2026?","acceptedAnswer":{"@type":"Answer","text":"The last date for Round 1 was 29 June 2026. It was first 17 June, then 22 June, then 29 June. Online spot round 2 was the last online round open to new candidates, and its registration closed on 18 August. Do not count on extensions: register in the first few days. For help, call 9899991342."}},
     {"@type":"Question","name":"How do I register for GGSIPU B.Tech counselling 2026?","acceptedAnswer":{"@type":"Answer","text":"Visit the official GGSIPU counselling portal, create a candidate login with your JEE Main 2026 application number, enrol for counselling, fill choice list of preferred colleges + branches in priority order, lock choices before the deadline, and download the counselling letter once seat is allotted."}},
     {"@type":"Question","name":"What are the GGSIPU counselling fees in 2026?","acceptedAnswer":{"@type":"Answer","text":"The 2026-27 brochure charges no participation fee for the online rounds. Each spot round costs Rs. 500, non-refundable. After you get a seat, you pay a part academic fee of Rs. 96,000 or Rs. 60,000, depending on the course."}},
     {"@type":"Question","name":"What documents are required for GGSIPU counselling?","acceptedAnswer":{"@type":"Answer","text":"Required documents: JEE Main 2026 admit card and scorecard, Class 10 and 12 mark sheets, Class 12 passing certificate, Aadhaar card, passport-size photo (digital), category certificate (if applicable), Delhi region certificate (for Delhi quota), and a valid email and phone."}},
     {"@type":"Question","name":"What is the GGSIPU counselling process for B.Tech?","acceptedAnswer":{"@type":"Answer","text":"JEE Main 2026 result declared, GGSIPU notifies counselling schedule, online registration opens, candidates fill choice list and lock, Round 1 allotment based on JEE rank and choice and category, candidates accept and report to allotted college, Rounds 2 and 3 for vacant seats, then internal sliding round between colleges."}},
-    {"@type":"Question","name":"How many rounds are in GGSIPU counselling 2026?","acceptedAnswer":{"@type":"Answer","text":"GGSIPU B.Tech counselling 2026 will have 3 main rounds plus one internal sliding round. Round 1 is the largest allotment, Round 2 fills seats vacated by candidates who didn't report, Round 3 is the spot-round, and the sliding round lets allotted candidates upgrade to a preferred college if vacancies exist."}}
+    {"@type":"Question","name":"How many rounds are in GGSIPU counselling 2026?","acceptedAnswer":{"@type":"Answer","text":"In 2026, B.Tech had three main online rounds, with a sliding round after Round 3. Two online spot rounds followed in August. An offline spot round ran from 25 August to 1 September, and a last offline round was held on 14 September 2026. For help, call 9899991342."}}
   ]
 }
 </script>
@@ -344,8 +347,9 @@ include 'include/components/related-pages.php';
   "@context": "https://schema.org",
   "@type": "Event",
   "name": "GGSIPU B.Tech Centralized Online Counselling 2026-27",
-  "description": "Enrolment for GGSIPU centralized online counselling for B.Tech (programme code 131), tentatively from 8 June 2026 per University Notification 26/2026 (03.06.2026).",
-  "startDate": "2026-06-08",
+  "description": "GGSIPU counselling for B.Tech (programme code 131), held from 10 June to 14 September 2026 per University Notifications 34/2026 and 248/2026.",
+  "startDate": "2026-06-10",
+  "endDate": "2026-09-14",
   "eventAttendanceMode": "https://schema.org/OnlineEventAttendanceMode",
   "eventStatus": "https://schema.org/EventScheduled",
   "location": {"@type":"VirtualLocation","url":"https://ipu.ac.in"},

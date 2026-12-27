@@ -202,3 +202,12 @@ def test_college_pages_have_no_percentile_cutoffs():
         t = p.read_text(errors="ignore")
         assert not re.search(r"\d+ ?(-|–|&ndash;|to) ?\d+(th)? percentile", t), p.name
         assert "'round1' =>" not in t and "top 5 BBA colleges" not in t, p.name
+
+
+def test_btech_counselling_dates_are_the_official_2026_ones():
+    import pathlib
+    t = (pathlib.Path(__file__).resolve().parents[1] / "website_download" / "GGSIPU-counselling-for-B-Tech-admission.php").read_text()
+    for old in ("8 June", "likely to begin", "To be notified", "yet to be", "2026-06-08", "6-8 weeks"):
+        assert old not in t, old
+    for new in ("10 to 29 June", "2 July", "17 July", "14 September", "2027-28 dates yet"):
+        assert new in t, new
