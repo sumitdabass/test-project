@@ -33,7 +33,7 @@ def test_top_pages_no_longer_show_btech_fee_as_mba_fee_or_stale_fee():
     mba = read("top-mba-colleges-ipu")
     assert "Rs 1,55,700" not in mba and "1.74-2.04" not in mba  # B.Tech figure was wrongly used for MAIT's MBA
     top = read("top-ipu-colleges")
-    assert "Rs 1,55,700" not in top and "Rs 1,65,770 (yr 1)" in top and "1.60-1.66" in top
+    assert "Rs 1,55,700" not in top and "Rs 1,65,770 (2026-27)" in top and "1.60-1.66" not in top
     assert "~₹1.55L/yr" not in read("b-tech-colleges-under-IP-university")
 
 
@@ -81,3 +81,11 @@ def test_top_mba_lists_only_colleges_with_an_official_mba():
     mba = read("top-mba-colleges-ipu")
     assert "HMR" not in mba and 'id="iitm"' in mba and "not an official ranking" in mba
     assert "based on placements" not in mba
+
+
+def test_top_ipu_colleges_uses_published_figures():
+    import re
+    top = read("top-ipu-colleges")
+    assert not re.search(r"\d ?LPA", top) and "lowest fees" not in top and "percentile" not in top
+    for x in ("6.69 lakh", "usictPlaceReport202425.pdf", "7.1 lakh", "60,416", "Rs 1,23,600", "not an official ranking"):
+        assert x in top, x

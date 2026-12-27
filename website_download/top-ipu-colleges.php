@@ -24,11 +24,11 @@
   "@context": "https://schema.org",
   "@type": "Article",
   "headline": "Top 10 IPU Colleges 2026 – Best GGSIPU Affiliated Colleges Ranking",
-  "description": "Comprehensive ranking of the top 10 IPU (GGSIPU) affiliated colleges across all programmes including B.Tech, BBA, BCA, Law, MBA, MCA and BJMC. Compare VIPS, MAIT, USICT, MAIMS, MSIT, BPIT, BVP, MSI, JIMS and Tecnia by fees, placements, seats and cutoffs.",
+  "description": "Comprehensive ranking of the top 10 IPU (GGSIPU) affiliated colleges across all programmes including B.Tech, BBA, BCA, Law, MBA, MCA and BJMC. Compare VIPS, MAIT, USICT, MAIMS, MSIT, BPIT, BVP, MSI, JIMS and Tecnia by fees, seats and cutoffs.",
   "author": {"@type": "Organization", "name": "IPU Admission Guide"},
   "publisher": {"@type": "Organization", "name": "IPU Admission Guide", "url": "https://ipu.co.in"},
   "datePublished": "2026-04-07",
-  "dateModified": "2026-04-07",
+  "dateModified": "2026-12-27",
   "mainEntityOfPage": {"@type": "WebPage", "@id": "https://ipu.co.in/top-ipu-colleges.php"}
 }
 </script>
@@ -51,7 +51,7 @@
         "name": "VIPS - Vivekananda Institute of Professional Studies",
         "url": "https://ipu.co.in/vips-pitampura.php",
         "address": {"@type": "PostalAddress", "addressLocality": "Pitampura", "addressRegion": "Delhi", "addressCountry": "IN"},
-        "description": "Most diverse IPU college offering B.Tech, BBA, BCA, B.Com, Law, BJMC, BA Eco, BA Eng, MBA, MCA, LLM with 3000+ seats."
+        "description": "Most diverse IPU college offering B.Tech, BBA, BCA, B.Com, Law, BJMC, BA Eco, BA Eng, MCA, LLM with 3000+ seats."
       }
     },
     {
@@ -62,7 +62,7 @@
         "name": "MAIT - Maharaja Agrasen Institute of Technology",
         "url": "https://ipu.co.in/mait-admission.php",
         "address": {"@type": "PostalAddress", "addressLocality": "Rohini", "addressRegion": "Delhi", "addressCountry": "IN"},
-        "description": "Top engineering college under IPU offering B.Tech in CSE, IT, ECE, EEE, AIML with placements of 7-15 LPA."
+        "description": "Top engineering college under IPU offering B.Tech in CSE, IT, ECE, EEE, AIML, plus BBA and MBA."
       }
     },
     {
@@ -73,7 +73,7 @@
         "name": "USICT - University School of Information, Communication & Technology",
         "url": "https://ipu.co.in/usict-admission.php",
         "address": {"@type": "PostalAddress", "addressLocality": "Dwarka", "addressRegion": "Delhi", "addressCountry": "IN"},
-        "description": "Government school of GGSIPU offering B.Tech, M.Tech and MCA with placements of 10-25 LPA — the most prestigious IPU college."
+        "description": "GGSIPU's own engineering school, offering B.Tech, M.Tech and MCA."
       }
     },
     {
@@ -84,7 +84,7 @@
         "name": "MAIMS - Maharaja Agrasen Institute of Management Studies",
         "url": "https://ipu.co.in/maims-rohini.php",
         "address": {"@type": "PostalAddress", "addressLocality": "Rohini", "addressRegion": "Delhi", "addressCountry": "IN"},
-        "description": "Leading IPU college offering BBA, BCA, B.Com, BA Eco, Law, LLM and MBA with 1500+ seats."
+        "description": "Leading IPU college offering BBA, BCA, B.Com, BJMC, BA Eco, Law and LLM with 1,350 seats."
       }
     },
     {
@@ -95,7 +95,7 @@
         "name": "MSIT - Maharaja Surajmal Institute of Technology",
         "url": "https://ipu.co.in/msit-admission.php",
         "address": {"@type": "PostalAddress", "addressLocality": "Janakpuri", "addressRegion": "Delhi", "addressCountry": "IN"},
-        "description": "Top engineering college in Janakpuri offering B.Tech in IT, CSE, ECE, EEE with placements of 6-12 LPA."
+        "description": "Top engineering college in Janakpuri offering B.Tech in IT, CSE, ECE, EEE."
       }
     },
     {
@@ -117,7 +117,7 @@
         "name": "BVP - Bharati Vidyapeeth College of Engineering",
         "url": "https://ipu.co.in/BVP.php",
         "address": {"@type": "PostalAddress", "addressLocality": "Paschim Vihar", "addressRegion": "Delhi", "addressCountry": "IN"},
-        "description": "Leading engineering college offering B.Tech in CSE, ECE, IT, ICE, EEE, AIML along with MCA."
+        "description": "Leading engineering college offering B.Tech in CSE, IT, ECE, EEE, AI and ML, AI and Data Science."
       }
     },
     {
@@ -128,7 +128,7 @@
         "name": "MSI - Maharaja Surajmal Institute",
         "url": "https://ipu.co.in/msi-janakpuri.php",
         "address": {"@type": "PostalAddress", "addressLocality": "Janakpuri", "addressRegion": "Delhi", "addressCountry": "IN"},
-        "description": "Popular IPU college offering BBA, BCA, B.Com, Law and B.Ed with 1500+ seats."
+        "description": "Popular IPU college offering BBA, BCA, B.Com, MBA, Law and B.Ed."
       }
     },
     {
@@ -139,7 +139,7 @@
         "name": "JIMS Rohini - Jagan Institute of Management Studies",
         "url": "https://ipu.co.in/jims-rohini.php",
         "address": {"@type": "PostalAddress", "addressLocality": "Rohini", "addressRegion": "Delhi", "addressCountry": "IN"},
-        "description": "Reputed IPU college offering BBA, BCA, B.Com, MCA and MBA with strong placements."
+        "description": "Reputed IPU college offering BBA, BCA, BA Economics and MCA."
       }
     },
     {
@@ -171,7 +171,7 @@ include 'include/components/breadcrumb-schema.php';
 .college-block{background:#fff;border:1px solid #e2e8f0;border-radius:10px;padding:22px;margin-bottom:20px;box-shadow:0 2px 6px rgba(13,27,110,.05)}
 .college-block h3{display:flex;align-items:center;color:#0d1b6e;font-size:19px;margin-bottom:10px}
 .college-block p{font-size:14px;line-height:1.7;color:#4a5568;margin-bottom:6px}
-.ipu-table{width:100%;border-collapse:collapse;margin:16px 0;min-width:820px;font-size:14px}
+.ipu-table{width:100%;border-collapse:collapse;margin:16px 0;font-size:14px}
 .ipu-table th{background:#0d1b6e;color:#fff;padding:12px 10px;text-align:left;font-weight:700}
 .ipu-table td{padding:11px 10px;border-bottom:1px solid #e2e8f0;color:#334155}
 .ipu-table tr:nth-child(even){background:#f8faff}
@@ -208,14 +208,14 @@ include 'include/components/hero-banner.php';
   <!-- AI Summary -->
   <section id="ai-summary" class="ai-summary-box">
     <p class="label">AI Summary</p>
-    <p class="body">The top 10 best IPU (GGSIPU) colleges in 2026 across all programmes are ranked as: <strong>VIPS Pitampura, MAIT Rohini, USICT Dwarka, MAIMS, MSIT Janakpuri, BPIT, BVP Paschim Vihar, MSI, JIMS Rohini</strong> and <strong>Tecnia Institute</strong>. VIPS leads for diversity (11+ programmes, 3000+ seats), MAIT for engineering and USICT for prestige and placements (10-25 LPA). Fees range from Rs 1.20-1.80 lakh/year across all programmes. Call <a href="tel:+919899991342">9899991342</a> for free college selection guidance.</p>
+    <p class="body">The top 10 best IPU (GGSIPU) colleges in 2026 across all programmes are ranked as: <strong>VIPS Pitampura, MAIT Rohini, USICT Dwarka, MAIMS, MSIT Janakpuri, BPIT, BVP Paschim Vihar, MSI, JIMS Rohini</strong> and <strong>Tecnia Institute</strong>. VIPS leads for diversity (11+ programmes, 3000+ seats), MAIT for engineering and USICT, the university's own engineering school, for B.Tech cutoffs. Yearly tuition runs from about Rs 80,500 for B.Com to Rs 1,88,700 for MBA or MCA at these affiliated colleges (2025-26 fee order). Call <a href="tel:+919899991342">9899991342</a> for free college selection guidance.</p>
   </section>
 
-  <?php $last_updated = '2026-04-07'; include 'include/components/last-updated.php'; ?>
+  <?php $last_updated = '2026-12-27'; include 'include/components/last-updated.php'; ?>
 
   <h2 style="color:#0d1b6e;font-size:32px;margin-bottom:16px">Top 10 IPU Colleges 2026 – Overall Ranking</h2>
 
-  <p style="font-size:16px;line-height:1.8;color:#334155">Guru Gobind Singh Indraprastha University (GGSIPU) has <strong>110+ affiliated colleges</strong> in Delhi-NCR offering programmes across engineering, management, law, computer applications, commerce, journalism and more. Choosing the best college depends on your target programme, location preference, budget and placement expectations. This comprehensive guide ranks the <strong>top 10 best IPU colleges overall for 2026</strong> based on placements, student strength, programme diversity, infrastructure and reputation. Call <a href="tel:+919899991342" style="color:#0d1b6e;font-weight:700">9899991342</a> for free college selection guidance tailored to your profile.</p>
+  <p style="font-size:16px;line-height:1.8;color:#334155">Guru Gobind Singh Indraprastha University (GGSIPU) has <strong>110+ affiliated colleges</strong> in Delhi-NCR offering programmes across engineering, management, law, computer applications, commerce, journalism and more. Choosing the best college depends on your target programme, location preference, budget and placement expectations. This comprehensive guide ranks the <strong>top 10 best IPU colleges overall for 2026</strong> in an order that is our own suggestion, not an official ranking. Use the official tuition, seats and closing ranks to compare them for your course. Call <a href="tel:+919899991342" style="color:#0d1b6e;font-weight:700">9899991342</a> for free college selection guidance tailored to your profile.</p>
 
   <h2 class="section-h2">Top 10 IPU Colleges 2026 – Overall Comparison Table</h2>
   <div style="overflow-x:auto">
@@ -226,60 +226,61 @@ include 'include/components/hero-banner.php';
         <th>College</th>
         <th>Location</th>
         <th>Key Programmes</th>
-        <th>Fees/Year</th>
-        <th>Avg Placement</th>
+        <th>Tuition a year</th>
       </tr>
     </thead>
     <tbody>
-      <tr><td><strong>1</strong></td><td><a href="#vips" style="color:#0d1b6e;font-weight:700">VIPS</a></td><td>Pitampura</td><td>All (11+)</td><td>Rs 1.55-1.80L</td><td>5-15 LPA</td></tr>
-      <tr><td><strong>2</strong></td><td><a href="#mait" style="color:#0d1b6e;font-weight:700">MAIT</a></td><td>Rohini</td><td>B.Tech, BBA, BJMC, MBA</td><td>Rs 1.60-1.66L (yr 1)</td><td>7-15 LPA</td></tr>
-      <tr><td><strong>3</strong></td><td><a href="#usict" style="color:#0d1b6e;font-weight:700">USICT</a></td><td>Dwarka</td><td>B.Tech, M.Tech, MCA</td><td>Rs 1,69,400</td><td>10-25 LPA</td></tr>
-      <tr><td><strong>4</strong></td><td><a href="#maims" style="color:#0d1b6e;font-weight:700">MAIMS</a></td><td>Rohini</td><td>BBA, BCA, B.Com, Law</td><td>Rs 1,20,000</td><td>5-12 LPA</td></tr>
-      <tr><td><strong>5</strong></td><td><a href="#msit" style="color:#0d1b6e;font-weight:700">MSIT</a></td><td>Janakpuri</td><td>B.Tech (IT/CSE/ECE/EEE)</td><td>Rs 1.60-1.66L (yr 1)</td><td>6-12 LPA</td></tr>
-      <tr><td><strong>6</strong></td><td><a href="#bpit" style="color:#0d1b6e;font-weight:700">BPIT</a></td><td>Rohini</td><td>B.Tech, BBA, MBA</td><td>Rs 1,65,770 (yr 1)</td><td>6-11 LPA</td></tr>
-      <tr><td><strong>7</strong></td><td><a href="#bvp" style="color:#0d1b6e;font-weight:700">BVP</a></td><td>Paschim Vihar</td><td>B.Tech, MCA</td><td>Rs 1,65,770 (yr 1)</td><td>6-12 LPA</td></tr>
-      <tr><td><strong>8</strong></td><td><a href="#msi" style="color:#0d1b6e;font-weight:700">MSI</a></td><td>Janakpuri</td><td>BBA, BCA, B.Com, Law, B.Ed</td><td>Rs 1,20,000</td><td>4-9 LPA</td></tr>
-      <tr><td><strong>9</strong></td><td><a href="#jims" style="color:#0d1b6e;font-weight:700">JIMS Rohini</a></td><td>Rohini</td><td>BBA, BCA, B.Com, MCA, PGDM</td><td>Rs 1.45-1.60L</td><td>5-12 LPA</td></tr>
-      <tr><td><strong>10</strong></td><td><a href="#tecnia" style="color:#0d1b6e;font-weight:700">Tecnia</a></td><td>Rohini</td><td>BBA, BCA, B.Com, BJMC, MCA</td><td>Rs 1,20,000</td><td>4-8 LPA</td></tr>
+      <tr><td><strong>1</strong></td><td><a href="#vips" style="color:#0d1b6e;font-weight:700">VIPS</a></td><td>Pitampura</td><td>All (11+)</td><td>Rs 1,09,800-1,88,700 (B.Tech 1,53,500)</td></tr>
+      <tr><td><strong>2</strong></td><td><a href="#mait" style="color:#0d1b6e;font-weight:700">MAIT</a></td><td>Rohini</td><td>B.Tech, BBA, MBA</td><td>Rs 1,15,300-1,88,700 (B.Tech 1,53,500)</td></tr>
+      <tr><td><strong>3</strong></td><td><a href="#usict" style="color:#0d1b6e;font-weight:700">USICT</a></td><td>Dwarka</td><td>B.Tech, M.Tech, MCA</td><td>B.Tech Rs 1,69,400 (2026-27)</td></tr>
+      <tr><td><strong>4</strong></td><td><a href="#maims" style="color:#0d1b6e;font-weight:700">MAIMS</a></td><td>Rohini</td><td>BBA, BCA, B.Com, Law</td><td>Rs 1,07,800-1,15,000</td></tr>
+      <tr><td><strong>5</strong></td><td><a href="#msit" style="color:#0d1b6e;font-weight:700">MSIT</a></td><td>Janakpuri</td><td>B.Tech (IT/CSE/ECE/EEE)</td><td>B.Tech Rs 1,23,600</td></tr>
+      <tr><td><strong>6</strong></td><td><a href="#bpit" style="color:#0d1b6e;font-weight:700">BPIT</a></td><td>Rohini</td><td>B.Tech, BBA, MBA</td><td>B.Tech Rs 1,65,770 (2026-27)</td></tr>
+      <tr><td><strong>7</strong></td><td><a href="#bvp" style="color:#0d1b6e;font-weight:700">BVP</a></td><td>Paschim Vihar</td><td>B.Tech</td><td>B.Tech Rs 1,65,770 (2026-27)</td></tr>
+      <tr><td><strong>8</strong></td><td><a href="#msi" style="color:#0d1b6e;font-weight:700">MSI</a></td><td>Janakpuri</td><td>BBA, BCA, B.Com, MBA, Law, B.Ed</td><td>Rs 80,500-1,37,500</td></tr>
+      <tr><td><strong>9</strong></td><td><a href="#jims" style="color:#0d1b6e;font-weight:700">JIMS Rohini</a></td><td>Rohini</td><td>BBA, BCA, BA Economics, MCA, PGDM</td><td>Rs 1,07,800-1,85,200</td></tr>
+      <tr><td><strong>10</strong></td><td><a href="#tecnia" style="color:#0d1b6e;font-weight:700">Tecnia</a></td><td>Rohini</td><td>BBA, BCA, B.Com, BJMC, MBA, MCA</td><td>Rs 82,900-1,41,100</td></tr>
     </tbody>
   </table>
   </div>
+  <p><strong>Fees:</strong> tuition is from the <a href="https://www.ipu.ac.in/Pubinfo2025/nt230725519%20(2).pdf" target="_blank" rel="noopener">6th SFRC order, Delhi Gazette 14.07.2025</a>, for 2025-26, unless the row says 2026-27. University charges are extra, about Rs 24,500 a year at affiliated colleges, and tuition rises each year. See the <a href="/ipu-fees-structure.php">IPU fee structure</a> for every course.</p>
+  <p><strong>Average package:</strong> we found a figure with a year for three of these colleges: MSIT Rs 7.1 lakh in 2025 (<a href="https://msit.in/placements" target="_blank" rel="noopener">college page</a>), BPIT Rs 7.7 lakh for CSE only in 2026 (<a href="https://bpitindia.ac.in/placement-record/" target="_blank" rel="noopener">college page</a>) and USICT Rs 6.69 lakh in 2025, with placements still in progress (<a href="https://ipu.ac.in/usict/usictPlaceReport202425.pdf" target="_blank" rel="noopener">university report</a>). They cover different years and branches, so do not rank colleges on them alone.</p>
 
   <h2 class="section-h2">Individual College Rankings – Top 10 IPU Colleges</h2>
 
   <div class="college-block" id="vips">
     <h3><span class="rank-badge">1</span>VIPS – Vivekananda Institute of Professional Studies</h3>
     <p><strong>Location:</strong> AU Block, Pitampura, Delhi &nbsp;|&nbsp; <strong>Type:</strong> Private, IPU-affiliated</p>
-    <p><strong>Programmes:</strong> B.Tech, BBA, BCA, B.Com, BA LLB, BBA LLB, LLB 3yr, BJMC, BA Economics, BA English, MBA, MCA, LLM &nbsp;|&nbsp; <strong>Seats:</strong> 3000+ &nbsp;|&nbsp; <strong>Fees:</strong> Rs 1,55,000-1,80,000/year &nbsp;|&nbsp; <strong>Placements:</strong> 5-15 LPA</p>
-    <p>VIPS Pitampura is the <strong>most diverse IPU college</strong> offering 11+ programmes and is widely considered the best overall affiliated college. With 3000+ seats, modern campus, active moot court society, MBA programme and the largest law school in IPU, VIPS is a complete one-stop academic destination. Known for disciplined environment, strong faculty, active student clubs and good industry connections.</p>
+    <p><strong>Programmes:</strong> B.Tech, BBA, BCA, B.Com, BA LLB, BBA LLB, LLB 3yr, BJMC, BA Economics, BA English, MCA, LLM &nbsp;|&nbsp; <strong>Seats:</strong> 3000+ &nbsp;|&nbsp; <strong>Fees:</strong> Rs 1,09,800 to Rs 1,17,200 for undergraduate courses, Rs 1,53,500 for B.Tech and Rs 1,88,700 for MCA a year, 2025-26 fee order</p>
+    <p>VIPS Pitampura is the <strong>most diverse IPU college</strong> offering 11+ programmes and is widely considered the best overall affiliated college. With 3000+ seats, modern campus, active moot court society and the largest law school in IPU, VIPS is a complete one-stop academic destination. Known for disciplined environment, strong faculty, active student clubs and good industry connections.</p>
   </div>
 
   <div class="college-block" id="mait">
     <h3><span class="rank-badge">2</span>MAIT – Maharaja Agrasen Institute of Technology</h3>
     <p><strong>Location:</strong> Sector 22, Rohini, Delhi &nbsp;|&nbsp; <strong>Top engineering college under IPU</strong></p>
-    <p><strong>Programmes:</strong> B.Tech (CSE, IT, ECE, EEE, AIML), BBA, BJMC, MBA &nbsp;|&nbsp; <strong>Seats:</strong> 1200+ &nbsp;|&nbsp; <strong>Fees:</strong> Rs 1.60-1.66 lakh (year 1, 2026-27) &nbsp;|&nbsp; <strong>Placements:</strong> 7-15 LPA</p>
-    <p>MAIT is consistently the <strong>best affiliated engineering college under IPU</strong>. Known for its strong coding culture, active hackathons, alumni network at top tech companies and placement record of 7-15 LPA. MAIT's CSE and IT branches are among the most sought-after in IPU. Top recruiters include TCS, Wipro, Infosys, HCL, Accenture and leading startups.</p>
+    <p><strong>Programmes:</strong> B.Tech (CSE, IT, ECE, EEE, AIML), BBA, MBA &nbsp;|&nbsp; <strong>Seats:</strong> 1,740 &nbsp;|&nbsp; <strong>Fees:</strong> Rs 1,53,500 for B.Tech, Rs 1,15,300 for BBA and Rs 1,88,700 for MBA a year, 2025-26 fee order</p>
+    <p>MAIT is consistently the <strong>best affiliated engineering college under IPU</strong>. Known for its strong coding culture, active hackathons and alumni network at top tech companies. MAIT's CSE and IT branches are among the most sought-after in IPU. Top recruiters include TCS, Wipro, Infosys, HCL, Accenture and leading startups.</p>
   </div>
 
   <div class="college-block" id="usict">
     <h3><span class="rank-badge">3</span>USICT – University School of Info & Comm Tech</h3>
     <p><strong>Location:</strong> Sector 16C, Dwarka &nbsp;|&nbsp; <strong>Type:</strong> Government — Constituent School of GGSIPU</p>
-    <p><strong>Programmes:</strong> B.Tech (CSE, IT, ECE, AI, DS), M.Tech, MCA &nbsp;|&nbsp; <strong>Fees:</strong> Rs 1,69,400/year &nbsp;|&nbsp; <strong>Placements:</strong> 10-25 LPA</p>
-    <p>USICT is the <strong>most prestigious IPU college</strong> and the university's own engineering school. Located on the Dwarka campus, it has the highest cutoffs among IPU engineering colleges and the best placement record (10-25 LPA average). USICT B.Tech is the first choice for students scoring 88+ percentile in JEE Main. Government status, world-class faculty and industry connections make it a top-tier choice.</p>
+    <p><strong>Programmes:</strong> B.Tech (CSE, IT, ECE, AI, DS), M.Tech, MCA &nbsp;|&nbsp; <strong>Fees:</strong> Rs 1,69,400 tuition in year 1 of B.Tech, Rs 2,04,900 with all charges (2026-27)</p>
+    <p>USICT is the <strong>most prestigious IPU college</strong> and the university's own engineering school. Located on the Dwarka campus, it has the toughest B.Tech cutoff on this page: CSE closed at JEE Main rank 60,416 for Delhi general candidates in round 3 of 2026, against 97,331 at MAIT. The university reports an average package of Rs 6.69 lakh and a highest of Rs 27 lakh for 2025, with placements still in progress when it was published. Government status, world-class faculty and industry connections make it a top-tier choice.</p>
   </div>
 
   <div class="college-block" id="maims">
     <h3><span class="rank-badge">4</span>MAIMS – Maharaja Agrasen Institute of Management Studies</h3>
-    <p><strong>Location:</strong> Sector 22, Rohini, Delhi &nbsp;|&nbsp; <strong>Seats:</strong> 1500+</p>
-    <p><strong>Programmes:</strong> BBA, BCA, B.Com, BA Economics, BA LLB, BBA LLB, LLM &nbsp;|&nbsp; <strong>Fees:</strong> Rs 1,20,000/year &nbsp;|&nbsp; <strong>Placements:</strong> 5-12 LPA</p>
-    <p>MAIMS is part of the Maharaja Agrasen Group and shares campus facilities with MAIT. It is the best non-engineering IPU college offering BBA, BCA and Law at affordable fees. Strong placement cell, experienced faculty and excellent industry connections across BFSI, consulting and IT.</p>
+    <p><strong>Location:</strong> Sector 22, Rohini, Delhi &nbsp;|&nbsp; <strong>Seats:</strong> 1,350</p>
+    <p><strong>Programmes:</strong> BBA, BCA, B.Com, BJMC, BA Economics, BA LLB, BBA LLB, LLM &nbsp;|&nbsp; <strong>Fees:</strong> Rs 1,07,800 to Rs 1,15,000 a year, 2025-26 fee order</p>
+    <p>MAIMS is part of the Maharaja Agrasen Group and shares campus facilities with MAIT. It is the best non-engineering IPU college offering BBA, BCA and Law. Strong placement cell, experienced faculty and excellent industry connections across BFSI, consulting and IT.</p>
   </div>
 
   <div class="college-block" id="msit">
     <h3><span class="rank-badge">5</span>MSIT – Maharaja Surajmal Institute of Technology</h3>
-    <p><strong>Location:</strong> C-4, Janakpuri, Delhi &nbsp;|&nbsp; <strong>Seats:</strong> 900+</p>
-    <p><strong>Programmes:</strong> B.Tech (IT, CSE, ECE, EEE) &nbsp;|&nbsp; <strong>Fees:</strong> Rs 1.60-1.66 lakh (year 1, 2026-27) &nbsp;|&nbsp; <strong>Placements:</strong> 6-12 LPA</p>
-    <p>MSIT is one of the top engineering colleges under IPU based in West Delhi. Known for its experienced faculty, consistent placement performance and strong CSE/IT branches. The Janakpuri location offers excellent metro connectivity and a vibrant campus life.</p>
+    <p><strong>Location:</strong> C-4, Janakpuri, Delhi &nbsp;|&nbsp; <strong>Seats:</strong> 780</p>
+    <p><strong>Programmes:</strong> B.Tech (IT, CSE, ECE, EEE) &nbsp;|&nbsp; <strong>Fees:</strong> Rs 1,23,600 a year, 2025-26 fee order</p>
+    <p>MSIT is one of the top engineering colleges under IPU based in West Delhi. Known for its experienced faculty and strong CSE/IT branches. The college reports an average package of Rs 7.1 lakh for 2025. The Janakpuri location offers excellent metro connectivity and a vibrant campus life.</p>
   </div>
 
   <div class="mid-cta">
@@ -288,36 +289,36 @@ include 'include/components/hero-banner.php';
 
   <div class="college-block" id="bpit">
     <h3><span class="rank-badge">6</span>BPIT – Bhagwan Parshuram Institute of Technology</h3>
-    <p><strong>Location:</strong> PSP Area, Sector 17, Rohini, Delhi &nbsp;|&nbsp; <strong>Seats:</strong> 800+</p>
-    <p><strong>Programmes:</strong> B.Tech (ECE, CSE, IT, EEE), BBA, MBA &nbsp;|&nbsp; <strong>Fees:</strong> Rs 1,65,770 (year 1, 2026-27) &nbsp;|&nbsp; <strong>Placements:</strong> 6-11 LPA</p>
-    <p>BPIT is a reputed IPU engineering college in Rohini offering a wide range of branches. Strong focus on industry collaborations, active placement cell, and good ECE/CSE programme quality. Also popular for BBA and MBA programmes.</p>
+    <p><strong>Location:</strong> PSP Area, Sector 17, Rohini, Delhi &nbsp;|&nbsp; <strong>Seats:</strong> 840</p>
+    <p><strong>Programmes:</strong> B.Tech (ECE, CSE, IT, EEE), BBA, MBA &nbsp;|&nbsp; <strong>Fees:</strong> Rs 1,65,770 for B.Tech, Rs 1,24,520 for BBA and Rs 2,03,720 for MBA (year 1 tuition, 2026-27)</p>
+    <p>BPIT is a reputed IPU engineering college in Rohini offering a wide range of branches. Strong focus on industry collaborations, active placement cell, and good ECE/CSE programme quality. Also popular for BBA and MBA programmes. The college reports an average package of Rs 7.7 lakh for CSE in 2026.</p>
   </div>
 
   <div class="college-block" id="bvp">
     <h3><span class="rank-badge">7</span>BVP – Bharati Vidyapeeth College of Engineering</h3>
-    <p><strong>Location:</strong> A-4, Paschim Vihar, Delhi &nbsp;|&nbsp; <strong>Seats:</strong> 800+</p>
-    <p><strong>Programmes:</strong> B.Tech (CSE, ECE, IT, ICE, EEE, AIML), MCA &nbsp;|&nbsp; <strong>Fees:</strong> Rs 1,65,770 (year 1, 2026-27) &nbsp;|&nbsp; <strong>Placements:</strong> 6-12 LPA</p>
+    <p><strong>Location:</strong> A-4, Paschim Vihar, Delhi &nbsp;|&nbsp; <strong>Seats:</strong> 960</p>
+    <p><strong>Programmes:</strong> B.Tech (CSE, IT, ECE, EEE, AI and ML, AI and Data Science, Computer Science and Business Systems) &nbsp;|&nbsp; <strong>Fees:</strong> Rs 1,65,770 tuition (year 1, 2026-27)</p>
     <p>Bharati Vidyapeeth's College of Engineering (BVCOE) is well-known for its engineering programmes with good CSE/ECE/IT placements. The college has a green campus, quality faculty and an active placement cell attracting top IT and core companies.</p>
   </div>
 
   <div class="college-block" id="msi">
     <h3><span class="rank-badge">8</span>MSI – Maharaja Surajmal Institute</h3>
-    <p><strong>Location:</strong> C-4, Janakpuri, Delhi &nbsp;|&nbsp; <strong>Seats:</strong> 1500+</p>
-    <p><strong>Programmes:</strong> BBA, BCA, B.Com, BA LLB, B.Ed &nbsp;|&nbsp; <strong>Fees:</strong> Rs 1,20,000/year &nbsp;|&nbsp; <strong>Placements:</strong> 4-9 LPA</p>
+    <p><strong>Location:</strong> C-4, Janakpuri, Delhi &nbsp;|&nbsp; <strong>Seats:</strong> 1,080, plus B.Ed</p>
+    <p><strong>Programmes:</strong> BBA, BCA, B.Com, MBA, BA LLB, BBA LLB, B.Ed &nbsp;|&nbsp; <strong>Fees:</strong> Rs 80,500 to Rs 92,000 for undergraduate courses and Rs 1,37,500 for MBA a year, 2025-26 fee order</p>
     <p>MSI Janakpuri is the non-engineering sister college of MSIT and is popular for BBA, BCA and B.Com programmes. Known for affordable fees, disciplined environment and strong academic results. Also one of the few IPU colleges offering B.Ed.</p>
   </div>
 
   <div class="college-block" id="jims">
     <h3><span class="rank-badge">9</span>JIMS Rohini – Jagan Institute of Management Studies</h3>
-    <p><strong>Location:</strong> Sector 5, Rohini, Delhi &nbsp;|&nbsp; <strong>Seats:</strong> 600+</p>
-    <p><strong>Programmes:</strong> BBA, BCA, B.Com, MCA, PGDM &nbsp;|&nbsp; <strong>Fees:</strong> Rs 1,45,000-1,60,000/year &nbsp;|&nbsp; <strong>Placements:</strong> 5-12 LPA</p>
-    <p>JIMS Rohini is one of the most established non-engineering IPU colleges with strong placements in the BFSI and consulting sectors. For management it offers a PGDM, not an IPU MBA. Top recruiters include Deloitte, KPMG and HDFC Bank. Active industry interaction through guest lectures, conclaves and case-study sessions.</p>
+    <p><strong>Location:</strong> Sector 5, Rohini, Delhi &nbsp;|&nbsp; <strong>Seats:</strong> 540</p>
+    <p><strong>Programmes:</strong> BBA, BCA, BA Economics, MCA, PGDM &nbsp;|&nbsp; <strong>Fees:</strong> Rs 1,07,800 to Rs 1,13,200 for undergraduate courses and Rs 1,85,200 for MCA a year, 2025-26 fee order</p>
+    <p>JIMS Rohini is one of the most established non-engineering IPU colleges. For management it offers a PGDM, not an IPU MBA. Top recruiters include Deloitte, KPMG and HDFC Bank. Active industry interaction through guest lectures, conclaves and case-study sessions.</p>
   </div>
 
   <div class="college-block" id="tecnia">
     <h3><span class="rank-badge">10</span>Tecnia Institute of Advanced Studies</h3>
-    <p><strong>Location:</strong> Madhuban Chowk, Rohini, Delhi &nbsp;|&nbsp; <strong>Seats:</strong> 900+</p>
-    <p><strong>Programmes:</strong> BBA, BCA, B.Com, BJMC, MCA &nbsp;|&nbsp; <strong>Fees:</strong> Rs 1,20,000/year &nbsp;|&nbsp; <strong>Placements:</strong> 4-8 LPA</p>
+    <p><strong>Location:</strong> Madhuban Chowk, Rohini, Delhi &nbsp;|&nbsp; <strong>Seats:</strong> 780</p>
+    <p><strong>Programmes:</strong> BBA, BCA, B.Com, BJMC, MBA, MCA &nbsp;|&nbsp; <strong>Fees:</strong> Rs 82,900 to Rs 88,400 for BBA, BCA and BJMC, Rs 1,37,500 for MBA and Rs 1,41,100 for MCA a year, 2025-26 fee order</p>
     <p>Tecnia Institute is a well-established non-engineering IPU college offering diverse programmes at affordable fees. Known for its BJMC programme, active media lab, and focus on holistic development through soft skills training and industry exposure.</p>
   </div>
 
@@ -347,13 +348,13 @@ include 'include/components/hero-banner.php';
     </div>
     <div class="category-card">
       <h4>Best for Journalism (BJMC)</h4>
-      <p>VIPS &rarr; MAIT &rarr; BVIMR &rarr; MAIMS &rarr; DME</p>
+      <p>VIPS &rarr; MAIMS &rarr; DME</p>
     </div>
   </div>
 
   <h2 class="section-h2">Why Choose IPU for Higher Education in 2026?</h2>
   <ul style="font-size:15px;line-height:1.9;color:#334155;padding-left:22px">
-    <li><strong>Affordable fees:</strong> Rs 1.20-1.80 lakh/year across all programmes — far lower than private universities.</li>
+    <li><strong>Regulated fees:</strong> a Delhi government order fixes the yearly tuition of every affiliated college in Delhi, course by course.</li>
     <li><strong>110+ affiliated colleges:</strong> Widest choice across Delhi-NCR for engineering, management, law and more.</li>
     <li><strong>Government backing:</strong> Constituent schools like USICT, USMS and USLLS offer the highest credibility.</li>
     <li><strong>Centralised counselling:</strong> Transparent, merit-based admission through GGSIPU counselling portal.</li>
@@ -389,13 +390,13 @@ include 'include/components/hero-banner.php';
 <?php
 $faqs = [
   ['question' => 'Which is the best college in IPU overall?', 'answer' => 'VIPS Pitampura is the best overall IPU college for its diversity (11+ programmes, 3000+ seats), while USICT Dwarka is the best for engineering and MAIT Rohini is the best affiliated engineering college. For MBA, USMS Dwarka leads. Overall ranking depends on your target programme and career goals. Call 9899991342 for personalised recommendations.'],
-  ['question' => 'Is VIPS better than MAIT?', 'answer' => 'Both are excellent choices but for different reasons. VIPS is better for programme diversity (B.Tech, BBA, BCA, Law, BJMC, MBA, MCA, LLM all under one roof) and is the largest IPU campus. MAIT is better specifically for B.Tech with stronger engineering placements (7-15 LPA). For tech careers choose MAIT; for varied programmes choose VIPS.'],
-  ['question' => 'Which is the top IPU college for B.Tech?', 'answer' => 'USICT Dwarka is the top B.Tech college under IPU. As a government constituent school, it offers the highest placements (10-25 LPA average), lowest fees and most competitive cutoffs. MAIT Rohini is the best affiliated B.Tech college, followed by MSIT Janakpuri, BPIT and BVP Paschim Vihar.'],
-  ['question' => 'Which is the top IPU college for BBA?', 'answer' => 'VIPS Pitampura is the top BBA college under IPU, followed by MAIMS Rohini, RDIAS Rohini, JIMS Rohini and Trinity Institute. VIPS leads due to its large BBA programme, active placement cell and diverse corporate tie-ups. Fees range from Rs 1.20-1.70 lakh/year.'],
-  ['question' => 'Which IPU college has the best placements?', 'answer' => 'USICT Dwarka has the best placements among all IPU colleges with average packages of 10-25 LPA. For B.Tech, MAIT (7-15 LPA) and MSIT (6-12 LPA) follow. For MBA, USMS leads at 8-18 LPA. For law, USLLS at 5-15 LPA is the best. VIPS has strong placements across all programmes.'],
-  ['question' => 'What is the fee of top IPU colleges?', 'answer' => 'IPU college fees range from Rs 1.20 lakh to Rs 1.80 lakh per year depending on the programme. Government schools (USICT, USMS, USLLS) have the lowest fees around Rs 1.30-1.70 lakh/year. Private affiliated colleges like MAIT, MSIT, BPIT, BVP charge around Rs 1.60-1.66 lakh in year 1 (2026-27). VIPS charges Rs 1.55-1.80 lakh/year.'],
-  ['question' => 'How are IPU colleges ranked?', 'answer' => 'IPU colleges are ranked based on: (1) Placement records — average and highest packages, (2) Entrance cutoffs (CAT, JEE, CLAT), (3) Faculty quality and research output, (4) Infrastructure and campus, (5) Industry connections, (6) Alumni network, (7) Student strength and programme diversity, (8) NAAC accreditation. USICT, MAIT, VIPS and USMS consistently rank in the top positions.'],
-  ['question' => 'Which IPU college offers the most courses?', 'answer' => 'VIPS Pitampura offers the most courses among all IPU colleges — 11+ programmes including B.Tech, BBA, BCA, B.Com, BA LLB, BBA LLB, LLB 3yr, BJMC, BA Economics, BA English, MBA, MCA and LLM. With 3000+ total seats, VIPS is effectively a mini-university within IPU.']
+  ['question' => 'Is VIPS better than MAIT?', 'answer' => 'Both are excellent choices but for different reasons. VIPS is better for programme diversity (B.Tech, BBA, BCA, Law, BJMC, MCA, LLM all under one roof) and is the largest IPU campus. MAIT is better specifically for B.Tech: its CSE closed at JEE Main rank 97,331 for Delhi general candidates in round 3 of 2026, against 2,52,873 at VIPS. For tech careers choose MAIT; for varied programmes choose VIPS.'],
+  ['question' => 'Which is the top IPU college for B.Tech?', 'answer' => 'USICT Dwarka is the top B.Tech college under IPU. As a government constituent school, it has the most competitive cutoff: CSE closed at JEE Main rank 60,416 for Delhi general candidates in round 3 of 2026. Year 1 tuition is Rs 1,69,400 (2026-27). MAIT Rohini is the best affiliated B.Tech college, followed by MSIT Janakpuri, BPIT and BVP Paschim Vihar.'],
+  ['question' => 'Which is the top IPU college for BBA?', 'answer' => 'VIPS Pitampura is the top BBA college under IPU, followed by MAIMS Rohini, RDIAS Rohini, JIMS Rohini and Trinity Institute. VIPS leads due to its large BBA programme, active placement cell and diverse corporate tie-ups. BBA tuition is Rs 1,15,300 at VIPS and Rs 1,13,200 at MAIMS, RDIAS and JIMS in the 2025-26 fee order.'],
+  ['question' => 'Which IPU college has the best placements?', 'answer' => 'There is no official comparison, and few colleges publish an average with a year. The figures we could verify are: MSIT Rs 7.1 lakh (2025), BPIT Rs 7.7 lakh for CSE only (2026) and USICT Rs 6.69 lakh (2025, with placements still in progress). Ask each college how many students of your branch registered, how many were placed, and the median offer.'],
+  ['question' => 'What is the fee of top IPU colleges?', 'answer' => 'It depends on the course. In the 2025-26 fee order, yearly tuition at the affiliated colleges on this page is Rs 80,500 to Rs 1,17,200 for BBA, BCA, B.Com, BJMC, BA and law, Rs 1,23,600 to Rs 1,53,500 for B.Tech, and Rs 1,37,500 to Rs 1,88,700 for MBA and MCA. At the university schools in 2026-27, year 1 tuition is Rs 1,69,400 for B.Tech at USICT, Rs 1,93,600 for MBA at USMS and Rs 1,45,200 for law at USLLS. University charges are extra.'],
+  ['question' => 'How are IPU colleges ranked?', 'answer' => 'GGSIPU closing ranks show which colleges students choose first, but they are not a quality ranking. The order here is our own suggestion. To compare colleges yourself, look at the official closing ranks for your course, the tuition, the number of seats, the distance from home, and last year\'s placement list for your branch.'],
+  ['question' => 'Which IPU college offers the most courses?', 'answer' => 'VIPS Pitampura offers the most courses among all IPU colleges — 11+ programmes including B.Tech, BBA, BCA, B.Com, BA LLB, BBA LLB, LLB 3yr, BJMC, BA Economics, BA English, MCA and LLM. It has 3000+ seats in all.']
 ];
 include 'include/components/faq-section.php';
 ?>
