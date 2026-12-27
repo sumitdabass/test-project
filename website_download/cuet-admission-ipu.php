@@ -188,7 +188,7 @@ The honest answer: <strong>take both your primary test and CUET</strong>. Per In
 <h2>Need Free CUET-to-IPU Admission Guidance?</h2>
 
 <p>
-Our team has guided 5,000+ students into IPU colleges over 10+ years &mdash; including dozens through the CUET vacant-seat route and management quota.
+We help you check your eligibility, compare IPU colleges for your course, and understand the CUET vacant-seat and management-quota steps. The first call is free.
 </p>
 
 <p>

@@ -188,7 +188,7 @@ Per Chapter 12 (Management Quota Admissions) of the brochure, every unaided affi
 <h2>Need Free CUET-to-IPU B.Tech Admission Help?</h2>
 
 <p>
-We have placed hundreds of students into IPU B.Tech colleges since 2015 &mdash; including via the CUET vacant-seat route and management quota counselling.
+We help you check your eligibility, compare the B.Tech colleges and branches under IPU, and understand the CUET vacant-seat and management-quota steps. The first call is free.
 </p>
 
 <p>

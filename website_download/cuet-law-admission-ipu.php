@@ -187,7 +187,7 @@ Per Chapter 12 of the brochure, every unaided affiliated Law college reserves <s
 <h2>Need Free CUET-to-IPU Law Admission Help?</h2>
 
 <p>
-We have placed hundreds of students into IPU BA-LLB / BBA-LLB programmes (VIPS-TC, MAIMS, Fairfield, BCIPS, DME etc.) through CLAT, CUET vacant-seat and management quota counselling.
+We help you check your eligibility, compare the BA LLB and BBA LLB colleges under IPU, and understand the CLAT, CUET vacant-seat and management-quota steps. The first call is free.
 </p>
 
 <p>

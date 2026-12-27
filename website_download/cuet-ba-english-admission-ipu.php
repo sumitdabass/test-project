@@ -164,7 +164,7 @@ Per Chapter 12 of the brochure, every unaided affiliated college reserves <stron
 <h2>Need Free CUET-to-IPU BA English Admission Help?</h2>
 
 <p>
-We have guided thousands of students into IPU undergraduate programmes through CUET vacant-seat and management quota counselling.
+We help you check your eligibility, compare the colleges that offer BA English under IPU, and understand the CUET vacant-seat and management-quota steps. The first call is free.
 </p>
 
 <p>

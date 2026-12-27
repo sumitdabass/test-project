@@ -171,7 +171,7 @@ Per Chapter 12 of the brochure, every unaided affiliated BJMC college reserves <
 <h2>Need Free CUET-to-IPU BJMC Admission Help?</h2>
 
 <p>
-We have placed hundreds of students into IPU BJMC / BA(JMC) colleges through CUET vacant-seat and management quota counselling.
+We help you check your eligibility, compare the BJMC / BA(JMC) colleges under IPU, and understand the CUET vacant-seat and management-quota steps. The first call is free.
 </p>
 
 <p>

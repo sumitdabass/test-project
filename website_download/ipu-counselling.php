@@ -193,7 +193,7 @@ include __DIR__ . '/include/components/page-hero.php';
     <li>IPU Result Portal: <a href="https://ipuresults.nic.in" target="_blank" rel="noopener">ipuresults.nic.in</a></li>
   </ul>
 
-  <p>Confused about which college to choose, what your rank can get you, or how to do effective choice filling? Our IPU counselling experts have helped 5,000+ students secure their dream seat over the last 12 years. Call <a href="tel:+919899991342"><strong>9899991342</strong></a> today for a free 20-minute counselling call.</p>
+  <p>Confused about which college to choose, what your rank can get you, or how to do effective choice filling? We help you compare your rank with the official closing ranks and put your choices in the right order. Call <a href="tel:+919899991342"><strong>9899991342</strong></a> today for a free 20-minute counselling call.</p>
   </div>
 
 </div>

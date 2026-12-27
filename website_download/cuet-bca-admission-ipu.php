@@ -173,7 +173,7 @@ Per Chapter 12 of the brochure, every unaided affiliated BCA college reserves <s
 <h2>Need Free CUET-to-IPU BCA Admission Help?</h2>
 
 <p>
-We have placed hundreds of students into IPU BCA colleges through CUET vacant-seat and management quota counselling.
+We help you check your eligibility, compare the BCA colleges under IPU, and understand the CUET vacant-seat and management-quota steps. The first call is free.
 </p>
 
 <p>

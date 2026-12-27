@@ -46,3 +46,8 @@ def test_usar_cutoffs_are_official_ranks():
     assert "off_cut()['btech']['usar']" in t and "85-90" not in t and "72-90" not in t
     for rank in ("1,45,022", "1,53,574", "2,29,858", "2,31,186", "77,234", "82,167", "1,02,273", "99,699"):
         assert rank in t and rank.replace(",", "") in data, rank
+
+
+def test_no_unproven_student_counts():
+    bad = re.compile(r"(placed|guided|helped) (hundreds|thousands|[\d,]+\+)", re.I)
+    assert [p.name for p in SITE.glob("*.php") if bad.search(p.read_text())] == []

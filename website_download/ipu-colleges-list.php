@@ -479,7 +479,7 @@ include __DIR__ . '/include/components/page-hero.php';
     <li><strong>Infrastructure &amp; faculty:</strong> Visit the campus or research student reviews before making your choice.</li>
   </ul>
 
-  <p>Not sure which college fits your JEE/CUET rank and preferences? Call <a href="tel:+919899991342"><strong>9899991342</strong></a> for free expert guidance &mdash; our experts have helped thousands of students pick the right IPU college. For the full step-by-step process, see our <a href="/GGSIPU-counselling-for-B-Tech-admission.php">IPU Counselling Process Guide</a>.</p>
+  <p>Not sure which college fits your JEE/CUET rank and preferences? Call <a href="tel:+919899991342"><strong>9899991342</strong></a> for free guidance. We help you compare colleges by course, closing rank, fee and distance from home. For the full step-by-step process, see our <a href="/GGSIPU-counselling-for-B-Tech-admission.php">IPU Counselling Process Guide</a>.</p>
 
   <!-- Disclaimer -->
   <div style="background:#fffbeb;border-left:4px solid #f59e0b;padding:16px 20px;border-radius:0 8px 8px 0;margin-top:32px">

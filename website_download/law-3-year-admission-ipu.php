@@ -173,7 +173,7 @@ Per Chapter 12 of the brochure, every unaided affiliated Law college reserves <s
 <h2>Need Free Law (3-Year) IPU Admission Help?</h2>
 
 <p>
-We have placed hundreds of graduates into IPU Law programmes through CET-based and management-quota counselling.
+We help graduates check their eligibility, compare the four colleges that offer the 3-year LLB, and understand the counselling and management-quota steps. The first call is free.
 </p>
 
 <p>

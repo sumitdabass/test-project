@@ -180,7 +180,7 @@ Per Chapter 12 of the brochure, every unaided affiliated BBA college reserves <s
 <h2>Need Free CUET-to-IPU BBA Admission Help?</h2>
 
 <p>
-We have placed hundreds of students into IPU BBA colleges (VIPS-TC, MAIMS, JIMS, BCIPS, CPJ etc.) through CUET vacant-seat and management quota counselling.
+We help you check your eligibility, compare the BBA colleges under IPU, and understand the CUET vacant-seat and management-quota steps. The first call is free.
 </p>
 
 <p>

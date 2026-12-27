@@ -183,7 +183,7 @@ Per Chapter 12 of the brochure, every unaided affiliated B.Com college reserves 
 <h2>Need Free CUET-to-IPU B.Com Admission Help?</h2>
 
 <p>
-We have placed hundreds of students into IPU B.Com Hons colleges (VIPS-TC, BCIPS, MAIMS, JIMS, DSPSR etc.) through CUET vacant-seat and management quota counselling.
+We help you check your eligibility, compare the B.Com (Hons) colleges under IPU, and understand the CUET vacant-seat and management-quota steps. The first call is free.
 </p>
 
 <p>
