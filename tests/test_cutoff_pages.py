@@ -132,3 +132,18 @@ def test_mba_pages_show_official_2026_ranks():
         assert "not all-India CAT ranks" in t
     for r in ("304", "188", "515", "517", "520", "522", "357", "359"):
         assert re.search(r",\s*%s\]" % r, data), r
+
+
+def test_mba_seats_and_comparison_pages_match_official_2026_data():
+    import pathlib
+    site = pathlib.Path(__file__).resolve().parents[1] / "website_download"
+    top = (site / "top-mba-colleges-ipu.php").read_text()
+    usms = top[top.index('id="usms"'):top.index('id="mait"')]
+    assert "International Business" not in usms
+    for s in ("MBA 180, of which 18", "MBA 180 (120 in the first shift", "MBA 60 (40 in the first shift", "MBA 90 + MBA (Financial Management) 30"):
+        assert s in top, s
+    vs = (site / "usms-vs-mait-vs-msi-mba.php").read_text()
+    assert "could not locate" not in vs and "not reproduced" not in vs and "not transcribed" not in vs
+    cat = (site / "is-cat-compulsory-for-ipu-mba.php").read_text()
+    for t in (vs, cat):
+        assert "304" in t and "not all-India CAT ranks" in t

@@ -4,6 +4,7 @@ if (session_status() === PHP_SESSION_NONE) { session_cache_limiter('public'); se
 include_once("include/base-head.php");
 include_once("include/form-handler.php");
 require_once __DIR__ . '/include/components/mba-tables.php';
+require_once __DIR__ . '/include/components/official-tables.php';
 
 $page_url = 'https://ipu.co.in/usms-vs-mait-vs-msi-mba.php';
 $d = mba_official();
@@ -24,6 +25,13 @@ foreach ($colleges as $k => &$c) {
     $c['ranks']   = array_values(array_filter($d['closing_ranks_2025'], fn($r) => $r['institute'] === $c['short']));
 }
 unset($c);
+$seat_src = off_data()['sources']['seats'][0];
+$fee_src  = off_data()['sources']['fee'][0];
+// Round 3 of 2026-27, general category, main MBA: Delhi / outside Delhi.
+$rank_2026 = function (string $route, string $key): string {
+    $e = off_cut()[$route][$key]['MBA'] ?? ['d' => [null, null, null], 'o' => [null, null, null]];
+    return '<strong>' . mba_rank_cell($e['d'][2]) . '</strong> / ' . mba_rank_cell($e['o'][2]);
+};
 $usms_fee = $d['fees']['University School of Management Studies (USMS), Dwarka'];
 
 $vac_cell = function (array $rows): string {
@@ -39,13 +47,13 @@ $faqs = [
     ['question' => 'Which is better for MBA: USMS, MAIT or MSI?',
      'answer'   => 'All three fill almost completely, which is the clearest sign of demand: on GGSIPU\'s vacancy list of 12.09.2026, USMS had 1 MBA seat left, MAIT 2 and MSI none (' . $a($u['vacancy_2026'], 'vacancy list') . '). USMS is the university\'s own school; MAIT and MSI are affiliated institutes. Compare fees, location and verified placement data for your own goal rather than a ranking.'],
     ['question' => 'What CAT or CMAT rank do I need for USMS or MAIT MBA?',
-     'answer'   => 'GGSIPU\'s 2025 list gave closing ranks of CAT 371 for USMS MBA and CMAT 18,019 for MAIT MBA (' . $a($u['cutoff_2025'], 'GGSIPU list, 01.09.2025') . '). It published no closing rank for MSI that year, and we could not locate published 2026 closing ranks in GGSIPU\'s notices. Ranks change every year.'],
+     'answer'   => 'In round 3 of 2026-27, the CAT route closed at rank 304 for USMS MBA, 520 for MAIT and 522 for MSI, for Delhi general category candidates (' . off_cut_src('mbacat') . '). MAIT also closed at 357 on IPU CET and 33,501 on CMAT. The CAT ranks are places among GGSIPU applicants, not all-India CAT ranks, and they change every year.'],
     ['question' => 'What is the MBA fee at USMS?',
      'answer'   => 'For the batch admitted in 2026-27, USMS tuition was Rs ' . mba_inr($usms_fee['tuition_yr1']) . ' in year 1, Rs ' . mba_inr($usms_fee['total_yr1']) . ' with university and other charges (' . $a($usms_fee['source'], 'PG brochure 2026-27, Ch 14') . '). Fees for the 2027-28 batch are to be notified.'],
     ['question' => 'What is the MBA fee at MAIT and MSI?',
-     'answer'   => 'Both are affiliated institutes, so their MBA fee is the one fixed for each of them by the Delhi government\'s 6th SFRC notification, which covers batches from 2025-26 to 2027-28 (' . $a($u['sfrc_2025'], 'SFRC notification') . '). We have not reproduced those figures here; check the notification or ask the institute.'],
+     'answer'   => 'Tuition is Rs 1,88,700 a year at MAIT and Rs 1,37,500 a year at MSI in the 2025-26 fee order (' . $a($fee_src, '6th SFRC order, 14.07.2025') . '). University charges are extra, and the order raises tuition each year, so ask the college for the fee for your batch.'],
     ['question' => 'Do USMS, MAIT and MSI have management quota MBA seats?',
-     'answer'   => 'USMS does not: management quota is not available at university schools (' . $a($src['mq_ch12'], 'PG brochure 2026-27, Ch 12') . '). It applies only to unaided institutes, so for MAIT and MSI check the management quota seat list GGSIPU publishes each July.'],
+     'answer'   => 'USMS does not: management quota is not available at university schools (' . $a($src['mq_ch12'], 'PG brochure 2026-27, Ch 12') . '). For 2026-27, GGSIPU listed 18 management quota MBA seats at MAIT and 12 at MSI (' . $a($seat_src, 'seat notice, 06.07.2026') . ').'],
     ['question' => 'Do these colleges offer MBA specialisations?',
      'answer'   => 'On GGSIPU\'s 2026 vacancy list, USMS appears with three programmes: MBA, MBA (Analytics) and MBA (Financial Analysis). MAIT and MSI appear with MBA only (' . $a($u['vacancy_2026'], 'vacancy list') . '). Electives within the MBA are set by each college.'],
 ];
@@ -75,7 +83,7 @@ include 'include/components/breadcrumb-schema.php';
     'author' => ['@type' => 'Organization', 'name' => 'IPU Admission Guide'],
     'publisher' => ['@type' => 'Organization', 'name' => 'IPU Admission Guide', 'url' => 'https://ipu.co.in'],
     'datePublished' => '2026-11-27',
-    'dateModified' => '2026-11-27',
+    'dateModified' => '2026-12-27',
 ], JSON_UNESCAPED_SLASHES | JSON_UNESCAPED_UNICODE | JSON_PRETTY_PRINT) ?>
 </script>
 
@@ -102,7 +110,7 @@ $hero_intro = 'Three IPU MBA colleges that fill, compared only on what GGSIPU ha
 $hero_breadcrumbs = $breadcrumbs;
 $hero_show_form = false;
 $hero_show_enquire = true;
-$last_updated = '2026-11-27';
+$last_updated = '2026-12-27';
 include __DIR__ . '/include/components/page-hero.php';
 ?>
 
@@ -111,7 +119,7 @@ include __DIR__ . '/include/components/page-hero.php';
   <div class="ipu-body__intro">
     <h2>Why these three</h2>
     <p>Most IPU MBA colleges still had vacant seats after all online rounds in 2026. <strong>USMS</strong> (University School of Management Studies), <strong>MAIT</strong> (Maharaja Agrasen Institute of Technology) and <strong>MSI</strong> (Maharaja Surajmal Institute) were among the few that were full or nearly full, with 1, 2 and 0 general MBA seats left on GGSIPU's list of 12.09.2026 (<?= $a($u['vacancy_2026'], 'official vacancy list') ?>).</p>
-    <p>This page compares them only on figures GGSIPU has published. Where a number is not published (MBA placements, the MAIT and MSI fee figures) or we could not locate it (2026 closing ranks), we say so instead of guessing.</p>
+    <p>This page compares them only on figures GGSIPU has published. Where a number is not published, such as MBA placements, we say so instead of guessing.</p>
   </div>
 
   <div class="ipu-body__aside">
@@ -132,31 +140,37 @@ include __DIR__ . '/include/components/page-hero.php';
             <?php foreach ($colleges as $c): ?><td style="padding:10px 12px"><?= htmlspecialchars($c['type']) ?>, <?= htmlspecialchars($c['where']) ?></td><?php endforeach; ?></tr>
           <tr style="border-bottom:1px solid #e2e8f0;background:#f8faff"><td style="padding:10px 12px"><strong>Vacant seats after online rounds, 12.09.2026</strong></td>
             <?php foreach ($colleges as $c): ?><td style="padding:10px 12px"><?= $vac_cell($c['vacancy']) ?></td><?php endforeach; ?></tr>
+          <tr style="border-bottom:1px solid #e2e8f0"><td style="padding:10px 12px"><strong>MBA seats, 2026-27</strong></td>
+            <td style="padding:10px 12px">MBA 120, Financial Analysis 60, Analytics 60</td><td style="padding:10px 12px">180</td><td style="padding:10px 12px">120</td></tr>
+          <?php foreach (['mbacat' => 'CAT', 'mbacet' => 'IPU CET', 'mbacmat' => 'CMAT'] as $route => $exam): ?>
+          <tr style="border-bottom:1px solid #e2e8f0"><td style="padding:10px 12px"><strong>MBA closing <?= $exam ?> rank, round 3, 2026-27</strong><br>Delhi / outside Delhi</td>
+            <?php foreach (['usms', 'mait', 'msi'] as $k): ?><td style="padding:10px 12px"><?= $rank_2026($route, $k) ?></td><?php endforeach; ?></tr>
+          <?php endforeach; ?>
           <tr style="border-bottom:1px solid #e2e8f0"><td style="padding:10px 12px"><strong>Closing rank, 2025</strong></td>
             <?php foreach ($colleges as $c): ?><td style="padding:10px 12px"><?= $rank_cell($c['ranks']) ?></td><?php endforeach; ?></tr>
           <tr style="border-bottom:1px solid #e2e8f0;background:#f8faff"><td style="padding:10px 12px"><strong>Year-1 MBA fee</strong></td>
             <td style="padding:10px 12px">Tuition Rs <?= mba_inr($usms_fee['tuition_yr1']) ?>; total Rs <?= mba_inr($usms_fee['total_yr1']) ?> (<?= htmlspecialchars($usms_fee['batch']) ?> batch) &mdash; <?= $a($usms_fee['source'], 'PG brochure, Ch 14') ?></td>
-            <td style="padding:10px 12px">Fixed by the 6th SFRC notification; figure not reproduced here &mdash; <?= $a($u['sfrc_2025'], 'SFRC notification') ?></td>
-            <td style="padding:10px 12px">Fixed by the 6th SFRC notification; figure not reproduced here &mdash; <?= $a($u['sfrc_2025'], 'SFRC notification') ?></td></tr>
+            <td style="padding:10px 12px">Tuition Rs 1,88,700 in the 2025-26 fee order; university charges extra &mdash; <?= $a($fee_src, '6th SFRC order') ?></td>
+            <td style="padding:10px 12px">Tuition Rs 1,37,500 in the 2025-26 fee order; university charges extra &mdash; <?= $a($fee_src, '6th SFRC order') ?></td></tr>
           <tr style="border-bottom:1px solid #e2e8f0"><td style="padding:10px 12px"><strong>Management quota</strong></td>
             <td style="padding:10px 12px">None (university school) &mdash; <?= $a($src['mq_ch12'], 'PG brochure, Ch 12') ?></td>
-            <td style="padding:10px 12px">Only if listed on GGSIPU's MQ seat list for the year</td>
-            <td style="padding:10px 12px">Only if listed on GGSIPU's MQ seat list for the year</td></tr>
+            <td style="padding:10px 12px">18 of the MBA seats in 2026-27 &mdash; <?= $a($seat_src, 'seat notice') ?></td>
+            <td style="padding:10px 12px">12 of the MBA seats in 2026-27 &mdash; <?= $a($seat_src, 'seat notice') ?></td></tr>
           <tr style="border-bottom:1px solid #e2e8f0;background:#f8faff"><td style="padding:10px 12px"><strong>MBA placement data</strong></td>
             <td style="padding:10px 12px" colspan="3">Not published by GGSIPU for any of the three; ask each college for its latest MBA placement report</td></tr>
         </tbody>
       </table></div>
-      <p style="font-size:13px;color:#64748b;margin-top:8px">Sources: vacancies from GGSIPU's &ldquo;Vacant seats for MBA (CET Code-101)&rdquo;, 12.09.2026 (<?= $a($u['vacancy_2026'], 'PDF') ?>); closing ranks from GGSIPU's &ldquo;Tentative vacancy and maximum cut-off rank&rdquo;, 01.09.2025 (<?= $a($u['cutoff_2025'], 'PDF') ?>); fees and quota as linked in each cell. Locations from our college pages.</p>
+      <p style="font-size:13px;color:#64748b;margin-top:8px">Sources: vacancies from GGSIPU's &ldquo;Vacant seats for MBA (CET Code-101)&rdquo;, 12.09.2026 (<?= $a($u['vacancy_2026'], 'PDF') ?>); 2026 closing ranks from GGSIPU's cutoff lists, general category (CAT <?= off_cut_src('mbacat') ?>; IPU CET <?= off_cut_src('mbacet') ?>; CMAT <?= off_cut_src('mbacmat') ?>), where a dash means no rank is shown and * means only one rank is listed; 2025 closing ranks from GGSIPU's &ldquo;Tentative vacancy and maximum cut-off rank&rdquo;, 01.09.2025 (<?= $a($u['cutoff_2025'], 'PDF') ?>); fees and quota as linked in each cell. Locations from our college pages.</p>
     </section>
 
     <section>
       <h2>What the numbers tell you</h2>
       <h3>USMS: the CAT-rank college</h3>
-      <p>In 2025, USMS was the only MBA college whose closing ranks were CAT ranks: 371 for MBA, 702 for MBA (Analytics) and 560 for MBA (Financial Analysis) (<?= $a($u['cutoff_2025'], 'GGSIPU list, 01.09.2025') ?>). It is also the only one of the three whose fee we quote here: tuition of Rs <?= mba_inr($usms_fee['tuition_yr1']) ?> in year 1 for the batch admitted in 2026-27 (<?= $a($usms_fee['source'], 'PG brochure 2026-27, Ch 14') ?>). More on the <a href="/usms-admission.php">USMS admission page</a>.</p>
-      <h3>MAIT: reachable on CMAT</h3>
-      <p>MAIT's 2025 closing rank was a CMAT rank, 18,019 (<?= $a($u['cutoff_2025'], 'GGSIPU list, 01.09.2025') ?>), which makes it the clearest example of a college that fills and is reachable without a top CAT score. It had 2 MBA seats vacant on 12.09.2026 (<?= $a($u['vacancy_2026'], 'vacancy list') ?>). More on the <a href="/mait-admission.php">MAIT admission page</a>.</p>
-      <h3>MSI: full in 2026, no 2025 closing rank</h3>
-      <p>MSI had no vacant MBA seat on GGSIPU's list of 12.09.2026 (<?= $a($u['vacancy_2026'], 'vacancy list') ?>), but GGSIPU's 2025 list gave no closing rank for it (<?= $a($u['cutoff_2025'], 'GGSIPU list, 01.09.2025') ?>). So we cannot tell you what rank it closed at. More on the <a href="/msi-admission.php">MSI admission page</a>.</p>
+      <p>In round 3 of 2026-27, the USMS MBA closed at CAT rank 304 for Delhi general category candidates and 188 for candidates from outside Delhi. MBA (Financial Analysis) closed at 515 and MBA (Analytics) at 517 for Delhi. These are places among GGSIPU applicants who used CAT, not all-India CAT ranks. In 2025 the USMS MBA closed at 371 (<?= $a($u['cutoff_2025'], 'GGSIPU list, 01.09.2025') ?>). The fee is tuition of Rs <?= mba_inr($usms_fee['tuition_yr1']) ?> in year 1 for the batch admitted in 2026-27 (<?= $a($usms_fee['source'], 'PG brochure 2026-27, Ch 14') ?>). More on the <a href="/usms-admission.php">USMS admission page</a>.</p>
+      <h3>MAIT: reachable on CAT, IPU CET or CMAT</h3>
+      <p>In round 3 of 2026-27, MAIT closed at CAT rank 520, IPU CET rank 357 and CMAT rank 33,501 for Delhi general category candidates. So you can reach it without a CAT score, but its CET seats go to better ranks than at most other colleges. In 2025 it closed at CMAT rank 18,019 (<?= $a($u['cutoff_2025'], 'GGSIPU list, 01.09.2025') ?>). It had 2 MBA seats vacant on 12.09.2026 (<?= $a($u['vacancy_2026'], 'vacancy list') ?>). More on the <a href="/mait-admission.php">MAIT admission page</a>.</p>
+      <h3>MSI: full in 2026, with ranks close to MAIT</h3>
+      <p>In round 3 of 2026-27, MSI closed at CAT rank 522, IPU CET rank 359 and CMAT rank 32,009 for Delhi general category candidates. It had no vacant MBA seat on GGSIPU's list of 12.09.2026 (<?= $a($u['vacancy_2026'], 'vacancy list') ?>). Its tuition is the lowest of the three. More on the <a href="/msi-admission.php">MSI admission page</a>.</p>
     </section>
 
     <?php $cta_card = true; $cta_heading = 'USMS, MAIT or MSI for your rank?'; $cta_subtext = 'Share your CAT or CMAT score and we will help you order your choices.'; include __DIR__ . '/include/components/cta-strip.php'; ?>
@@ -164,10 +178,8 @@ include __DIR__ . '/include/components/page-hero.php';
     <section>
       <h2>What is not published (and how to find out)</h2>
       <ul>
-        <li><strong>2026 closing ranks:</strong> we could not locate published 2026 closing ranks in GGSIPU's notices for any IPU MBA college; only the vacancy list is available. Our <a href="/ipu-mba-cutoff-2025.php">IPU MBA cutoff page</a> will add them if GGSIPU releases them.</li>
-        <li><strong>MAIT and MSI MBA fees:</strong> fixed in the SFRC notification, which is a scanned document we have not transcribed. Ask the institute for its fee for your batch in writing, or read it in the <?= $a($u['sfrc_2025'], 'notification') ?>.</li>
         <li><strong>MBA placements:</strong> GGSIPU does not publish college-wise MBA placement figures. Ask each college for its latest MBA placement report and check how many students it covers.</li>
-        <li><strong>Seat intake:</strong> the number of MBA seats per college is in GGSIPU's seat matrix for the year; check it when the 2027-28 brochure is released.</li>
+        <li><strong>2027-28 seats, fees and dates:</strong> GGSIPU has not published these yet. For round 1 ranks and the other MBA colleges, see our <a href="/ipu-mba-cutoff-2025.php">IPU MBA cutoff page</a>.</li>
       </ul>
       <p>For the full list of IPU MBA colleges, including those with seats left in 2026, see <a href="/top-mba-colleges-ipu.php">top MBA colleges under IPU</a> and the <a href="/mba-admission-ip-university.php">IPU MBA admission guide</a>.</p>
     </section>
@@ -181,7 +193,7 @@ include __DIR__ . '/include/components/page-hero.php';
 <?php
 $related_pages = [
     ['title' => 'IPU MBA Admission Guide', 'url' => '/mba-admission-ip-university.php', 'desc' => 'Programme code 101: eligibility, entrance priority, rounds and fees'],
-    ['title' => 'IPU MBA Cutoff', 'url' => '/ipu-mba-cutoff-2025.php', 'desc' => 'Official 2025 MBA closing ranks and 2026 vacant seats'],
+    ['title' => 'IPU MBA Cutoff', 'url' => '/ipu-mba-cutoff-2025.php', 'desc' => 'Official 2026 MBA closing ranks and vacant seats'],
     ['title' => 'USMS Admission', 'url' => '/usms-admission.php', 'desc' => 'University School of Management Studies, Dwarka'],
     ['title' => 'MAIT Admission', 'url' => '/mait-admission.php', 'desc' => 'Maharaja Agrasen Institute of Technology, Rohini'],
     ['title' => 'MSI Admission', 'url' => '/msi-admission.php', 'desc' => 'Maharaja Surajmal Institute, Janakpuri'],

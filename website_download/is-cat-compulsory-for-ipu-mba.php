@@ -4,6 +4,7 @@ if (session_status() === PHP_SESSION_NONE) { session_cache_limiter('public'); se
 include_once("include/base-head.php");
 include_once("include/form-handler.php");
 require_once __DIR__ . '/include/components/mba-tables.php';
+require_once __DIR__ . '/include/components/official-tables.php';
 
 $page_url = 'https://ipu.co.in/is-cat-compulsory-for-ipu-mba.php';
 $u = mba_official()['source_urls'];
@@ -15,13 +16,13 @@ $faqs = [
     ['question' => 'Is MAT, XAT or GMAT accepted for IPU MBA?',
      'answer'   => 'No. The 2026-27 MBA counselling notices list only CAT, CMAT and IPU CET, with CUET PG used at the end (' . $a($u['round1_2026'], 'Round 1 notice') . ', ' . $a($u['final_offline_2026'], 'final round notice') . '). MAT, XAT and GMAT are used by PGDM institutes, which run their own admissions outside GGSIPU.'],
     ['question' => 'What CAT percentile do I need for an IPU MBA?',
-     'answer'   => 'GGSIPU publishes ranks, not percentiles. In 2025 the only CAT closing ranks it published were for USMS (rank 371 for MBA). At most affiliated colleges no closing rank was published because seats were still vacant (' . $a($u['cutoff_2025'], 'GGSIPU list, 01.09.2025') . '). Past data does not promise a seat in the next cycle.'],
+     'answer'   => 'GGSIPU publishes ranks, not percentiles. In round 3 of 2026-27, the CAT route closed at rank 304 for the USMS MBA, 520 at MAIT and 522 at MSI, for Delhi general category candidates (' . off_cut_src('mbacat') . '). These are places among GGSIPU applicants who used CAT, not all-India CAT ranks. Past data does not promise a seat in the next cycle.'],
     ['question' => 'Does IPU MBA have a group discussion or interview?',
      'answer'   => 'Not in recent cycles. The 2025 and 2026 MBA counselling notices allot seats by merit rank through online choice filling, with no interview step (' . $a($u['notices'], 'GGSIPU notices') . '). Some older articles still mention an interview weightage; it does not appear in the official notices.'],
     ['question' => 'Will CAT 2026 be accepted for IPU MBA 2027-28?',
      'answer'   => 'Expected, but not yet confirmed. The 2026-27 cycle used CAT 2025, CMAT 2026 and CET 2026, so the 2027-28 cycle is likely to use CAT 2026, CMAT 2027 and CET 2027. This is tentative, based on the 2025 and 2026 cycles, until GGSIPU releases the 2027-28 PG brochure.'],
     ['question' => 'If I have both CAT and CMAT scores, which should I use?',
-     'answer'   => 'Use the score that gives you the better rank for the colleges you want, and follow the brochure instructions on how to declare it. In 2025, USMS closed on CAT ranks while MAIT closed on a CMAT rank (' . $a($u['cutoff_2025'], 'GGSIPU list, 01.09.2025') . '), so either score can work depending on the college.'],
+     'answer'   => 'Use the score that gives you the better rank for the colleges you want, and follow the brochure instructions on how to declare it. In round 3 of 2026-27, MAIT closed at CAT rank 520 and CMAT rank 33,501 for Delhi general category candidates, so both scores worked there. The USMS MBA list shows general category ranks on CAT only (' . off_cut_src('mbacat') . '; ' . off_cut_src('mbacmat') . ').'],
 ];
 ?>
 
@@ -49,7 +50,7 @@ include 'include/components/breadcrumb-schema.php';
     'author' => ['@type' => 'Organization', 'name' => 'IPU Admission Guide'],
     'publisher' => ['@type' => 'Organization', 'name' => 'IPU Admission Guide', 'url' => 'https://ipu.co.in'],
     'datePublished' => '2026-11-27',
-    'dateModified' => '2026-11-27',
+    'dateModified' => '2026-12-27',
 ], JSON_UNESCAPED_SLASHES | JSON_UNESCAPED_UNICODE | JSON_PRETTY_PRINT) ?>
 </script>
 
@@ -76,7 +77,7 @@ $hero_intro = 'CAT, CMAT, IPU CET and CUET PG: which scores GGSIPU accepts for M
 $hero_breadcrumbs = $breadcrumbs;
 $hero_show_form = false;
 $hero_show_enquire = true;
-$last_updated = '2026-11-27';
+$last_updated = '2026-12-27';
 include __DIR__ . '/include/components/page-hero.php';
 ?>
 
@@ -124,9 +125,9 @@ include __DIR__ . '/include/components/page-hero.php';
 
     <section>
       <h2>Where CAT actually makes a difference</h2>
-      <p>For most IPU MBA colleges, the exam you took mattered less than whether you registered and filled choices on time: after all online rounds of 2026, GGSIPU still listed vacant MBA seats at most affiliated colleges (<?= $a($u['vacancy_2026'], 'vacancy list, 12.09.2026') ?>). The exceptions are the few colleges that fill. In 2025, GGSIPU published closing ranks for only these rows:</p>
-      <?php mba_closing_ranks_2025(); ?>
-      <p>USMS, the university's own school, closed on CAT ranks. MAIT closed on a CMAT rank, which shows a CMAT score can reach a college that fills. For the full picture, see the <a href="/ipu-mba-cutoff-2025.php">IPU MBA cutoff page</a> and <a href="/top-mba-colleges-ipu.php">top MBA colleges under IPU</a>.</p>
+      <p>For most IPU MBA colleges, the exam you took mattered less than whether you registered and filled choices on time: after all online rounds of 2026, GGSIPU still listed vacant MBA seats at most affiliated colleges (<?= $a($u['vacancy_2026'], 'vacancy list, 12.09.2026') ?>). The exceptions are the few colleges that fill, such as USMS, MAIT and MSI. These are the round 3 closing ranks of 2026-27:</p>
+      <?php mba_closing_ranks_2026_short(['usms', 'mait', 'msi', 'rdias', 'iitm', 'donbosco']); ?>
+      <p>The CAT ranks are places among GGSIPU applicants who used CAT, not all-India CAT ranks. At USMS, the general category MBA seats closed on CAT. MAIT and MSI also filled seats through IPU CET and CMAT, so you can reach a college that fills without CAT. For the full picture, see the <a href="/ipu-mba-cutoff-2025.php">IPU MBA cutoff page</a> and <a href="/top-mba-colleges-ipu.php">top MBA colleges under IPU</a>.</p>
     </section>
 
     <?php $cta_card = true; $cta_heading = 'Not sure which score to use?'; $cta_subtext = 'Tell us your CAT, CMAT or CET score and we will help you plan your college choices.'; include __DIR__ . '/include/components/cta-strip.php'; ?>
@@ -150,7 +151,7 @@ include __DIR__ . '/include/components/page-hero.php';
 <?php
 $related_pages = [
     ['title' => 'IPU MBA Admission Guide', 'url' => '/mba-admission-ip-university.php', 'desc' => 'Programme code 101: eligibility, entrance priority, rounds and fees'],
-    ['title' => 'IPU MBA Cutoff', 'url' => '/ipu-mba-cutoff-2025.php', 'desc' => 'Official 2025 MBA closing ranks and 2026 vacant seats'],
+    ['title' => 'IPU MBA Cutoff', 'url' => '/ipu-mba-cutoff-2025.php', 'desc' => 'Official 2026 MBA closing ranks and vacant seats'],
     ['title' => 'Low CAT Score? MBA Options in Delhi', 'url' => '/low-cat-score-mba-options-delhi.php', 'desc' => 'CMAT and CET routes, spot rounds and vacant seats'],
     ['title' => 'Top MBA Colleges under IPU', 'url' => '/top-mba-colleges-ipu.php', 'desc' => 'Which IPU MBA colleges fill first, with official data'],
     ['title' => 'MBA vs PGDM', 'url' => '/mba-vs-pgdm.php', 'desc' => 'IPU MBA degree or AICTE-approved PGDM diploma'],

@@ -161,44 +161,45 @@ include __DIR__ . '/include/components/page-hero.php';
 <?php mba_closing_ranks_2025(); ?>
 
   <h2 class="section-h2">Individual College Rankings – Top 10 IPU MBA Colleges</h2>
+  <p class="body">Seat numbers below are the 2026-27 sanctioned intake from GGSIPU's MBA seat notice of 06.07.2026 (<a href="<?= htmlspecialchars(off_data()['sources']['seats'][0]) ?>" target="_blank" rel="noopener">official PDF</a>). The 2027-28 numbers will come in a new notice.</p>
 
   <div class="college-block" id="usms">
     <h3><span class="rank-badge">1</span>USMS – University School of Management Studies</h3>
     <p><strong>Location:</strong> Sector 16C, Dwarka &nbsp;|&nbsp; <strong>Type:</strong> Government (Constituent School of GGSIPU)</p>
-    <p><strong>Seats:</strong> MBA 60 + MBA International Business 60 &nbsp;|&nbsp; <strong>Fees:</strong> Rs 1,93,600/year tuition (Total Y1 Rs 2,29,100 per PG Brochure 2026-27 §14.1H)</p>
-    <p>USMS is the flagship management school of GGSIPU and our first choice for an <strong>MBA in IPU</strong>. Located on the Dwarka campus alongside USICT, it offers two flagship MBA programmes — general MBA and MBA in International Business. Entry priority follows CAT 2025 &rarr; CMAT 2026 &rarr; IPU CET PG. Top recruiters include Deloitte, KPMG, ICICI Bank, HDFC, TCS and Infosys. USMS is the university's own school. Its tuition is higher than the affiliated colleges on this page, so compare it on faculty, batch and location as well as cost.</p>
+    <p><strong>Seats:</strong> MBA 120, MBA (Financial Analysis) 60, MBA (Analytics) 60 &nbsp;|&nbsp; <strong>Fees:</strong> Rs 1,93,600/year tuition (Total Y1 Rs 2,29,100 per PG Brochure 2026-27 §14.1H)</p>
+    <p>USMS is the flagship management school of GGSIPU and our first choice for an <strong>MBA in IPU</strong>. Located on the Dwarka campus alongside USICT, it offers three MBA programmes: MBA, MBA (Financial Analysis) and MBA (Analytics). Entry priority follows CAT 2025 &rarr; CMAT 2026 &rarr; IPU CET PG. Top recruiters include Deloitte, KPMG, ICICI Bank, HDFC, TCS and Infosys. USMS is the university's own school. Its tuition is higher than the affiliated colleges on this page, so compare it on faculty, batch and location as well as cost.</p>
   </div>
 
   <div class="college-block" id="mait">
     <h3><span class="rank-badge">2</span>MAIT – Maharaja Agrasen Institute of Technology (MBA)</h3>
-    <p><strong>Location:</strong> Rohini, Delhi &nbsp;|&nbsp; <strong>Seats:</strong> MBA 60 (via MAIT campus)</p>
+    <p><strong>Location:</strong> Rohini, Delhi &nbsp;|&nbsp; <strong>Seats:</strong> MBA 180, of which 18 are management quota</p>
     <p><strong>Fees:</strong> Rs 1,88,700 a year tuition, 2025-26 fee order</p>
     <p>MAIT's MBA programme benefits from the engineering college's strong corporate network and infrastructure. Many B.Tech + MBA dual opportunities exist, making it popular with tech-focused MBA aspirants. Placements are solid in IT services, analytics and consulting roles.</p>
   </div>
 
   <div class="college-block" id="rdias">
     <h3><span class="rank-badge">3</span>RDIAS – Rukmini Devi Institute of Advanced Studies</h3>
-    <p><strong>Location:</strong> Rohini, Delhi &nbsp;|&nbsp; <strong>Seats:</strong> MBA 120</p>
+    <p><strong>Location:</strong> Rohini, Delhi &nbsp;|&nbsp; <strong>Seats:</strong> MBA 180 (120 in the first shift, 60 in the second), of which 18 are management quota</p>
     <p><strong>Fees:</strong> Rs 1,85,200 a year tuition, 2025-26 fee order</p>
     <p>RDIAS is a reputed IPU-affiliated B-school with a focused MBA programme, excellent infrastructure and an experienced faculty. The college has a good industry interface with regular guest lectures, case-study sessions and live projects. Known for its placements in HR, marketing and finance domains.</p>
   </div>
 
   <div class="college-block" id="msi">
     <h3><span class="rank-badge">4</span>MSI – Maharaja Surajmal Institute (MBA)</h3>
-    <p><strong>Location:</strong> Janakpuri, Delhi &nbsp;|&nbsp; <strong>Fees:</strong> Rs 1,37,500 a year tuition, 2025-26 fee order</p>
+    <p><strong>Location:</strong> Janakpuri, Delhi &nbsp;|&nbsp; <strong>Seats:</strong> MBA 120, of which 12 are management quota &nbsp;|&nbsp; <strong>Fees:</strong> Rs 1,37,500 a year tuition, 2025-26 fee order</p>
     <p>MSI is one of the few affiliated colleges that filled every MBA seat in 2026: GGSIPU's list of 12.09.2026 shows no vacancy. Compare it with the other two in <a href="/usms-vs-mait-vs-msi-mba.php">USMS vs MAIT vs MSI</a>.</p>
   </div>
 
   <div class="college-block" id="gibs">
     <h3><span class="rank-badge">5</span><a href="/gibs-admission.php" style="color:#0d1b6e">GIBS – Gitarattan International Business School</a></h3>
-    <p><strong>Location:</strong> Madhuban Chowk, Rohini, Delhi &nbsp;|&nbsp; <strong>Seats:</strong> MBA 120</p>
+    <p><strong>Location:</strong> Madhuban Chowk, Rohini, Delhi &nbsp;|&nbsp; <strong>Seats:</strong> MBA 120 (90 in the first shift, 30 in the second) + MBA (International Business) 30</p>
     <p><strong>Fees:</strong> Rs 1,85,200 a year tuition, 2025-26 fee order</p>
     <p>GIBS is a GGSIPU-affiliated, NAAC 'A' grade and AICTE-approved B-school with over 20 years of standing. It offers MBA in two shifts plus MBA-IB (International Business) and a flagship 5-year integrated BBA-MBA programme with dual specialisation. It has corporate MoUs and an active placement cell at Madhuban Chowk, Rohini, with recruiters such as Deloitte, EY, ICICI, HDFC and Axis Bank.</p>
   </div>
 
   <div class="college-block" id="tecnia">
     <h3><span class="rank-badge">6</span>Tecnia Institute of Advanced Studies</h3>
-    <p><strong>Location:</strong> Rohini, Delhi &nbsp;|&nbsp; <strong>Seats:</strong> MBA 120</p>
+    <p><strong>Location:</strong> Rohini, Delhi &nbsp;|&nbsp; <strong>Seats:</strong> MBA 60 (40 in the first shift, 20 in the second), of which 6 are management quota</p>
     <p><strong>Fees:</strong> Rs 1,37,500 a year tuition, 2025-26 fee order</p>
     <p>Tecnia Institute offers a well-rounded MBA programme. The college focuses on holistic development, soft skills training and entrepreneurship. Popular specialisations include Marketing, HR and Finance.</p>
   </div>
@@ -209,7 +210,7 @@ include __DIR__ . '/include/components/page-hero.php';
 
   <div class="college-block" id="bpit">
     <h3><span class="rank-badge">7</span>BPIT – Bhagwan Parshuram Institute of Technology (MBA)</h3>
-    <p><strong>Location:</strong> Rohini, Delhi &nbsp;|&nbsp; <strong>Fees:</strong> Rs 1,85,200 a year tuition, 2025-26 fee order</p>
+    <p><strong>Location:</strong> Rohini, Delhi &nbsp;|&nbsp; <strong>Seats:</strong> MBA 60, of which 6 are management quota &nbsp;|&nbsp; <strong>Fees:</strong> Rs 1,85,200 a year tuition, 2025-26 fee order</p>
     <p>BPIT is an IPU-affiliated institute in Rohini that offers an MBA alongside its engineering programmes. See the <a href="/BPIT.php">BPIT college page</a> for the campus and admission details.</p>
   </div>
 
@@ -222,7 +223,7 @@ include __DIR__ . '/include/components/page-hero.php';
 
   <div class="college-block" id="dias">
     <h3><span class="rank-badge">9</span>DIAS – Delhi Institute of Advanced Studies</h3>
-    <p><strong>Location:</strong> Rohini, Delhi &nbsp;|&nbsp; <strong>Seats:</strong> MBA 60</p>
+    <p><strong>Location:</strong> Rohini, Delhi &nbsp;|&nbsp; <strong>Seats:</strong> MBA 90 + MBA (Financial Management) 30</p>
     <p><strong>Fees:</strong> Rs 1,37,500 a year tuition, 2025-26 fee order</p>
     <p>DIAS offers a quality MBA programme at reasonable fees with a focus on finance, marketing and IT specialisations. It is a good choice for students targeting BFSI sector roles.</p>
   </div>
