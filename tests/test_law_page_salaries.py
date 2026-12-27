@@ -55,3 +55,20 @@ def test_three_year_llb_colleges_and_llm_entrance_on_other_law_pages():
     assert "GIBS Rohini (60)" in law and "IPU CET (LLM)" not in law
     llm = (web / "llm-admission-ipu.php").read_text()
     assert "score is mandatory" not in llm and "2026 (mandatory" not in llm
+
+
+def test_law_fee_range_seat_total_and_llb_tuition():
+    # fee order 14.07.2025, seat notice 25.06.2026, PG brochure 14.1(F). Owner OK 2026-12-27
+    import json, subprocess
+    web = PAGE.parent
+    code = f"<?php echo json_encode(include '{web}/include/data/college-official-2026.php');"
+    cols = json.loads(subprocess.run(["php"], input=code, text=True, capture_output=True).stdout)["colleges"]
+    seat = lambda k: sum(int((c.get("seats") or {}).get(k, [0])[0] or 0) for c in cols.values() if isinstance(c.get("seats"), dict))
+    fees = [c["fee"]["llb"] for c in cols.values() if not c.get("uss") and "llb" in (c.get("fee") or {})]
+    assert (seat("ballb"), seat("bballb")) == (1640, 1110) and (min(fees), max(fees)) == (92000, 117200)
+    law = (web / "IPU-Law-Admission.php").read_text()
+    assert "2,750" in law and "1,55,000" not in law and "2,400+" not in law
+    assert 145200 + 159720 + 175692 == 480612 and 180700 + 193220 + 209192 == 583112
+    for page in ("IPU-Law-Admission.php", "law-3-year-admission-ipu.php", "top-law-colleges-ipu.php"):
+        t = (web / page).read_text()
+        assert "rising to Rs. 2,09,192" not in t and "Rs. 1,75,692 in year 3" in t, page
