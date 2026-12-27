@@ -28,7 +28,7 @@
   "author": {"@type": "Organization", "name": "IPU Admission Guide"},
   "publisher": {"@type": "Organization", "name": "IPU Admission Guide", "url": "https://ipu.co.in"},
   "datePublished": "2026-04-07",
-  "dateModified": "2026-04-07",
+  "dateModified": "2026-12-27",
   "mainEntityOfPage": {"@type": "WebPage", "@id": "https://ipu.co.in/top-law-colleges-ipu.php"}
 }
 </script>
@@ -109,11 +109,11 @@ include 'include/components/hero-banner.php';
   <!-- AI Summary -->
   <section id="ai-summary" class="ai-summary-box">
     <p class="label">AI Summary</p>
-    <p class="body">The top 10 Law colleges under IP University (GGSIPU) in 2026 are led by <strong>USLLS Dwarka</strong> (the university's own law school), followed by <strong>VIPS Pitampura</strong> (largest law school in IPU), <strong>MAIMS Rohini</strong>, <strong>GIBS Rohini</strong>, <strong>CPJ College</strong>, <strong>DME Noida</strong> and <strong>Fairfield Institute</strong>. IPU offers 5-year integrated BA LLB (Code 121), BBA LLB (Code 121), 3-year LLB (Code 238) and 1-year LLM (Code 112). Admission for BA LLB/BBA LLB is via <strong>CLAT UG 2026</strong>, for LLM via CLAT PG, and for LLB 3-year via IPU CET. Fees range from Rs 1.20-1.70 lakh/year. Call <a href="tel:+919899991342">9899991342</a> for free IPU law admission guidance.</p>
+    <p class="body">The top 10 Law colleges under IP University (GGSIPU) in 2026 are led by <strong>USLLS Dwarka</strong> (the university's own law school), followed by <strong>VIPS Pitampura</strong> (largest law school in IPU), <strong>MAIMS Rohini</strong>, <strong>GIBS Rohini</strong>, <strong>CPJ College</strong>, <strong>DME Noida</strong> and <strong>Fairfield Institute</strong>. IPU offers 5-year integrated BA LLB (Code 121), BBA LLB (Code 121), 3-year LLB (Code 238) and 1-year LLM (Code 112). Admission for BA LLB/BBA LLB is via <strong>CLAT UG 2026</strong>, for LLM via CLAT PG, and for LLB 3-year via IPU CET. Yearly tuition is Rs 92,000 to Rs 1,17,200 at affiliated colleges (2025-26 order) and Rs 1,45,200 at USLLS (2026-27). Call <a href="tel:+919899991342">9899991342</a> for free IPU law admission guidance.</p>
     <p class="body" style="margin-top:12px">First-timer to GGSIPU admissions? Read the <a href="/GGSIPU-counselling-for-B-Tech-admission.php">IPU Counselling Process (applies to Law too)</a> for the full round-wise walkthrough.</p>
   </section>
 
-  <?php $last_updated = '2026-04-07'; include 'include/components/last-updated.php'; ?>
+  <?php $last_updated = '2026-12-27'; include 'include/components/last-updated.php'; ?>
 
   <h2 style="color:#0d1b6e;font-size:32px;margin-bottom:16px">Top 10 Law Colleges in IPU 2026</h2>
 
@@ -129,66 +129,70 @@ include 'include/components/hero-banner.php';
         <th>Rank</th>
         <th>College</th>
         <th>Location</th>
-        <th>Fees/Year</th>
-        <th>CLAT Cutoff</th>
+        <th>Tuition/Year</th>
+        <th>BA LLB closing CLAT rank</th>
       </tr>
     </thead>
     <tbody>
-      <tr><td><strong>1</strong></td><td><a href="#uslls" style="color:#0d1b6e;font-weight:700">USLLS</a></td><td>Dwarka</td><td>Rs 1,45,200</td><td>Govt / CLAT</td></tr>
-      <tr><td><strong>2</strong></td><td><a href="#vips" style="color:#0d1b6e;font-weight:700">VIPS Pitampura</a></td><td>Pitampura</td><td>Rs 1,70,000</td><td>Top 15%</td></tr>
-      <tr><td><strong>3</strong></td><td><a href="#maims" style="color:#0d1b6e;font-weight:700">MAIMS</a></td><td>Rohini</td><td>Rs 1,50,000</td><td>Top 20%</td></tr>
-      <tr><td><strong>4</strong></td><td><a href="#gibs" style="color:#0d1b6e;font-weight:700">GIBS Rohini</a></td><td>Rohini</td><td>Rs 1,10,250</td><td>Top 20%</td></tr>
-      <tr><td><strong>5</strong></td><td><a href="#cpj" style="color:#0d1b6e;font-weight:700">CPJ College</a></td><td>Narela</td><td>Rs 1,30,000</td><td>Top 25%</td></tr>
-      <tr><td><strong>6</strong></td><td><a href="#dme" style="color:#0d1b6e;font-weight:700">DME Noida</a></td><td>Noida</td><td>Rs 1,50,000</td><td>Top 22%</td></tr>
-      <tr><td><strong>7</strong></td><td><a href="#fairfield" style="color:#0d1b6e;font-weight:700">Fairfield Institute</a></td><td>Kapashera</td><td>Rs 1,40,000</td><td>Top 30%</td></tr>
-      <tr><td><strong>8</strong></td><td><a href="#ideal" style="color:#0d1b6e;font-weight:700">Ideal Institute</a></td><td>Karkardooma</td><td>Rs 1,25,000</td><td>Top 30%</td></tr>
-      <tr><td><strong>9</strong></td><td><a href="#jemtec" style="color:#0d1b6e;font-weight:700">JEMTEC</a></td><td>Gr. Noida</td><td>Rs 1,30,000</td><td>Top 28%</td></tr>
-      <tr><td><strong>10</strong></td><td><a href="#kcc" style="color:#0d1b6e;font-weight:700">KCC Institute</a></td><td>Gr. Noida</td><td>Rs 1,20,000</td><td>Top 32%</td></tr>
+      <tr><td><strong>1</strong></td><td><a href="#uslls" style="color:#0d1b6e;font-weight:700">USLLS</a></td><td>Dwarka</td><td>Rs 1,45,200</td><td>4,267</td></tr>
+      <tr><td><strong>2</strong></td><td><a href="#vips" style="color:#0d1b6e;font-weight:700">VIPS Pitampura</a></td><td>Pitampura</td><td>Rs 1,17,200</td><td>17,957</td></tr>
+      <tr><td><strong>3</strong></td><td><a href="#maims" style="color:#0d1b6e;font-weight:700">MAIMS</a></td><td>Rohini</td><td>Rs 1,15,000</td><td>33,240</td></tr>
+      <tr><td><strong>4</strong></td><td><a href="#gibs" style="color:#0d1b6e;font-weight:700">GIBS Rohini</a></td><td>Rohini</td><td>Rs 1,15,000</td><td>66,545</td></tr>
+      <tr><td><strong>5</strong></td><td><a href="#cpj" style="color:#0d1b6e;font-weight:700">CPJ College</a></td><td>Narela</td><td>Rs 1,15,000</td><td>69,977</td></tr>
+      <tr><td><strong>6</strong></td><td><a href="#dme" style="color:#0d1b6e;font-weight:700">DME Noida</a></td><td>Noida</td><td>Rs 1,15,000</td><td>70,727</td></tr>
+      <tr><td><strong>7</strong></td><td><a href="#fairfield" style="color:#0d1b6e;font-weight:700">Fairfield Institute</a></td><td>Kapashera</td><td>Rs 1,15,000</td><td>72,126</td></tr>
+      <tr><td><strong>8</strong></td><td><a href="#ideal" style="color:#0d1b6e;font-weight:700">Ideal Institute</a></td><td>Karkardooma</td><td>Rs 92,000</td><td>71,505</td></tr>
+      <tr><td><strong>9</strong></td><td><a href="#jemtec" style="color:#0d1b6e;font-weight:700">JEMTEC</a></td><td>Gr. Noida</td><td>Rs 1,15,000</td><td>70,779</td></tr>
+      <tr><td><strong>10</strong></td><td><a href="#kcc" style="color:#0d1b6e;font-weight:700">KCC Institute</a></td><td>Gr. Noida</td><td>Rs 1,15,000</td><td>67,706</td></tr>
     </tbody>
   </table>
   </div>
+
+<?php require_once __DIR__ . '/include/components/official-tables.php'; ?>
+  <p style="font-size:15px;line-height:1.8;color:#334155">Tuition at USLLS is for 2026-27. Tuition at the other colleges is from the 2025-26 fee order, which goes up each year. Yearly university charges are extra. The closing rank is the last CLAT rank that got a general seat for Delhi students in round 3 of 2026. A lower rank is better.</p>
+  <p style="font-size:14px;color:#64748b">Sources: <?php echo off_link(off_data()['sources']['uss']) . '; ' . off_link(off_data()['sources']['fee']) . '; ' . off_link(off_data()['sources']['feencr']); ?>; GGSIPU law cutoff lists 2026-27, <?php echo off_cut_src('llb'); ?>. See all rounds on the <a href="/ipu-ba-llb-cutoff.php">IPU BA LLB cutoff page</a>.</p>
 
   <h2 class="section-h2">Individual College Rankings – Top 10 IPU Law Colleges</h2>
 
   <div class="college-block" id="uslls">
     <h3><span class="rank-badge">1</span>USLLS – University School of Law & Legal Studies</h3>
     <p><strong>Location:</strong> Sector 16C, Dwarka &nbsp;|&nbsp; <strong>Type:</strong> Government (Constituent School of GGSIPU)</p>
-    <p><strong>Seats:</strong> BA LLB 120 + BBA LLB 60 + LLM 90 + LLB 3yr 60 &nbsp;|&nbsp; <strong>Fees:</strong> Rs 1,45,200/year</p>
-    <p>USLLS is the flagship law school of GGSIPU and consistently ranks as the <strong>best law college in IPU</strong>. Located on the Dwarka campus, it offers the widest range of law programmes including BA LLB, BBA LLB, LLM and the rare 3-year LLB option. Admission is via CLAT UG for BA LLB/BBA LLB. USLLS has strong moot court culture, expert faculty including practising advocates, and placements across top law firms like Luthra, S&R Associates, AZB & Partners, Khaitan & Co and leading PSUs.</p>
+    <p><strong>Seats:</strong> BA LLB 120 + BBA LLB 60 + LLM 90 + LLB 3yr 60 &nbsp;|&nbsp; <strong>Tuition:</strong> Rs 1,45,200 in year 1 (2026-27) &nbsp;|&nbsp; <strong>CLAT closing rank 2026:</strong> BA LLB 4,267, BBA LLB 5,091</p>
+    <p>USLLS is the flagship law school of GGSIPU and consistently ranks as the <strong>best law college in IPU</strong>. Located on the Dwarka campus, it offers the widest range of law programmes including BA LLB, BBA LLB, LLM and the rare 3-year LLB option. Admission is via CLAT UG for BA LLB/BBA LLB. USLLS has strong moot court culture and expert faculty including practising advocates.</p>
   </div>
 
   <div class="college-block" id="vips">
     <h3><span class="rank-badge">2</span>VIPS Pitampura – Vivekananda Institute of Professional Studies</h3>
     <p><strong>Location:</strong> AU Block, Pitampura, Delhi &nbsp;|&nbsp; <strong>Largest law school under IPU</strong></p>
-    <p><strong>Seats:</strong> BA LLB 300 + BBA LLB 240 + LLM 60 &nbsp;|&nbsp; <strong>Fees:</strong> Rs 1,70,000/year &nbsp;|&nbsp; <strong>Cutoff:</strong> CLAT top 15%</p>
+    <p><strong>Seats:</strong> BA LLB 300 + BBA LLB 240 + LLM 60 &nbsp;|&nbsp; <strong>Tuition:</strong> Rs 1,17,200/year (2025-26 order) &nbsp;|&nbsp; <strong>CLAT closing rank 2026:</strong> BA LLB 17,957, BBA LLB 22,934</p>
     <p>VIPS Pitampura is the largest law school in the IPU ecosystem with 600+ law seats across BA LLB, BBA LLB and LLM. The college has a thriving moot court society, regular national-level legal conferences and excellent placements at law firms, corporate legal teams and judicial services. VIPS is also known for its disciplined environment and strong alumni network in Delhi High Court and Supreme Court practice.</p>
   </div>
 
   <div class="college-block" id="maims">
     <h3><span class="rank-badge">3</span>MAIMS Rohini – Maharaja Agrasen Institute of Management Studies</h3>
     <p><strong>Location:</strong> Rohini, Delhi &nbsp;|&nbsp; <strong>Seats:</strong> BA LLB 180 + BBA LLB 120 + LLM 40</p>
-    <p><strong>Fees:</strong> Rs 1,50,000/year &nbsp;|&nbsp; <strong>Cutoff:</strong> CLAT top 20%</p>
+    <p><strong>Tuition:</strong> Rs 1,15,000/year (2025-26 order) &nbsp;|&nbsp; <strong>CLAT closing rank 2026:</strong> BA LLB 33,240, BBA LLB 39,232</p>
     <p>MAIMS offers one of the most comprehensive law programmes under IPU with 340+ law seats. The college has a modern moot court hall, experienced faculty and active legal aid clinic. Popular for its industry-ready curriculum, corporate law specialisations and strong placement cell.</p>
   </div>
 
   <div class="college-block" id="gibs">
     <h3><span class="rank-badge">4</span>GIBS – Gitarattan International Business School</h3>
     <p><strong>Location:</strong> Madhuban Chowk, Rohini, Delhi &nbsp;|&nbsp; <strong>Seats:</strong> BA LLB 120 + BBA LLB 120 + LLM 60</p>
-    <p><strong>Fees:</strong> Rs 1,10,250/year &nbsp;|&nbsp; <strong>Cutoff:</strong> CLAT top 20%</p>
+    <p><strong>Tuition:</strong> Rs 1,15,000/year (2025-26 order) &nbsp;|&nbsp; <strong>CLAT closing rank 2026:</strong> BA LLB 66,545, BBA LLB 69,629</p>
     <p>GIBS is a NAAC 'A'-accredited, BCI-approved IPU law college at Madhuban Chowk, Rohini, with 20+ years of academic experience. It offers both 5-year integrated BA LLB and BBA LLB programmes alongside three LLM specialisations — Criminal Law, Corporate Law and ADR. With a dedicated moot court hall, experienced faculty and strong industry linkages through its management wing, GIBS is a standout choice for integrated law-and-business education under GGSIPU. See the full <a href="/gibs-admission.php">GIBS admission guide</a>.</p>
   </div>
 
   <div class="college-block" id="cpj">
     <h3><span class="rank-badge">5</span>CPJ College – Chandarprabhu Jain College of Higher Studies</h3>
     <p><strong>Location:</strong> Narela, Delhi &nbsp;|&nbsp; <strong>Seats:</strong> BA LLB 180 + BBA LLB 90 + LLB 3yr 60 + LLM 90</p>
-    <p><strong>Fees:</strong> Rs 1,30,000/year &nbsp;|&nbsp; <strong>Cutoff:</strong> CLAT top 25%</p>
+    <p><strong>Tuition:</strong> Rs 1,15,000/year (2025-26 order) &nbsp;|&nbsp; <strong>CLAT closing rank 2026:</strong> BA LLB 69,977, BBA LLB 72,335</p>
     <p>CPJ College is one of the few IPU colleges offering all four law programmes — BA LLB, BBA LLB, 3-year LLB and LLM. It is especially popular for the 3-year LLB programme for graduates seeking a law career. The college has experienced faculty and decent placement record.</p>
   </div>
 
   <div class="college-block" id="dme">
     <h3><span class="rank-badge">6</span>DME – Delhi Metropolitan Education</h3>
     <p><strong>Location:</strong> Noida, UP &nbsp;|&nbsp; <strong>Seats:</strong> BA LLB 180 + BBA LLB 120 + LLM 90</p>
-    <p><strong>Fees:</strong> Rs 1,50,000/year &nbsp;|&nbsp; <strong>Cutoff:</strong> CLAT top 22%</p>
+    <p><strong>Tuition:</strong> Rs 1,15,000/year (2025-26 order) &nbsp;|&nbsp; <strong>CLAT closing rank 2026:</strong> BA LLB 70,727, BBA LLB 69,575</p>
     <p>DME is a reputed Noida-based IPU law college with modern infrastructure, ICSI-affiliated company secretary programme and an active legal research centre. Known for its international exchange programmes and moot court victories at national level.</p>
   </div>
 
@@ -199,29 +203,29 @@ include 'include/components/hero-banner.php';
   <div class="college-block" id="fairfield">
     <h3><span class="rank-badge">7</span>Fairfield Institute of Management & Technology</h3>
     <p><strong>Location:</strong> Kapashera, New Delhi &nbsp;|&nbsp; <strong>Seats:</strong> BA LLB 200 + BBA LLB 120 + LLM 90</p>
-    <p><strong>Fees:</strong> Rs 1,40,000/year &nbsp;|&nbsp; <strong>Cutoff:</strong> CLAT top 30%</p>
+    <p><strong>Tuition:</strong> Rs 1,15,000/year (2025-26 order) &nbsp;|&nbsp; <strong>CLAT closing rank 2026:</strong> BA LLB 72,126, BBA LLB 72,458</p>
     <p>Fairfield offers a large law school with 400+ seats across BA LLB, BBA LLB and LLM. The college has a good focus on practical legal training through internships and legal aid clinics. Good option for students seeking a mid-tier IPU law college with varied specialisations.</p>
   </div>
 
   <div class="college-block" id="ideal">
     <h3><span class="rank-badge">8</span>Ideal Institute of Management & Technology</h3>
     <p><strong>Location:</strong> Karkardooma, Delhi &nbsp;|&nbsp; <strong>Seats:</strong> BA LLB 80 + LLM 30</p>
-    <p><strong>Fees:</strong> Rs 1,25,000/year &nbsp;|&nbsp; <strong>Cutoff:</strong> CLAT top 30%</p>
-    <p>Ideal Institute offers small-batch BA LLB programme with personalised mentoring and affordable fees. Located close to Karkardooma Courts complex, it provides excellent exposure to working courts and legal practice.</p>
+    <p><strong>Tuition:</strong> Rs 92,000/year (2025-26 order) &nbsp;|&nbsp; <strong>CLAT closing rank 2026:</strong> BA LLB 71,505</p>
+    <p>Ideal Institute offers small-batch BA LLB programme with personalised mentoring and the lowest tuition on this list. Located close to Karkardooma Courts complex, it provides excellent exposure to working courts and legal practice.</p>
   </div>
 
   <div class="college-block" id="jemtec">
     <h3><span class="rank-badge">9</span>JEMTEC – Jagannath International Management School</h3>
     <p><strong>Location:</strong> Greater Noida, UP &nbsp;|&nbsp; <strong>Seats:</strong> BA LLB 60 + BBA LLB 60</p>
-    <p><strong>Fees:</strong> Rs 1,30,000/year &nbsp;|&nbsp; <strong>Cutoff:</strong> CLAT top 28%</p>
+    <p><strong>Tuition:</strong> Rs 1,15,000/year (2025-26 order) &nbsp;|&nbsp; <strong>CLAT closing rank 2026:</strong> BA LLB 70,779, BBA LLB 55,652</p>
     <p>JEMTEC Greater Noida is part of the Jagannath group and offers both BA LLB and BBA LLB. Good campus environment, dedicated moot court hall and active student legal society.</p>
   </div>
 
   <div class="college-block" id="kcc">
     <h3><span class="rank-badge">10</span>KCC Institute of Legal & Higher Education</h3>
     <p><strong>Location:</strong> Greater Noida, UP &nbsp;|&nbsp; <strong>Seats:</strong> BA LLB 120 + BBA LLB 60</p>
-    <p><strong>Fees:</strong> Rs 1,20,000/year &nbsp;|&nbsp; <strong>Cutoff:</strong> CLAT top 32%</p>
-    <p>KCC Institute offers one of the most affordable IPU law programmes. Known for decent infrastructure, experienced faculty and focus on core legal subjects including constitutional law and corporate law.</p>
+    <p><strong>Tuition:</strong> Rs 1,15,000/year (2025-26 order) &nbsp;|&nbsp; <strong>CLAT closing rank 2026:</strong> BA LLB 67,706, BBA LLB 49,560</p>
+    <p>KCC Institute is known for decent infrastructure, experienced faculty and focus on core legal subjects including constitutional law and corporate law.</p>
   </div>
 
   <h2 class="section-h2">IPU Law Programme Options 2026</h2>
@@ -258,7 +262,7 @@ include 'include/components/hero-banner.php';
 
   <h2 class="section-h2">Why Choose IPU for Law in 2026?</h2>
   <ul style="font-size:15px;line-height:1.9;color:#334155;padding-left:22px">
-    <li><strong>Affordable fees:</strong> Rs 1.20-1.70 lakh/year vs Rs 3-5 lakh at private law schools.</li>
+    <li><strong>Regulated fees:</strong> affiliated colleges charge Rs 92,000 to Rs 1,17,200 a year in tuition under the 2025-26 government fee order.</li>
     <li><strong>USLLS &mdash; government law school:</strong> Constituent school of GGSIPU with top-tier faculty.</li>
     <li><strong>CLAT-based admission:</strong> Standardised national entrance process.</li>
     <li><strong>Delhi location advantage:</strong> Proximity to Supreme Court, Delhi High Court and top law firms.</li>
@@ -281,13 +285,13 @@ include 'include/components/hero-banner.php';
 <!-- FAQ Section -->
 <?php
 $faqs = [
-  ['question' => 'Which is the best Law college in IPU?', 'answer' => 'USLLS (University School of Law & Legal Studies), Dwarka is the best law college in IPU. As a constituent school of GGSIPU, it offers the most affordable fees (Rs 1.45 lakh/year), expert faculty and strong moot court culture. VIPS Pitampura, MAIMS and CPJ are the next best options. Call 9899991342 for personalised law college guidance.'],
-  ['question' => 'Is USLLS or VIPS better for law?', 'answer' => 'USLLS is better for academic excellence, affordability and government-school credibility, while VIPS Pitampura is better for seat availability (600+ law seats — largest in IPU), campus life and diverse specialisations. USLLS has higher cutoffs but lower fees. Both are top choices under IPU law.'],
-  ['question' => 'What is the BA LLB fee in IPU?', 'answer' => 'BA LLB fees at IPU law colleges range from Rs 1.20 lakh to Rs 1.70 lakh per year. USLLS charges Rs 1.45 lakh/year while VIPS Pitampura charges Rs 1.70 lakh/year. Total 5-year BA LLB cost ranges from Rs 6 lakh to Rs 8.5 lakh — significantly lower than private law universities.'],
+  ['question' => 'Which is the best Law college in IPU?', 'answer' => 'USLLS (University School of Law & Legal Studies), Dwarka is the best law college in IPU. As a constituent school of GGSIPU, it had the tightest CLAT closing rank for BA LLB in 2026 (4,267 for Delhi general students in round 3). Tuition is Rs 1,45,200 in year 1. VIPS Pitampura, MAIMS and CPJ are the next best options. Call 9899991342 for personalised law college guidance.'],
+  ['question' => 'Is USLLS or VIPS better for law?', 'answer' => 'USLLS is better for academic excellence and government-school credibility, while VIPS Pitampura is better for seat availability (600+ law seats — largest in IPU), campus life and diverse specialisations. USLLS is harder to get into: BA LLB closed at CLAT rank 4,267 there and 17,957 at VIPS for Delhi general students in round 3 of 2026. First-year tuition at USLLS is Rs 1,45,200; VIPS is at Rs 1,17,200 in the 2025-26 order. Both are top choices under IPU law.'],
+  ['question' => 'What is the BA LLB fee in IPU?', 'answer' => 'At affiliated colleges, BA LLB tuition is Rs 92,000 to Rs 1,17,200 a year in the 2025-26 fee order. VIPS is the highest at Rs 1,17,200. At USLLS it is Rs 1,45,200 in year 1 (2026-27), rising to Rs 2,12,587 in year 5, about Rs 8.86 lakh in all. Yearly university charges are extra.'],
   ['question' => 'Is CLAT mandatory for IPU law admission?', 'answer' => 'Yes, CLAT is mandatory for BA LLB and BBA LLB admissions at IPU law colleges. From 2022 onwards, IPU accepts CLAT UG scores for all 5-year integrated law programmes. For LLM, CLAT PG is required. Only the 3-year LLB programme uses IPU CET instead of CLAT.'],
   ['question' => 'Does IPU offer LLB 3-year?', 'answer' => 'Yes, IPU offers a 3-year LLB programme (Code 238) for graduates. However, it is available at only 3 colleges: USLLS Dwarka, CPJ Narela and VIPS Pitampura. Admission is through IPU CET — not CLAT. Total seats are limited (around 180).'],
   ['question' => 'What are the top law colleges under IPU for BA LLB?', 'answer' => 'The top BA LLB colleges under IPU are: (1) USLLS Dwarka, (2) VIPS Pitampura, (3) MAIMS Rohini, (4) GIBS Rohini, (5) CPJ College Narela, (6) DME Noida. Call 9899991342 for personalised recommendations based on your CLAT rank.'],
-  ['question' => 'What is the placement of USLLS Dwarka?', 'answer' => 'We have not found an official salary figure for USLLS law graduates, so we do not quote one. Ask the school for its latest placement report before you decide. Top recruiters include Luthra & Luthra, S&R Associates, AZB & Partners, Khaitan & Co, JSA, Shardul Amarchand and leading PSUs like ONGC and NTPC. Many graduates also pursue judicial services and higher studies abroad.'],
+  ['question' => 'What is the placement of USLLS Dwarka?', 'answer' => 'We have not found an official salary figure for USLLS law graduates, so we do not quote one. Ask the school for its latest placement report before you decide.'],
   ['question' => 'What is the law admission process in IPU 2026?', 'answer' => 'IPU law admission process: (1) Appear in CLAT UG 2026 (for BA LLB/BBA LLB) or CLAT PG (for LLM), (2) Register on IPU counselling portal, (3) Import CLAT scores and pay counselling fee, (4) Document verification, (5) Choice filling — select colleges in order of preference, (6) Seat allotment, (7) Fee payment and reporting. Call 9899991342 for step-by-step guidance.']
 ];
 $faqs = array_merge($faqs ?? [], [

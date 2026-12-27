@@ -15,3 +15,21 @@ def test_comparison_table_columns_line_up():
     table = table[:table.index("</table>")]
     rows = [r for r in table.split("<tr>") if "<td>" in r]
     assert table.count("<th>") == 5 and len(rows) == 10 and all(r.count("<td>") == 5 for r in rows)
+
+
+def test_fees_and_closing_ranks_match_official_data():
+    # owner OK 2026-12-27: fee order + GGSIPU round 3 lists replace the old fees and "CLAT top 15%" claims
+    import json, re, subprocess
+    data = PAGE.parent / "include/data"
+    code = f"<?php echo json_encode([include '{data}/college-official-2026.php', include '{data}/cutoffs-2026.php']);"
+    official, cut = json.loads(subprocess.run(["php"], input=code, text=True, capture_output=True).stdout)
+    num = lambda x: int(re.sub(r"\D", "", x))
+    t = PAGE.read_text()
+    rows = re.findall(r'<a href="#([a-z]+)"[^\n]*?</td><td>[^<]*</td><td>(Rs [\d,]+)</td><td>([\d,]+)</td></tr>', t)
+    assert len(rows) == 10
+    for key, fee, rank in rows:
+        assert num(fee) == official["colleges"][key]["fee"]["llb"], key
+        assert num(rank) == cut["llb"][key]["BA LLB"]["d"][2][1], key
+    assert not re.search(r"[Tt]op \d+%", t)
+    for old in ("1,70,000", "1.70 lakh", "Luthra", "Khaitan"):
+        assert old not in t, old
