@@ -79,3 +79,9 @@ def test_law_admission_has_no_unsourced_age_limit_and_names_adgips():
     law = (PAGE.parent / "IPU-Law-Admission.php").read_text()
     assert "Amity" not in law and "Dr. Akhilesh Das Gupta" in law
     assert "aximum age" not in law and "max age" not in law
+
+
+def test_llm_needs_55_percent():
+    # PG brochure 2026-27 ch 2, code 112 (page 36). Owner OK 2026-12-27
+    law = (PAGE.parent / "IPU-Law-Admission.php").read_text()
+    assert "LL.B. degree with at least 55% marks" in law and "LL.B. degree with 50%" not in law

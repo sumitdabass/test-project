@@ -95,7 +95,7 @@ If you have already completed your graduation, see the <a href="/law-3-year-admi
 <li><strong>How the 50% is counted:</strong> best four subjects, including English</li>
 <li><strong>Open school or university:</strong> the brochure quotes a Bar Council rule that applicants who took 10+2 or graduation through the open system directly, without a basic qualification, are not eligible</li>
 <li><strong>Age:</strong> the 2026-27 brochure gives no age limit in its eligibility rule for this course</li>
-<li><strong>For LLM (1 year &mdash; Programme Code 112):</strong> LL.B. degree with 50% aggregate (45% for SC/ST)</li>
+<li><strong>For LLM (1 year &mdash; Programme Code 112):</strong> LL.B. degree with at least 55% marks. The 2026-27 brochure prints no lower mark for reserved categories in this rule</li>
 <li><strong>For LLB 3-Year (Programme Code 238):</strong> Bachelor's degree in any discipline with minimum 50% aggregate</li>
 </ul>
 
