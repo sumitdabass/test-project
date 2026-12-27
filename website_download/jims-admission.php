@@ -1,14 +1,14 @@
 <?php session_cache_limiter('public'); session_cache_expire(30); session_start(); ob_start(); include_once("include/form-handler.php"); ?>
 <?php include_once("include/base-head.php"); ?>
-<title>JIMS Rohini Admission 2026 | IPU BBA, BCA, MBA</title>
-<meta name="description" content="JIMS Rohini admission 2026 under IPU. BBA, BCA, MBA, PGDM courses, NAAC accredited. Call 9899991342 for free admission help.">
+<title>JIMS Rohini Admission 2026 | IPU BBA, BCA, PGDM</title>
+<meta name="description" content="JIMS Rohini admission 2026 under IPU. BBA, BCA, PGDM courses, NAAC accredited. Call 9899991342 for free admission help.">
 <link rel="canonical" href="https://ipu.co.in/jims-admission.php">
-<meta property="og:title" content="JIMS Rohini Admission 2026 | IPU BBA, BCA, MBA, PGDM">
-<meta property="og:description" content="JIMS Rohini admission 2026 under IPU. NAAC accredited, BBA, BCA, MBA, PGDM. Call 9899991342 for free guidance.">
+<meta property="og:title" content="JIMS Rohini Admission 2026 | IPU BBA, BCA, PGDM">
+<meta property="og:description" content="JIMS Rohini admission 2026 under IPU. NAAC accredited, BBA, BCA, PGDM. Call 9899991342 for free guidance.">
 <meta property="og:url" content="https://ipu.co.in/jims-admission.php">
 <meta property="og:type" content="article">
 <meta name="twitter:card" content="summary_large_image">
-<meta name="twitter:title" content="JIMS Rohini Admission 2026 | IPU BBA, BCA, MBA">
+<meta name="twitter:title" content="JIMS Rohini Admission 2026 | IPU BBA, BCA, PGDM">
 <?php
 $breadcrumbs = [['Home', '/'], ['Admissions', '/ipu-admission-guide.php'], ['JIMS Admission', '']];
 include 'include/components/breadcrumb-schema.php';
@@ -18,7 +18,7 @@ include 'include/components/breadcrumb-schema.php';
 <?php include_once("include/base-nav.php"); ?>
 
 <?php
-$hero_h1 = "JIMS Rohini Admission 2026 &ndash; BBA, BCA, MBA &amp; PGDM";
+$hero_h1 = "JIMS Rohini Admission 2026 &ndash; BBA, BCA &amp; PGDM";
 $hero_breadcrumbs = [['Home', '/'], ['Colleges', '/ipu-colleges-list.php'], ['JIMS', '']];
 $breadcrumbs = $hero_breadcrumbs;
 include 'include/components/breadcrumb-schema.php';   // hero-banner.php used to emit this; the guard skips it if already emitted
