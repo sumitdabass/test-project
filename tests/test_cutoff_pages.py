@@ -103,3 +103,15 @@ def test_sourced_facts_render_on_college_pages(server):
         for ph in phrases:
             assert ph in html, (page, ph)
         assert html.count('"@type":"FAQPage"') + html.count('"@type": "FAQPage"') == 1, page
+
+
+def test_ba_llb_cutoff_leads_with_official_2026_ranks():
+    import pathlib
+    import re
+    site = pathlib.Path(__file__).resolve().parents[1] / "website_download"
+    t = (site / "ipu-ba-llb-cutoff.php").read_text()
+    data = (site / "include/data/cutoffs-2026.php").read_text()
+    assert t.index("off_cut()['llb']") < t.index("<!-- Round 1 -->")
+    assert "latest complete set" not in t and "Age limit" not in t and "Top 5 Law Cutoffs" not in t
+    for r in ("4,267", "5,091", "17,957", "22,934", "31,327", "33,240", "52,251", "2,194", "4,346", "7,508", "6,420"):
+        assert r in t and re.search(r"\b%s\b" % r.replace(",", ""), data), r
