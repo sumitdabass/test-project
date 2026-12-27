@@ -166,7 +166,7 @@ include_once("include/form-handler.php");
             <div style="background:#fef2f2;border:1px solid #fecaca;color:#dc2626;padding:8px 12px;border-radius:6px;font-size:13px;margin-bottom:12px"><?= $form_error ?></div>
           <?php endif; ?>
 
-          <form method="POST" action="/sendemail.php" class="enquiry-form" novalidate>
+          <form method="POST" action="/sendemail.php" class="enquiry-form" id="enquiry-form" style="scroll-margin-top:96px" novalidate>
             <!-- Honeypot -->
             <div style="position:absolute;left:-9999px" aria-hidden="true">
               <input type="text" name="website" tabindex="-1" autocomplete="off">

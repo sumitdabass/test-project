@@ -2,6 +2,7 @@
 ob_start();
 if (session_status() === PHP_SESSION_NONE) { session_cache_limiter('public'); session_cache_expire(30); session_start(); }
 include_once("include/base-head.php");
+include_once("include/form-handler.php");
 ?>
 
 <title>IPU B.Tech Admission Hub 2026–27 | Counselling, Cutoff & Top Colleges Guide</title>
@@ -10,6 +11,7 @@ include_once("include/base-head.php");
 
 
 <link rel="canonical" href="https://ipu.co.in/ipu-b-tech-pillar.php" />
+<?php include 'include/components/article-frame-css.php'; ?>
 </head>
 
 <body>
@@ -22,27 +24,16 @@ include_once("include/base-head.php");
 $hero_h1 = 'IPU B.Tech Admission Hub 2026–27';
 $hero_intro = 'All Counselling, Eligibility, Cutoff &amp; College Guides in One Place';
 $hero_show_form = false;
+$hero_show_enquire = true;
+$hero_call_label = 'Call about B.Tech';
+$hero_breadcrumbs = [['Home', '/'], ['IPU Admission Guide', '/ipu-admission-guide.php'], ['B.Tech Admission Hub', '']];
 include __DIR__ . '/include/components/page-hero.php';
 ?>
 
-<section class="blog-wrapper pt-130 pb-130">
-<div class="container">
-
-<!-- ===== BREADCRUMB ===== -->
-
-<nav aria-label="breadcrumb" class="mb-4">
-<ol class="breadcrumb">
-<li class="breadcrumb-item"><a href="https://ipu.co.in/">Home</a></li>
-<li class="breadcrumb-item"><a href="ipu-admission-guide.php">IPU Admission Guide</a></li>
-<li class="breadcrumb-item active">B.Tech Admission Hub</li>
-</ol>
-</nav>
-
 <?php $breadcrumbs = [['Home', '/'], ['IPU Admission Guide', '/ipu-admission-guide.php'], ['B.Tech Admission Hub', '']]; include 'include/components/breadcrumb-schema.php'; ?>
 
-<div class="row justify-content-center">
-<div class="col-lg-8">
-
+<div class="ipu-body">
+  <div class="ipu-body__intro">
 <h2>Complete IP University B.Tech Admission Resources</h2>
 
 <p>
@@ -51,9 +42,13 @@ Guru Gobind Singh Indraprastha University (GGSIPU) for the 2026–27 session.
 Students can navigate eligibility, counselling process, top colleges,
 cutoff trends and admission strategy from one centralized hub.
 </p>
+  </div>
 
-<hr>
+  <div class="ipu-body__aside">
+    <?php $enquiry_short = true; $enquiry_course = 'B.Tech'; include __DIR__ . '/include/components/sidebar-enquiry.php'; ?>
+  </div>
 
+  <div class="ipu-body__rest">
 <h3>Complete Admission Guides</h3>
 
 <ul>
@@ -107,11 +102,9 @@ cutoff trends and admission strategy from one centralized hub.
 <p>
 This authority page helps aspirants navigate the entire IPU B.Tech admission journey from eligibility requirements and entrance exams to counselling strategy and final college selection.
 </p>
-
+<?php $cta_card = true; $cta_heading = 'Need help with B.Tech admission?'; $cta_label = 'Call about B.Tech'; include 'include/components/cta-strip.php'; ?>
+  </div>
 </div>
-</div>
-</div>
-</section>
 
 <?php
 $related_pages = [

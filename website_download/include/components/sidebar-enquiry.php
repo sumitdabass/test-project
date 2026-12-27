@@ -9,12 +9,16 @@
 //   $enquiry_subheading    string  — card subheading
 //   $enquiry_show_phone    bool    — render the navy phone block above the form (default true)
 //   $enquiry_show_popular  bool    — render the popular-guides list below the form (default true)
+//   $enquiry_short         bool    — name, phone and course only (default false: also asks for email)
+//   $enquiry_course        string  — option value to preselect, e.g. 'MBA'
 //   $enquiry_popular       array   — list of [label, url] tuples for the popular block
 
 $enquiry_heading      = $enquiry_heading      ?? 'Get Free Admission Guidance';
 $enquiry_subheading   = $enquiry_subheading   ?? 'No charges. Our expert team will call you.';
 $enquiry_show_phone   = $enquiry_show_phone   ?? true;
 $enquiry_show_popular = $enquiry_show_popular ?? true;
+$enquiry_short        = $enquiry_short        ?? false;
+$enquiry_course       = $enquiry_course       ?? '';
 $enquiry_popular      = $enquiry_popular      ?? [
     ['B.Tech Admission 2026', '/IPU-B-Tech-admission-2026.php'],
     ['MBA Admission Guide',   '/mba-admission-ip-university.php'],
@@ -56,25 +60,27 @@ $enquiry_error = ipu_page_form_error($form_error ?? null);
 
       <input class="ipu-input" type="text"  name="name"  placeholder="Full Name"           required autocomplete="name">
       <input class="ipu-input" type="tel"   name="phone" placeholder="Phone Number"        required inputmode="tel" autocomplete="tel" maxlength="20">
+<?php if (!$enquiry_short): ?>
       <input class="ipu-input" type="email" name="email" placeholder="Email (optional)"    autocomplete="email">
+<?php endif; ?>
 
       <select class="ipu-input" name="course" required>
         <option value="">Select Course</option>
-        <option value="B.Tech">B.Tech</option>
-        <option value="MBA">MBA</option>
-        <option value="PGDM">PGDM</option>
-        <option value="BBA">BBA</option>
-        <option value="BA LLB">BA LLB (Law)</option>
-        <option value="BBA LLB">BBA LLB (Law)</option>
-        <option value="MCA">MCA</option>
-        <option value="BCA">BCA</option>
-        <option value="BJMC">BJMC</option>
-        <option value="B.Com">B.Com</option>
-        <option value="BA Economics">BA Economics</option>
-        <option value="BA English">BA English</option>
-        <option value="Management Quota">Management Quota</option>
-        <option value="Counselling">Admission Help</option>
-        <option value="Other">Other</option>
+        <option value="B.Tech"<?= $enquiry_course === 'B.Tech' ? ' selected' : '' ?>>B.Tech</option>
+        <option value="MBA"<?= $enquiry_course === 'MBA' ? ' selected' : '' ?>>MBA</option>
+        <option value="PGDM"<?= $enquiry_course === 'PGDM' ? ' selected' : '' ?>>PGDM</option>
+        <option value="BBA"<?= $enquiry_course === 'BBA' ? ' selected' : '' ?>>BBA</option>
+        <option value="BA LLB"<?= $enquiry_course === 'BA LLB' ? ' selected' : '' ?>>BA LLB (Law)</option>
+        <option value="BBA LLB"<?= $enquiry_course === 'BBA LLB' ? ' selected' : '' ?>>BBA LLB (Law)</option>
+        <option value="MCA"<?= $enquiry_course === 'MCA' ? ' selected' : '' ?>>MCA</option>
+        <option value="BCA"<?= $enquiry_course === 'BCA' ? ' selected' : '' ?>>BCA</option>
+        <option value="BJMC"<?= $enquiry_course === 'BJMC' ? ' selected' : '' ?>>BJMC</option>
+        <option value="B.Com"<?= $enquiry_course === 'B.Com' ? ' selected' : '' ?>>B.Com</option>
+        <option value="BA Economics"<?= $enquiry_course === 'BA Economics' ? ' selected' : '' ?>>BA Economics</option>
+        <option value="BA English"<?= $enquiry_course === 'BA English' ? ' selected' : '' ?>>BA English</option>
+        <option value="Management Quota"<?= $enquiry_course === 'Management Quota' ? ' selected' : '' ?>>Management Quota</option>
+        <option value="Counselling"<?= $enquiry_course === 'Counselling' ? ' selected' : '' ?>>Admission Help</option>
+        <option value="Other"<?= $enquiry_course === 'Other' ? ' selected' : '' ?>>Other</option>
       </select>
 
       <?php if ($enquiry_error !== ''): ?>

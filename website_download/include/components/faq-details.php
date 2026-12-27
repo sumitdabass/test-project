@@ -10,7 +10,7 @@ $faq_schema = $faq_schema ?? true;   // false when the page head already carries
 if (empty($faqs)) return;
 ?>
 <section class="ipu-faq">
-  <h2><?= htmlspecialchars($faq_heading) ?></h2>
+  <h2<?= !empty($faq_anchor) ? ' id="faq"' : "" ?>><?= htmlspecialchars($faq_heading) ?></h2>
   <?php foreach ($faqs as $faq): ?>
   <details>
     <summary><h3><?= htmlspecialchars($faq['question']) ?></h3></summary>
