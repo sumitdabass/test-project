@@ -23,8 +23,8 @@ $action = $_GET['action'] ?? 'overview';
 // Define the comprehensive knowledge base
 $knowledge_base = [
     'overview' => [
-        'organization' => 'IPU Admission 2026 Guide',
-        'tagline' => 'Expert Admission Guidance for IP University (GGSIPU) 2026',
+        'organization' => 'ipu.co.in, IP University admission guide',
+        'tagline' => 'Expert Admission Guidance for IP University (GGSIPU), 2026-27 and 2027-28',
         'description' => 'Independent third-party education consultancy, not affiliated with GGSIPU, providing comprehensive guidance for admissions to IP University (Guru Gobind Singh Indraprastha University), Delhi. Specializing in B.Tech, MBA, MCA, Law, BBA, BCA, BJMC, and B.Com programs.',
         'phone' => '+91-9899991342',
         'email' => 'admission@ipu.co.in',
@@ -42,123 +42,32 @@ $knowledge_base = [
         ]
     ],
 
+    // Entrance order: GGSIPU admission brochures 2026-27. The 2027-28 brochure is not out yet (checked 27 December 2026).
     'courses' => [
-        [
-            'id' => 'btech',
-            'name' => 'B.Tech (Undergraduate Engineering)',
-            'duration' => '4 years',
-            'seats' => '2000+',
-            'eligibility' => 'JEE Main (Top 2,50,000 rank)',
-            'specializations' => [
-                'Computer Science & Engineering (CSE)',
-                'Information Technology (IT)',
-                'Electronics & Communication Engineering (ECE)',
-                'Mechanical Engineering (ME)',
-                'Civil Engineering (CE)',
-                'Electrical Engineering (EE)'
-            ],
-            'admission_process' => 'GGSIPU Centralized Counselling based on JEE Main rank',
-            'colleges' => ['MAIT', 'MSIT', 'BPIT', 'BVP', 'VIPS'],
-            'avg_placement_salary' => '₹8-12 LPA'
-        ],
-        [
-            'id' => 'mba',
-            'name' => 'MBA (Master of Business Administration)',
-            'duration' => '2 years',
-            'seats' => '600+',
-            'eligibility' => 'Bachelor\'s degree with 50%; merit priority CAT, CMAT, GGSIPU CET, CUET PG',
-            'specializations' => ['Finance', 'Marketing', 'Operations', 'HR', 'General Management'],
-            'admission_process' => 'CAT / CMAT / GGSIPU CET / CUET PG merit followed by GGSIPU Counselling',
-            'colleges' => ['USMS', 'See /top-mba-colleges-ipu.php'],
-            'avg_placement_salary' => 'Varies widely by college; see /top-mba-colleges-ipu.php for college-wise figures'
-        ],
-        [
-            'id' => 'law',
-            'name' => 'BA LLB / BBA LLB (5-Year Law Program)',
-            'duration' => '5 years',
-            'seats' => '300+',
-            'eligibility' => 'CLAT (Common Law Admission Test)',
-            'specializations' => ['Corporate Law', 'Constitutional Law', 'Criminal Law', 'Intellectual Property'],
-            'admission_process' => 'CLAT score followed by GGSIPU Counselling',
-            'colleges' => ['USLLS', 'VIPS', 'DME', 'CPJ', 'Fairfield']
-        ],
-        [
-            'id' => 'bba',
-            'name' => 'BBA (Bachelor of Business Administration)',
-            'duration' => '4 years (NEP 2020)',
-            'seats' => '800+',
-            'eligibility' => 'Class 12 (CUET)',
-            'specializations' => ['Finance', 'Marketing', 'Hotel Management', 'Hospitality'],
-            'admission_process' => 'CUET or merit-based',
-            'colleges' => ['Multiple IPU affiliated colleges'],
-            'avg_placement_salary' => '₹6-10 LPA'
-        ],
-        [
-            'id' => 'bca',
-            'name' => 'BCA (Bachelor of Computer Applications)',
-            'duration' => '4 years (NEP 2020)',
-            'seats' => '500+',
-            'eligibility' => 'Class 12 (CUET)',
-            'specializations' => ['Software Development', 'Web Development', 'Cybersecurity'],
-            'admission_process' => 'CUET or merit-based',
-            'colleges' => ['Multiple IPU affiliated colleges'],
-            'avg_placement_salary' => '₹5-8 LPA'
-        ],
-        [
-            'id' => 'bjmc',
-            'name' => 'BJMC (Bachelor of Journalism & Mass Communication)',
-            'duration' => '4 years (NEP 2020)',
-            'seats' => '300+',
-            'eligibility' => 'Class 12 (CUET)',
-            'specializations' => ['Print Journalism', 'Electronic Media', 'Advertising & PR', 'New Media'],
-            'admission_process' => 'CUET or merit-based',
-            'colleges' => ['VIPS', 'JIMS', 'BVP'],
-            'avg_placement_salary' => '₹4-8 LPA'
-        ],
-        [
-            'id' => 'mca',
-            'name' => 'MCA (Master of Computer Applications)',
-            'duration' => '2 years',
-            'seats' => '300+',
-            'eligibility' => 'BCA/B.Sc (CUET PG)',
-            'specializations' => ['Software Engineering', 'Data Science', 'Cloud Computing'],
-            'admission_process' => 'CUET PG or merit-based',
-            'colleges' => ['Multiple IPU affiliated colleges'],
-            'avg_placement_salary' => '₹6-10 LPA'
-        ],
-        [
-            'id' => 'bed',
-            'name' => 'B.Ed (Bachelor of Education)',
-            'duration' => '2 years',
-            'seats' => '200+',
-            'eligibility' => 'Graduation (IPU CET)',
-            'specializations' => ['Science', 'Commerce', 'Arts'],
-            'admission_process' => 'IPU CET followed by counselling',
-            'colleges' => ['Fairfield', 'Kasturi Ram'],
-            'avg_placement_salary' => '₹4-6 LPA'
-        ],
-        [
-            'id' => 'llb3',
-            'name' => 'LLB 3-Year (Bachelor of Laws)',
-            'duration' => '3 years',
-            'seats' => '200+',
-            'eligibility' => 'Graduation (CLAT / IPU CET)',
-            'specializations' => ['Corporate Law', 'Criminal Law', 'Civil Law'],
-            'admission_process' => 'CLAT or IPU CET followed by counselling',
-            'colleges' => ['CPJ', 'TIPS', 'Ideal'],
-            'avg_placement_salary' => '₹5-9 LPA'
-        ],
-        [
-            'id' => 'llm',
-            'name' => 'LLM (Master of Laws)',
-            'duration' => '1 year',
-            'seats' => '100+',
-            'eligibility' => 'LLB (CLAT PG / IPU CET)',
-            'specializations' => ['Constitutional Law', 'Corporate Law', 'Criminal Law', 'IPR'],
-            'admission_process' => 'CLAT PG or IPU CET followed by counselling',
-            'colleges' => ['USLS', 'GIBS', 'DME', 'Ideal'],
-            'avg_placement_salary' => '₹8-15 LPA'
-        ]
+        ['id' => 'btech', 'name' => 'B.Tech', 'programme_code' => '131', 'duration' => '4 years', 'eligibility' => '55% in Physics, Chemistry and Maths in Class 12, with a pass in English. SC, ST, defence and PwD candidates need 50%',
+         'entrance_order' => 'JEE Main first, then CUET UG for seats left vacant', 'page' => 'https://ipu.co.in/IPU-B-Tech-admission-2026.php', 'cutoff_page' => 'https://ipu.co.in/ipu-btech-cutoff-2025.php'],
+        ['id' => 'mba', 'name' => 'MBA', 'programme_code' => '101', 'duration' => '2 years', 'eligibility' => 'Bachelor\'s degree with 50%. SC, ST, defence and PwD candidates get a 5% relaxation',
+         'entrance_order' => 'CAT, then CMAT, then GGSIPU CET, then CUET PG', 'page' => 'https://ipu.co.in/mba-admission-ip-university.php', 'cutoff_page' => 'https://ipu.co.in/ipu-mba-cutoff-2025.php'],
+        ['id' => 'bba', 'name' => 'BBA', 'programme_code' => '125', 'duration' => '4 years', 'eligibility' => '50% in Class 12 with a pass in English. SC, ST, defence and PwD candidates get a 5% relaxation',
+         'entrance_order' => 'GGSIPU CET first, then CUET UG for seats left vacant', 'page' => 'https://ipu.co.in/comprehensive-guide-to-bba-colleges-under-ip-university-top-10-institutions.php', 'cutoff_page' => 'https://ipu.co.in/ipu-bba-cutoff.php'],
+        ['id' => 'bcom', 'name' => 'B.Com (Hons)', 'programme_code' => '146', 'duration' => '4 years', 'eligibility' => '50% in Class 12 with a pass in English. SC, ST, defence and PwD candidates get a 5% relaxation',
+         'entrance_order' => 'GGSIPU CET first, then CUET UG for seats left vacant', 'page' => 'https://ipu.co.in/bcom-admission-ipu.php', 'cutoff_page' => 'https://ipu.co.in/ipu-bcom-cutoff-2025.php'],
+        ['id' => 'bjmc', 'name' => 'BA (JMC), also called BJMC', 'programme_code' => '126', 'duration' => '4 years', 'eligibility' => '50% in Class 12 with a pass in English. SC, ST, defence and PwD candidates get a 5% relaxation',
+         'entrance_order' => 'GGSIPU CET first, then CUET UG for seats left vacant', 'page' => 'https://ipu.co.in/guide-to-bjmc-colleges-under-ip-university.php', 'cutoff_page' => 'https://ipu.co.in/ipu-bjmc-cutoff-2025.php'],
+        ['id' => 'ballb', 'name' => 'BA LLB', 'programme_code' => '121', 'duration' => '5 years', 'eligibility' => '50% in Class 12 with a pass in English. SC, ST, defence and PwD candidates get a 5% relaxation',
+         'entrance_order' => 'CLAT first, then CUET UG for seats left vacant. There is no GGSIPU CET for this course', 'page' => 'https://ipu.co.in/ultimate-guide-to-ballb-admission-in-ip-university.php', 'cutoff_page' => 'https://ipu.co.in/ipu-ba-llb-cutoff.php'],
+        ['id' => 'bballb', 'name' => 'BBA LLB', 'programme_code' => '121', 'duration' => '5 years', 'eligibility' => '50% in Class 12 with a pass in English. SC, ST, defence and PwD candidates get a 5% relaxation',
+         'entrance_order' => 'CLAT first, then CUET UG for seats left vacant. There is no GGSIPU CET for this course', 'page' => 'https://ipu.co.in/comprehensive-guide-to-bballb-admission-in-ip-university.php', 'cutoff_page' => 'https://ipu.co.in/ipu-law-cutoff-2025.php'],
+        ['id' => 'ba-economics', 'name' => 'BA (Hons) Economics', 'programme_code' => '197', 'duration' => '4 years', 'eligibility' => '50% in Class 12 with a pass in English. SC, ST, defence and PwD candidates get a 5% relaxation',
+         'entrance_order' => 'GGSIPU CET first, then CUET UG for seats left vacant', 'page' => 'https://ipu.co.in/ba-economics-admission-ipu.php', 'cutoff_page' => 'https://ipu.co.in/ipu-ba-economics-cutoff-2025.php', 'note' => 'Maths in Class 12 is not a condition, but 40% of the entrance paper is Maths'],
+        ['id' => 'ba-english', 'name' => 'BA (Hons) English', 'programme_code' => '184', 'duration' => '4 years', 'eligibility' => '50% in Class 12 with a pass in English. SC, ST, defence and PwD candidates get a 5% relaxation',
+         'entrance_order' => 'GGSIPU CET first, then CUET UG for seats left vacant', 'page' => 'https://ipu.co.in/ba-english-admission-ipu.php', 'cutoff_page' => null],
+        ['id' => 'bca', 'name' => 'BCA', 'programme_code' => '114', 'duration' => '4 years', 'eligibility' => '50% in Class 12 with a pass in English. SC, ST, defence and PwD candidates get a 5% relaxation. Maths or a computer subject is also needed',
+         'entrance_order' => 'GGSIPU CET first, then CUET UG for seats left vacant', 'page' => 'https://ipu.co.in/bca-admission-ipu.php', 'cutoff_page' => null],
+        ['id' => 'mca', 'name' => 'MCA', 'programme_code' => '105', 'duration' => '2 years', 'eligibility' => 'BCA, B.Sc (CS or IT) or a similar degree; the full list is on the MCA page',
+         'entrance_order' => 'NIMCET, then GGSIPU CET, then CUET PG', 'page' => 'https://ipu.co.in/mca-admission-ipu.php', 'cutoff_page' => null],
+        ['id' => 'llb3', 'name' => 'LLB (3 years)', 'programme_code' => '238', 'duration' => '3 years', 'eligibility' => 'Graduation in any subject with 50%',
+         'entrance_order' => 'GGSIPU CET only', 'page' => 'https://ipu.co.in/law-3-year-admission-ipu.php', 'cutoff_page' => null],
     ],
 
     'colleges' => [
@@ -169,7 +78,6 @@ $knowledge_base = [
             'short_name' => 'USICT',
             'location' => 'Dwarka, New Delhi',
             'courses' => ['B.Tech', 'M.Tech', 'MCA', 'PhD'],
-            'total_seats' => 600,
             'page' => '/usict-admission.php'
         ],
         [
@@ -178,7 +86,6 @@ $knowledge_base = [
             'short_name' => 'USAR',
             'location' => 'East Campus, Surajmal Vihar, Delhi',
             'courses' => ['B.Tech/M.Tech Dual Degree'],
-            'total_seats' => 528,
             'page' => '/usar-admission.php'
         ],
         [
@@ -187,7 +94,6 @@ $knowledge_base = [
             'short_name' => 'USLS',
             'location' => 'Dwarka, New Delhi',
             'courses' => ['BA LLB', 'BBA LLB', 'LLM'],
-            'total_seats' => 200,
             'page' => '/usls-admission.php'
         ],
         [
@@ -196,7 +102,6 @@ $knowledge_base = [
             'short_name' => 'USMS',
             'location' => 'Dwarka, New Delhi',
             'courses' => ['MBA'],
-            'total_seats' => 150,
             'page' => '/usms-admission.php'
         ],
         // === Top Engineering Colleges ===
@@ -206,7 +111,6 @@ $knowledge_base = [
             'short_name' => 'MAIT',
             'location' => 'Rohini, New Delhi',
             'courses' => ['B.Tech', 'MBA'],
-            'total_seats' => 720,
             'page' => '/mait-admission.php'
         ],
         [
@@ -215,7 +119,6 @@ $knowledge_base = [
             'short_name' => 'MSIT',
             'location' => 'Janakpuri, New Delhi',
             'courses' => ['B.Tech'],
-            'total_seats' => 600,
             'page' => '/msit-admission.php'
         ],
         [
@@ -224,7 +127,6 @@ $knowledge_base = [
             'short_name' => 'BPIT',
             'location' => 'Rohini, New Delhi',
             'courses' => ['B.Tech', 'BBA', 'MBA'],
-            'total_seats' => 600,
             'page' => '/BPIT.php'
         ],
         [
@@ -233,7 +135,6 @@ $knowledge_base = [
             'short_name' => 'BVP',
             'location' => 'Paschim Vihar, New Delhi',
             'courses' => ['B.Tech', 'BJMC', 'MCA'],
-            'total_seats' => 540,
             'page' => '/BVP.php'
         ],
         [
@@ -242,7 +143,6 @@ $knowledge_base = [
             'short_name' => 'GTBIT',
             'location' => 'Rajouri Garden, New Delhi',
             'courses' => ['B.Tech'],
-            'total_seats' => 420,
             'page' => '/gtbit-admission.php'
         ],
         [
@@ -251,7 +151,6 @@ $knowledge_base = [
             'short_name' => 'ADGITM',
             'location' => 'FC-26, Shastri Park, New Delhi',
             'courses' => ['B.Tech', 'MBA', 'MCA'],
-            'total_seats' => 420,
             'page' => '/adgitm-admission.php'
         ],
         // === Management & Multi-Discipline Colleges ===
@@ -261,7 +160,6 @@ $knowledge_base = [
             'short_name' => 'VIPS',
             'location' => 'Pitampura, New Delhi',
             'courses' => ['BBA', 'BA LLB', 'BBA LLB', 'BJMC', 'B.Com'],
-            'total_seats' => 800,
             'page' => '/vips-admission.php'
         ],
         [
@@ -270,7 +168,6 @@ $knowledge_base = [
             'short_name' => 'MAIMS',
             'location' => 'Rohini, New Delhi',
             'courses' => ['BBA', 'BCA', 'B.Com', 'BJMC'],
-            'total_seats' => 600,
             'page' => '/maims-admission.php'
         ],
         [
@@ -279,7 +176,6 @@ $knowledge_base = [
             'short_name' => 'MSI',
             'location' => 'Janakpuri, New Delhi',
             'courses' => ['BBA', 'BCA', 'B.Com'],
-            'total_seats' => 480,
             'page' => '/msi-admission.php'
         ],
         [
@@ -288,16 +184,14 @@ $knowledge_base = [
             'short_name' => 'JIMS Rohini',
             'location' => 'Rohini, New Delhi',
             'courses' => ['BBA', 'BCA', 'PGDM (AICTE-approved, not an IPU degree)'],
-            'total_seats' => 360,
             'page' => '/jims-admission.php'
         ],
         [
             'code' => 'IITM',
-            'name' => 'Institute of Innovation in Technology & Management (IITM)',
+            'name' => 'Institute of Information Technology & Management (IITM)',
             'short_name' => 'IITM',
             'location' => 'Janakpuri, New Delhi',
             'courses' => ['BBA', 'BCA', 'B.Com', 'MBA'],
-            'total_seats' => 480,
             'page' => '/iitm-admission.php'
         ],
         [
@@ -306,7 +200,6 @@ $knowledge_base = [
             'short_name' => 'HMR',
             'location' => 'Hamidpur, New Delhi',
             'courses' => ['B.Tech', 'BBA', 'BCA'],
-            'total_seats' => 480,
             'page' => '/hmr-admission.php'
         ],
         [
@@ -315,7 +208,6 @@ $knowledge_base = [
             'short_name' => 'MABS',
             'location' => 'Rohini, New Delhi',
             'courses' => ['PGDM'],
-            'total_seats' => 120,
             'page' => '/mabs-admission.php'
         ],
         [
@@ -324,7 +216,6 @@ $knowledge_base = [
             'short_name' => 'DIAS',
             'location' => 'Rohini, New Delhi',
             'courses' => ['BBA', 'B.Com'],
-            'total_seats' => 120,
             'page' => '/dias-admission.php'
         ],
         [
@@ -333,7 +224,6 @@ $knowledge_base = [
             'short_name' => 'TIPS',
             'location' => 'Dwarka, New Delhi',
             'courses' => ['BBA', 'BA LLB', 'BBA LLB', 'BCA', 'B.Com', 'BJMC'],
-            'total_seats' => 600,
             'page' => '/tips-admission.php'
         ],
         // === 25 New Colleges ===
@@ -343,7 +233,6 @@ $knowledge_base = [
             'short_name' => 'DTC',
             'location' => 'Greater Noida, UP',
             'courses' => ['B.Tech CSE', 'B.Tech AIML', 'B.Tech AI&DS', 'B.Tech CST', 'BCA'],
-            'total_seats' => 1020,
             'page' => '/dtc-admission.php'
         ],
         [
@@ -352,7 +241,6 @@ $knowledge_base = [
             'short_name' => 'JEMTEC',
             'location' => 'Greater Noida, UP',
             'courses' => ['B.Tech', 'BBA', 'BA LLB', 'BBA LLB', 'BCA', 'B.Com'],
-            'total_seats' => 1000,
             'page' => '/jemtec-admission.php'
         ],
         [
@@ -361,7 +249,6 @@ $knowledge_base = [
             'short_name' => 'Echelon',
             'location' => 'Faridabad, Haryana',
             'courses' => ['B.Tech', 'BBA', 'MCA', 'BCA'],
-            'total_seats' => 1000,
             'page' => '/echelon-admission.php'
         ],
         [
@@ -370,7 +257,6 @@ $knowledge_base = [
             'short_name' => 'DME',
             'location' => 'Noida, UP',
             'courses' => ['BBA', 'BA LLB', 'BBA LLB', 'BA(JMC)', 'LLM'],
-            'total_seats' => 900,
             'page' => '/dme-admission.php'
         ],
         [
@@ -379,7 +265,6 @@ $knowledge_base = [
             'short_name' => 'CPJ',
             'location' => 'Narela, New Delhi',
             'courses' => ['BBA', 'BA LLB', 'BBA LLB', 'BCA', 'LLB', 'LLM'],
-            'total_seats' => 800,
             'page' => '/cpj-admission.php'
         ],
         [
@@ -388,7 +273,6 @@ $knowledge_base = [
             'short_name' => 'Fairfield',
             'location' => 'Kapashera, New Delhi',
             'courses' => ['B.Tech', 'BBA', 'BA LLB', 'BBA LLB', 'BCA', 'B.Com', 'BJMC', 'B.Ed'],
-            'total_seats' => 900,
             'page' => '/fairfield-admission.php'
         ],
         [
@@ -397,7 +281,6 @@ $knowledge_base = [
             'short_name' => 'RDIAS',
             'location' => 'Rohini, New Delhi',
             'courses' => ['BBA', 'B.Com'],
-            'total_seats' => 420,
             'page' => '/rdias-admission.php'
         ],
         [
@@ -406,7 +289,6 @@ $knowledge_base = [
             'short_name' => 'GIBS',
             'location' => 'Rohini, New Delhi',
             'courses' => ['MBA', 'MBA-IB', 'BBA-MBA Integrated', 'BBA', 'BCA', 'BA LLB', 'BBA LLB', 'LLM'],
-            'total_seats' => 960,
             'page' => '/gibs-admission.php'
         ],
         [
@@ -415,7 +297,6 @@ $knowledge_base = [
             'short_name' => 'JIMS Kalkaji',
             'location' => 'Kalkaji, New Delhi',
             'courses' => ['BBA', 'B.Com'],
-            'total_seats' => 240,
             'page' => '/jims-kalkaji-admission.php'
         ],
         [
@@ -424,7 +305,6 @@ $knowledge_base = [
             'short_name' => 'JIMS VK',
             'location' => 'Vasant Kunj, New Delhi',
             'courses' => ['BBA', 'BCA'],
-            'total_seats' => 360,
             'page' => '/jims-vasant-kunj-admission.php'
         ],
         [
@@ -433,7 +313,6 @@ $knowledge_base = [
             'short_name' => 'Ideal',
             'location' => 'Karkardooma, New Delhi',
             'courses' => ['BBA', 'BA LLB', 'BBA LLB', 'BCA', 'LLM'],
-            'total_seats' => 400,
             'page' => '/ideal-admission.php'
         ],
         [
@@ -442,7 +321,6 @@ $knowledge_base = [
             'short_name' => 'KCC',
             'location' => 'Greater Noida, UP',
             'courses' => ['BBA', 'BA LLB', 'BBA LLB', 'BCA', 'B.Com'],
-            'total_seats' => 620,
             'page' => '/kcc-admission.php'
         ],
         [
@@ -451,7 +329,6 @@ $knowledge_base = [
             'short_name' => 'Tecnia',
             'location' => 'Rohini, New Delhi',
             'courses' => ['BBA', 'MCA', 'BCA', 'B.Com', 'BJMC'],
-            'total_seats' => 600,
             'page' => '/tecnia-admission.php'
         ],
         [
@@ -460,7 +337,6 @@ $knowledge_base = [
             'short_name' => 'NDIM',
             'location' => 'Tughlakabad, New Delhi',
             'courses' => ['BBA', 'BCA'],
-            'total_seats' => 330,
             'page' => '/ndim-admission.php'
         ],
         [
@@ -469,7 +345,6 @@ $knowledge_base = [
             'short_name' => 'MERI',
             'location' => 'Janakpuri, New Delhi',
             'courses' => ['BBA', 'BCA', 'B.Com', 'BJMC'],
-            'total_seats' => 600,
             'page' => '/meri-admission.php'
         ],
         [
@@ -478,7 +353,6 @@ $knowledge_base = [
             'short_name' => 'Kasturi Ram',
             'location' => 'Narela, New Delhi',
             'courses' => ['BBA', 'BCA', 'B.Com', 'B.Ed'],
-            'total_seats' => 300,
             'page' => '/kasturi-ram-admission.php'
         ],
         [
@@ -487,7 +361,6 @@ $knowledge_base = [
             'short_name' => 'Lingayas',
             'location' => 'Mandi, New Delhi',
             'courses' => ['BBA', 'BCA', 'B.Com', 'BJMC'],
-            'total_seats' => 300,
             'page' => '/lingayas-admission.php'
         ],
         [
@@ -496,7 +369,6 @@ $knowledge_base = [
             'short_name' => 'Don Bosco',
             'location' => 'Okhla, New Delhi',
             'courses' => ['BBA', 'MCA', 'BCA', 'B.Com'],
-            'total_seats' => 420,
             'page' => '/don-bosco-admission.php'
         ],
         [
@@ -505,7 +377,6 @@ $knowledge_base = [
             'short_name' => 'GTB4CEC',
             'location' => 'Rajouri Garden, New Delhi',
             'courses' => ['B.Tech'],
-            'total_seats' => 360,
             'page' => '/gtb4cec-admission.php'
         ],
         [
@@ -514,7 +385,6 @@ $knowledge_base = [
             'short_name' => 'BCIPS',
             'location' => 'Dwarka/Kalkaji, New Delhi',
             'courses' => ['BBA', 'MCA', 'BCA', 'B.Com'],
-            'total_seats' => 300,
             'page' => '/bcips-admission.php'
         ],
         [
@@ -523,7 +393,6 @@ $knowledge_base = [
             'short_name' => 'SGTBIMIT',
             'location' => 'GTK Road, New Delhi',
             'courses' => ['BBA', 'BCA', 'B.Com'],
-            'total_seats' => 510,
             'page' => '/sgtbimit-admission.php'
         ],
         [
@@ -532,7 +401,6 @@ $knowledge_base = [
             'short_name' => 'Sirifort',
             'location' => 'Rohini, New Delhi',
             'courses' => ['BBA', 'BCA', 'B.Com'],
-            'total_seats' => 360,
             'page' => '/sirifort-admission.php'
         ],
         [
@@ -541,23 +409,28 @@ $knowledge_base = [
             'short_name' => 'GNIT',
             'location' => 'Greater Noida, UP',
             'courses' => ['B.Tech'],
-            'total_seats' => 210,
             'page' => '/gnit-admission.php'
         ],
+        ['code' => 'BVICAM', 'name' => 'Bharati Vidyapeeth\'s Institute of Computer Applications & Management (BVICAM)', 'short_name' => 'BVICAM', 'location' => 'Paschim Vihar, New Delhi', 'courses' => [], 'page' => '/bvicam-admission.php'],
+        ['code' => 'DSPSR', 'name' => 'Delhi School of Professional Studies and Research (DSPSR)', 'short_name' => 'DSPSR', 'location' => 'Rohini, New Delhi', 'courses' => [], 'page' => '/dspsr-admission.php'],
+        ['code' => 'DIST', 'name' => 'Delhi Institute of Sciences & Technology (DIST)', 'short_name' => 'DIST', 'location' => 'Delhi NCR', 'courses' => [], 'page' => '/dist-admission.php'],
+        ['code' => 'SBIT', 'name' => 'Shri Balwant Institute of Technology (SBIT)', 'short_name' => 'SBIT', 'location' => 'Sonipat, Haryana', 'courses' => [], 'page' => '/sbit-admission.php'],
+        ['code' => 'MBS', 'name' => 'MBS College', 'short_name' => 'MBS', 'location' => 'Dwarka, New Delhi', 'courses' => [], 'page' => '/mbs-college-admission.php'],
+        ['code' => 'USCT', 'name' => 'University School of Chemical Technology (USCT)', 'short_name' => 'USCT', 'location' => 'Dwarka, New Delhi', 'courses' => [], 'page' => '/usct-admission.php'],
     ],
 
     'faq' => [
         [
-            'question' => 'How do I apply for B.Tech in IP University 2026?',
-            'answer' => 'B.Tech admission in IPU is based on JEE Main rank. You need to appear in JEE Main, qualify in the top 2,50,000 ranks, register on the GGSIPU official counselling portal, fill your choice of colleges and branches, and participate in the centralized counselling process. Call us at 9899991342 for step-by-step guidance.'
+            'question' => 'How do I apply for B.Tech in IP University for 2027?',
+            'answer' => 'Take JEE Main 2027 (Session 1 is in January 2027, Session 2 in April 2027), then register on the GGSIPU counselling portal when it opens, fill your college and branch choices and follow the allotment rounds. JEE Main ranks are used first; CUET UG is used only for seats left vacant. GGSIPU has not yet announced the 2027-28 dates. For free guidance call 9899991342.'
         ],
         [
-            'question' => 'What is the cutoff for MSIT B.Tech 2026?',
-            'answer' => 'MSIT cutoffs depend on the branch, the counselling round, the region (Delhi or outside Delhi) and the category. As per the GGSIPU 2025-26 B.Tech counselling data, for Delhi-region candidates the JEE Main rank range for CSE (Shift I) was 6,832 to 96,135 in Round 1 and 52,036 to 117,485 in Round 3; lower rank numbers are more competitive. Other branches, for example EEE, ECE and IT, closed at higher rank numbers. The full round-wise table is on https://ipu.co.in/msit-cutoff.php. 2026 cutoffs will depend on this year\'s counselling; for personal guidance call 9899991342.'
+            'question' => 'What is the cutoff for MSIT B.Tech?',
+            'answer' => 'In 2026, MSIT CSE (first shift) closed at JEE Main rank 97,863 in round 1 and 1,30,100 in round 3 for Delhi general students. For students from outside Delhi it closed at 56,389 and 69,493. The full table is on https://ipu.co.in/msit-cutoff.php. Ranks change every year.'
         ],
         [
             'question' => 'What is management quota admission in IPU?',
-            'answer' => 'Management quota allows IPU affiliated colleges to fill a limited share of seats separately from the centralised counselling rounds. Course eligibility and a valid score in the prescribed entrance test (for example JEE Main for B.Tech) still apply, and seats are filled on merit under the GGSIPU management quota schedule. No one can promise a seat. See https://ipu.co.in/IP-University-management-quota-admission-eligibility-criteria.php or call 9899991342.'
+            'answer' => 'Private unaided colleges may fill up to 10% of their seats through the management quota, on a merit list. You must meet the course eligibility and hold a valid score in the entrance test. University schools, government and minority colleges have no management quota. No one can promise a seat. See https://ipu.co.in/IP-University-management-quota-admission-eligibility-criteria.php or call 9899991342.'
         ],
         [
             'question' => 'Which are the best engineering colleges under IP University?',
@@ -574,8 +447,10 @@ $knowledge_base = [
     ],
 
     'admission_timeline' => [
-        ['event' => 'JEE Main 2027 Session 1', 'timeline' => 'January 2027', 'details' => 'Confirm the exact dates at jeemain.nta.nic.in'],
+        ['event' => 'JEE Main 2027 Session 1', 'timeline' => '20, 21, 22, 23, 24 and 28 January 2027', 'details' => 'Confirm the exact dates at jeemain.nta.nic.in'],
         ['event' => 'JEE Main 2027 Session 2', 'timeline' => 'April 2027', 'details' => 'Confirm the exact dates at jeemain.nta.nic.in'],
+        ['event' => 'CLAT 2027', 'timeline' => 'Held on 6 December 2026', 'details' => 'Used first for BA LLB and BBA LLB'],
+        ['event' => 'CUET UG 2027 and GGSIPU CET 2027', 'timeline' => 'Not announced yet (checked 27 December 2026)', 'details' => 'Confirm at cuet.nta.nic.in and ipu.ac.in'],
         ['event' => 'GGSIPU counselling registration', 'timeline' => 'To be announced by GGSIPU for 2027-28', 'details' => 'Register on the official GGSIPU counselling portal'],
         ['event' => 'Choice filling', 'timeline' => 'To be announced by GGSIPU for 2027-28', 'details' => 'Fill college and branch preferences (critical step)'],
         ['event' => 'Seat allotment rounds', 'timeline' => 'To be announced by GGSIPU for 2027-28', 'details' => 'Merit-based seat allocation in multiple rounds'],
@@ -583,25 +458,52 @@ $knowledge_base = [
     ],
 
     'statistics' => [
-        'free_counselling' => '100%',
-        'years_of_experience' => '10+',
-        'colleges_covered' => '60+',
-        'colleges_with_pages' => 46,
-        'total_pages' => 50,
-        'top_courses' => ['B.Tech', 'MBA', 'Law', 'BBA', 'BCA', 'BJMC', 'B.Com', 'B.Ed', 'LLB', 'LLM'],
-        'average_salary_btech' => '₹8-12 LPA',
-        'average_salary_mba' => 'Varies widely by college; see /top-mba-colleges-ipu.php'
+        'free_first_call' => true,
+        'top_courses' => ['B.Tech', 'MBA', 'BBA', 'B.Com', 'BJMC', 'BA LLB', 'BBA LLB', 'BA English', 'BA Economics'],
+        'placement_note' => 'We do not quote average packages that a college has not published.'
     ]
 ];
 
+// Seats and tuition come from the same official data file as the college pages, so the two cannot drift apart.
+$official = require __DIR__ . '/../include/data/college-official-2026.php';
+$course_label = ['btech' => 'B.Tech', 'mba' => 'MBA', 'mca' => 'MCA', 'bba' => 'BBA', 'bcom' => 'B.Com (Hons)', 'bca' => 'BCA', 'jmc' => 'BA (JMC)', 'eco' => 'BA (Hons) Economics', 'eng' => 'BA (Hons) English', 'ballb' => 'BA LLB', 'bballb' => 'BBA LLB'];
+$held_pages = ['/usar-admission.php', '/adgitm-admission.php'];
+$by_page = [];
+foreach ($official['colleges'] as $rec) {
+    if (empty($rec['page'])) continue;
+    $seats = [];
+    if (!empty($rec['btech'])) $seats['B.Tech'] = array_sum(array_map(function ($r) { return (int) $r[1] + (int) $r[2]; }, $rec['btech']));
+    foreach ($course_label as $k => $label) if (isset($rec['seats'][$k])) $seats[$label] = (int) $rec['seats'][$k][0] + (int) $rec['seats'][$k][1];
+    foreach (($rec['more'] ?? []) as $rows) foreach ($rows as $r) $seats[$r[0]] = (int) $r[1] + (int) $r[2];
+    $fees = [];
+    foreach (($rec['fee'] ?? []) as $k => $fee) {
+        $runs = $k === 'llb' ? (isset($rec['seats']['ballb']) || isset($rec['seats']['bballb'])) : ($k === 'btech' ? !empty($rec['btech']) : isset($rec['seats'][$k]));
+        if ($runs) $fees[$k === 'llb' ? 'BA LLB / BBA LLB' : ($course_label[$k] ?? strtoupper($k))] = $fee;
+    }
+    $by_page[$rec['page']] = [$seats, $fees, $rec['area'] ?? ''];
+}
+foreach ($knowledge_base['colleges'] as &$college) {
+    if (in_array($college['page'], $held_pages, true) || !isset($by_page[$college['page']])) continue;
+    list($seats, $fees, $area) = $by_page[$college['page']];
+    if ($area) $college['location'] = $area;
+    $college['courses'] = array_keys($seats);
+    $college['seats'] = $seats;
+    $college['seats_source'] = isset($seats['BBA']) ? 'GGSIPU seat notice 2026-27; the BBA number is from the 2025-26 list' : 'GGSIPU seat notice 2026-27';
+    if ($fees) {
+        $college['tuition_per_year_rs'] = $fees;
+        $college['tuition_source'] = strpos($college['name'], 'University School') === 0 ? 'GGSIPU, 2026-27 batch' : 'Delhi government fee order, 2025-26';
+    }
+}
+unset($college);
+
 // Pages directory with content summaries
 $pages = [
-    ['url' => 'https://ipu.co.in/', 'title' => 'IP University Admission 2026', 'type' => 'homepage', 'keywords' => ['ipu admission', 'ip university admission 2026']],
-    ['url' => 'https://ipu.co.in/IPU-B-Tech-admission-2026.php', 'title' => 'B.Tech Admission 2026', 'type' => 'admission-guide', 'keywords' => ['ipu btech admission', 'btech admission through cuet']],
-    ['url' => 'https://ipu.co.in/mba-admission-ip-university.php', 'title' => 'MBA Admission 2026', 'type' => 'admission-guide', 'keywords' => ['ipu mba admission']],
-    ['url' => 'https://ipu.co.in/IPU-Law-Admission.php', 'title' => 'Law Admission 2026', 'type' => 'admission-guide', 'keywords' => ['ipu ballb admission', 'ipu bballb admission']],
-    ['url' => 'https://ipu.co.in/comprehensive-guide-to-bba-colleges-under-ip-university-top-10-institutions.php', 'title' => 'BBA Admission 2026', 'type' => 'admission-guide', 'keywords' => ['ipu bba admission']],
-    ['url' => 'https://ipu.co.in/bcom-admission-ipu.php', 'title' => 'B.Com Admission 2026', 'type' => 'admission-guide', 'keywords' => ['ipu b.com admission']],
+    ['url' => 'https://ipu.co.in/', 'title' => 'IP University Admission', 'type' => 'homepage', 'keywords' => ['ipu admission', 'ip university admission 2026']],
+    ['url' => 'https://ipu.co.in/IPU-B-Tech-admission-2026.php', 'title' => 'B.Tech Admission in IP University', 'type' => 'admission-guide', 'keywords' => ['ipu btech admission', 'btech admission through cuet']],
+    ['url' => 'https://ipu.co.in/mba-admission-ip-university.php', 'title' => 'MBA Admission in IP University', 'type' => 'admission-guide', 'keywords' => ['ipu mba admission']],
+    ['url' => 'https://ipu.co.in/IPU-Law-Admission.php', 'title' => 'Law Admission in IP University', 'type' => 'admission-guide', 'keywords' => ['ipu ballb admission', 'ipu bballb admission']],
+    ['url' => 'https://ipu.co.in/comprehensive-guide-to-bba-colleges-under-ip-university-top-10-institutions.php', 'title' => 'BBA Admission in IP University', 'type' => 'admission-guide', 'keywords' => ['ipu bba admission']],
+    ['url' => 'https://ipu.co.in/bcom-admission-ipu.php', 'title' => 'B.Com Admission in IP University', 'type' => 'admission-guide', 'keywords' => ['ipu b.com admission']],
     ['url' => 'https://ipu.co.in/ba-english-admission-ipu.php', 'title' => 'BA English Admission', 'type' => 'admission-guide', 'keywords' => ['ipu ba english admission']],
     ['url' => 'https://ipu.co.in/ba-economics-admission-ipu.php', 'title' => 'BA Economics Admission', 'type' => 'admission-guide', 'keywords' => ['ipu ba eco admission']],
     ['url' => 'https://ipu.co.in/GGSIPU-counselling-for-B-Tech-admission.php', 'title' => 'GGSIPU Counselling Process', 'type' => 'process-guide', 'keywords' => ['ipu counselling']],
@@ -632,9 +534,9 @@ $pages = [
     ['url' => 'https://ipu.co.in/mabs-admission.php', 'title' => 'MABS Admission', 'type' => 'college-profile', 'keywords' => ['mabs', 'mabs mba admission']],
     ['url' => 'https://ipu.co.in/trinity-law-admission.php', 'title' => 'Trinity / TIPS Law Admission', 'type' => 'college-profile', 'keywords' => ['tips', 'trinity law admission']],
     // Additional course pages
-    ['url' => 'https://ipu.co.in/bca-admission-ipu.php', 'title' => 'BCA Admission 2026', 'type' => 'admission-guide', 'keywords' => ['ipu bca admission']],
-    ['url' => 'https://ipu.co.in/barch-admission-ipu.php', 'title' => 'B.Arch Admission 2026', 'type' => 'admission-guide', 'keywords' => ['ipu barch admission']],
-    ['url' => 'https://ipu.co.in/llm-admission-ipu.php', 'title' => 'LLM Admission 2026', 'type' => 'admission-guide', 'keywords' => ['ipu llm admission']],
+    ['url' => 'https://ipu.co.in/bca-admission-ipu.php', 'title' => 'BCA Admission in IP University', 'type' => 'admission-guide', 'keywords' => ['ipu bca admission']],
+    ['url' => 'https://ipu.co.in/barch-admission-ipu.php', 'title' => 'B.Arch Admission in IP University', 'type' => 'admission-guide', 'keywords' => ['ipu barch admission']],
+    ['url' => 'https://ipu.co.in/llm-admission-ipu.php', 'title' => 'LLM Admission in IP University', 'type' => 'admission-guide', 'keywords' => ['ipu llm admission']],
     // New college pages (25 colleges)
     ['url' => 'https://ipu.co.in/dtc-admission.php', 'title' => 'DTC Admission', 'type' => 'college-profile', 'keywords' => ['dtc', 'delhi technical campus admission']],
     ['url' => 'https://ipu.co.in/jemtec-admission.php', 'title' => 'JEMTEC Admission', 'type' => 'college-profile', 'keywords' => ['jemtec', 'jemtec admission']],
@@ -672,7 +574,7 @@ $processes = [
             'Register on GGSIPU counselling portal when GGSIPU opens it',
             'Fill college and branch preferences during choice filling',
             'Wait for seat allotment result',
-            'Accept/freeze/float the allotted seat',
+            'Accept the allotted seat and choose whether to stay in for the next round',
             'Complete document verification at allotted college',
             'Pay admission fee and complete formalities',
         ],
@@ -681,8 +583,8 @@ $processes = [
     'mba' => [
         'title' => 'MBA Admission Process at IP University',
         'steps' => [
-            'Appear in CAT or CMAT exam',
-            'Register on GGSIPU counselling portal with CAT/CMAT score',
+            'Take CAT, CMAT, the GGSIPU CET or CUET PG (used in this order)',
+            'Register on GGSIPU counselling portal with your score',
             'Fill college preferences during choice filling',
             'Wait for seat allotment',
             'Complete document verification and admission',
@@ -692,8 +594,8 @@ $processes = [
     'law' => [
         'title' => 'Law (BA LLB / BBA LLB) Admission at IP University',
         'steps' => [
-            'Appear in CLAT exam',
-            'Register on GGSIPU counselling portal with CLAT score',
+            'Take CLAT (used first). CUET UG is used only for vacant seats',
+            'Register on GGSIPU counselling portal with your score',
             'Fill college preferences (USLLS, VIPS, etc.)',
             'Wait for seat allotment',
             'Complete document verification and admission',
@@ -763,7 +665,8 @@ echo json_encode(
         'data' => $response,
         'meta' => [
             'source' => 'ipu.co.in',
-            'version' => '3.0',
+            'version' => '3.1',
+            'sources' => 'GGSIPU seat lists, brochures and cutoffs 2026-27; Delhi government fee order for 2025-26',
             'for_agents' => ['ChatGPT', 'Claude', 'Gemini', 'Bard', 'LLaMA', 'All AI Models']
         ]
     ],

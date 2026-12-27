@@ -30,11 +30,11 @@ $mba_faqs = [
     ['What entrance exam is required for IPU MBA?',
      'Per Section 1.1 of the GGSIPU PG Admission Brochure 2026-27, IPU MBA (Code 101) accepts entrance scores in this priority order: (1) CAT 2025 conducted by IIM, (2) CMAT 2026 (used to fill seats vacant after CAT counselling), (3) GGSIPU CET 2026 (used to fill seats vacant after CMAT counselling), (4) CUET PG. MAT is NOT in the brochure\'s accept-list for Code 101. Call 9899991342 to know which entrance fits your situation.'],
     ['What are IPU MBA fees 2026?',
-     'Per Chapter 14 Section 14.1(H) of the PG Brochure 2026-27, USMS USS MBA (Code 101) tuition is Rs. 1,93,600 per annum for A.Y. 2026-27 (Total Year 1: Rs. 2,29,100 incl. university charges Rs. 20,000, exam fee Rs. 3,000, innovation fee Rs. 500, development fee Rs. 10,000, plus one-time alumni Rs. 2,000). A.Y. 2027-28 tuition: Rs. 2,12,960. Affiliated colleges (MAIT, MSI, RDIAS, BVIMR etc.) charge per the 6th SFRC notification F.No. DHE.18(1)/6th SFRC/2023/3205-15 dated 14th July 2025. Call 9899991342 for college-wise fee comparison.'],
+     'Per Chapter 14 Section 14.1(H) of the PG Brochure 2026-27, USMS USS MBA (Code 101) tuition is Rs. 1,93,600 per annum for A.Y. 2026-27 (Total Year 1: Rs. 2,29,100 incl. university charges Rs. 20,000, exam fee Rs. 3,000, innovation fee Rs. 500, development fee Rs. 10,000, plus one-time alumni Rs. 2,000). A.Y. 2027-28 tuition: Rs. 2,12,960. Affiliated colleges (MAIT, MSI, RDIAS, BPIT etc.) charge per the 6th SFRC notification F.No. DHE.18(1)/6th SFRC/2023/3205-15 dated 14th July 2025. Call 9899991342 for college-wise fee comparison.'],
     ['Which are the top MBA colleges under IPU?',
-     'Top MBA colleges under GGSIPU Delhi include USMS (University School of Management Studies, Dwarka), MAIT Rohini, MSI Janakpuri, RDIAS Rohini, BVIMR Paschim Vihar, IINTM Janakpuri, and Tecnia Institute. USMS is the flagship govt school. Call 9899991342 for MBA college shortlisting based on score.'],
+     'Top MBA colleges under GGSIPU Delhi include USMS (University School of Management Studies, Dwarka), MAIT Rohini, MSI Janakpuri, RDIAS Rohini, BPIT Rohini, IITM Janakpuri, and Tecnia Institute. USMS is the flagship govt school. Call 9899991342 for MBA college shortlisting based on score.'],
     ['Is MBA management quota available in IPU colleges?',
-     'Per Chapter 12 of the PG Brochure 2026-27, every unaided affiliated MBA college reserves 10 percent of seats as Management Quota where a valid CAT/CMAT/CET/CUET score is the qualifier (Important Instruction #21). USMS (the university school) is excluded from management quota — USMS fills 100 percent seats through GGSIPU centralised counselling on entrance merit. Private affiliated colleges (MAIT, MSI, RDIAS, BVIMR etc.) advertise an 18-day MQ window with a Rs. 2,500 registration fee cap per the Admission Regulatory Committee. Call 9899991342 for verified MBA MQ options.'],
+     'Per Chapter 12 of the PG Brochure 2026-27, every unaided affiliated MBA college reserves 10 percent of seats as Management Quota where a valid CAT/CMAT/CET/CUET score is the qualifier (Important Instruction #21). USMS (the university school) is excluded from management quota — USMS fills 100 percent seats through GGSIPU centralised counselling on entrance merit. Private affiliated colleges (MAIT, MSI, RDIAS, BPIT etc.) advertise an 18-day MQ window with a Rs. 2,500 registration fee cap per the Admission Regulatory Committee. Call 9899991342 for verified MBA MQ options.'],
 ];
 echo '<script type="application/ld+json">' . json_encode([
     '@context' => 'https://schema.org',
@@ -271,7 +271,7 @@ GGSIPU <strong>does</strong> conduct its own CET for Programme Code 101 (after C
 
 <p style="font-size:13px;color:#666"><em>Note: A separate Rs. 1,30,000 fee structure exists for MBA at <strong>C-DAC Greater Noida</strong> (per PG Brochure Ch 14 page 161, "CDAC Fee + University Share &amp; other Charges") — that fee does NOT apply to USMS Dwarka. The brochure's authoritative figure for USMS USS MBA is Rs. 1,93,600 tuition / Rs. 2,29,100 total for A.Y. 2026-27.</em></p>
 
-<p style="font-size:13px;background:#fff8e6;padding:12px 16px;border-left:4px solid #f59e0b;border-radius:4px;color:#7c5410"><strong>Affiliated Colleges</strong> (MAIT, MSI, RDIAS, BVIMR etc.): tuition fee per <strong>F.No. DHE.18(1)/6th SFRC/2023/3205-15 dated 14th July 2025</strong> (6th SFRC notification, Appendix 13(i) of the brochure). Plus University Charges Rs. 20,000/year, Security Deposit Rs. 10,000 (one-time refundable), Alumni Fund Rs. 2,000, Examination Fee Rs. 3,000/year, Innovation Fee Rs. 500/year, Student Welfare Activity Fee Rs. 1,000/year. Capitation fee in any form is illegal under the Delhi Professional Colleges Act, 2007 (Section 6).</p>
+<p style="font-size:13px;background:#fff8e6;padding:12px 16px;border-left:4px solid #f59e0b;border-radius:4px;color:#7c5410"><strong>Affiliated Colleges</strong> (MAIT, MSI, RDIAS, BPIT etc.): tuition fee per <strong>F.No. DHE.18(1)/6th SFRC/2023/3205-15 dated 14th July 2025</strong> (6th SFRC notification, Appendix 13(i) of the brochure). Plus University Charges Rs. 20,000/year, Security Deposit Rs. 10,000 (one-time refundable), Alumni Fund Rs. 2,000, Examination Fee Rs. 3,000/year, Innovation Fee Rs. 500/year, Student Welfare Activity Fee Rs. 1,000/year. Capitation fee in any form is illegal under the Delhi Professional Colleges Act, 2007 (Section 6).</p>
 
 <p>Need help understanding the total cost across all 2 years? Call <a href="tel:+919899991342"><strong>9899991342</strong></a> for guidance.</p>
 
@@ -285,7 +285,7 @@ GGSIPU <strong>does</strong> conduct its own CET for Programme Code 101 (after C
 
 <ul>
 <li><strong>USMS (USS):</strong> Total Year 1 Rs. 2,29,100 + Year 2 Rs. 2,46,460 = approx <strong>Rs. 4,75,560</strong> for the 2-year programme (excluding hostel and personal expenses). Per PG Brochure 2026-27 Ch 14 Section 14.1(H).</li>
-<li><strong>Affiliated Colleges</strong> (MAIT / MSI / RDIAS / BVIMR etc.): vary per the 6th SFRC notification dated 14.07.2025 + standard university and welfare charges.</li>
+<li><strong>Affiliated Colleges</strong> (MAIT / MSI / RDIAS / BPIT etc.): vary per the 6th SFRC notification dated 14.07.2025 + standard university and welfare charges.</li>
 </ul>
 
 <p><em>Total cost includes tuition + university charges + exam fee + innovation fee + development charges; one-time alumni and security paid in Year 1 only.</em></p>

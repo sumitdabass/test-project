@@ -16,6 +16,12 @@ include_once("include/form-handler.php");
 <meta name="robots" content="index, follow">
 
 
+<script type="application/ld+json">
+{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[
+    {"@type":"ListItem","position":1,"name":"Home","item":"https://ipu.co.in/"},
+    {"@type":"ListItem","position":2,"name":"BA Economics","item":"https://ipu.co.in/economics-admission-ip-university.php"}
+]}
+</script>
 </head>
 
 <body>

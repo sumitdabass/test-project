@@ -18,46 +18,6 @@ include_once("include/form-handler.php");
 <script type="application/ld+json">
 {
   "@context": "https://schema.org",
-  "@type": "FAQPage",
-  "mainEntity": [
-    {
-      "@type": "Question",
-      "name": "What is Management Quota in IPU B.Tech?",
-      "acceptedAnswer": {
-        "@type": "Answer",
-        "text": "Management Quota in IPU B.Tech refers to seats reserved for direct admission by the college management. These seats are filled without going through the regular GGSIPU counselling process based on JEE Main or CUET scores."
-      }
-    },
-    {
-      "@type": "Question",
-      "name": "How many Management Quota seats are available for B.Tech at IPU colleges?",
-      "acceptedAnswer": {
-        "@type": "Answer",
-        "text": "10% of the total seats in IPU affiliated B.Tech colleges are reserved as Management Quota per Section 12(1)(a) of the Delhi Professional Colleges Act, 2007 (Chapter 12 of the GGSIPU Brochure 2026-27). University Schools (USS), minority and government institutions are excluded."
-      }
-    },
-    {
-      "@type": "Question",
-      "name": "What is the fee for B.Tech under Management Quota at IPU?",
-      "acceptedAnswer": {
-        "@type": "Answer",
-        "text": "Management Quota tuition is the same as merit seats — regulated by the Govt of NCT Delhi 6th SFRC Notification dated 14.07.2025 (Appendix 13(i) of the GGSIPU Brochure 2026-27): the brochure range was approximately Rs. 1,41,750 to Rs. 1,55,700 per year, and affiliated colleges' own 2026-27 fee notices show year-1 B.Tech tuition of Rs. 1,60,100 to Rs. 1,65,770 (BPIT, BVCOE, ADGIPS). Capitation fee is prohibited per Section 12 of the Delhi Professional Colleges Act 2007. An additional Rs. 2,500 registration fee applies per Chapter 12."
-      }
-    },
-    {
-      "@type": "Question",
-      "name": "How to apply for B.Tech Management Quota at IP University?",
-      "acceptedAnswer": {
-        "@type": "Answer",
-        "text": "To apply for B.Tech Management Quota at IP University, contact the college directly or call the helpline at 9899991342. The process involves submitting an application, attending a counselling session with the college, and paying the required fee."
-      }
-    }
-  ]
-}
-</script>
-<script type="application/ld+json">
-{
-  "@context": "https://schema.org",
   "@type": "BreadcrumbList",
   "itemListElement": [
     {
@@ -81,6 +41,7 @@ include_once("include/form-handler.php");
   ]
 }
 </script>
+<?php include 'include/components/article-frame-css.php'; ?>
 </head>
 
 <body>
@@ -95,163 +56,59 @@ $hero_h1 = 'B.Tech Management Quota Admission in IP University (GGSIPU)';
 $hero_intro = 'Eligibility • Colleges • Counselling • Direct Admission Guidance';
 $hero_show_form = false;
 $hero_show_enquire = true;
+$hero_call_label = 'Call about B.Tech seats';
+$last_updated = '2026-12-27';
 include __DIR__ . '/include/components/page-hero.php';
 ?>
 
-
-<!-- ===== CONTENT ===== -->
-
-<div class="ipu-body">
-
-  <div class="ipu-body__intro">
-<h2>What is Management Quota in IP University?</h2>
-
-<p>
-Many self-financed colleges under Guru Gobind Singh Indraprastha University offer limited management quota seats (generally around 10%). These seats allow students to secure admission based on eligibility and institute-level process.
-</p>
-
-<p>
-Management quota provides an alternative pathway for students who may not secure seats through regular counselling cutoff ranks.
-</p>
-
-<hr>
-  </div>
-
-  <div class="ipu-body__aside">
-    <?php include __DIR__ . '/include/components/sidebar-enquiry.php'; ?>
-  </div>
-
-  <div class="ipu-body__rest">
-<?php $cta_card = true; include 'include/components/cta-strip.php'; ?>
-<h2>Eligibility for B.Tech Management Quota</h2>
-
-<ul>
-<li>Class 12 with Physics, Chemistry & Mathematics.</li>
-<li>Minimum percentage as per university norms.</li>
-<li>JEE Main score generally preferred.</li>
-<li>Must participate in admission process.</li>
-</ul>
-
-<hr>
-
-<h2>Top Colleges Offering B.Tech Management Quota (Indicative)</h2>
-
-<ul>
-<li>Maharaja Agrasen Institute of Technology (MAIT)</li>
-<li>Maharaja Surajmal Institute of Technology (MSIT)</li>
-<li>Bhagwan Parshuram Institute of Technology (BPIT)</li>
-<li>Bharati Vidyapeeth Engineering College (BVP)</li>
-<li>GTBIT Engineering College</li>
-<li>ADGITM (Dr. Akhilesh Das Gupta Institute of Technology &amp; Management)</li>
-<li>Northern India Engineering Institute</li>
-</ul>
-
- College comparison:
-<a href="best-btech-colleges-ipu.php">Best B.Tech Colleges under IPU</a>
-
-<hr>
-
-<h2>B.Tech Courses Available Through Management Quota</h2>
-
-<ul>
-<li>Computer Science Engineering (CSE)</li>
-<li>Information Technology (IT)</li>
-<li>Artificial Intelligence / AIML</li>
-<li>Data Science / AI & DS</li>
-<li>Electronics & Communication Engineering (ECE)</li>
-<li>Electrical Engineering (EEE)</li>
-<li>Mechanical Engineering</li>
-</ul>
-
-<hr>
-
-<h2>Management Quota Admission Process</h2>
-
-<ol>
-<li>Check eligibility.</li>
-<li>Contact institute admission office.</li>
-<li>Submit required documents.</li>
-<li>Seat confirmation based on availability.</li>
-<li>Fee payment and reporting.</li>
-</ol>
-
-<hr>
-
-<h2>Regular Counselling vs Management Quota</h2>
-
-<ul>
-<li>Regular counselling based on rank & cutoff.</li>
-<li>Management quota offers alternative admission route.</li>
-<li>Seat availability varies yearly.</li>
-</ul>
-
- Counselling strategy:
-<a href="ipu-choice-filling-strategy.php">Choice Filling Guide</a>
-
-<hr>
-
-<h2>Important Advice for Students</h2>
-
-<p>
-Students should first try regular counselling rounds. Management quota becomes useful when:
-</p>
-
-<ul>
-<li>Cutoff slightly missed.</li>
-<li>Preferred branch unavailable.</li>
-<li>Late admission decision.</li>
-</ul>
-
-<hr>
-
-<h2>Need Help with Management Quota Admission?</h2>
-
-<p>
-If you need assistance regarding:
-</p>
-
-<ul>
-<li>Available colleges</li>
-<li>Branch selection</li>
-<li>Admission eligibility</li>
-<li>Management quota process</li>
-</ul>
-
-<p>
-<b>Call Now:
-<a href="tel:+919899991342"><?php include("include/phone.php"); ?></a>
-</b>
-</p>
-  </div>
-
-</div>
-
-
-<!-- ===== CTA ===== -->
-
-<section class="counter-area pt-60 bg_cover" style="background-image:url(assets/images/counter-bg-2.jpg);">
-<div class="container text-center">
-<h3>Admission Help:
-<a href="tel:+919899991342">+91-9899991342</a>
-</h3>
-</div>
-</section>
-
-
 <?php
-$related_pages = [
-    ['title' => 'IPU B.Tech Admission 2026', 'url' => '/IPU-B-Tech-admission-2026.php', 'desc' => 'JEE Main eligibility, top colleges, cutoffs & admission process'],
-    ['title' => 'IPU Helpline – Call 9899991342', 'url' => '/ipu-helpline-contact-number.php', 'desc' => 'Free admission guidance from our expert team. Mon-Sat 9AM-7PM'],
-    ['title' => 'IPU Cutoff Analysis 2025', 'url' => '/ipu-cutoff-analysis.php', 'desc' => 'Course-wise GGSIPU cutoff data for B.Tech, BBA, Law, MBA & more'],
-    ['title' => 'IPU Management Quota Hub', 'url' => '/IP-University-management-quota-admission-eligibility-criteria.php', 'desc' => 'Eligibility, fees, college list & process for management quota seats'],
-    ['title' => 'BBA Management Quota in IPU', 'url' => '/bba-management-quota-ipu.php', 'desc' => 'Direct BBA admission process & top BBA management colleges'],
-    ['title' => 'MBA Management Quota in IPU', 'url' => '/mba-management-quota-ipu.php', 'desc' => 'Direct MBA admission via management seats — eligibility & colleges'],
+require_once 'include/components/official-tables.php';
+$pf = [
+  'enquiry' => 'B.Tech',
+  'answer'  => 'Private B.Tech colleges in IP University (GGSIPU) may fill up to 10% of their seats through the management quota. MAIT has 144 such seats, BVCOE 96, VIPS-TC 90, MSIT 78 and BPIT 66 in the 2026-27 notice. You still need a JEE Main or CUET score, and seats go by merit list. Tuition is the same as for counselling seats.',
+  'intro'   => '<p>For the rules that apply to every course, see <a href="/IP-University-management-quota-admission-eligibility-criteria.php">management quota admission in IP University</a>.</p>',
+  'sections' => [
+    ['seats', 'Seats', 'B.Tech management-quota seats by college', function () { ?>
+<p>Private unaided colleges may fill up to 10% of their seats this way. University Schools, government colleges and minority colleges have none. The numbers are from the GGSIPU seat notice for 2026-27.</p>
+<?php off_quota_course('btech'); }],
+    ['strip', 'Which management seats are open?', 'Tell us your course, score and budget, and we will tell you where to apply', 'Call about B.Tech management quota'],
+    ['eligibility', 'Eligibility', 'Who can apply for B.Tech management quota', '<ul>
+<li>55% in Physics, Chemistry and Maths in Class 12, with a pass in English.</li>
+<li>A valid score in the entrance test: JEE Main, or CUET UG. The college cannot waive this.</li>
+<li>SC, ST, defence and PwD candidates get a 5% relaxation in marks. The brochure does not give it to OBC candidates.</li>
+</ul>'],
+    ['process', 'How to apply', 'How to apply, step by step', '<ol>
+<li>Register for GGSIPU counselling as well. A counselling seat is the same course at the same tuition, so try for it first.</li>
+<li>Watch for the college\'s management-quota notice, on its website and in the newspapers.</li>
+<li>Apply on the college\'s portal with your score card and marksheets. The registration fee is capped at Rs. 2,500.</li>
+<li>Check the merit list that the college publishes, and attend its counselling on the given date.</li>
+<li>Pay the fee, get a receipt and submit your documents. GGSIPU checks and confirms the admission.</li>
+</ol>
+<p>The 2027-28 brochure is not out yet, so these steps are from the 2026-27 one. We checked on 27 December 2026.</p>
+<p class="ipu-src">Source: Section 12(1)(a) of the Delhi Professional Colleges Act, 2007, and Chapter 12 of the GGSIPU admission brochure 2026-27.</p>'],
+    ['fees', 'Fees', 'B.Tech management quota fees', '<p>B.Tech tuition is Rs. 1,53,500 a year at MAIT and VIPS-TC, Rs. 1,50,700 at BPIT and BVCOE, and Rs. 1,23,600 at MSIT. BPIT and BVCOE have since announced Rs. 1,65,770 for 2026-27. The other figures are from the 2025-26 government fee order. Tuition is the same for management and counselling seats. University charges of about Rs. 24,500 a year are extra, and the fee rises each year.</p>
+<p>Ask for the fee in writing before you pay, and take a receipt for every payment. If anyone asks for a donation or capitation fee, do not pay it: the law does not allow it.</p>'],
+    ['strip', 'Not sure if you need a management seat?', 'Tell us your rank first. Many students get a counselling seat they did not expect', 'Call about B.Tech admission'],
+  ],
+  'faqs' => [
+    ['question' => 'What is management quota in IPU B.Tech?', 'answer' => 'It is a share of seats, up to 10%, that a private affiliated college fills itself on a merit list, outside the regular GGSIPU counselling rounds. You must still meet the eligibility and hold an entrance score.'],
+    ['question' => 'Can I get B.Tech in IPU without an entrance test?', 'answer' => 'No. The brochure asks for a valid entrance score for management seats too: JEE Main, or CUET UG.'],
+    ['question' => 'Is the B.Tech management quota fee higher?', 'answer' => 'No. Tuition is the same as for a counselling seat, because the government fee order covers both. Capitation fees are not allowed. The registration fee for the management process is capped at Rs. 2,500.'],
+    ['question' => 'Do IP University\'s own schools have management quota?', 'answer' => 'No. USICT, USAR, USCT and the other University Schools fill every seat through GGSIPU counselling. GTBIT, a minority college, has no management quota either.'],
+  ],
+  'end' => ['Need help with a B.Tech management seat?', 'Eligibility, open seats, dates and documents', 'Call about B.Tech management quota'],
+  'related' => [
+    ['title' => 'Management Quota in IPU', 'url' => '/IP-University-management-quota-admission-eligibility-criteria.php', 'desc' => 'Rules, seats and steps for every course'],
+    ['title' => 'IPU B.Tech Admission', 'url' => '/IPU-B-Tech-admission-2026.php', 'desc' => 'Eligibility, fees, cutoff and colleges'],
+    ['title' => 'IPU B.Tech Cutoff', 'url' => '/ipu-btech-cutoff-2025.php', 'desc' => 'Round-wise JEE Main ranks'],
+    ['title' => 'MAIT Admission', 'url' => '/mait-admission.php', 'desc' => 'Process, cutoff and seats'],
+    ['title' => 'MSIT Admission', 'url' => '/msit-admission.php', 'desc' => 'Process, cutoff and seats'],
+    ['title' => 'IPU Counselling', 'url' => '/ipu-counselling.php', 'desc' => 'Rounds, choice filling and documents'],
+  ],
 ];
-include 'include/components/related-pages.php';
 ?>
 
-<?php include_once("include/base-footer.php"); ?>
-
+<?php include 'include/templates/page-frame.php'; ?>
 
 <!-- ===== SCHEMA ===== -->
 
@@ -265,6 +122,8 @@ include 'include/components/related-pages.php';
 "mainEntityOfPage":{"@type":"WebPage","@id":"https://ipu.co.in/btech-management-quota-ipu.php"}
 }
 </script>
+
+<?php include_once("include/base-footer.php"); ?>
 
 
 </body>

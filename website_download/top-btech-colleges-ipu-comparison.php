@@ -6,10 +6,17 @@ include_once("include/form-handler.php");
 ?>
 
 <title>Best B.Tech Colleges under IP University – MAIT vs MSIT vs BPIT vs BVP vs VIPS Comparison</title>
+<link rel="canonical" href="https://ipu.co.in/top-btech-colleges-ipu-comparison.php">
 
 <meta name="description" content="Compare top B.Tech colleges under IP University including MAIT, MSIT, BPIT, BVP, VIPS, USICT and USAR. Branches, placements, management quota seats and counselling guide.">
 
 
+<script type="application/ld+json">
+{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[
+    {"@type":"ListItem","position":1,"name":"Home","item":"https://ipu.co.in/"},
+    {"@type":"ListItem","position":2,"name":"B.Tech Colleges Comparison","item":"https://ipu.co.in/top-btech-colleges-ipu-comparison.php"}
+]}
+</script>
 </head>
 
 <body>
@@ -103,7 +110,7 @@ Choosing the right B.Tech college under IP University is one of the most importa
 <tr>
 <td>USAR</td>
 <td>AI, Robotics, Emerging Tech</td>
-<td>Dwarka</td>
+<td>Surajmal Vihar, East Delhi</td>
 <td>No</td>
 </tr>
 

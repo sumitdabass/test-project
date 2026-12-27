@@ -45,7 +45,7 @@ function college_auto_pf(string $slug, array $cd): ?array
     if ($has('ballb', 'bballb')) $exam[] = 'CLAT for law';
     if ($has('mba')) $exam[] = 'CAT for MBA';
     if ($has('mca')) $exam[] = 'NIMCET for MCA';
-    $answer = "$h is " . ($uss ? 'a University School of GGSIPU on the ' : 'a private college under GGSIPU (IP University) in ') . htmlspecialchars($c['area']) . '. Its 2026-27 seats: ' . $list($short) . '. The first entrance test is ' . $list($exam) . '.';
+    $answer = "$h is " . ($uss ? 'a University School of GGSIPU on the ' : 'a private college under GGSIPU (IP University) in ') . htmlspecialchars($c['area']) . '. Its seats: ' . $list($short) . '. The first entrance test is ' . $list($exam) . '.';
     if ($fees($lead)) $answer .= " {$label[$lead]} tuition is " . $inr($fees($lead)) . ' a year ' . ($uss ? 'for the 2026-27 batch.' : 'in the 2025-26 fee order.');
 
     // the page's own description, without unsourced or duplicated figures

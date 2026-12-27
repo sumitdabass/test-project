@@ -233,7 +233,7 @@ include __DIR__ . '/include/components/page-hero.php';
 
   <h2 class="section-h2">Why Choose IPU for MBA in 2027?</h2>
   <ul style="font-size:15px;line-height:1.9;color:#334155;padding-left:22px">
-    <li><strong>Affordable fees:</strong> Rs 1.10-1.93 lakh/year (Rs 1.93L USMS, Rs 1.10-1.60L affiliated per 6th SFRC) vs Rs 10-20 lakh at private B-schools.</li>
+    <li><strong>Affordable fees:</strong> Rs 1.37-1.94 lakh/year (Rs 1.94L USMS in 2026-27, Rs 1.37-1.89L affiliated in the 2025-26 fee order) vs Rs 10-20 lakh at private B-schools.</li>
     <li><strong>Multiple entry exams accepted:</strong> CAT, CMAT and IPU CET PG — giving students flexibility.</li>
     <li><strong>Strong Delhi-NCR corporate network:</strong> Top recruiters across BFSI, consulting and IT.</li>
     <li><strong>Government recognition:</strong> USMS is a constituent school of GGSIPU, ensuring high credibility.</li>
@@ -267,7 +267,7 @@ $faqs = [
   ['question' => 'Do MAIMS and JIMS offer an IPU MBA?', 'answer' => 'No. The Maharaja Agrasen group runs its IPU MBA at MAIT, not MAIMS. JIMS Rohini offers a PGDM, which is an AICTE-approved diploma with its own admission process, not an IPU MBA.'],
   ['question' => 'What is the MBA admission process in IPU 2026?', 'answer' => 'IPU MBA admission is through centralised counselling. Steps: (1) Register online on ipu.ac.in, (2) Enter CAT/CMAT/CET scores, (3) Pay counselling fee, (4) Document verification, (5) Choice filling, (6) Seat allotment, (7) Fee payment and reporting. Call 9899991342 for step-by-step help.'],
   ['question' => 'What is the CAT cutoff for USMS?', 'answer' => 'GGSIPU publishes ranks, not percentiles. In 2025 the closing CAT rank at USMS was 371 for MBA, 702 for MBA (Analytics) and 560 for MBA (Financial Analysis). Past ranks do not promise a seat next year.'],
-  ['question' => 'Is IPU MBA worth it compared to private colleges?', 'answer' => 'Yes, IPU MBA offers excellent ROI compared to private B-schools. Fees are Rs 1.10-1.93 lakh/year (Rs 1.93L at USMS per PG Brochure §14.1H, Rs 1.10-1.60L at affiliated colleges per 6th SFRC) vs Rs 10-20 lakh at private colleges, while placements at top IPU B-schools (USMS, MAIT) are competitive with Tier-2 private institutes. For cost-conscious aspirants, IPU MBA is definitely worth it.']
+  ['question' => 'Is IPU MBA worth it compared to private colleges?', 'answer' => 'Yes, IPU MBA offers excellent ROI compared to private B-schools. Fees are Rs 1.37-1.94 lakh/year (Rs 1.94L at USMS for 2026-27, Rs 1.37-1.89L at affiliated colleges in the 2025-26 fee order) vs Rs 10-20 lakh at private colleges, while placements at top IPU B-schools (USMS, MAIT) are competitive with Tier-2 private institutes. For cost-conscious aspirants, IPU MBA is definitely worth it.']
 ];
 include 'include/components/faq-section.php';
 ?>

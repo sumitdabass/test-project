@@ -29,6 +29,7 @@
   "dateModified": "2026-03-24"
 }
 </script>
+<?php include 'include/components/article-frame-css.php'; ?>
 </head>
 <body>
 <?php include_once("include/base-nav.php"); ?>
@@ -41,124 +42,50 @@ $breadcrumbs = $hero_breadcrumbs;
 include 'include/components/breadcrumb-schema.php';   // hero-banner.php used to emit this; the guard skips it if already emitted
 $hero_show_form = false;
 $hero_show_enquire = true;
+$hero_call_label = 'Call about B.Tech';
+$last_updated = '2026-12-27';
 include __DIR__ . '/include/components/page-hero.php';
 ?>
 
-<!-- Content -->
-<div class="ipu-body">
-
-  <div class="ipu-body__intro">
-  <!-- AI Summary -->
-  <section id="ai-summary" style="background:#f0f7ff;border-left:4px solid #1a3a9c;padding:20px 24px;border-radius:0 8px 8px 0;margin-bottom:32px">
-    <p style="font-weight:700;color:#0d1b6e;margin-bottom:8px">AI Summary</p>
-    <p style="margin:0;color:#4a5568;font-size:15px">The top B.Tech colleges in Delhi under IPU include USICT, MAIT, MSIT, BPIT, BVP, and GTBIT. Admission is through JEE Main scores via GGSIPU counselling. MAIT and MSIT lead in placements with averages of 7-15 LPA, while USICT offers 12-20 LPA. Fees range from Rs 1.5-2.5 lakh per year — significantly lower than private engineering colleges.</p>
-  </section>
-
-  <h2>Top B.Tech Colleges in Delhi Under IPU – 2026 Ranking</h2>
-
-  <p>Delhi has some of the best engineering colleges affiliated to Guru Gobind Singh Indraprastha University (GGSIPU). Whether you are targeting CSE, IT, ECE, or emerging branches like AI/ML, IPU colleges offer quality education at affordable fees. This guide compares the top B.Tech colleges in Delhi to help you make an informed choice. Call <a href="tel:+919899991342">9899991342</a> for free expert guidance on college selection.</p>
-
-  
-  </div>
-
-  <div class="ipu-body__aside">
-    <?php include __DIR__ . '/include/components/sidebar-enquiry.php'; ?>
-  </div>
-
-  <div class="ipu-body__rest">
-<?php $cta_card = true; include 'include/components/cta-strip.php'; ?>
-<h2>B.Tech College Comparison – Delhi IPU Colleges</h2>
-  <div style="overflow-x:auto">
-  <table style="width:100%;border-collapse:collapse;margin:16px 0;min-width:700px">
-    <thead>
-      <tr style="background:#0d1b6e;color:#fff">
-        <th style="padding:10px 14px;text-align:left">Rank</th>
-        <th style="padding:10px 14px;text-align:left">College</th>
-        <th style="padding:10px 14px;text-align:left">Location</th>
-        <th style="padding:10px 14px;text-align:left">Key Branches</th>
-        <th style="padding:10px 14px;text-align:left">Avg Package</th>
-        <th style="padding:10px 14px;text-align:left">Fee/Year</th>
-      </tr>
-    </thead>
-    <tbody>
-      <tr style="border-bottom:1px solid #e2e8f0"><td style="padding:10px 14px">1</td><td style="padding:10px 14px"><a href="/usict-admission.php">USICT</a></td><td style="padding:10px 14px">Dwarka</td><td style="padding:10px 14px">CSE, IT, ECE</td><td style="padding:10px 14px">12-20 LPA</td><td style="padding:10px 14px">Rs 1.5L</td></tr>
-      <tr style="border-bottom:1px solid #e2e8f0;background:#f8faff"><td style="padding:10px 14px">2</td><td style="padding:10px 14px"><a href="/mait-admission.php">MAIT</a></td><td style="padding:10px 14px">Rohini</td><td style="padding:10px 14px">CSE, IT, ECE, AIML</td><td style="padding:10px 14px">7-15 LPA</td><td style="padding:10px 14px">Rs 2L</td></tr>
-      <tr style="border-bottom:1px solid #e2e8f0"><td style="padding:10px 14px">3</td><td style="padding:10px 14px"><a href="/msit-admission.php">MSIT</a></td><td style="padding:10px 14px">Janakpuri</td><td style="padding:10px 14px">CSE, IT, ECE</td><td style="padding:10px 14px">7-12 LPA</td><td style="padding:10px 14px">Rs 1.8L</td></tr>
-      <tr style="border-bottom:1px solid #e2e8f0;background:#f8faff"><td style="padding:10px 14px">4</td><td style="padding:10px 14px"><a href="/BPIT.php">BPIT</a></td><td style="padding:10px 14px">Rohini</td><td style="padding:10px 14px">CSE, IT, ECE, EEE</td><td style="padding:10px 14px">6-10 LPA</td><td style="padding:10px 14px">Rs 2L</td></tr>
-      <tr style="border-bottom:1px solid #e2e8f0"><td style="padding:10px 14px">5</td><td style="padding:10px 14px"><a href="/BVP.php">BVP (BVCOE)</a></td><td style="padding:10px 14px">Paschim Vihar</td><td style="padding:10px 14px">CSE, IT, ECE</td><td style="padding:10px 14px">6-10 LPA</td><td style="padding:10px 14px">Rs 2L</td></tr>
-      <tr style="border-bottom:1px solid #e2e8f0;background:#f8faff"><td style="padding:10px 14px">6</td><td style="padding:10px 14px">GTBIT</td><td style="padding:10px 14px">New Delhi</td><td style="padding:10px 14px">CSE, IT, ECE</td><td style="padding:10px 14px">5-8 LPA</td><td style="padding:10px 14px">Rs 1.8L</td></tr>
-    </tbody>
-  </table>
-  </div>
-
-  <h2>USICT – Rank 1 (IPU's Own Engineering School)</h2>
-  <p>USICT is IPU's flagship constituent school on the Dwarka campus. With the highest cutoffs and best placement records among IPU colleges (12-20 LPA average), USICT is the top choice for students scoring above 88+ percentile in JEE Main. It offers B.Tech in CSE, IT, and ECE.</p>
-
-  <h2>MAIT – Rank 2 (Best Affiliated College)</h2>
-  <p>Maharaja Agrasen Institute of Technology in Rohini is consistently ranked as the best affiliated engineering college under IPU. Known for its coding culture, strong alumni network, and placement record of 7-15 LPA, MAIT is the top preference after USICT. It also offers B.Tech AIML, a new and popular branch.</p>
-
-  <h2>MSIT – Rank 3 (Janakpuri's Top Engineering College)</h2>
-  <p>Maharaja Surajmal Institute of Technology in Janakpuri is known for its experienced faculty and consistent placement record. CSE and IT branches see average packages of 7-12 LPA. MSIT's Janakpuri location offers excellent metro connectivity.</p>
-
-  <h2>BPIT – Rank 4 (Rohini Engineering Hub)</h2>
-  <p>Bhagwan Parshuram Institute of Technology in Rohini offers a wide range of engineering branches. With a strong focus on industry collaborations, BPIT provides average packages of 6-10 LPA and has an active placement cell.</p>
-
-  <h2>BVP (BVCOE) – Rank 5 (Paschim Vihar)</h2>
-  <p>Bharati Vidyapeeth's College of Engineering in Paschim Vihar is known for its campus environment and extracurricular activities. CSE and IT branches perform well in placements, with averages around 6-10 LPA.</p>
-
-  <h2>GTBIT – Rank 6 (Sikh minority college)</h2>
-  <p>Guru Tegh Bahadur Institute of Technology is a Sikh minority college in Rajouri Garden, run by the Delhi Sikh Gurdwara Management Committee. Tuition is Rs. 1,50,700 a year in the 2025-26 fee order. In 2026, CSE closed at JEE Main rank 2,33,716 for Delhi general students in round 3.</p>
-
-  <h2>JEE Main Cutoff Comparison (General Category, CSE)</h2>
-  <table style="width:100%;border-collapse:collapse;margin:16px 0">
-    <thead>
-      <tr style="background:#0d1b6e;color:#fff">
-        <th style="padding:10px 14px;text-align:left">College</th>
-        <th style="padding:10px 14px;text-align:left">Round 1 Cutoff</th>
-        <th style="padding:10px 14px;text-align:left">Last Round Cutoff</th>
-      </tr>
-    </thead>
-    <tbody>
-      <tr style="border-bottom:1px solid #e2e8f0"><td style="padding:10px 14px">USICT</td><td style="padding:10px 14px">92-94 percentile</td><td style="padding:10px 14px">88-90</td></tr>
-      <tr style="border-bottom:1px solid #e2e8f0;background:#f8faff"><td style="padding:10px 14px">MAIT</td><td style="padding:10px 14px">88-91 percentile</td><td style="padding:10px 14px">83-86</td></tr>
-      <tr style="border-bottom:1px solid #e2e8f0"><td style="padding:10px 14px">MSIT</td><td style="padding:10px 14px">86-89 percentile</td><td style="padding:10px 14px">80-84</td></tr>
-      <tr style="border-bottom:1px solid #e2e8f0;background:#f8faff"><td style="padding:10px 14px">BPIT</td><td style="padding:10px 14px">82-86 percentile</td><td style="padding:10px 14px">76-80</td></tr>
-      <tr style="border-bottom:1px solid #e2e8f0"><td style="padding:10px 14px">BVP</td><td style="padding:10px 14px">80-84 percentile</td><td style="padding:10px 14px">74-78</td></tr>
-      <tr style="border-bottom:1px solid #e2e8f0;background:#f8faff"><td style="padding:10px 14px">GTBIT</td><td style="padding:10px 14px">78-82 percentile</td><td style="padding:10px 14px">70-74</td></tr>
-    </tbody>
-  </table>
-
-  <p>Not sure which college suits your JEE Main score? Call <a href="tel:+919899991342">9899991342</a> for free personalised advice on college selection and choice filling strategy.</p>
-  </div>
-
-</div>
-
-<!-- CTA Strip -->
-<?php $cta_heading = "Need Help Choosing the Best B.Tech College?"; $cta_subtext = "Get free expert counselling on cutoffs, placements and college selection strategy"; include 'include/components/cta-strip.php'; ?>
-
-<!-- FAQ Section -->
 <?php
-$faqs = [
-  ['question' => 'Which is the best B.Tech college in Delhi under IPU?', 'answer' => 'USICT is the top-ranked B.Tech college under IPU, followed by MAIT Rohini and MSIT Janakpuri. Call 9899991342 for personalised college recommendations based on your JEE score.'],
-  ['question' => 'What is the JEE Main cutoff for top IPU colleges?', 'answer' => 'USICT CSE requires 88-94 percentile, MAIT requires 83-91, and MSIT requires 80-89. Cutoffs vary by round and category.'],
-  ['question' => 'What is the fee for B.Tech at IPU colleges in Delhi?', 'answer' => 'B.Tech fees at IPU colleges range from Rs 1.5 to 2.5 lakh per year, which is significantly lower than private universities in Delhi NCR.'],
-  ['question' => 'How are placements at IPU engineering colleges?', 'answer' => 'USICT leads with 12-20 LPA average, followed by MAIT (7-15 LPA) and MSIT (7-12 LPA). CSE and IT branches have the best placement rates.'],
-  ['question' => 'How to choose the right B.Tech college under IPU?', 'answer' => 'Consider your JEE Main percentile, preferred branch, college location, and placement record. Call 9899991342 for free guidance on choice filling strategy.']
+require_once 'include/components/official-tables.php';
+$pf = [
+  'enquiry' => 'B.Tech',
+  'answer'  => 'By 2026 closing rank, the top IP University (GGSIPU) engineering colleges in Delhi are USICT, MAIT, MSIT, BVCOE (BVP) and BPIT. For CSE, USICT closed at JEE Main rank 60,416, MAIT at 97,331 and MSIT at 1,30,100 for Delhi general students in round 3. MSIT has the lowest tuition of the five, Rs. 1,23,600 a year.',
+  'intro'   => '<p>This page compares colleges under IP University. For eligibility, dates and the full list, see <a href="/IPU-B-Tech-admission-2026.php">B.Tech admission in IP University</a>.</p>',
+  'sections' => [
+    ['list', 'Top 10', 'Top 10 IPU B.Tech colleges in Delhi by CSE cutoff', function () { off_top('btech', 'btech', 'Computer Science & Engineering (CSE)', 'JEE Main rank'); }],
+    ['strip', 'Which of these can you get?', 'Tell us your JEE Main rank and category, and we will check it against the 2026 list', 'Call about B.Tech colleges'],
+    ['choose', 'How to choose', 'How to choose from this list', '<ul>
+<li><strong>University\'s own school:</strong> <a href="/usict-admission.php">USICT</a>. It has no management quota.</li>
+<li><strong>Most seats:</strong> <a href="/mait-admission.php">MAIT</a>, with 1,440.</li>
+<li><strong>Lower tuition:</strong> <a href="/msit-admission.php">MSIT</a> and GTB4CEC, at Rs. 1,23,600 a year.</li>
+<li><strong>Sikh minority college:</strong> <a href="/gtbit-admission.php">GTBIT</a>. Part of its seats are kept for Sikh candidates.</li>
+<li><strong>East campus:</strong> <a href="/usar-admission.php">USAR</a>, the university\'s school for AI, data science and robotics. It has no plain CSE branch, so it is not in the table.</li>
+</ul>'],
+    ['cutoff', 'Cutoff', 'CSE cutoff 2026 by college', function () { off_cutoff_course('btech', 'JEE Main rank', 'Computer Science & Engineering (CSE)', 12); }],
+    ['placements', null, 'Placements', '<p>We do not quote average packages, because most colleges do not publish one we can verify. Ask the placement cell for last year\'s list for your course: students registered, students placed and the median offer.</p>'],
+  ],
+  'faqs' => [
+    ['question' => 'Which is the best B.Tech college under IPU in Delhi?', 'answer' => 'By closing rank, USICT, the university\'s own school, filled first in 2026. Among affiliated colleges, MAIT came first, then MSIT.'],
+    ['question' => 'What JEE Main rank is needed for MAIT CSE?', 'answer' => 'In 2026, MAIT CSE (first shift) closed at rank 71,153 in round 1 and 97,331 in round 3 for Delhi general students.'],
+    ['question' => 'Is MSIT better than BPIT?', 'answer' => 'MSIT CSE closed at 1,30,100 and BPIT CSE at 1,89,382 in round 3 of 2026, so MSIT filled earlier. MSIT tuition is also lower.'],
+    ['question' => 'Is GTBIT a government college?', 'answer' => 'No. GTBIT is a Sikh minority college run by the Delhi Sikh Gurdwara Management Committee, affiliated to GGSIPU.'],
+    ['question' => 'Can I get B.Tech without a good JEE Main rank?', 'answer' => 'Some seats go by CUET UG after the JEE Main list, and private colleges have up to 10% management seats. Both still need an entrance score.'],
+  ],
+  'end' => ['Need help choosing a B.Tech college?', 'Rank check, branch choice, choice filling and management quota', 'Call about B.Tech'],
+  'related' => [
+    ['title' => 'IPU B.Tech Admission', 'url' => '/IPU-B-Tech-admission-2026.php', 'desc' => 'Eligibility, fees, cutoff and colleges'],
+    ['title' => 'IPU B.Tech Cutoff', 'url' => '/ipu-btech-cutoff-2025.php', 'desc' => 'Round-wise JEE Main ranks'],
+    ['title' => 'B.Tech Management Quota', 'url' => '/btech-management-quota-ipu.php', 'desc' => 'How the 10% management seats are filled'],
+    ['title' => 'MAIT Cutoff', 'url' => '/mait-cutoff.php', 'desc' => 'Closing ranks by branch'],
+    ['title' => 'MSIT Cutoff', 'url' => '/msit-cutoff.php', 'desc' => 'Closing ranks by branch'],
+    ['title' => 'IPU Counselling', 'url' => '/ipu-counselling.php', 'desc' => 'Rounds, choice filling and documents'],
+  ],
 ];
-include 'include/components/faq-section.php';
 ?>
 
-<!-- Related Pages -->
-<?php
-$related_pages = [
-  ['title' => 'MAIT Cutoff – Branch-wise Closing Ranks', 'url' => '/mait-cutoff.php', 'desc' => 'JEE Main closing ranks by branch and round at MAIT'],
-  ['title' => 'MSIT Cutoff – Branch-wise Closing Ranks', 'url' => '/msit-cutoff.php', 'desc' => 'JEE Main closing ranks by branch and round at MSIT'],
-  ['title' => 'IPU B.Tech Admission 2026', 'url' => '/IPU-B-Tech-admission-2026.php', 'desc' => 'Complete B.Tech admission guide with eligibility and counselling dates'],
-  ['title' => 'MAIT Admission Guide', 'url' => '/mait-admission.php', 'desc' => 'Detailed admission guide for Maharaja Agrasen Institute of Technology'],
-  ['title' => 'MSIT Admission Guide', 'url' => '/msit-admission.php', 'desc' => 'Complete admission guide for MSIT Janakpuri']
-];
-include 'include/components/related-pages.php';
-?>
+<?php include 'include/templates/page-frame.php'; ?>
 
 <?php include_once("include/base-footer.php"); ?>
 </body>

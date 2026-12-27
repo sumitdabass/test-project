@@ -24,7 +24,7 @@
           "name": "What is the eligibility for IPU B.Tech via CUET 2026?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "Candidates must have passed Class 12 with Physics, Chemistry and Mathematics with minimum 55% marks (50% for SC/ST/OBC/PwD), pass in each subject including English, per UG Brochure 2026-27 Ch 2 (Programme Code 131). A valid CUET (UG) 2026 score in Physics + Mathematics + (Chemistry or CS) is required. CUET is the SECOND-priority entrance after JEE Main Paper-I — vacant B.Tech seats remaining after JEE Main counselling are filled on CUET merit per Important Instruction #37."
+            "text": "Candidates must have passed Class 12 with Physics, Chemistry and Mathematics with minimum 55% marks (50% for SC/ST/defence/PwD), pass in each subject including English, per UG Brochure 2026-27 Ch 2 (Programme Code 131). A valid CUET (UG) 2026 score in Physics + Mathematics + (Chemistry or CS) is required. CUET is the SECOND-priority entrance after JEE Main Paper-I — vacant B.Tech seats remaining after JEE Main counselling are filled on CUET merit per Important Instruction #37."
           }
         },
         {
@@ -94,7 +94,7 @@
       <h2 style="color:#1a3a6b;font-size:1.5rem;font-weight:700;margin-top:35px;margin-bottom:15px;">Eligibility for IPU B.Tech via CUET 2026</h2>
       <ul>
         <li>Passed Class 12 (or equivalent) with <strong>Physics + Mathematics</strong> compulsory plus one of <strong>Chemistry / Biotechnology / Biology / Computer Science / Informatics Practices</strong> per UG Brochure 2026-27 Ch 2 (Programme Code 131)</li>
-        <li>Minimum <strong>55% aggregate marks</strong> in Class 12 (50% for SC/ST/OBC/PwD), pass in each subject including English</li>
+        <li>Minimum <strong>55% aggregate marks</strong> in Class 12 (50% for SC/ST/defence/PwD), pass in each subject including English</li>
         <li>Valid <strong>CUET (UG) 2026 score</strong> with Physics (Code 322), Mathematics/Applied Mathematics (Code 319), and either Chemistry (Code 306) or Computer Science/Informatics Practices (Code 308)</li>
         <li>Note: this is the <strong>second-priority pathway</strong> &mdash; JEE Main Paper-I (Programme Code 131, priority 1) is the primary entrance; CUET fills vacant seats only per Important Instruction #37</li>
         <li>Must fulfil IPU registration and document requirements</li>
@@ -166,7 +166,7 @@
 
       <div style="border:1px solid #e0e0e0;border-radius:8px;padding:20px;margin-bottom:15px;">
         <h3 style="color:#1a3a6b;font-size:1.1rem;font-weight:700;">What is the eligibility for IPU B.Tech via CUET 2026?</h3>
-        <p>Candidates must have passed Class 12 with Physics + Mathematics compulsory plus one of Chemistry / Biotechnology / Biology / Computer Science / Informatics Practices, minimum 55% aggregate (50% for SC/ST/OBC/PwD), pass in each subject including English, per UG Brochure 2026-27 Ch 2 (Programme Code 131). Required CUET papers: Physics (322), Mathematics/Applied Mathematics (319), and either Chemistry (306) or Computer Science/Informatics Practices (308). Note: CUET is the second-priority entrance after JEE Main Paper-I per Important Instruction #37.</p>
+        <p>Candidates must have passed Class 12 with Physics + Mathematics compulsory plus one of Chemistry / Biotechnology / Biology / Computer Science / Informatics Practices, minimum 55% aggregate (50% for SC/ST/defence/PwD), pass in each subject including English, per UG Brochure 2026-27 Ch 2 (Programme Code 131). Required CUET papers: Physics (322), Mathematics/Applied Mathematics (319), and either Chemistry (306) or Computer Science/Informatics Practices (308). Note: CUET is the second-priority entrance after JEE Main Paper-I per Important Instruction #37.</p>
       </div>
 
       <div style="border:1px solid #e0e0e0;border-radius:8px;padding:20px;margin-bottom:15px;">
@@ -181,7 +181,7 @@
 
       <div style="border:1px solid #e0e0e0;border-radius:8px;padding:20px;margin-bottom:15px;">
         <h3 style="color:#1a3a6b;font-size:1.1rem;font-weight:700;">What is the fee for B.Tech at IPU colleges?</h3>
-        <p>USS (University Schools) tuition is Rs. 1,69,400 per year per UG Brochure 2026-27 Ch 14. Affiliated colleges charge Rs. 1,60,100 to Rs. 1,65,770 in year 1 of 2026-27 per their own fee notices; the 6th SFRC Notification dated 14.07.2025 (F.No. DHE.18(1)/6th SFRC/2023/3205-15) gave Rs. 1,41,750 to Rs. 1,55,700. Capitation fee is prohibited under Section 12 of the Delhi Professional Colleges Act 2007.</p>
+        <p>USS (University Schools) tuition is Rs. 1,69,400 per year per UG Brochure 2026-27 Ch 14. At affiliated colleges, tuition is Rs. 1,23,600 to Rs. 1,53,500 a year in the 2025-26 government fee order, depending on the college (6th SFRC Notification dated 14.07.2025). BPIT and BVCOE announced Rs. 1,65,770 for 2026-27, and ADGIPS a first-year fee of Rs. 1,60,100. Capitation fee is prohibited under Section 12 of the Delhi Professional Colleges Act 2007.</p>
       </div>
 
       <div style="text-align:center;background:#f0f4ff;border-radius:10px;padding:30px;margin-top:40px;">

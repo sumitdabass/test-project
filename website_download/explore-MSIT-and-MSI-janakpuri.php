@@ -34,64 +34,6 @@ include_once("include/form-handler.php");
 <meta name="twitter:description" content="MSIT B.Tech & MSI programs under GGSIPU. 820 placements. Call 9899991342 for counselling.">
 <meta name="twitter:image" content="https://ipu.co.in/assets/images/explore-MSIT-and-MSI-janakpuri.jpg">
 
-<!-- FAQPage Schema Markup -->
-<script type="application/ld+json">
-{
-  "@context": "https://schema.org",
-  "@type": "FAQPage",
-  "mainEntity": [
-    {
-      "@type": "Question",
-      "name": "Is MSIT a good engineering college for B.Tech?",
-      "acceptedAnswer": {
-        "@type": "Answer",
-        "text": "Yes, MSIT is among the top engineering colleges under IP University with AICTE approval, NAAC Grade A accreditation, and NBA accreditation. In 2023, MSIT had 820 job offers across B.Tech programs with highest package ₹50 LPA."
-      }
-    },
-    {
-      "@type": "Question",
-      "name": "What B.Tech programs does MSIT offer?",
-      "acceptedAnswer": {
-        "@type": "Answer",
-        "text": "MSIT offers B.Tech in Computer Science Engineering (CSE), Information Technology (IT), Electronics and Communication Engineering (ECE), and Electrical and Electronics Engineering (EEE). All programs are affiliated with GGSIPU."
-      }
-    },
-    {
-      "@type": "Question",
-      "name": "What is the cutoff rank for MSIT B.Tech CSE?",
-      "acceptedAnswer": {
-        "@type": "Answer",
-        "text": "MSIT cutoff varies yearly based on JEE Main ranks. For CSE, typically top candidates score well in JEE Main and participate in GGSIPU counselling. Check latest IPU seat matrix for exact cutoff ranks or call us at 9899991342."
-      }
-    },
-    {
-      "@type": "Question",
-      "name": "Does MSIT offer management quota for B.Tech?",
-      "acceptedAnswer": {
-        "@type": "Answer",
-        "text": "Yes, MSIT offers management quota seats for B.Tech programs subject to IP University regulations. Management quota seats (approximately 10-15% of total) are available for eligible candidates. Call us at 9899991342 for management quota guidance."
-      }
-    },
-    {
-      "@type": "Question",
-      "name": "What is the placement rate and average package at MSIT?",
-      "acceptedAnswer": {
-        "@type": "Answer",
-        "text": "MSIT had 820 placement offers in 2023: CSE 335 offers, IT 277 offers, ECE 166 offers, EEE 42 offers. Highest package was ₹50 LPA. Top recruiters include leading MNCs in technology and product development."
-      }
-    },
-    {
-      "@type": "Question",
-      "name": "How can I get counselling for MSIT or MSI admission?",
-      "acceptedAnswer": {
-        "@type": "Answer",
-        "text": "Call our admission team at 9899991342 for personalized guidance on MSIT B.Tech, MSI BBA, Law programs, management quota, cutoff analysis, and admission strategy. We provide expert counselling for GGSIPU admissions."
-      }
-    }
-  ]
-}
-</script>
-
 <!-- EducationalOrganization Schema -->
 <script type="application/ld+json">
 {
@@ -115,6 +57,13 @@ include_once("include/form-handler.php");
 </script>
 
 
+<?php include 'include/components/article-frame-css.php'; ?>
+<script type="application/ld+json">
+{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[
+    {"@type":"ListItem","position":1,"name":"Home","item":"https://ipu.co.in/"},
+    {"@type":"ListItem","position":2,"name":"MSIT and MSI Janakpuri","item":"https://ipu.co.in/explore-MSIT-and-MSI-janakpuri.php"}
+]}
+</script>
 </head>
 
 <body>
@@ -132,248 +81,52 @@ include_once("include/form-handler.php");
 $hero_h1 = 'Explore MSIT &amp; MSI Janakpuri: Premier Institutions for Engineering, Management, Law, and More';
 $hero_show_form = false;
 $hero_show_enquire = true;
+$hero_call_label = 'Call about MSIT or MSI';
+$last_updated = '2026-12-27';
 include __DIR__ . '/include/components/page-hero.php';
 ?>
-    <!--====== BANNER PART ENDS ======-->
 
+<?php
+require_once 'include/components/official-tables.php';
+$pf = [
+  'enquiry' => 'B.Tech',
+  'answer'  => 'MSIT and MSI are two separate colleges of the same trust in Janakpuri, Delhi, both under IP University (GGSIPU). MSIT runs only B.Tech, with 780 seats, on JEE Main rank. MSI runs BBA, B.Com, BCA, MBA and law. MSI uses the GGSIPU CET for the first three, CAT for MBA and CLAT for law.',
+  'intro'   => '<p>The names are easy to mix up when you fill choices. For full details, see <a href="/msit-admission.php">MSIT admission</a> or <a href="/msi-admission.php">MSI admission</a>.</p>',
+  'sections' => [
+    ['courses', 'Courses', 'Courses and seats at MSIT and MSI', function () { ?>
+<h3>MSIT</h3>
+<?php off_seats('msit'); ?>
+<h3>MSI</h3>
+<?php off_seats('msi'); }],
+    ['strip', 'MSIT or MSI?', 'Tell us your course and rank, and we will tell you which one fits', 'Call about MSIT and MSI'],
+    ['cutoff', 'Cutoff', 'MSIT and MSI cutoff 2026', function () { ?>
+<h3>MSIT</h3>
+<?php off_cutoff_college('msit'); ?>
+<h3>MSI</h3>
+<?php off_cutoff_college('msi'); }],
+    ['fees', 'Fees', 'MSIT and MSI fees', function () { off_table(['College', 'Course', 'Tuition a year (2025-26 order)'], [['MSIT', 'B.Tech', 'Rs. 1,23,600'], ['MSI', 'MBA', 'Rs. 1,37,500'], ['MSI', 'BA LLB and BBA LLB', 'Rs. 92,000'], ['MSI', 'BBA', 'Rs. 88,400'], ['MSI', 'BCA', 'Rs. 86,400'], ['MSI', 'B.Com (Hons)', 'Rs. 80,500']], 'Fees at MSIT and MSI'); off_fee_note(); off_src('fee'); }],
+    ['quota', 'Management quota', 'Management quota at MSIT and MSI', '<p>MSIT has 78 management-quota seats in the 2026-27 notice, and MSI has 12 for MBA. You still need a valid entrance score, and tuition is the same as for a counselling seat. The rules are in <a href="/IP-University-management-quota-admission-eligibility-criteria.php">management quota admission in IP University</a>.</p>'],
+    ['strip', 'Not sure where your rank fits?', 'We will check it against the 2026 lists for both colleges', 'Call about MSIT and MSI'],
+  ],
+  'faqs' => [
+    ['question' => 'What is the difference between MSIT and MSI?', 'answer' => 'MSIT runs only B.Tech. MSI runs BBA, B.Com, BCA, MBA and law. They belong to the same trust and are both in Janakpuri, but the seats and choice codes are separate.'],
+    ['question' => 'What B.Tech branches does MSIT offer?', 'answer' => 'CSE, IT, Electronics & Communication, and Electrical & Electronics. The first three also run in a second shift.'],
+    ['question' => 'What is the cutoff rank for MSIT B.Tech CSE?', 'answer' => 'In 2026, MSIT CSE (first shift) closed at JEE Main rank 97,863 in round 1 and 1,30,100 in round 3 for Delhi general students.'],
+    ['question' => 'Does MSIT have a management quota?', 'answer' => 'Yes, 78 of its 780 seats in 2026-27, which is 10%. You still need an entrance score.'],
+  ],
+  'end' => ['Need help with MSIT or MSI admission?', 'Rank check, choice filling and management quota', 'Call about MSIT and MSI'],
+  'related' => [
+    ['title' => 'MSIT Admission', 'url' => '/msit-admission.php', 'desc' => 'B.Tech seats, cutoff and fees'],
+    ['title' => 'MSI Admission', 'url' => '/msi-admission.php', 'desc' => 'BBA, B.Com, BCA, MBA and law'],
+    ['title' => 'MSIT Cutoff', 'url' => '/msit-cutoff.php', 'desc' => 'Closing ranks by branch'],
+    ['title' => 'MAIT and MAIMS Rohini', 'url' => '/exploring-MAIT-and-MAIMS.php', 'desc' => 'The other pair with similar names'],
+  ],
+];
+?>
 
-    <!--====== Blog PART STARt ======-->
-    <div class="ipu-body">
+<?php include 'include/templates/page-frame.php'; ?>
 
-  <div class="ipu-body__intro">
-                    
-                        <img fetchpriority="high" decoding="async" width="1000" height="600" src="assets/images/explore-MSIT-and-MSI-janakpuri.jpg" class="main-img" alt="Exploring MAIT & MAIMS Rohini">
-
-                        <h2 class="title">Explore MSIT & MSI Janakpuri: Premier Institutions for Engineering, Management, Law, and More
-                        </h2>
-                        <p>Located in Janakpuri, New Delhi, *Maharaja Surajmal Institute of Technology (MSIT)* and *Maharaja Surajmal Institute (MSI)* are two of the most reputed colleges affiliated with *Guru Gobind Singh Indraprastha University (GGSIPU)*. These institutes are known for their academic excellence, accredited programs, strong industry linkages, and impressive placement records. Whether you aspire to be an engineer, business leader, lawyer, or media professional, MSIT and MSI offer a comprehensive educational foundation./p>
-
-                        </p><p><strong>About MSIT – Maharaja Surajmal Institute of Technology </strong></p>
-
-                        <p>MSIT* is one of Delhi's top engineering institutions, approved by *AICTE, accredited by **NAAC (Grade A), and certified by **ISO 9001:2015. Several of its engineering programs are **NBA-accredited*, further establishing the quality of education. </p>
-                        
-                        <p><strong>Courses Offered at MSIT:  </strong>T</p>
-
-                        <ul>
-                            <li>B.Tech in Computer Science and Engineering (CSE) </li>
-                            <li>B.Tech in Information Technology (IT)</li>
-                            <li>B.Tech in Electronics and Communication Engineering (ECE) </li>
-                            <li>B.Tech in Electrical and Electronics Engineering (EEE) </li>
-                           
-                        </ul>
-
-                        <p><strong>MSIT Placements: </strong></p>
-                        
-                        <ul>
-                            <li>In 2023, *820 job offers* were extended to MSIT students.</li>
-                            <li>CSE: 335 offers | IT: 277 offers | ECE: 166 offers | EEE: 42 offers </li>
-                            <li>Highest package:* ₹50 LPA  </li>
-                            <li>Regular recruiters include top MNCs in tech and product development sectors. </li>
-                           
-                        </ul>
-                        
-                        <p><strong>About MSI – Maharaja Surajmal Institute </strong></p>
-
-                        <p>MSI* is equally prestigious, offering UG and PG programs in business, commerce, computer science, education, law, and journalism. The institute is affiliated with *GGSIPU, accredited with **NAAC 'A' Grade, and approved by **AICTE*. </p>
-
-                        
-                        <p><strong>Courses Offered at MSI:</strong></p>
-
-                        <ol>
-                            <li>BBA (Bachelor of Business Administration) </li>
-                            <li>MBA (Master of Business Administration) </li>
-                            <li>
-                                B.Com (Hons.)
-                            </li>
-                            <li>BCA (Bachelor of Computer Applications) </li>
-                            <li>BA-JMC (Bachelor of Arts in Journalism and Mass Communication) </li>
-                            <li>B.Ed (Bachelor of Education) </li>
-                            <li>LLB (Bachelor of Law) </li>
-                            
-                            
-                        </ol>
-
-                       <br>
-
-                        <p><strong> MSI Placements:</strong></p>
-
-                       
-                        <ul>
-                            <li>MBA (2022–24 batch): *Highest package:* ₹12 LPA </li>
-                            <li>*Average package:* ₹4.3 - 5 LPA </li>
-                            <li>Top recruiters: Amazon, Zomato, Nagarro, JK Cement, Axis Bank, India Mart, Magic Pin, IDFC First Bank, Kotak Life, JLL, and more </li>
-                        </ul>
-                        
-                        <p><strong>Admission Process at MSIT & MSI</strong></p>
-                        
-                        <p>
-                            Admissions to MSIT and MSI are conducted under the guidelines of *GGSIPU* and primarily based on entrance exams:
-                        </p>
-                        
-                         <p><strong> For MSIT:</strong></p>
-                       
-                        <ul>
-                            <li>B.Tech programs require *JEE Main 2025 scores</li>
-                            <li>Eligible candidates must participate in the *GGSIPU counselling* process. </li>
-                            
-                        </ul>
-                        
-                        <p><strong> For MSI:</strong></p>
-                       
-                        <ul>
-                            <li>Programs like BBA, BCA, B.Com, BA-JMC, and MBA require *IPU CET* or national-level exam scores (e.g., CAT for MBA). </li>
-                            <li>LLB admissions follow CLAT-based merit (as per GGSIPU). </li>
-                            
-                        </ul>
-                        
-                        <p><strong> Steps to Apply: </strong></p>
-                       
-                        <ul>
-                            <li>Visit the official GGSIPU website. </li>
-                            <li>Register and fill out the application form. </li>
-                            <li>Submit entrance exam details and pay the fee.</li>
-                            <li>Participate in counselling and lock your seat.</li>
-                        </ul>
-                        
-                        <p><strong> Management Quota (10%) at MSIT & MSI  </strong></p>
-                        <p>
-                            Both MSIT and MSI offer a limited number of seats (*10% of total intake) under the **Management Quota*, which is filled at the institute level.
-                        </p>
-                       
-                        <ul>
-                            <li>Eligible candidates can directly approach the institute's admission cell.  </li>
-                            <li>Selection is based on academic merit and seat availability.  </li>
-                            <li>Higher tuition fee structures may apply. </li>
-                            
-                        </ul>
-                        
-                        <p><strong> Why Choose MSIT & MSI?  </strong></p>
-                        
-                        <ul>
-                            <li>Prime Location:* Centrally located in Janakpuri, easily accessible via metro and public transport.   </li>
-                            <li>Accredited Excellence:* NAAC and NBA accreditations ensure top-quality education.   </li>
-                            <li>High Placement Rate:* Consistent recruitment by top Indian and international companies. </li>
-                            <li>
-                               Industry-Oriented Learning:* Internship support, live projects, and guest lectures. 
-                            </li>
-                            <li>
-                                Holistic Development:* Active clubs, societies, annual fests, and sports.
-                            </li>
-                        </ul>
-
-                        
-                        <p>
-                        For more details on B.Tech admission 2025, counselling, and quota-based admissions, call: 
-                        <b><?php include("include/phone.php"); ?> </b>
-                        </p>
-
-                        <!-- Call-to-Action Section for MSIT Counselling -->
-                        <section class="cta-counselling-section" style="background: linear-gradient(135deg, #0b2c5d 0%, #1a4d8a 100%); color: white; padding: 40px 20px; margin: 40px 0; border-radius: 10px;">
-                          <div style="text-align: center;">
-                            <h3 style="font-size: 24px; margin-bottom: 15px;">Get Expert Counselling for MSIT & MSI Admission</h3>
-                            <p style="font-size: 15px; margin-bottom: 20px;">Call our experts now for:</p>
-                            <ul style="list-style: none; padding: 0; text-align: center;">
-                              <li style="margin: 8px 0;">✓ B.Tech admission process & cutoff analysis</li>
-                              <li style="margin: 8px 0;">✓ Management quota guidance</li>
-                              <li style="margin: 8px 0;">✓ Placement insights & academic details</li>
-                            </ul>
-                            <a href="tel:+919899991342"
-                               style="display:inline-block; text-decoration:none;
-                                      background: linear-gradient(135deg, #FFD700 0%, #FFC700 100%);
-                                      padding: 15px 30px;
-                                      border-radius: 30px;
-                                      color: #0b2c5d;
-                                      font-size: 18px;
-                                      font-weight: 700;
-                                      cursor: pointer;
-                                      margin-top: 15px;
-                                      box-shadow: 0 4px 15px rgba(0,0,0,0.3);">
-                              📱 CALL: 9899991342
-                            </a>
-                          </div>
-                        </section>
-
-                        <!-- Related Colleges Section -->
-                        <section class="related-colleges-section" style="background: #f9f9f9; padding: 40px 20px; margin: 40px 0; border-radius: 10px;">
-                          <div>
-                            <h3 style="text-align: center; margin-bottom: 30px; font-size: 22px;">Compare with Other Top IPU Colleges</h3>
-                            
-                            <div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(200px, 1fr)); gap: 20px;">
-                              
-                              <!-- MAIT Card -->
-                              <div style="background: white; padding: 20px; border-radius: 10px; box-shadow: 0 2px 10px rgba(0,0,0,0.1); text-align: center;">
-                                <h4 style="color: #0b2c5d; margin-bottom: 10px;">MAIT</h4>
-                                <p style="color: #666; margin-bottom: 10px; font-size: 12px;">B.Tech Engineering</p>
-                                <a href="exploring-MAIT-and-MAIMS.php" style="background: #0b2c5d; color: white; padding: 7px 12px; border-radius: 20px; text-decoration: none; display: inline-block; font-weight: 600; font-size: 11px;">Compare</a>
-                              </div>
-                              
-                              <!-- BVP Card -->
-                              <div style="background: white; padding: 20px; border-radius: 10px; box-shadow: 0 2px 10px rgba(0,0,0,0.1); text-align: center;">
-                                <h4 style="color: #0b2c5d; margin-bottom: 10px;">BVP</h4>
-                                <p style="color: #666; margin-bottom: 10px; font-size: 12px;">Engineering & Media</p>
-                                <a href="BVP.php" style="background: #0b2c5d; color: white; padding: 7px 12px; border-radius: 20px; text-decoration: none; display: inline-block; font-weight: 600; font-size: 11px;">Compare</a>
-                              </div>
-                              
-                              <!-- VIPS Card -->
-                              <div style="background: white; padding: 20px; border-radius: 10px; box-shadow: 0 2px 10px rgba(0,0,0,0.1); text-align: center;">
-                                <h4 style="color: #0b2c5d; margin-bottom: 10px;">VIPS</h4>
-                                <p style="color: #666; margin-bottom: 10px; font-size: 12px;">Law & Management</p>
-                                <a href="vips-admission.php" style="background: #0b2c5d; color: white; padding: 7px 12px; border-radius: 20px; text-decoration: none; display: inline-block; font-weight: 600; font-size: 11px;">Compare</a>
-                              </div>
-                              
-                            </div>
-                          </div>
-                        </section>
-
-                    
-
-
-
-                
-  </div>
-
-  <div class="ipu-body__aside">
-    <?php include __DIR__ . '/include/components/sidebar-enquiry.php'; ?>
-  </div>
-
-  <div class="ipu-body__rest">
-<?php $cta_card = true; include 'include/components/cta-strip.php'; ?>
-  </div>
-
-</div>
-    <!--====== Blog PART END ======-->
-
-
-    <!--====== COUNTER PART START ======-->
-    <section class="counter-area pt-60 bg_cover" style="background-image: url(assets/images/counter-bg-2.jpg);">
-        <div class="container">
-            <div class="row">
-                <div class="col-lg-12 col-md-12 col-sm-12">
-                    <div class="counter-item text-center mt-30">
-
-                        <h3 class="title"> Call Our Helpline <a href="tel:+919899991342"> +91- 9899991342 </a> </h3>
-
-                    </div>
-                </div>
-
-            </div>
-        </div>
-    </section>
-    <!--====== COUNTER PART ENDS ======-->
-
-
-
-    <?php
-    $related_pages = [
-  ['title' => 'MSIT Cutoff – Branch-wise Closing Ranks', 'url' => '/msit-cutoff.php', 'desc' => 'JEE Main closing ranks by branch and round at MSIT'],
-        ['title' => 'IPU B.Tech Admission 2026', 'url' => '/IPU-B-Tech-admission-2026.php', 'desc' => 'JEE Main eligibility, top colleges, cutoffs & counselling process'],
-        ['title' => 'All IPU Colleges List 2026', 'url' => '/ipu-colleges-list.php', 'desc' => 'Complete list of 60+ IPU affiliated colleges in Delhi'],
-        ['title' => 'IPU Helpline – Call 9899991342', 'url' => '/ipu-helpline-contact-number.php', 'desc' => 'Free admission guidance from our expert team. Mon-Sat 9AM-7PM'],
-    ];
-    include 'include/components/related-pages.php';
-    ?>
-
-    <?php include_once("include/base-footer.php") ?>
+<?php include_once("include/base-footer.php") ?>
 
     <!--====== jquery js ======-->
     <!--====== Bootstrap js ======-->

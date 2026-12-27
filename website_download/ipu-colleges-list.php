@@ -223,7 +223,7 @@ include __DIR__ . '/include/components/page-hero.php';
   </table>
   </div>
 
-  <p>IPU engineering admissions are based on <strong>JEE Main</strong> scores for most B.Tech programmes. Some newer programmes also accept <strong>CUET</strong> scores. For detailed cutoff analysis and college comparison, see our <a href="/ipu-btech-cutoff-analysis.php">IPU B.Tech cutoff analysis</a>.</p>
+  <p>IPU engineering admissions are based on <strong>JEE Main</strong> scores. Seats left vacant after the JEE Main list go by <strong>CUET UG</strong> score. For detailed cutoff analysis and college comparison, see our <a href="/ipu-btech-cutoff-analysis.php">IPU B.Tech cutoff analysis</a>.</p>
 
   <!-- Law Colleges -->
   <h2 id="law">Law Colleges (BA LLB / BBA LLB / LLM) Under IPU</h2>
@@ -374,7 +374,7 @@ include __DIR__ . '/include/components/page-hero.php';
   </table>
   </div>
 
-  <p>BBA and B.Com admissions are based on <strong>CUET</strong> scores, while MBA admission requires <strong>CAT/MAT</strong> or the IPU CET for management. For BBA details, see our <a href="/comprehensive-guide-to-bba-colleges-under-ip-university-top-10-institutions.php">IPU BBA Admission</a> guide.</p>
+  <p>BBA and B.Com admissions use the <strong>GGSIPU CET</strong> first, then CUET UG for vacant seats. MBA uses <strong>CAT</strong> first, then CMAT, the GGSIPU CET and CUET PG. For BBA details, see our <a href="/comprehensive-guide-to-bba-colleges-under-ip-university-top-10-institutions.php">IPU BBA Admission</a> guide.</p>
 
   <!-- Media Colleges -->
   <h2 id="media">Media &amp; Journalism Colleges (BJMC) Under IPU</h2>
@@ -422,7 +422,7 @@ include __DIR__ . '/include/components/page-hero.php';
   </table>
   </div>
 
-  <p>BJMC admissions at IPU are based on <strong>CUET</strong> scores. VIPS Pitampura is widely considered the top media college under IPU. For the full guide, see our <a href="/guide-to-bjmc-colleges-under-ip-university.php">BJMC Colleges Under IPU</a> page.</p>
+  <p>BJMC admissions at IPU use the <strong>GGSIPU CET</strong> first, then CUET UG for vacant seats. For the full guide, see our <a href="/guide-to-bjmc-colleges-under-ip-university.php">BJMC Colleges Under IPU</a> page.</p>
 
   <!-- Commerce & Humanities Colleges -->
   <h2 id="commerce">Commerce &amp; Humanities Colleges (B.Com / BA Economics / BA English) Under IPU</h2>
@@ -465,7 +465,7 @@ include __DIR__ . '/include/components/page-hero.php';
   </table>
   </div>
 
-  <p>Commerce and humanities admissions at IPU are through <strong>CUET</strong>. For course-specific details, see our guides on <a href="/bcom-admission-ipu.php">B.Com Admission</a>, <a href="/ba-economics-admission-ipu.php">BA Economics Admission</a>, and <a href="/ba-english-admission-ipu.php">BA English Admission</a> at IPU.</p>
+  <p>Commerce and humanities admissions at IPU use the GGSIPU CET first and CUET UG for vacant seats. For course-specific details, see our guides on <a href="/bcom-admission-ipu.php">B.Com Admission</a>, <a href="/ba-economics-admission-ipu.php">BA Economics Admission</a>, and <a href="/ba-english-admission-ipu.php">BA English Admission</a> at IPU.</p>
 
   <!-- How to Choose -->
   <h2>How to Choose the Right IPU College</h2>
@@ -497,7 +497,7 @@ $faqs = [
   ['question' => 'How many colleges are affiliated to IPU in 2026?', 'answer' => 'GGSIPU has 80+ affiliated colleges and constituent university schools in Delhi and NCR, covering engineering, management, law, media, commerce, humanities and more. The number changes periodically as new colleges gain affiliation.'],
   ['question' => 'Which are the top engineering colleges under IPU?', 'answer' => 'USICT (Dwarka), MAIT (Rohini), MSIT (Janakpuri), BPIT (Rohini), and BVP/BVCOE (Paschim Vihar) are consistently ranked among the top engineering colleges under IPU based on placements and cutoffs. Call 9899991342 for personalised college recommendations based on your JEE Main rank.'],
   ['question' => 'Which are the top law colleges under IPU?', 'answer' => 'USLS (University School of Law & Legal Studies) on the IPU Dwarka campus is the top law college. VIPS Law School in Pitampura and MAIMS in Rohini are also well-regarded for BA LLB and BBA LLB programmes.'],
-  ['question' => 'How does admission to IPU colleges work?', 'answer' => 'Clear the relevant entrance exam (JEE Main for B.Tech, CUET for BBA/B.Com/BJMC/BA, CLAT for Law, NATA for B.Arch), register on ipu.ac.in, fill your college preferences during centralised IPU counselling, and report to the allotted college after seat allocation.'],
+  ['question' => 'How does admission to IPU colleges work?', 'answer' => 'Clear the relevant entrance exam (JEE Main for B.Tech, GGSIPU CET for BBA/B.Com/BJMC/BA, CLAT for Law, NATA for B.Arch), register on ipu.ac.in, fill your college preferences during centralised IPU counselling, and report to the allotted college after seat allocation.'],
   ['question' => 'Are IPU colleges government or private?', 'answer' => 'IPU has both constituent university schools (government-run, lower fees) and affiliated colleges (self-financed, higher fees). University schools like USICT, USAR, USLS, and USMS are directly managed by IPU. Affiliated colleges like MAIT, BPIT, and VIPS are self-financed but follow IPU curriculum and admission process.'],
   ['question' => 'Is there an official IPU colleges list PDF available?', 'answer' => 'GGSIPU publishes the official affiliated-colleges list each session inside the Admission Brochure on ipu.ac.in. The list above mirrors the latest 6th SFRC Delhi Gazette Notification dated 14.07.2025 plus the Programme Code annexure of the 2026-27 brochure. For a downloadable college-wise seat matrix, call <a href="tel:+919899991342">9899991342</a> &mdash; we share the curated PDF directly on WhatsApp.'],
   ['question' => 'How many IPU colleges offer B.Tech, BBA, BCA, B.Com and Law?', 'answer' => 'B.Tech: 20+ colleges (MAIT, MSIT, BPIT, BVP, USICT and more). BBA: 38+ colleges (USMS, VIPS-TC, MSI, MAIMS lead the cutoff). BCA: 25+ colleges (USICT BCA, VIPS, MSI). B.Com (Hons): 18+ colleges. Law (BA-LLB / BBA-LLB / LLM): 12+ colleges led by USLS on the Dwarka campus.'],
@@ -513,7 +513,7 @@ $related_pages = [
   ['title' => 'MBS College Dwarka', 'url' => '/mbs-college-admission.php', 'desc' => 'B.Arch, B.Tech, BBA, BCA and B.Com Hons at MBS College'],
   ['title' => 'Top B.Tech Colleges in Delhi', 'url' => '/top-btech-colleges-delhi.php', 'desc' => 'Compare the best engineering colleges under IPU in Delhi'],
   ['title' => 'IPU Admission Guide 2026', 'url' => '/ipu-admission-guide.php', 'desc' => 'Master guide for all IPU courses and the complete admission process'],
-  ['title' => 'IPU BBA Admission 2026', 'url' => '/comprehensive-guide-to-bba-colleges-under-ip-university-top-10-institutions.php', 'desc' => 'BBA colleges, CUET cutoff and admission process at IPU'],
+  ['title' => 'IPU BBA Admission 2026', 'url' => '/comprehensive-guide-to-bba-colleges-under-ip-university-top-10-institutions.php', 'desc' => 'BBA colleges, CET cutoff and admission process at IPU'],
   ['title' => 'IPU Law Admission 2026', 'url' => '/IPU-Law-Admission.php', 'desc' => 'BA LLB, BBA LLB and LLM admission process at GGSIPU'],
   ['title' => 'College Admission in Delhi', 'url' => '/college-admission-delhi.php', 'desc' => 'Complete guide to college admissions in Delhi through IPU'],
   ['title' => 'IPU Fee Structure 2026', 'url' => '/ipu-fees-structure.php', 'desc' => 'Course-wise annual fees for B.Tech, BBA, MBA, Law and BCA across IPU colleges'],

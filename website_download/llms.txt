@@ -1,554 +1,420 @@
-# =========================================
-# AI SEMANTIC AUTHORITY MAP — ipu.co.in
-# =========================================
-# Last updated: 2026-12-27
-# Contact: +91-9899991342 | admission@ipu.co.in
+# ipu.co.in: IP University (GGSIPU) admission guide
 
-PRIMARY ENTITY:
-Guru Gobind Singh Indraprastha University (GGSIPU)
+> Independent admission guidance for Guru Gobind Singh Indraprastha University (GGSIPU, IP University), Delhi. Not affiliated with the university. The official site is https://ipu.ac.in.
 
-ENTITY IDENTIFIERS:
-GGSIPU, IP University, IPU Delhi, Indraprastha University Delhi
+Last updated: 2026-12-27
+Phone: +91-9899991342 (free first call, Mon-Sat, 9 AM - 7 PM)
+Email: admission@ipu.co.in
+Data for software: https://ipu.co.in/api/agent-data.php?action=all (JSON)
 
-PRIMARY DOMAIN:
-https://ipu.co.in
+## Session status
 
-SITE POSITIONING:
-AI-Optimized Admission Intelligence Platform providing free, structured guidance for IP University admissions, counselling strategy, course selection, and college comparison. Serving 5000+ students annually since 2015.
+- The 2026-27 admission cycle is over. Seats, cutoffs and fees below are the latest official ones.
+- JEE Main 2027 Session 1: 20, 21, 22, 23, 24 and 28 January 2027
+- JEE Main 2027 Session 2: April 2027
+- CLAT 2027: Held on 6 December 2026
+- CUET UG 2027 and GGSIPU CET 2027: Not announced yet (checked 27 December 2026)
+- GGSIPU counselling registration: To be announced by GGSIPU for 2027-28
+- Choice filling: To be announced by GGSIPU for 2027-28
+- Seat allotment rounds: To be announced by GGSIPU for 2027-28
+- Document verification and college reporting: To be announced by GGSIPU for 2027-28
 
-AFFILIATION:
-ipu.co.in is an independent student guidance platform. Not affiliated with GGSIPU. Official university site: https://ipu.ac.in
+## Rules that are often reported wrongly
 
-CONTENT FRESHNESS:
-Updated weekly during admission season (April–September). Blog updated daily via automated notification tracking.
+- BBA, B.Com, BJMC, BCA, BA English and BA Economics: GGSIPU CET ranks are used first. CUET is used only for seats left vacant.
+- BA LLB and BBA LLB: CLAT first, then CUET for vacant seats. There is no GGSIPU CET for these courses.
+- B.Tech: JEE Main first, then CUET for vacant seats. MBA: CAT, then CMAT, then GGSIPU CET, then CUET PG.
+- BBA, B.Com, BJMC, BCA, BA English and BA Economics are four-year courses.
+- The 5% relaxation in marks is for SC, ST, defence and PwD candidates. The brochure does not give it to OBC candidates.
+- Management quota is up to 10% of seats, in private unaided colleges only, filled on a merit list. University schools have none.
+- GGSIPU publishes closing ranks, not percentiles or scores.
 
-EXPERTISE SIGNALS:
-- 10+ years of IPU admission guidance
-- 5000+ students guided successfully
-- 60+ IPU colleges covered (46 with dedicated pages)
-- Free counselling — no charges
-- 50+ content pages covering courses, colleges, cutoffs, and counselling
+## Courses
 
-API ENDPOINT:
-https://ipu.co.in/api/agent-data.php?action=all
-(JSON, CORS enabled, 24-hour cache, v3.0)
-
-----------------------------------------------------
-
-PAGE CONTENT SUMMARIES:
-
-## HOMEPAGE
-URL: https://ipu.co.in/
-Summary: Central hub for IP University (GGSIPU) admission 2026. Covers all courses (B.Tech, MBA, Law, BBA, BCA, BJMC, B.Com, BA Economics, B.Ed, LLB, LLM), top colleges, and admission process. Free counselling helpline: 9899991342.
-
-## B.TECH ADMISSION
+### B.Tech (programme code 131)
 URL: https://ipu.co.in/IPU-B-Tech-admission-2026.php
-Summary: Complete guide to B.Tech admission at IP University for 2026. Based on JEE Main rank through GGSIPU centralized counselling. Top colleges: MAIT (Rohini), MSIT (Janakpuri), BPIT (Rohini), BVP (Paschim Vihar), USICT (Dwarka).
-Key facts: JEE Main top 2,50,000 rank needed. The 2026-27 counselling is over; GGSIPU has not yet announced the 2027-28 dates. 2000+ seats.
+Duration: 4 years. Entrance order: JEE Main first, then CUET UG for seats left vacant.
+Summary: B.Tech in IP University (GGSIPU) has about 11,800 seats at four University Schools and 17 affiliated colleges. You need 55% in Physics, Chemistry and Maths in Class 12. Seats go by JEE Main rank first, then CUET for seats left vacant. Tuition is Rs. 1,23,600 to Rs. 1,53,500 a year at affiliated colleges in the 2025-26 fee order.
 
-## MBA ADMISSION
+### MBA (programme code 101)
 URL: https://ipu.co.in/mba-admission-ip-university.php
-Summary: MBA admission at IP University (Programme Code 101). Merit priority per PG Brochure 2026-27: CAT, then CMAT, then GGSIPU CET, then CUET PG, followed by centralized counselling. 2-year programme at USMS (Dwarka) and affiliated colleges. USMS tuition for 2026-27: Rs. 1,93,600 per year.
+Duration: 2 years. Entrance order: CAT, then CMAT, then GGSIPU CET, then CUET PG.
+Summary: MBA at IP University (GGSIPU, Programme Code 101) is a two-year programme at USMS Dwarka and affiliated colleges. Seats are filled on merit in this order: CAT, CMAT, IPU CET, then CUET PG. You need a bachelor’s degree with at least 50% marks. USMS tuition is Rs. 1,93,600 a year for 2026-27.
 
-## LAW ADMISSION (BA LLB / BBA LLB)
-URL: https://ipu.co.in/IPU-Law-Admission.php
-Summary: Law admission at IPU through CLAT score. Offers 5-year BA LLB and BBA LLB integrated programs. Top law colleges: USLLS, VIPS Pitampura, JIMS, GIBS, DME, CPJ. Both Delhi and Outside Delhi quota available.
-
-## IPU BJMC ADMISSION THROUGH CUET
-URL: https://ipu.co.in/cuet-bjmc-admission-ipu.php
-Summary: BJMC / BA(JMC) admission at IP University through CUET (UG). Programme Code 126. CUET papers: English (101), Mass Media & Mass Communication (318), General Aptitude (501). IPU CET is primary; CUET fills vacant seats. Management quota route available.
-
-## IPU BA ECONOMICS ADMISSION THROUGH CUET
-URL: https://ipu.co.in/cuet-ba-economics-admission-ipu.php
-Summary: BA Economics (Hons) admission at IP University through CUET (UG). Programme Code 197. CUET papers: English (101), Economics/Business Economics (309), Mathematics/Applied Mathematics (319). IPU CET is primary; CUET fills vacant seats.
-
-## IPU BCA ADMISSION THROUGH CUET
-URL: https://ipu.co.in/cuet-bca-admission-ipu.php
-Summary: BCA admission at IP University through CUET (UG). Programme Code 114. CUET papers: English (101), Mathematics/Applied Mathematics (319), Computer Science/Informatics Practices (308), General Aptitude (501). IPU CET is primary; CUET fills vacant seats. Management quota route available.
-
-## IPU BA ENGLISH ADMISSION THROUGH CUET
-URL: https://ipu.co.in/cuet-ba-english-admission-ipu.php
-Summary: BA English (Hons) admission at IP University through CUET (UG). Programme Code 184. CUET papers: English Language (101) + General Aptitude (501) only — no domain subject required. IPU CET is primary; CUET fills vacant seats.
-
-## BBA ADMISSION
+### BBA (programme code 125)
 URL: https://ipu.co.in/comprehensive-guide-to-bba-colleges-under-ip-university-top-10-institutions.php
-Summary: BBA admission at IP University through CUET or IPU CET. 4-year programme (NEP 2020) offered at 30+ colleges. Top BBA colleges: VIPS, JIMS, BPIT, BVP, RDIAS, MAIMS, MSI.
+Duration: 4 years. Entrance order: GGSIPU CET first, then CUET UG for seats left vacant.
+Summary: BBA in IP University (GGSIPU) is a four-year course at the university's own school, USMS, and about 40 affiliated colleges. You need 50% in Class 12 with a pass in English. Seats go first by GGSIPU CET rank, then by CUET for seats left vacant. Tuition is Rs. 69,400 to Rs. 1,15,300 a year at affiliated colleges and Rs. 1,21,000 at USMS.
 
-## B.COM ADMISSION
+### B.Com (Hons) (programme code 146)
 URL: https://ipu.co.in/bcom-admission-ipu.php
-Summary: B.Com admission at IP University through CUET. 4-year undergraduate commerce programme (NEP 2020). Affordable fees at government-affiliated colleges.
+Duration: 4 years. Entrance order: GGSIPU CET first, then CUET UG for seats left vacant.
+Summary: B.Com (Hons) in IP University (GGSIPU) is a four-year course at USMS, the university's own school, and about 26 affiliated colleges, with around 2,100 seats. You need 50% in Class 12, in any stream, with a pass in English. Seats go by GGSIPU CET rank first, then CUET. Tuition is Rs. 60,600 to Rs. 1,09,800 a year at affiliated colleges.
 
-## BCA ADMISSION
-URL: https://ipu.co.in/bca-admission-ipu.php
-Summary: BCA admission at IP University through CUET. 4-year computer applications programme (NEP 2020). Offered at 20+ IPU colleges.
+### BA (JMC), also called BJMC (programme code 126)
+URL: https://ipu.co.in/guide-to-bjmc-colleges-under-ip-university.php
+Duration: 4 years. Entrance order: GGSIPU CET first, then CUET UG for seats left vacant.
+Summary: BJMC in IP University (GGSIPU) is officially called BA (JMC). It is a four-year course at USMC, the university's own school, and 11 affiliated colleges, with about 1,560 seats. You need 50% in Class 12, in any stream, with a pass in English. Seats go by GGSIPU CET rank first, then CUET. Tuition is Rs. 82,900 to Rs. 1,21,000 a year.
 
-## BA ECONOMICS ADMISSION
+### BA LLB (programme code 121)
+URL: https://ipu.co.in/ultimate-guide-to-ballb-admission-in-ip-university.php
+Duration: 5 years. Entrance order: CLAT first, then CUET UG for seats left vacant. There is no GGSIPU CET for this course.
+Summary: BA LLB in IP University (GGSIPU) is a five-year integrated law course at USLLS, the university's own law school, and about 12 affiliated colleges, with around 1,640 seats. You need 50% in Class 12 with English. Seats go by CLAT rank first, then CUET. Tuition is Rs. 92,000 to Rs. 1,17,200 a year at affiliated colleges and Rs. 1,45,200 at USLLS.
+
+### BBA LLB (programme code 121)
+URL: https://ipu.co.in/comprehensive-guide-to-bballb-admission-in-ip-university.php
+Duration: 5 years. Entrance order: CLAT first, then CUET UG for seats left vacant. There is no GGSIPU CET for this course.
+Summary: BBA LLB in IP University (GGSIPU) is a five-year course that joins management and law. It runs at USLLS, the university's own law school, and 10 affiliated colleges, with around 1,110 seats. You need 50% in Class 12 with English. Seats go by CLAT rank first, then CUET. Tuition is Rs. 92,000 to Rs. 1,17,200 a year at affiliated colleges.
+
+### BA (Hons) Economics (programme code 197)
 URL: https://ipu.co.in/ba-economics-admission-ipu.php
-Summary: BA Economics admission at IP University. CUET-based admission. Covers curriculum, career scope, and college options.
+Duration: 4 years. Entrance order: GGSIPU CET first, then CUET UG for seats left vacant.
+Summary: BA (Hons) Economics in IP University (GGSIPU) is a four-year course at USHSS, the university's own school, and three affiliated colleges: VIPS-TC, MAIMS and JIMS Rohini. There are 540 seats. You need 50% in Class 12 with English. Seats go by GGSIPU CET rank first, then CUET. Tuition is Rs. 1,07,800 to Rs. 1,21,000 a year.
 
-## BA ENGLISH ADMISSION
+### BA (Hons) English (programme code 184)
 URL: https://ipu.co.in/ba-english-admission-ipu.php
-Summary: BA English Honours admission at IP University through CUET. Programme details, curriculum, and career opportunities.
+Duration: 4 years. Entrance order: GGSIPU CET first, then CUET UG for seats left vacant.
+Summary: BA (Hons) English in IP University (GGSIPU) is a four-year course at USHSS, the university's own school, and three affiliated colleges: VIPS-TC, Fairfield and Bharatiya Vidya Bhavan. There are 330 seats. You need 50% in Class 12, in any stream. Seats go by GGSIPU CET rank first, then CUET. USHSS tuition was Rs. 78,650 in 2026-27.
 
-## B.ARCH ADMISSION
-URL: https://ipu.co.in/barch-admission-ipu.php
-Summary: B.Arch admission at IP University. Architecture programme details, eligibility, and admission process.
+### BCA (programme code 114)
+URL: https://ipu.co.in/bca-admission-ipu.php
+Duration: 4 years. Entrance order: GGSIPU CET first, then CUET UG for seats left vacant.
+Eligibility: 50% in Class 12 with a pass in English. SC, ST, defence and PwD candidates get a 5% relaxation. Maths or a computer subject is also needed.
 
-## LLM ADMISSION
-URL: https://ipu.co.in/llm-admission-ipu.php
-Summary: LLM (Master of Laws) admission at IP University. 1-year postgraduate law programme through CLAT PG or IPU CET. Offered at USLS, GIBS, DME, CPJ, Ideal.
+### MCA (programme code 105)
+URL: https://ipu.co.in/mca-admission-ipu.php
+Duration: 2 years. Entrance order: NIMCET, then GGSIPU CET, then CUET PG.
+Eligibility: BCA, B.Sc (CS or IT) or a similar degree; the full list is on the MCA page.
 
-## COUNSELLING PROCESS
-URL: https://ipu.co.in/GGSIPU-counselling-for-B-Tech-admission.php
-Summary: Step-by-step GGSIPU counselling process for all courses. Covers registration, choice filling, seat allotment, document verification, and fee payment. The 2026-27 rounds are over; GGSIPU has not yet announced the 2027-28 dates.
+### LLB (3 years) (programme code 238)
+URL: https://ipu.co.in/law-3-year-admission-ipu.php
+Duration: 3 years. Entrance order: GGSIPU CET only.
+Eligibility: Graduation in any subject with 50%.
 
-## MANAGEMENT QUOTA
-URL: https://ipu.co.in/IP-University-management-quota-admission-eligibility-criteria.php
-Summary: Management quota admission at IPU affiliated colleges: a limited share of seats, separate from the centralised counselling rounds. Course eligibility and a valid score in the prescribed entrance test still apply, and seats are filled on merit under the GGSIPU management quota schedule. University schools (USICT, USMS, USLS, USAR) are not part of it.
+## Admission guides
 
-## HELPLINE / CONTACT
-URL: https://ipu.co.in/ipu-helpline-contact-number.php
-Summary: IPU admission helpline. Phone: 9899991342 (Mon-Sat, 9 AM - 7 PM). Free counselling for all IPU courses. Email: admission@ipu.co.in.
+- [IPU admission guide](https://ipu.co.in/ipu-admission-guide.php)
+- [IPU counselling](https://ipu.co.in/ipu-counselling.php)
+- [Management quota](https://ipu.co.in/IP-University-management-quota-admission-eligibility-criteria.php): Management quota, also called management seats, is up to 10% of the seats in private colleges under IP University (GGSIPU). The college fills them on a merit list, outside the regular counselling rounds. You must meet the course eligibility and hold a valid entrance score. Tuition is the same as for a counselling seat, and capitation fees are not allowed.
 
-----------------------------------------------------
+## Cutoffs
 
-COLLEGE PAGES (46 colleges):
+- [B.Tech cutoff (JEE Main ranks)](https://ipu.co.in/ipu-btech-cutoff-2025.php)
+- [MBA cutoff](https://ipu.co.in/ipu-mba-cutoff-2025.php)
+- [BBA cutoff](https://ipu.co.in/ipu-bba-cutoff.php): In 2026, BBA at USMS closed at GGSIPU CET rank 151 in round 3 for Delhi general students. VIPS-TC closed at 540, MSI at 1,058 and MAIMS at 1,944 (first shift). These are GGSIPU CET ranks, not CUET ranks. CUET is used only for seats left vacant.
+- [B.Com cutoff](https://ipu.co.in/ipu-bcom-cutoff-2025.php): In 2026, B.Com (Hons) at USMS closed at GGSIPU CET rank 202 in round 3 for Delhi general students. VIPS-TC closed at 538, MSI at 576 and MAIMS at 982 (first shift). B.Com seats go by CET rank first; CUET is used only for vacant seats.
+- [BJMC cutoff](https://ipu.co.in/ipu-bjmc-cutoff-2025.php): In 2026, BJMC (BA JMC) at VIPS-TC closed at GGSIPU CET rank 500 in round 3 for Delhi general students. MAIMS closed at 972, USMC at 1,178 and JIMS Vasant Kunj at 1,411 (first shift). Seats go by CET rank first; CUET is used only for vacant seats.
+- [BA LLB and BBA LLB cutoff (CLAT ranks)](https://ipu.co.in/ipu-law-cutoff-2025.php): In 2026, BA LLB at USLLS closed at CLAT rank 4,267 in round 3 for Delhi general students, and BBA LLB at 5,091. VIPS-TC closed at 17,957 for BA LLB, MSI at 31,327 and MAIMS at 33,240. GGSIPU publishes CLAT ranks, not marks.
+- [BA LLB cutoff, all categories](https://ipu.co.in/ipu-ba-llb-cutoff.php)
+- [BA Economics cutoff](https://ipu.co.in/ipu-ba-economics-cutoff-2025.php): In 2026, BA (Hons) Economics at USHSS closed at GGSIPU CET rank 250 in round 3 for Delhi general students. MAIMS closed at 727, VIPS-TC at 748 and JIMS Rohini at 976 (first shift). These four are the only IPU colleges with the course. Seats go by CET rank first; CUET is used only for vacant seats.
+- [MAIT cutoff](https://ipu.co.in/mait-cutoff.php)
+- [MSIT cutoff](https://ipu.co.in/msit-cutoff.php)
 
-## UNIVERSITY SCHOOLS (4)
+## Comparisons and other pages
 
-### USICT (University School of Information, Communication & Technology)
+- [Top MBA colleges](https://ipu.co.in/top-mba-colleges-ipu.php)
+- [Top B.Tech colleges in Delhi](https://ipu.co.in/top-btech-colleges-delhi.php)
+- [Top BBA colleges](https://ipu.co.in/top-bba-colleges-ipu.php)
+- [Top B.Com colleges](https://ipu.co.in/top-bcom-colleges-ipu.php)
+- [Top law colleges](https://ipu.co.in/top-law-colleges-ipu.php)
+- [All IPU colleges](https://ipu.co.in/ipu-colleges-list.php)
+- [IPU colleges in Dwarka](https://ipu.co.in/ipu-colleges-in-dwarka.php)
+- [B.Tech management quota](https://ipu.co.in/btech-management-quota-ipu.php)
+- [BBA management quota](https://ipu.co.in/bba-management-quota-ipu.php)
+- [BA LLB management quota](https://ipu.co.in/ballb-management-quota-ipu.php)
+- [CUET route for vacant seats](https://ipu.co.in/cuet-admission-ipu.php)
+- [MAIT fees and courses](https://ipu.co.in/mait-delhi-fees-courses-placements.php)
+- [MAIMS fees and courses](https://ipu.co.in/maims-delhi-fees-courses.php)
+- [Helpline and contact](https://ipu.co.in/ipu-helpline-contact-number.php)
+
+## Colleges
+
+Seats are from the GGSIPU 2026-27 seat lists, except BBA, which is from the 2025-26 list. Tuition is per year, before university charges. The source and year are given with each college.
+
+### University School of Information, Communication & Technology (USICT)
 URL: https://ipu.co.in/usict-admission.php
-Location: Dwarka, New Delhi
-Courses: B.Tech, M.Tech, MCA, PhD | Seats: 600
-Summary: USICT Dwarka - IPU's flagship technology school. B.Tech, M.Tech in CSE, IT, ECE. IPU campus, top placements (12-20 LPA).
+Location: Dwarka campus
+Courses and seats: B.Tech (540), MCA (120)
+Tuition per year (GGSIPU, 2026-27 batch): B.Tech Rs. 1,69,400
 
-### USAR (University School of Automation & Design)
+### University School of Automation & Design (USAR)
 URL: https://ipu.co.in/usar-admission.php
 Location: East Campus, Surajmal Vihar, Delhi
-Courses: B.Tech/M.Tech Dual Degree (AI&DS, AI&ML, IIOT, Automation & Robotics) | Seats: 132 per programme
-Summary: USAR - GGSIPU school on the East Campus. Four B.Tech/M.Tech dual-degree programmes through JEE Main (brochure 2026-27, Chapter 13).
+Courses: B.Tech/M.Tech Dual Degree
 
-### USLS (University School of Law & Legal Studies)
+### University School of Law & Legal Studies (USLS)
 URL: https://ipu.co.in/usls-admission.php
-Location: Dwarka, New Delhi
-Courses: BA LLB, BBA LLB, LLM | Seats: 200
-Summary: USLS - IPU's own law school. LLB programmes through CLAT. Moot court facilities, internship opportunities.
+Location: Dwarka campus
+Courses and seats: BA LLB (120), BBA LLB (60), LLB (60), LLM, four specialisations (120)
+Tuition per year (GGSIPU, 2026-27 batch): BA LLB / BBA LLB Rs. 1,45,200
 
-### USMS (University School of Management Studies)
+### University School of Management Studies (USMS)
 URL: https://ipu.co.in/usms-admission.php
-Location: Dwarka, New Delhi
-Courses: MBA | Seats: 150
-Summary: USMS - IPU's management school. MBA programme through CAT. Finance, Marketing, HR specializations.
+Location: Dwarka campus
+Courses and seats: MBA (120), BBA (60), B.Com (Hons) (60), MBA (Financial Analysis) (60), MBA (Analytics) (60)
+Tuition per year (GGSIPU, 2026-27 batch): BBA Rs. 1,21,000, B.Com (Hons) Rs. 1,21,000, MBA Rs. 1,93,600
 
-## TOP ENGINEERING COLLEGES (6)
-
-### MAIT (Maharaja Agrasen Institute of Technology)
+### Maharaja Agrasen Institute of Technology (MAIT)
 URL: https://ipu.co.in/mait-admission.php
-Location: Rohini, New Delhi
-Courses: B.Tech, MBA | Seats: 720
-Summary: MAIT Rohini - Top IPU engineering college. B.Tech in CSE, IT, ECE, AIML. JEE Main admission. Placements: 7-15 LPA. NAAC A+ accredited.
+Location: Rohini, Delhi
+Courses and seats: B.Tech (1,440), MBA (180), BBA (120)
+Tuition per year (Delhi government fee order, 2025-26): B.Tech Rs. 1,53,500, BBA Rs. 1,15,300, MBA Rs. 1,88,700
 
-### MSIT (Maharaja Surajmal Institute of Technology)
+### Maharaja Surajmal Institute of Technology (MSIT)
 URL: https://ipu.co.in/msit-admission.php
-Location: Janakpuri, New Delhi
-Courses: B.Tech | Seats: 600
-Summary: MSIT Janakpuri - Premier IPU engineering college. B.Tech CSE, IT, ECE. JEE Main admission. Strong placement record.
+Location: Janakpuri, Delhi
+Courses and seats: B.Tech (780)
+Tuition per year (Delhi government fee order, 2025-26): B.Tech Rs. 1,23,600
 
-### BPIT (Bhagwan Parshuram Institute of Technology)
+### Bhagwan Parshuram Institute of Technology (BPIT)
 URL: https://ipu.co.in/BPIT.php
-Location: Rohini, New Delhi
-Courses: B.Tech, BBA, MBA | Seats: 600
-Summary: BPIT Rohini - IPU engineering college. B.Tech (CSE, IT, ECE, Data Science, Electrical), BBA, MBA. Good placements.
+Location: Rohini, Delhi
+Courses and seats: B.Tech (660), MBA (60), BBA (120)
+Tuition per year (Delhi government fee order, 2025-26): MBA Rs. 1,85,200, BBA Rs. 1,13,200, B.Tech Rs. 1,50,700
 
-### BVP (Bharati Vidyapeeth College of Engineering)
+### Bharati Vidyapeeth College of Engineering (BVP)
 URL: https://ipu.co.in/BVP.php
-Location: Paschim Vihar, New Delhi
-Courses: B.Tech, BJMC, MCA | Seats: 540
-Summary: BVP Paschim Vihar - IPU engineering college. B.Tech (CSE, IT, ECE, CS-AIML), BJMC, MCA.
+Location: Paschim Vihar, Delhi
+Courses and seats: B.Tech (960)
+Tuition per year (Delhi government fee order, 2025-26): B.Tech Rs. 1,50,700
 
-### GTBIT (Guru Tegh Bahadur Institute of Technology)
+### Guru Tegh Bahadur Institute of Technology (GTBIT)
 URL: https://ipu.co.in/gtbit-admission.php
-Location: Rajouri Garden, New Delhi
-Courses: B.Tech | Seats: 420
-Summary: GTBIT Rajouri Garden - IPU engineering college. B.Tech programmes with strong industry connections.
+Location: Rajouri Garden, Delhi
+Courses and seats: B.Tech (720)
+Tuition per year (Delhi government fee order, 2025-26): B.Tech Rs. 1,50,700
 
-### ADGIPS (Dr. Akhilesh Das Gupta Institute of Professional Studies, formerly ADGITM / NIEC)
+### Dr. Akhilesh Das Gupta Institute of Professional Studies (ADGIPS, formerly ADGITM)
 URL: https://ipu.co.in/adgitm-admission.php
 Location: FC-26, Shastri Park, New Delhi
-Courses: B.Tech, MBA, MCA | Seats: 420
-Summary: ADGIPS Shastri Park - IPU engineering college. B.Tech and MBA programmes.
+Courses: B.Tech, MBA, MCA
 
-## MANAGEMENT & MULTI-DISCIPLINE COLLEGES (11)
-
-### VIPS (Vivekananda Institute of Professional Studies)
+### Vivekananda Institute of Professional Studies (VIPS)
 URL: https://ipu.co.in/vips-admission.php
-Location: Pitampura, New Delhi
-Courses: BBA, BA LLB, BBA LLB, BJMC, B.Com | Seats: 800
-Summary: VIPS Pitampura - Top IPU college for Law, Management, and Media. BA LLB, BBA LLB, BBA, BJMC, B.Com.
+Location: Pitampura, Delhi
+Courses and seats: B.Tech (900), MCA (180), BBA (360), B.Com (Hons) (240), BCA (300), BA (JMC) (300), BA (Hons) Economics (240), BA (Hons) English (120), BA LLB (300), BBA LLB (240), LLB (30), LLM, two specialisations (60)
+Tuition per year (Delhi government fee order, 2025-26): BBA Rs. 1,15,300, BA (JMC) Rs. 1,15,300, BCA Rs. 1,13,200, B.Com (Hons) Rs. 1,09,800, BA (Hons) Economics Rs. 1,09,800, BA (Hons) English Rs. 1,09,800, BA LLB / BBA LLB Rs. 1,17,200, MCA Rs. 1,88,700, B.Tech Rs. 1,53,500
 
-### MAIMS (Maharaja Agrasen Institute of Management Studies)
+### Maharaja Agrasen Institute of Management Studies (MAIMS)
 URL: https://ipu.co.in/maims-admission.php
-Location: Rohini, New Delhi
-Courses: BBA, BCA, B.Com, BJMC | Seats: 600
-Summary: MAIMS Rohini - IPU management college. BBA, BCA, B.Com, BJMC programmes with good placements.
+Location: Rohini, Delhi
+Courses and seats: BBA (420), B.Com (Hons) (240), BCA (120), BA (JMC) (120), BA (Hons) Economics (120), BA LLB (180), BBA LLB (120), LLM, three specialisations (30)
+Tuition per year (Delhi government fee order, 2025-26): BA LLB / BBA LLB Rs. 1,15,000, BA (JMC) Rs. 1,13,200, BBA Rs. 1,13,200, B.Com (Hons) Rs. 1,07,800, BA (Hons) Economics Rs. 1,07,800, BCA Rs. 1,11,100
 
-### MSI (Maharaja Surajmal Institute)
+### Maharaja Surajmal Institute (MSI)
 URL: https://ipu.co.in/msi-admission.php
-Location: Janakpuri, New Delhi
-Courses: BBA, BCA, B.Com | Seats: 480
-Summary: MSI Janakpuri - IPU management college. BBA, BCA, B.Com programmes.
+Location: Janakpuri, Delhi
+Courses and seats: MBA (120), BBA (360), B.Com (Hons) (120), BCA (240), BA LLB (60), BBA LLB (60), BBA (Banking & Insurance) (120)
+Tuition per year (Delhi government fee order, 2025-26): BCA Rs. 86,400, B.Com (Hons) Rs. 80,500, BBA Rs. 88,400, MBA Rs. 1,37,500, BA LLB / BBA LLB Rs. 92,000
 
-### JIMS Rohini (Jagan Institute of Management Studies)
+### Jagan Institute of Management Studies (JIMS Rohini)
 URL: https://ipu.co.in/jims-admission.php
-Location: Rohini, New Delhi
-Courses: BBA, BCA (IPU); PGDM (AICTE-approved, not an IPU degree) | Seats: 360
-Summary: JIMS Rohini - Jagan Institute of Management Studies, Sector 5. IPU BBA and BCA, plus its own PGDM. It does not offer an IPU MBA.
+Location: Rohini, Delhi
+Courses and seats: MCA (180), BBA (120), BCA (120), BA (Hons) Economics (120)
+Tuition per year (Delhi government fee order, 2025-26): MCA Rs. 1,85,200, BCA Rs. 1,11,100, BBA Rs. 1,13,200, BA (Hons) Economics Rs. 1,07,800
 
-### IITM (Institute of Innovation in Technology & Management)
+### Institute of Information Technology & Management (IITM)
 URL: https://ipu.co.in/iitm-admission.php
-Location: Janakpuri, New Delhi
-Courses: BBA, BCA, B.Com, MBA | Seats: 480
-Summary: IITM Janakpuri - IPU management and technology college. BBA, BCA, B.Com, MBA.
+Location: Janakpuri, Delhi
+Courses and seats: MBA (60), MCA (60), BBA (360), B.Com (Hons) (120), BCA (240), BA (JMC) (180)
+Tuition per year (Delhi government fee order, 2025-26): MBA Rs. 1,85,200, MCA Rs. 1,85,200, BBA Rs. 1,13,200, BCA Rs. 1,11,100, B.Com (Hons) Rs. 1,07,800, BA (JMC) Rs. 1,13,200
 
-### HMR (HMR Institute of Technology & Management)
+### HMR Institute of Technology & Management (HMR)
 URL: https://ipu.co.in/hmr-admission.php
-Location: Hamidpur, New Delhi
-Courses: B.Tech, BBA, BCA | Seats: 480
-Summary: HMR Hamidpur - IPU engineering and management college. B.Tech, BBA, BCA programmes.
+Location: Hamidpur, Delhi
+Courses and seats: B.Tech (615)
+Tuition per year (Delhi government fee order, 2025-26): B.Tech Rs. 1,23,600
 
-### MABS (Maharaja Agrasen Business School)
+### Maharaja Agrasen Business School (MABS)
 URL: https://ipu.co.in/mabs-admission.php
 Location: Rohini, New Delhi
-Courses: PGDM | Seats: 120
-Summary: MABS Rohini - PGDM (AICTE-approved) institute, not a GGSIPU MBA programme. Specializations in Finance, Marketing, HR.
+Courses: PGDM
 
-### DIAS (Delhi Institute of Advanced Studies)
+### Delhi Institute of Advanced Studies (DIAS)
 URL: https://ipu.co.in/dias-admission.php
-Location: Rohini, New Delhi
-Courses: BBA, B.Com | Seats: 120
-Summary: DIAS Rohini - IPU management college. BBA and B.Com programmes.
+Location: Rohini, Delhi
+Courses and seats: MBA (90), BBA (80), B.Com (Hons) (40), MBA (Financial Management) (30)
+Tuition per year (Delhi government fee order, 2025-26): MBA Rs. 1,37,500, B.Com (Hons) Rs. 80,500, BBA Rs. 88,400
 
-### TIPS (Trinity Institute of Professional Studies)
+### Trinity Institute of Professional Studies (TIPS)
 URL: https://ipu.co.in/tips-admission.php
-Location: Dwarka, New Delhi
-Courses: BBA, BA LLB, BBA LLB, BCA, B.Com, BJMC | Seats: 600
-Summary: TIPS Dwarka - Multi-discipline IPU college. BBA, Law, BCA, B.Com, BJMC programmes.
+Location: Dwarka, Delhi
+Courses and seats: BBA (240), B.Com (Hons) (80), BCA (120), BA (JMC) (120), BA LLB (60)
+Tuition per year (Delhi government fee order, 2025-26): BA LLB / BBA LLB Rs. 1,15,000, BA (JMC) Rs. 1,13,200, BBA Rs. 1,13,200, B.Com (Hons) Rs. 1,07,800, BCA Rs. 1,11,100
 
-### Trinity Law
-URL: https://ipu.co.in/trinity-law-admission.php
-Summary: Trinity / TIPS law admission guide. BA LLB and BBA LLB admission details.
-
-### BJMC Colleges Guide
-URL: https://ipu.co.in/guide-to-bjmc-colleges-under-ip-university.php
-Summary: Guide to BJMC colleges under IP University. Comparison of top BJMC colleges.
-
-## NEW COLLEGES — GREATER NOIDA & NCR (4)
-
-### DTC (Delhi Technical Campus)
+### Delhi Technical Campus
 URL: https://ipu.co.in/dtc-admission.php
-Location: Greater Noida, UP
-Courses: B.Tech CSE, B.Tech AIML, B.Tech AI&DS, B.Tech CST, BCA | Seats: 1020
-Summary: DTC Greater Noida - Large IPU engineering college. Multiple B.Tech specializations including AIML, AI&DS, and CST. Also offers BCA.
+Location: Greater Noida
+Courses and seats: B.Tech (600)
+Tuition per year (Delhi government fee order, 2025-26): B.Tech Rs. 1,50,700
 
-### JEMTEC (JIMS Engineering Management Technical Campus)
+### JIMS Engineering Management Technical Campus
 URL: https://ipu.co.in/jemtec-admission.php
-Location: Greater Noida, UP
-Courses: B.Tech, BBA, BA LLB, BBA LLB, BCA, B.Com | Seats: 1000
-Summary: JEMTEC Greater Noida - Multi-discipline IPU college. Engineering, management, and law programmes. 1000+ seats.
+Location: Greater Noida
+Courses and seats: B.Tech (600), BBA (180), B.Com (Hons) (60), BCA (120), BA LLB (60), BBA LLB (60)
+Tuition per year (Delhi government fee order, 2025-26): B.Tech Rs. 1,50,700, BA LLB / BBA LLB Rs. 1,15,000, BBA Rs. 1,13,200, BCA Rs. 1,11,100, B.Com (Hons) Rs. 1,07,800
 
-### Echelon (Echelon Institute of Technology)
+### Echelon Institute of Technology
 URL: https://ipu.co.in/echelon-admission.php
-Location: Faridabad, Haryana
-Courses: B.Tech, BBA, MCA, BCA | Seats: 1000
-Summary: Echelon Faridabad - IPU engineering and management college. B.Tech, BBA, MCA, BCA. 1000+ seats.
+Location: Faridabad
+Courses and seats: B.Tech (720), MBA (60), MCA (60), BBA (120), BCA (120)
+Tuition per year (Delhi government fee order, 2025-26): B.Tech Rs. 1,50,700, BBA Rs. 1,13,200, BCA Rs. 1,11,100, MBA Rs. 1,85,200, MCA Rs. 1,85,200
 
-### KCC (KCC Institute of Legal & Higher Education)
-URL: https://ipu.co.in/kcc-admission.php
-Location: Greater Noida, UP
-Courses: BBA, BA LLB, BBA LLB, BCA, B.Com | Seats: 620
-Summary: KCC Greater Noida - IPU law and management college. Law, BBA, BCA, B.Com programmes.
-
-## NEW COLLEGES — NOIDA (1)
-
-### DME (Delhi Metropolitan Education)
+### Delhi Metropolitan Education
 URL: https://ipu.co.in/dme-admission.php
-Location: Noida, UP
-Courses: BBA, BA LLB, BBA LLB, BA(JMC), LLM | Seats: 900
-Summary: DME Noida - IPU law and management college. Strong law and journalism programmes. Offers LLM.
+Location: Noida
+Courses and seats: BBA (300), BA (JMC) (90), BA LLB (180), BBA LLB (120), LLM, two specialisations (60)
+Tuition per year (Delhi government fee order, 2025-26): BBA Rs. 1,13,200, BA (JMC) Rs. 1,13,200, BA LLB / BBA LLB Rs. 1,15,000
 
-## NEW COLLEGES — DELHI (20)
-
-### CPJ (Chanderprabhu Jain College)
+### Chanderprabhu Jain College
 URL: https://ipu.co.in/cpj-admission.php
-Location: Narela, New Delhi
-Courses: BBA, BA LLB, BBA LLB, BCA, LLB, LLM | Seats: 800
-Summary: CPJ Narela - IPU law and management college. Offers 5-year integrated law, 3-year LLB, LLM, BBA, and BCA.
+Location: Narela, Delhi
+Courses and seats: BBA (75), B.Com (Hons) (30), BCA (120), BA LLB (180), BBA LLB (90), BBA (Computer Aided Management) (60), LLB (60), LLM, three specialisations (90)
+Tuition per year (Delhi government fee order, 2025-26): BBA Rs. 1,13,200, BCA Rs. 1,11,100, BA LLB / BBA LLB Rs. 1,15,000
 
-### Fairfield (Fairfield Institute of Management & Technology)
+### Fairfield Institute of Management & Technology
 URL: https://ipu.co.in/fairfield-admission.php
-Location: Kapashera, New Delhi
-Courses: B.Tech, BBA, BA LLB, BBA LLB, BCA, B.Com, BJMC, B.Ed | Seats: 900
-Summary: Fairfield Kapashera - Large multi-discipline IPU college. 8 programmes including B.Tech, Law, BBA, BJMC, B.Ed.
+Location: Kapashera, Delhi
+Courses and seats: B.Tech (180), BBA (120), B.Com (Hons) (45), BCA (90), BA (Hons) English (30), BA LLB (200), BBA LLB (120), LLM, four specialisations (120)
+Tuition per year (Delhi government fee order, 2025-26): BBA Rs. 1,13,200, BCA Rs. 1,11,100, BA LLB / BBA LLB Rs. 1,15,000, B.Com (Hons) Rs. 1,07,800, BA (Hons) English Rs. 1,07,800
 
-### RDIAS (Rukmini Devi Institute of Advanced Studies)
+### Rukmini Devi Institute of Advanced Studies
 URL: https://ipu.co.in/rdias-admission.php
-Location: Rohini, New Delhi
-Courses: BBA, B.Com | Seats: 420
-Summary: RDIAS Rohini - IPU management college. BBA and B.Com programmes.
+Location: Rohini, Delhi
+Courses and seats: MBA (180), BBA (360), B.Com (Hons) (120)
+Tuition per year (Delhi government fee order, 2025-26): BBA Rs. 1,13,200, MBA Rs. 1,85,200, B.Com (Hons) Rs. 1,07,800
 
-### GIBS (Gitarattan International Business School)
+### Gitarattan International Business School
 URL: https://ipu.co.in/gibs-admission.php
-Location: Rohini, New Delhi
-Courses: MBA, MBA-IB, BBA-MBA Integrated, BBA, BCA, BA LLB, BBA LLB, LLM | Seats: 960
-Summary: GIBS Rohini - IPU law and management college. BBA, Law, and LLM programmes.
+Location: Rohini, Delhi
+Courses and seats: MBA (120), BBA (360), BCA (60), BA LLB (120), BBA LLB (120), BBA-MBA, integrated (60), MBA (International Business) (30), LLB (60), LLM, four specialisations (60)
+Tuition per year (Delhi government fee order, 2025-26): MBA Rs. 1,85,200, BBA Rs. 1,13,200, BA LLB / BBA LLB Rs. 1,15,000
 
-### JIMS Kalkaji (Jagannath International Management School Kalkaji)
+### Jagannath International Management School Kalkaji
 URL: https://ipu.co.in/jims-kalkaji-admission.php
-Location: Kalkaji, New Delhi
-Courses: BBA, B.Com | Seats: 240
-Summary: JIMS Kalkaji - IPU management college in South Delhi. BBA and B.Com programmes.
+Location: Kalkaji, Delhi
+Courses and seats: BBA (120), B.Com (Hons) (120)
+Tuition per year (Delhi government fee order, 2025-26): B.Com (Hons) Rs. 1,07,800, BBA Rs. 1,13,200
 
-### JIMS Vasant Kunj (Jagannath International Management School Vasant Kunj)
+### Jagannath International Management School Vasant Kunj
 URL: https://ipu.co.in/jims-vasant-kunj-admission.php
-Location: Vasant Kunj, New Delhi
-Courses: BBA, BCA | Seats: 360
-Summary: JIMS Vasant Kunj - IPU management college in South-West Delhi. BBA and BCA programmes.
+Location: Vasant Kunj, Delhi
+Courses and seats: BBA (240), BCA (120), BA (JMC) (120)
+Tuition per year (Delhi government fee order, 2025-26): BA (JMC) Rs. 1,13,200, BCA Rs. 1,11,100, BBA Rs. 1,13,200
 
-### Ideal (Ideal Institute of Management and Technology)
+### Ideal Institute of Management and Technology
 URL: https://ipu.co.in/ideal-admission.php
-Location: Karkardooma, New Delhi
-Courses: BBA, BA LLB, BBA LLB, BCA, LLM | Seats: 400
-Summary: Ideal Karkardooma - IPU law and management college. BBA, Law, BCA, and LLM programmes.
+Location: Karkardooma, Delhi
+Courses and seats: BBA (120), BCA (90)
+Tuition per year (Delhi government fee order, 2025-26): BBA Rs. 88,400, BCA Rs. 86,400
 
-### Tecnia (Tecnia Institute of Advanced Studies)
+### KCC Institute of Legal & Higher Education
+URL: https://ipu.co.in/kcc-admission.php
+Location: Greater Noida
+Courses and seats: BBA (240), B.Com (Hons) (60), BCA (120), BA (JMC) (30), BA LLB (120), BBA LLB (60)
+Tuition per year (Delhi government fee order, 2025-26): B.Com (Hons) Rs. 1,07,800, BBA Rs. 1,13,200, BCA Rs. 1,11,100, BA (JMC) Rs. 1,13,200, BA LLB / BBA LLB Rs. 1,15,000
+
+### Tecnia Institute of Advanced Studies
 URL: https://ipu.co.in/tecnia-admission.php
-Location: Rohini, New Delhi
-Courses: BBA, MCA, BCA, B.Com, BJMC | Seats: 600
-Summary: Tecnia Rohini - IPU multi-discipline college. BBA, MCA, BCA, B.Com, and BJMC programmes.
+Location: Rohini, Delhi
+Courses and seats: MBA (60), MCA (60), BBA (240), B.Com (Hons) (60), BCA (240), BA (JMC) (120)
+Tuition per year (Delhi government fee order, 2025-26): MBA Rs. 1,37,500, MCA Rs. 1,41,100, BBA Rs. 88,400, BCA Rs. 86,400, BA (JMC) Rs. 82,900
 
-### NDIM (New Delhi Institute of Management)
+### New Delhi Institute of Management
 URL: https://ipu.co.in/ndim-admission.php
-Location: Tughlakabad, New Delhi
-Courses: BBA, BCA | Seats: 330
-Summary: NDIM Tughlakabad - IPU management college. BBA and BCA programmes.
+Location: Tughlakabad, Delhi
+Courses and seats: BBA (300), BCA (60)
+Tuition per year (Delhi government fee order, 2025-26): BBA Rs. 1,13,200, BCA Rs. 1,11,100
 
-### MERI (Management Education & Research Institute)
+### Management Education & Research Institute
 URL: https://ipu.co.in/meri-admission.php
-Location: Janakpuri, New Delhi
-Courses: BBA, BCA, B.Com, BJMC | Seats: 600
-Summary: MERI Janakpuri - IPU management and media college. BBA, BCA, B.Com, BJMC programmes.
+Location: Janakpuri, Delhi
+Courses and seats: MBA (120), BBA (300), B.Com (Hons) (60), BCA (120), BA (JMC) (120)
+Tuition per year (Delhi government fee order, 2025-26): MBA Rs. 1,37,500, BBA Rs. 88,400, BCA Rs. 86,400, B.Com (Hons) Rs. 80,500, BA (JMC) Rs. 82,900
 
-### Kasturi Ram (Kasturi Ram College of Higher Education)
+### Kasturi Ram College of Higher Education
 URL: https://ipu.co.in/kasturi-ram-admission.php
-Location: Narela, New Delhi
-Courses: BBA, BCA, B.Com, B.Ed | Seats: 300
-Summary: Kasturi Ram Narela - IPU management and education college. BBA, BCA, B.Com, B.Ed programmes.
+Location: Narela, Delhi
+Courses and seats: BBA (90), B.Com (Hons) (30), BCA (30)
+Tuition per year (Delhi government fee order, 2025-26): BBA Rs. 88,400, B.Com (Hons) Rs. 80,500, BCA Rs. 86,400
 
-### Lingayas (Lingayas Lalita Devi Institute)
+### Lingayas Lalita Devi Institute
 URL: https://ipu.co.in/lingayas-admission.php
-Location: Mandi, New Delhi
-Courses: BBA, BCA, B.Com, BJMC | Seats: 300
-Summary: Lingayas Mandi - IPU management and media college. BBA, BCA, B.Com, BJMC programmes.
+Location: Mandi Road, Delhi
+Courses and seats: BBA (135), B.Com (Hons) (60), BCA (60), BA (JMC) (60)
+Tuition per year (Delhi government fee order, 2025-26): BBA Rs. 1,13,200, BA (JMC) Rs. 1,13,200, B.Com (Hons) Rs. 1,07,800, BCA Rs. 1,11,100
 
-### Don Bosco (Don Bosco Institute of Technology)
+### Don Bosco Institute of Technology
 URL: https://ipu.co.in/don-bosco-admission.php
-Location: Okhla, New Delhi
-Courses: BBA, MCA, BCA, B.Com | Seats: 420
-Summary: Don Bosco Okhla - IPU management and technology college. BBA, MCA, BCA, B.Com programmes.
+Location: Okhla, Delhi
+Courses and seats: MBA (60), MCA (60), BBA (180), B.Com (Hons) (60), BCA (120)
+Tuition per year (Delhi government fee order, 2025-26): BBA Rs. 1,13,200, BCA Rs. 1,11,100, B.Com (Hons) Rs. 1,07,800, MBA Rs. 1,85,200, MCA Rs. 1,85,200
 
-### GTB4CEC (Guru Tegh Bahadur 4th Centenary Engineering College)
+### Guru Tegh Bahadur 4th Centenary Engineering College
 URL: https://ipu.co.in/gtb4cec-admission.php
-Location: Rajouri Garden, New Delhi
-Courses: B.Tech | Seats: 360
-Summary: GTB4CEC Rajouri Garden - IPU engineering college. B.Tech programmes.
+Location: Rajouri Garden, Delhi
+Courses and seats: B.Tech (360)
+Tuition per year (Delhi government fee order, 2025-26): B.Tech Rs. 1,23,600
 
-### BCIPS (Banarsidas Chandiwala Institute of Professional Studies)
+### Banarsidas Chandiwala Institute of Professional Studies
 URL: https://ipu.co.in/bcips-admission.php
-Location: Dwarka/Kalkaji, New Delhi
-Courses: BBA, MCA, BCA, B.Com | Seats: 300
-Summary: BCIPS Dwarka/Kalkaji - IPU management and technology college. BBA, MCA, BCA, B.Com programmes.
+Location: Dwarka, Delhi
+Courses and seats: MBA (120), BBA (120)
+Tuition per year (Delhi government fee order, 2025-26): MBA Rs. 1,37,500, BBA Rs. 88,400
 
-### SGTBIMIT (Sri Guru Tegh Bahadur Institute of Management & IT)
+### Sri Guru Tegh Bahadur Institute of Management & IT
 URL: https://ipu.co.in/sgtbimit-admission.php
-Location: GTK Road, New Delhi
-Courses: BBA, BCA, B.Com | Seats: 510
-Summary: SGTBIMIT GTK Road - IPU management and IT college. BBA, BCA, B.Com programmes.
+Location: Nanak Piao, Delhi
+Courses and seats: BBA (180), B.Com (Hons) (30), BCA (240)
+Tuition per year (Delhi government fee order, 2025-26): BCA Rs. 1,11,100, BBA Rs. 1,13,200, B.Com (Hons) Rs. 1,07,800
 
-### Sirifort (Sirifort Institute of Management Studies)
+### Sirifort Institute of Management Studies
 URL: https://ipu.co.in/sirifort-admission.php
-Location: Rohini, New Delhi
-Courses: BBA, BCA, B.Com | Seats: 360
-Summary: Sirifort Rohini - IPU management college. BBA, BCA, B.Com programmes.
+Location: Rohini, Delhi
+Courses and seats: BBA (120), B.Com (Hons) (30), BCA (120)
+Tuition per year (Delhi government fee order, 2025-26): BCA Rs. 1,11,100, BBA Rs. 1,13,200, B.Com (Hons) Rs. 1,07,800
 
-### GNIT (Greater Noida Institute of Technology)
+### Greater Noida Institute of Technology
 URL: https://ipu.co.in/gnit-admission.php
-Location: Greater Noida, UP
-Courses: B.Tech | Seats: 210
-Summary: GNIT Greater Noida - IPU engineering college. B.Tech programmes.
+Location: Greater Noida
+Courses and seats: B.Tech (210), BCA (30)
+Tuition per year (Delhi government fee order, 2025-26): B.Tech Rs. 1,23,600
 
-----------------------------------------------------
+### Bharati Vidyapeeth's Institute of Computer Applications & Management (BVICAM)
+URL: https://ipu.co.in/bvicam-admission.php
+Location: Paschim Vihar, Delhi
+Courses and seats: MCA (120), BA (JMC) (240)
+Tuition per year (Delhi government fee order, 2025-26): MCA Rs. 1,85,200, BA (JMC) Rs. 1,13,200
 
-LOCATION PAGES:
+### Delhi School of Professional Studies and Research (DSPSR)
+URL: https://ipu.co.in/dspsr-admission.php
+Location: Rohini, Delhi
+Courses and seats: BBA (140), B.Com (Hons) (53), BCA (100)
+Tuition per year (Delhi government fee order, 2025-26): BBA Rs. 88,400, B.Com (Hons) Rs. 80,500, BCA Rs. 86,400
 
-## COLLEGE ADMISSION IN DELHI
-URL: https://ipu.co.in/college-admission-delhi.php
-Summary: Comprehensive guide to college admissions in Delhi through IP University. Affordable quality education at 60+ colleges. B.Tech, MBA, Law, BBA, BCA, BJMC programmes.
+### Delhi Institute of Sciences & Technology (DIST)
+URL: https://ipu.co.in/dist-admission.php
+Location: Nangli Poona, Delhi
+Courses and seats: B.Tech (108), BBA (30), LLM, two specialisations (25)
+Tuition per year (Delhi government fee order, 2025-26): BBA Rs. 69,400
 
-## TOP B.TECH COLLEGES IN DELHI
-URL: https://ipu.co.in/top-btech-colleges-delhi.php
-Summary: Ranking and comparison of top B.Tech colleges in Delhi under IPU. MAIT, MSIT, BPIT, BVP, USICT compared by cutoff, placement, and fees.
+### Shri Balwant Institute of Technology (SBIT)
+URL: https://ipu.co.in/sbit-admission.php
+Location: Sonipat
+Courses and seats: B.Tech (233), MBA (10), MCA (10), BBA (30), B.Com (Hons) (30), BCA (30)
+Tuition per year (Delhi government fee order, 2025-26): B.Tech Rs. 1,23,600, MCA Rs. 1,41,100, MBA Rs. 1,37,500, BBA Rs. 88,400, BCA Rs. 86,400, B.Com (Hons) Rs. 80,500
 
-## IPU COLLEGES LIST
-URL: https://ipu.co.in/ipu-colleges-list.php
-Summary: Complete list of 60+ IPU affiliated colleges organized by type (Engineering, Management, Law, Media, Commerce) with location and courses offered.
-
-----------------------------------------------------
-
-CUTOFF ANALYSIS PAGES:
-
-## B.Tech Cutoff Analysis
-URL: https://ipu.co.in/ipu-btech-cutoff-2025.php
-Summary: IPU B.Tech cutoff analysis with college-wise and branch-wise JEE Main rank cutoffs.
-
-## BBA Cutoff Analysis
-URL: https://ipu.co.in/ipu-bba-cutoff.php
-Summary: IPU BBA cutoff analysis with college-wise CUET score cutoffs.
-
-## Law Cutoff Analysis
-URL: https://ipu.co.in/ipu-law-cutoff-2025.php
-Summary: IPU Law (BA LLB / BBA LLB) cutoff analysis with college-wise CLAT score cutoffs.
-
-## BJMC Cutoff Analysis
-URL: https://ipu.co.in/ipu-bjmc-cutoff-2025.php
-Summary: IPU BJMC cutoff analysis with college-wise cutoffs.
-
-## B.Com Cutoff Analysis
-URL: https://ipu.co.in/ipu-bcom-cutoff-2025.php
-Summary: IPU B.Com cutoff analysis with college-wise cutoffs.
-
-## BA Economics Cutoff Analysis
-URL: https://ipu.co.in/ipu-ba-economics-cutoff-2025.php
-Summary: IPU BA Economics cutoff analysis with college-wise cutoffs.
-
-## MBA Cutoff Analysis
-URL: https://ipu.co.in/ipu-mba-cutoff-2025.php
-Summary: Official GGSIPU MBA closing ranks for 2025 (USMS by CAT rank, MAIT by CMAT rank) and MBA seats vacant on 12.09.2026. GGSIPU does not publish CAT percentile or CMAT score cutoffs.
-
-## IPU CET Cutoff
-URL: https://ipu.co.in/ipu-cet-cutoff-2025.php
-Summary: IPU CET cutoff analysis for all courses.
-
-----------------------------------------------------
-
-ENTITY RELATIONSHIP GRAPH:
-
-GGSIPU (Primary Entity)
-    -> Admission Process
-        -> Counselling (May-Aug)
-        -> Cutoff Analysis (7 course-wise pages)
-        -> Choice Filling Strategy
-    -> Entrance Exams
-        -> JEE Main (B.Tech)
-        -> CLAT (Law — BA LLB, BBA LLB, LLB 3-Year, LLM)
-        -> CAT / CMAT (MBA)
-        -> CUET (BBA, BCA, BJMC, B.Com, BA)
-        -> IPU CET (B.Ed, MCA, LLB 3-Year)
-    -> Courses (14)
-        -> B.Tech, MBA, BA LLB, BBA LLB, BBA, BCA, BJMC, B.Com, BA Economics, BA English, MCA, B.Ed, LLB 3-Year, LLM
-    -> University Schools (4)
-        -> USICT (Technology), USAR (Automation & Design), USLS (Law), USMS (Management)
-    -> Affiliated Colleges — Engineering (8)
-        -> MAIT, MSIT, BPIT, BVP, GTBIT, ADGITM, HMR, DTC, Echelon, GTB4CEC, GNIT, Fairfield, JEMTEC
-    -> Affiliated Colleges — Management & Commerce (20+)
-        -> VIPS, MAIMS, MSI, JIMS, IITM, MABS, DIAS, RDIAS, JIMS Kalkaji, JIMS VK, NDIM, MERI, SGTBIMIT, Sirifort, Tecnia, Don Bosco, BCIPS, Lingayas, Kasturi Ram
-    -> Affiliated Colleges — Law (10+)
-        -> VIPS, GIBS, DME, CPJ, Fairfield, TIPS, Ideal, KCC, JEMTEC
-    -> Affiliated Colleges — Media / BJMC (8+)
-        -> VIPS, MAIMS, BVP, Fairfield, TIPS, Tecnia, MERI, Lingayas, DME
-    -> Management Quota
-        -> Separate merit-based process at affiliated colleges; entrance score and eligibility still required
-
-### MAIT Cutoff
-URL: https://ipu.co.in/mait-cutoff.php
-Summary: MAIT cutoff - branch-wise JEE Main closing ranks for Delhi and outside-Delhi quota across GGSIPU counselling rounds 1 to 3.
-
-### MSIT Cutoff
-URL: https://ipu.co.in/msit-cutoff.php
-Summary: MSIT Janakpuri cutoff - branch-wise JEE Main closing ranks for Delhi and outside-Delhi quota across GGSIPU counselling rounds 1 to 3.
-
-### MBS College Dwarka
+### MBS College
 URL: https://ipu.co.in/mbs-college-admission.php
-Location: Sector 9, Dwarka, New Delhi
-Courses: B.Arch, B.Tech (CSE, AI & ML, ECE, Civil), BBA, BCA, B.Com (Hons)
-Summary: MBS College Dwarka - GGSIPU-affiliated, approved by COA and AICTE; courses and admission process.
+Location: Dwarka, Delhi
+Courses and seats: B.Tech (180), BBA (120), BCA (60)
+Tuition per year (Delhi government fee order, 2025-26): BBA Rs. 88,400
 
-### IPU Colleges in Dwarka
-URL: https://ipu.co.in/ipu-colleges-in-dwarka.php
-Summary: Colleges under IP University in Dwarka (USICT, USMS, USLLS and MBS College). USAR is on the East Campus at Surajmal Vihar.
-
-----------------------------------------------------
-
-COMPLETE COLLEGE DIRECTORY (46 colleges with dedicated pages):
-
-| # | Short Name | Full Name | Location | Page URL |
-|---|---|---|---|---|
-| 1 | USICT | University School of ICT | Dwarka, Delhi | /usict-admission.php |
-| 2 | USAR | University School of Automation & Design | East Campus, Surajmal Vihar, Delhi | /usar-admission.php |
-| 3 | USLS | University School of Law & Legal Studies | Dwarka, Delhi | /usls-admission.php |
-| 4 | USMS | University School of Management Studies | Dwarka, Delhi | /usms-admission.php |
-| 5 | MAIT | Maharaja Agrasen Institute of Technology | Rohini, Delhi | /mait-admission.php |
-| 6 | MSIT | Maharaja Surajmal Institute of Technology | Janakpuri, Delhi | /msit-admission.php |
-| 7 | BPIT | Bhagwan Parshuram Institute of Technology | Rohini, Delhi | /BPIT.php |
-| 8 | BVP | Bharati Vidyapeeth College of Engineering | Paschim Vihar, Delhi | /BVP.php |
-| 9 | GTBIT | Guru Tegh Bahadur Institute of Technology | Rajouri Garden, Delhi | /gtbit-admission.php |
-| 10 | ADGIPS | Dr. Akhilesh Das Gupta Institute of Professional Studies (formerly ADGITM) | Shastri Park, Delhi | /adgitm-admission.php |
-| 11 | VIPS | Vivekananda Institute of Professional Studies | Pitampura, Delhi | /vips-admission.php |
-| 12 | MAIMS | Maharaja Agrasen Inst of Mgmt Studies | Rohini, Delhi | /maims-admission.php |
-| 13 | MSI | Maharaja Surajmal Institute | Janakpuri, Delhi | /msi-admission.php |
-| 14 | JIMS Rohini | Jagan Institute of Management Studies | Rohini, Delhi | /jims-admission.php |
-| 15 | IITM | Institute of Innovation in Technology & Mgmt | Janakpuri, Delhi | /iitm-admission.php |
-| 16 | HMR | HMR Institute of Technology & Management | Hamidpur, Delhi | /hmr-admission.php |
-| 17 | MABS | Maharaja Agrasen Business School | Rohini, Delhi | /mabs-admission.php |
-| 18 | DIAS | Delhi Institute of Advanced Studies | Rohini, Delhi | /dias-admission.php |
-| 19 | TIPS | Trinity Institute of Professional Studies | Dwarka, Delhi | /tips-admission.php |
-| 20 | DTC | Delhi Technical Campus | Greater Noida, UP | /dtc-admission.php |
-| 21 | JEMTEC | JIMS Engineering Mgmt Technical Campus | Greater Noida, UP | /jemtec-admission.php |
-| 22 | Echelon | Echelon Institute of Technology | Faridabad, Haryana | /echelon-admission.php |
-| 23 | DME | Delhi Metropolitan Education | Noida, UP | /dme-admission.php |
-| 24 | CPJ | Chanderprabhu Jain College | Narela, Delhi | /cpj-admission.php |
-| 25 | Fairfield | Fairfield Institute of Mgmt & Technology | Kapashera, Delhi | /fairfield-admission.php |
-| 26 | RDIAS | Rukmini Devi Institute of Advanced Studies | Rohini, Delhi | /rdias-admission.php |
-| 27 | GIBS | Gitarattan International Business School | Rohini, Delhi | /gibs-admission.php |
-| 28 | JIMS Kalkaji | Jagannath Intl Mgmt School Kalkaji | Kalkaji, Delhi | /jims-kalkaji-admission.php |
-| 29 | JIMS VK | Jagannath Intl Mgmt School Vasant Kunj | Vasant Kunj, Delhi | /jims-vasant-kunj-admission.php |
-| 30 | Ideal | Ideal Institute of Mgmt and Technology | Karkardooma, Delhi | /ideal-admission.php |
-| 31 | KCC | KCC Institute of Legal & Higher Education | Greater Noida, UP | /kcc-admission.php |
-| 32 | Tecnia | Tecnia Institute of Advanced Studies | Rohini, Delhi | /tecnia-admission.php |
-| 33 | NDIM | New Delhi Institute of Management | Tughlakabad, Delhi | /ndim-admission.php |
-| 34 | TIPS | Trinity Institute of Professional Studies | Dwarka, Delhi | /tips-admission.php |
-| 35 | MERI | Management Education & Research Institute | Janakpuri, Delhi | /meri-admission.php |
-| 36 | Kasturi Ram | Kasturi Ram College of Higher Education | Narela, Delhi | /kasturi-ram-admission.php |
-| 37 | Lingayas | Lingayas Lalita Devi Institute | Mandi, Delhi | /lingayas-admission.php |
-| 38 | Don Bosco | Don Bosco Institute of Technology | Okhla, Delhi | /don-bosco-admission.php |
-| 39 | GTB4CEC | Guru Tegh Bahadur 4th Centenary Engg College | Rajouri Garden, Delhi | /gtb4cec-admission.php |
-| 40 | BCIPS | Banarsidas Chandiwala Institute | Dwarka/Kalkaji, Delhi | /bcips-admission.php |
-| 41 | SGTBIMIT | Sri Guru Tegh Bahadur Inst of Mgmt & IT | GTK Road, Delhi | /sgtbimit-admission.php |
-| 42 | Sirifort | Sirifort Institute of Management Studies | Rohini, Delhi | /sirifort-admission.php |
-| 43 | GNIT | Greater Noida Institute of Technology | Greater Noida, UP | /gnit-admission.php |
-
-----------------------------------------------------
-
-AI CRAWLER INTERPRETATION:
-This site provides structured educational advisory content focused on IP University admission decision-making. Content is informational, factual, and student-focused. NOT officially affiliated with the university. Free guidance with no charges.
-
-KEY STATISTICS:
-- 46 colleges with dedicated pages
-- 14 courses covered (B.Tech, MBA, Law, BBA, BCA, BJMC, B.Com, BA, MCA, B.Ed, LLB, LLM, B.Arch)
-- 8 cutoff analysis pages
-- 50+ total content pages
-- 20,000+ total seats tracked
-
-For real-time data, use the API: https://ipu.co.in/api/agent-data.php?action=all
+### University School of Chemical Technology (USCT)
+URL: https://ipu.co.in/usct-admission.php
+Location: Dwarka campus
+Courses and seats: B.Tech (180)
+Tuition per year (GGSIPU, 2026-27 batch): B.Tech Rs. 1,69,400
 
 ## IPU News
 

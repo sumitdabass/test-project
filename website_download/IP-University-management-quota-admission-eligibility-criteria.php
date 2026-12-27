@@ -26,41 +26,6 @@ include_once("include/form-handler.php");
 }
 </script>
 
-<!-- FAQ Schema -->
-<script type="application/ld+json">
-{
-  "@context": "https://schema.org",
-  "@type": "FAQPage",
-  "mainEntity": [
-    {
-      "@type": "Question",
-      "name": "What is management seat / management quota in IP University?",
-      "acceptedAnswer": {"@type": "Answer","text": "Management seat (also called management quota) in IP University (GGSIPU) refers to a limited percentage of seats in private affiliated colleges that are filled directly by the institute outside centralised counselling. These seats are regulated by university and Delhi Government policies. Valid entrance score (JEE Main / CUET / CLAT) and course eligibility are still required."}
-    },
-    {
-      "@type": "Question",
-      "name": "Is management seat the same as management quota in IPU?",
-      "acceptedAnswer": {"@type": "Answer","text": "Yes — management seat and management quota refer to the same admission category in IP University (GGSIPU). Both terms describe seats in private affiliated colleges filled directly, outside the centralised counselling process, subject to eligibility and university verification."}
-    },
-    {
-      "@type": "Question",
-      "name": "Do I need JEE Main for management quota in IPU?",
-      "acceptedAnswer": {"@type": "Answer","text": "For B.Tech management quota seats under IP University, a valid JEE Main score is generally required to meet basic eligibility. However, the exact requirement may vary by college. Management quota does not bypass eligibility — it bypasses centralised counselling rank-based allotment."}
-    },
-    {
-      "@type": "Question",
-      "name": "Which IPU colleges offer management quota seats?",
-      "acceptedAnswer": {"@type": "Answer","text": "Private affiliated colleges like MAIT, MSIT, BPIT, Bharati Vidyapeeth, VIPS, ADGITM, GTBIT and HMRITM offer management quota seats. Government institutes like USICT do not offer management quota."}
-    },
-    {
-      "@type": "Question",
-      "name": "Is management quota admission legal in IP University?",
-      "acceptedAnswer": {"@type": "Answer","text": "Yes, management quota admission is a legitimate and regulated process in IP University. Final admission requires university verification and approval. Admissions without proper eligibility or documents are not valid."}
-    }
-  ]
-}
-</script>
-
 <!-- Page-specific styles -->
 <style>
 .college-card {
@@ -182,6 +147,7 @@ include_once("include/form-handler.php");
 .trust-item .trust-label { font-size: 13px; opacity: 0.85; }
 </style>
 
+<?php include 'include/components/article-frame-css.php'; ?>
 </head>
 <body>
 
@@ -191,305 +157,61 @@ include_once("include/form-handler.php");
 <?php
 $hero_h1 = 'IPU Management Seat / Management Quota Admission 2026';
 $hero_intro = 'IP University (GGSIPU) &bull; Eligibility &bull; Direct Admission Process &bull; Top Colleges';
-$hero_show_form = false;
 $hero_breadcrumbs = [['Home', 'https://ipu.co.in/'], ['IPU Admission Guide', 'ipu-admission-guide.php'], ['Management Seat & Quota Admission', '']];
+$hero_show_form = false;
 $hero_show_enquire = true;
+$hero_call_label = 'Call about management quota';
+$last_updated = '2026-12-27';
 include __DIR__ . '/include/components/page-hero.php';
 ?>
 
-<!-- MAIN CONTENT -->
-<div class="ipu-body">
-
-  <div class="ipu-body__intro">
-        
-
-          <?php webp_img('assets/images/blog1.jpg', 'IPU Management Seat and Management Quota Admission 2026 Guide', 'main-img', false, ['fetchpriority'=>'high','decoding'=>'async']); ?>
-
-          <!-- Intro -->
-          <div class="section-block">
-            <h2>Management Seat &amp; Management Quota Admission in IP University (GGSIPU)</h2>
-            <p>Guru Gobind Singh Indraprastha University (GGSIPU), also known as IP University Delhi, allows a limited percentage of seats under the <strong>management seat</strong> (also called <strong>management quota</strong>) category in private unaided affiliated colleges. These seats are regulated by university policies and Delhi Government admission rules.</p>
-            <p><em>The terms <strong>IPU management seat</strong> and <strong>IPU management quota</strong> refer to the same admission pathway &mdash; both describe seats filled directly by the college outside centralised counselling, subject to eligibility and university approval.</em></p>
-            <div class="info-box">
-              &#9888;&#65039; <strong>Important:</strong> Management seat admission is an alternative pathway &mdash; it does <strong>not</strong> replace centralised counselling conducted by IP University. Always attempt counselling first.
-            </div>
-          </div>
-
-          <hr>
-
-          <!-- Guidelines + Rules merged -->
-          
-  </div>
-
-  <div class="ipu-body__aside">
-    <?php include __DIR__ . '/include/components/sidebar-enquiry.php'; ?>
-  </div>
-
-  <div class="ipu-body__rest">
-<?php $cta_card = true; include 'include/components/cta-strip.php'; ?>
-<div class="section-block">
-            <h2>Key Rules &amp; Guidelines Students Must Know</h2>
-            <ul>
-              <li>Management quota is available <strong>only in private affiliated colleges</strong>. Government institutes like USICT do not offer management seats.</li>
-              <li>Eligibility criteria for the chosen course remains <strong>mandatory</strong> &mdash; management quota does not waive academic requirements.</li>
-              <li>Seats are <strong>limited in number</strong> and the exact count varies every year by college.</li>
-              <li>University verification and approval is <strong>compulsory</strong> before admission is confirmed.</li>
-              <li>Participating in <strong>centralised counselling is strongly recommended</strong> to maximise your chances of a preferred college and branch.</li>
-              <li>Providing false information can lead to <strong>immediate cancellation</strong> of admission.</li>
-            </ul>
-          </div>
-
-          <hr>
-
-          <!-- Eligibility -->
-          <div class="section-block">
-            <h2>Eligibility Criteria for Management Quota</h2>
-            <ul>
-              <li>Students must meet the academic eligibility requirements of the chosen course (10+2 with relevant subjects).</li>
-              <li>A valid qualifying examination result is required.</li>
-              <li>Entrance exam scores are required where applicable:
-                <ul style="margin-top:8px;">
-                  <li><strong>B.Tech</strong> &mdash; JEE Main score</li>
-                  <li><strong>MBA</strong> &mdash; CAT / CMAT score</li>
-                  <li><strong>Law (BA LL.B / BBA LL.B)</strong> &mdash; CLAT score</li>
-                  <li><strong>BBA / BJMC</strong> &mdash; CUET / CET as applicable</li>
-                </ul>
-              </li>
-              <li>All documents must be authentic, original and verifiable at the time of university verification.</li>
-            </ul>
-          </div>
-
-          <hr>
-
-          <!-- Courses as pills -->
-          <div class="section-block">
-            <h2>Courses Where Management Quota May Be Available</h2>
-            <div class="course-pills">
-              <a href="btech-management-quota-ipu.php" class="course-pill">&#127979; B.Tech</a>
-              <a href="mba-management-quota-ipu.php" class="course-pill">&#128188; MBA</a>
-              <a href="ballb-management-quota-ipu.php" class="course-pill">&#9878;&#65039; BA LL.B / BBA LL.B</a>
-              <a href="bba-management-quota-ipu.php" class="course-pill">&#128200; BBA</a>
-              <a href="guide-to-bjmc-colleges-under-ip-university.php" class="course-pill">&#127909; BJMC</a>
-            </div>
-          </div>
-
-          <hr>
-
-          <!-- Step Tracker -->
-          <div class="section-block">
-            <h2>How Management Quota Admission Works</h2>
-            <div class="steps-wrapper">
-              <div class="step">
-                <div class="step-num">1</div>
-                <div class="step-text"><strong>Seat Declaration</strong><br>The college declares available management quota seats for the academic year.</div>
-              </div>
-              <div class="step">
-                <div class="step-num">2</div>
-                <div class="step-text"><strong>Direct Application</strong><br>Students apply directly to the institute&rsquo;s admission office with required documents.</div>
-              </div>
-              <div class="step">
-                <div class="step-num">3</div>
-                <div class="step-text"><strong>Merit Preparation</strong><br>Institute prepares a merit list based on eligibility criteria and entrance exam scores.</div>
-              </div>
-              <div class="step">
-                <div class="step-num">4</div>
-                <div class="step-text"><strong>Institute Selection</strong><br>Shortlisted students go through the institute-level selection and document verification process.</div>
-              </div>
-              <div class="step">
-                <div class="step-num">5</div>
-                <div class="step-text"><strong>University Approval</strong><br>Final admission requires approval from IP University (GGSIPU) &mdash; this step is mandatory.</div>
-              </div>
-            </div>
-          </div>
-
-          <hr>
-
-          <!-- College Cards -->
-          <div class="section-block">
-            <h2>Top IP University Colleges Offering Management Seats</h2>
-            <div class="row g-3 mt-2">
-              <div class="col-md-6">
-                <a href="exploring-MAIT-and-MAIMS.php" class="college-card">
-                  <span class="college-tag">Rohini</span>
-                  <h4>MAIT</h4>
-                  <p>Maharaja Agrasen Institute of Technology</p>
-                </a>
-              </div>
-              <div class="col-md-6">
-                <a href="explore-MSIT-and-MSI-janakpuri.php" class="college-card">
-                  <span class="college-tag">Janakpuri</span>
-                  <h4>MSIT</h4>
-                  <p>Maharaja Surajmal Institute of Technology</p>
-                </a>
-              </div>
-              <div class="col-md-6">
-                <a href="BVP.php" class="college-card">
-                  <span class="college-tag">Paschim Vihar</span>
-                  <h4>BVP</h4>
-                  <p>Bharati Vidyapeeth College of Engineering</p>
-                </a>
-              </div>
-              <div class="col-md-6">
-                <a href="BPIT.php" class="college-card">
-                  <span class="college-tag">Rohini</span>
-                  <h4>BPIT</h4>
-                  <p>Bhagwan Parshuram Institute of Technology</p>
-                </a>
-              </div>
-              <div class="col-md-6">
-                <a href="vips-admission.php" class="college-card">
-                  <span class="college-tag">Pitampura</span>
-                  <h4>VIPS</h4>
-                  <p>Vivekananda Institute of Professional Studies</p>
-                </a>
-              </div>
-              <div class="col-md-6">
-                <div class="college-card no-link">
-                  <span class="college-tag">Rohini</span>
-                  <h4>ADGITM</h4>
-                  <p>Ambedkar Delhi Global Institute of Technology &amp; Management</p>
-                </div>
-              </div>
-              <div class="col-md-6">
-                <div class="college-card no-link">
-                  <span class="college-tag">Rajouri Garden</span>
-                  <h4>GTBIT</h4>
-                  <p>Guru Tegh Bahadur Institute of Technology</p>
-                </div>
-              </div>
-              <div class="col-md-6">
-                <div class="college-card no-link">
-                  <span class="college-tag">Hamidpur</span>
-                  <h4>HMRITM</h4>
-                  <p>HMR Institute of Technology &amp; Management</p>
-                </div>
-              </div>
-            </div>
-          </div>
-
-          <hr>
-
-          <!-- Guide Links -->
-          <div class="section-block">
-            <h2>Recommended Guides for Students</h2>
-            <div class="guide-links">
-              <a href="ipu-admission-guide.php" class="guide-link-item">Complete IP University Admission Guide</a>
-              <a href="GGSIPU-counselling-for-B-Tech-admission.php" class="guide-link-item">IPU Counselling Process Explained</a>
-              <a href="ipu-choice-filling-strategy.php" class="guide-link-item">Choice Filling Strategy Guide</a>
-              <a href="best-btech-colleges-ipu.php" class="guide-link-item">Best Engineering Colleges under IPU</a>
-            </div>
-          </div>
-
-          <hr>
-
-          <!-- FAQ Accordion -->
-          <div class="section-block">
-            <h2>Frequently Asked Questions</h2>
-            <div class="accordion mt-3" id="faqAccordion">
-
-              <div class="accordion-item">
-                <h3 class="accordion-header" id="faqH1">
-                  <button class="accordion-button" type="button" data-bs-toggle="collapse" data-bs-target="#faq1" aria-expanded="true" aria-controls="faq1">
-                    What is management quota in IP University?
-                  </button>
-                </h3>
-                <div id="faq1" class="accordion-collapse collapse show" aria-labelledby="faqH1" data-bs-parent="#faqAccordion">
-                  <div class="accordion-body">
-                    Management quota in IP University (GGSIPU) refers to a limited percentage of seats in private affiliated colleges filled directly by the institute outside centralised counselling. These seats are regulated by university and Delhi Government policies and require university approval before confirmation.
-                  </div>
-                </div>
-              </div>
-
-              <div class="accordion-item">
-                <h3 class="accordion-header" id="faqH2">
-                  <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#faq2" aria-expanded="false" aria-controls="faq2">
-                    Do I need JEE Main for management quota in IPU?
-                  </button>
-                </h3>
-                <div id="faq2" class="accordion-collapse collapse" aria-labelledby="faqH2" data-bs-parent="#faqAccordion">
-                  <div class="accordion-body">
-                    For B.Tech management quota seats under IP University, a valid JEE Main score is generally required to meet basic eligibility. Management quota bypasses centralised counselling rank-based allotment but does not bypass academic eligibility requirements.
-                  </div>
-                </div>
-              </div>
-
-              <div class="accordion-item">
-                <h3 class="accordion-header" id="faqH3">
-                  <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#faq3" aria-expanded="false" aria-controls="faq3">
-                    Which IPU colleges offer management quota seats?
-                  </button>
-                </h3>
-                <div id="faq3" class="accordion-collapse collapse" aria-labelledby="faqH3" data-bs-parent="#faqAccordion">
-                  <div class="accordion-body">
-                    Private affiliated colleges like MAIT, MSIT, BPIT, Bharati Vidyapeeth (BVP), VIPS, ADGITM, GTBIT and HMRITM offer management quota seats. Government institutes like USICT and USAR do not offer management quota.
-                  </div>
-                </div>
-              </div>
-
-              <div class="accordion-item">
-                <h3 class="accordion-header" id="faqH4">
-                  <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#faq4" aria-expanded="false" aria-controls="faq4">
-                    Is management quota admission legal in IP University?
-                  </button>
-                </h3>
-                <div id="faq4" class="accordion-collapse collapse" aria-labelledby="faqH4" data-bs-parent="#faqAccordion">
-                  <div class="accordion-body">
-                    Yes, management quota admission is a legitimate and regulated process in IP University. Final admission requires university verification and approval. Admissions without proper eligibility documentation are not valid and can be cancelled.
-                  </div>
-                </div>
-              </div>
-
-            </div>
-          </div>
-
-          <!-- CTA Box -->
-          <div class="cta-box">
-            <h3>Need Expert Guidance for IPU Admission?</h3>
-            <p>Get help with rank analysis, college shortlisting, management quota options and choice filling strategy.</p>
-            <a href="tel:+919899991342" style="display:inline-flex;align-items:center;gap:10px;background:linear-gradient(135deg,#f59e0b,#FFD700);color:#0d1b6e;padding:14px 32px;border-radius:50px;font-weight:700;font-size:16px;text-decoration:none;box-shadow:0 4px 15px rgba(245,158,11,.3)">
-              <svg width="20" height="20" viewBox="0 0 24 24" fill="#0d1b6e"><path d="M6.62 10.79a15.05 15.05 0 006.59 6.59l2.2-2.2a1 1 0 011.01-.24 11.36 11.36 0 003.58.57 1 1 0 011 1V20a1 1 0 01-1 1A17 17 0 013 4a1 1 0 011-1h3.5a1 1 0 011 1 11.36 11.36 0 00.57 3.58 1 1 0 01-.25 1.01l-2.2 2.2z"/></svg>
-              Call: 9899991342
-            </a>
-          </div>
-
-        
-      
-  </div>
-
-</div>
-
-<!-- TRUST STRIP -->
-<section class="counter-area pt-60 pb-60 bg_cover" style="background-image:url(assets/images/counter-bg-2.jpg);">
-  <div class="container">
-    <div class="trust-strip">
-      <div class="trust-item">
-        <span class="trust-num">500+</span>
-        <span class="trust-label">Students Counselled</span>
-      </div>
-      <div class="trust-item">
-        <span class="trust-num">8+</span>
-        <span class="trust-label">Years of Experience</span>
-      </div>
-      <div class="trust-item">
-        <span class="trust-num">20+</span>
-        <span class="trust-label">IPU Colleges Covered</span>
-      </div>
-      <div class="trust-item">
-        <span class="trust-num">&#128222;</span>
-        <span class="trust-label" style="font-size:16px;font-weight:700;"><?php include("include/phone.php"); ?></span>
-      </div>
-    </div>
-  </div>
-</section>
-
 <?php
-$related_pages = [
-    ['title' => 'IPU Helpline – Call 9899991342', 'url' => '/ipu-helpline-contact-number.php', 'desc' => 'Free admission guidance from our expert team. Mon-Sat 9AM-7PM'],
-    ['title' => 'All IPU Colleges List 2026', 'url' => '/ipu-colleges-list.php', 'desc' => 'Complete list of 60+ IPU affiliated colleges in Delhi'],
-    ['title' => 'IPU Cutoff Analysis 2025', 'url' => '/ipu-cutoff-analysis.php', 'desc' => 'Course-wise GGSIPU cutoff data for B.Tech, BBA, Law, MBA & more'],
+require_once 'include/components/official-tables.php';
+$pf = [
+  'enquiry' => 'B.Tech',
+  'answer'  => 'Management quota, also called management seats, is up to 10% of the seats in private colleges under IP University (GGSIPU). The college fills them on a merit list, outside the regular counselling rounds. You must meet the course eligibility and hold a valid entrance score. Tuition is the same as for a counselling seat, and capitation fees are not allowed.',
+  'intro'   => '<p>"Management seat" and "management quota" mean the same thing. University Schools such as USICT and USMS, government colleges and minority colleges such as GTBIT do not have these seats.</p>',
+  'sections' => [
+    ['courses', 'By course', 'Management quota by course', function () { off_table(['Course', 'Entrance score you need', 'Colleges with the most management seats, 2026-27', 'Full list'], [['B.Tech', 'JEE Main, or CUET UG', 'MAIT 144; BVCOE 96; VIPS-TC 90; MSIT 78; BPIT 66', '<a href="/btech-management-quota-ipu.php">B.Tech management quota</a>'], ['MBA', 'CAT, CMAT, GGSIPU CET or CUET PG', 'MAIT 18; RDIAS 18; GIBS 12; MERI 12; MSI 12', '<a href="/mba-management-quota-ipu.php">MBA management quota</a>'], ['BBA', 'GGSIPU CET, or CUET UG', 'Up to 10% at each private college', '<a href="/bba-management-quota-ipu.php">BBA management quota</a>'], ['BA LLB', 'CLAT, or CUET UG', 'VIPS-TC 30; Fairfield 20; MAIMS 18; CPJ 18', '<a href="/ballb-management-quota-ipu.php">BA LLB management quota</a>'], ['BBA LLB', 'CLAT, or CUET UG', 'VIPS-TC 24; Fairfield 12; MAIMS 12; CPJ 9', '<a href="/ballb-management-quota-ipu.php">Law management quota</a>'], ['B.Com (Hons)', 'GGSIPU CET, or CUET UG', 'MAIMS 24; VIPS-TC 24; IITM 12', '<a href="/bcom-admission-ipu.php">B.Com admission</a>'], ['BJMC', 'GGSIPU CET, or CUET UG', 'VIPS-TC 30; BVICAM 24; IITM 18; MAIMS 12', '<a href="/guide-to-bjmc-colleges-under-ip-university.php">BJMC admission</a>']], 'Management quota by course'); off_src('seats'); }],
+    ['strip', 'Which management seats are open?', 'Tell us your course, score and budget, and we will tell you where to apply', 'Call about management quota'],
+    ['eligibility', 'Eligibility', 'Eligibility for management quota', '<ul>
+<li>The same marks as for a counselling seat: 55% in Physics, Chemistry and Maths for B.Tech, 50% in Class 12 for BBA, B.Com, BJMC and law, and 50% in graduation for MBA.</li>
+<li>SC, ST, defence and PwD candidates get a 5% relaxation. The brochure does not give it to OBC candidates.</li>
+<li>A valid score in the entrance test for the course. The college cannot waive it.</li>
+</ul>'],
+    ['process', 'How to apply', 'How management quota admission works', '<ol>
+<li>Register for GGSIPU counselling as well, and try for a counselling seat first.</li>
+<li>Watch for the college\'s management-quota notice, on its website and in the newspapers.</li>
+<li>Apply on the college\'s portal with your score card and marksheets. The registration fee is capped at Rs. 2,500.</li>
+<li>Check the merit list that the college publishes, and attend its counselling on the given date.</li>
+<li>Pay the fee, get a receipt and submit your documents. GGSIPU checks and confirms the admission.</li>
+</ol>
+<p class="ipu-src">Source: GGSIPU admission brochure for 2026-27, Chapter 12. The 2027-28 brochure is not out yet. We checked on 27 December 2026.</p>'],
+    ['fees', 'Fees', 'Management quota fees', '<p>Tuition is the same as for a counselling seat, because the government fee order covers both. For example, B.Tech is Rs. 1,53,500 a year at MAIT and MBA is Rs. 1,85,200 at GIBS in the 2025-26 order. University charges of about Rs. 24,500 a year are extra.</p>
+<p>If anyone asks for a donation or capitation fee, do not pay it. The law does not allow it. Take a receipt for every payment.</p>'],
+    ['strip', 'Not sure if you need a management seat?', 'Tell us your rank first. Many students get a counselling seat they did not expect', 'Call about IPU admission'],
+  ],
+  'faqs' => [
+    ['question' => 'What is management quota in IP University?', 'answer' => 'It is a share of seats, up to 10%, that a private affiliated college fills itself on a merit list, outside the regular GGSIPU counselling rounds.'],
+    ['question' => 'Is management seat the same as management quota in IPU?', 'answer' => 'Yes. Both names mean the same seats and the same rules.'],
+    ['question' => 'Do I need JEE Main for management quota in IPU?', 'answer' => 'For B.Tech you need a valid JEE Main score, or a CUET UG score. The college cannot waive the entrance test.'],
+    ['question' => 'Which IPU colleges offer management quota seats?', 'answer' => 'Private unaided colleges such as MAIT, MSIT, BPIT, BVCOE (BVP), VIPS-TC, MAIMS, GIBS and RDIAS. USICT, USMS, USLLS and the other University Schools have none, and neither does GTBIT, a minority college.'],
+    ['question' => 'Is management quota admission legal in IP University?', 'answer' => 'Yes. It is allowed under the Delhi Professional Colleges Act, 2007, and explained in Chapter 12 of the admission brochure. GGSIPU must confirm the admission.'],
+    ['question' => 'Is the management quota fee higher?', 'answer' => 'No. Tuition is the same as for a counselling seat, and capitation fees are not allowed.'],
+  ],
+  'end' => ['Need help with a management seat?', 'Eligibility, open seats, dates and documents', 'Call about management quota'],
+  'related' => [
+    ['title' => 'B.Tech Management Quota', 'url' => '/btech-management-quota-ipu.php', 'desc' => 'Seats college by college'],
+    ['title' => 'MBA Management Quota', 'url' => '/mba-management-quota-ipu.php', 'desc' => 'Seats college by college'],
+    ['title' => 'BBA Management Quota', 'url' => '/bba-management-quota-ipu.php', 'desc' => 'Rules, colleges and fees'],
+    ['title' => 'BA LLB Management Quota', 'url' => '/ballb-management-quota-ipu.php', 'desc' => 'BA LLB and BBA LLB seats'],
+    ['title' => 'IPU Counselling', 'url' => '/ipu-counselling.php', 'desc' => 'Rounds, choice filling and documents'],
+    ['title' => 'GIBS Rohini', 'url' => '/gibs-admission.php', 'desc' => 'MBA, BBA and law'],
+  ],
 ];
-include 'include/components/related-pages.php';
 ?>
+
+<?php include 'include/templates/page-frame.php'; ?>
 
 <?php include_once("include/base-footer.php"); ?>
 

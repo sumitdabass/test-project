@@ -20,56 +20,6 @@ include_once("include/form-handler.php");
 <meta property="og:type" content="article" />
 <meta property="og:image" content="https://ipu.co.in/assets/images/exploring-MAIT-and-MAIMS.jpg" />
 
-<!-- FAQ Schema Markup -->
-<script type="application/ld+json">
-{
-  "@context": "https://schema.org",
-  "@type": "FAQPage",
-  "mainEntity": [
-    {
-      "@type": "Question",
-      "name": "Is MAIT good for B.Tech under IP University?",
-      "acceptedAnswer": {
-        "@type": "Answer",
-        "text": "Yes, MAIT is among the top private engineering colleges under IPU offering multiple CSE specialization branches including AI, ML and Data Science, along with strong placement opportunities."
-      }
-    },
-    {
-      "@type": "Question",
-      "name": "Does MAIMS offer management and law courses?",
-      "acceptedAnswer": {
-        "@type": "Answer",
-        "text": "MAIMS offers BBA, BJMC, B.Com, BA Economics (Hons) and integrated law programs like BA LL.B and BBA LL.B. The MBA of the Maharaja Agrasen group runs at MAIT, not MAIMS."
-      }
-    },
-    {
-      "@type": "Question",
-      "name": "Is management quota available in MAIT?",
-      "acceptedAnswer": {
-        "@type": "Answer",
-        "text": "Yes, limited seats (approximately 10%) may be available under management quota at MAIT as per IP University rules. Students must meet eligibility criteria and are encouraged to also participate in central IPU counselling."
-      }
-    },
-    {
-      "@type": "Question",
-      "name": "Where is MAIT located?",
-      "acceptedAnswer": {
-        "@type": "Answer",
-        "text": "MAIT is located in Sector 22, Rohini, Delhi, and is affiliated with Guru Gobind Singh Indraprastha University (GGSIPU)."
-      }
-    },
-    {
-      "@type": "Question",
-      "name": "What is the cutoff rank for MAIT B.Tech CSE?",
-      "acceptedAnswer": {
-        "@type": "Answer",
-        "text": "MAIT B.Tech CSE cutoff varies each year based on IPU CET rank. Generally a rank within the top few thousand in IPU CET is required. Check the latest IPU counselling seat matrix for current cutoffs."
-      }
-    }
-  ]
-}
-</script>
-
 <!-- EducationalOrganization Schema -->
 <script type="application/ld+json">
 {
@@ -89,6 +39,13 @@ include_once("include/form-handler.php");
 </script>
 
 
+<?php include 'include/components/article-frame-css.php'; ?>
+<script type="application/ld+json">
+{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[
+    {"@type":"ListItem","position":1,"name":"Home","item":"https://ipu.co.in/"},
+    {"@type":"ListItem","position":2,"name":"MAIT and MAIMS","item":"https://ipu.co.in/exploring-MAIT-and-MAIMS.php"}
+]}
+</script>
 </head>
 
 <body>
@@ -99,296 +56,54 @@ include_once("include/form-handler.php");
 <?php
 $hero_h1 = 'MAIT &amp; MAIMS Rohini &ndash; Complete Admission Guide 2026';
 $hero_intro = 'Courses &bull; B.Tech Branches &bull; Management Quota &bull; Placement &bull; GGSIPU Affiliation';
-$hero_show_form = false;
 $hero_breadcrumbs = [['Home', 'https://ipu.co.in/'], ['IPU Admission Guide', 'ipu-admission-guide.php'], ['MAIT & MAIMS Rohini', '']];
+$hero_show_form = false;
 $hero_show_enquire = true;
+$hero_call_label = 'Call about MAIT or MAIMS';
+$last_updated = '2026-12-27';
 include __DIR__ . '/include/components/page-hero.php';
 ?>
 
-<!-- CONTENT -->
-<div class="ipu-body">
-
-  <div class="ipu-body__intro">
-        
-
-          <?php webp_img('assets/images/exploring-MAIT-and-MAIMS.jpg', 'Campus of MAIT and MAIMS Rohini, affiliated with IP University Delhi', 'main-img', false, ['fetchpriority'=>'high','decoding'=>'async']); ?>
-
-          <!-- SECTION 1: Intro -->
-          <div class="section-block">
-            <h2>MAIT &amp; MAIMS &ndash; Top Colleges under IP University (GGSIPU)</h2>
-            <p>Maharaja Agrasen Institute of Technology (MAIT) and Maharaja Agrasen Institute of Management Studies (MAIMS) are among the most preferred colleges affiliated with Guru Gobind Singh Indraprastha University (GGSIPU), Delhi. Located in Sector 22 Rohini, both institutes are known for strong academic structure, industry exposure and placement opportunities.</p>
-            <div class="info-box">
-              <strong>Location &amp; Affiliation:</strong> Sector 22, Rohini, Delhi &mdash; Affiliated with <strong>Guru Gobind Singh Indraprastha University (GGSIPU)</strong> &mdash; Category: Private Affiliated Institute
-            </div>
-          </div>
-
-          <hr>
-
-          <!-- SECTION 2: Courses at MAIT -->
-          
-  </div>
-
-  <div class="ipu-body__aside">
-    <?php include __DIR__ . '/include/components/sidebar-enquiry.php'; ?>
-  </div>
-
-  <div class="ipu-body__rest">
-<?php $cta_card = true; include 'include/components/cta-strip.php'; ?>
-<div class="section-block">
-            <h2>Courses Offered at MAIT</h2>
-            <h3>B.Tech Branches</h3>
-            <ul>
-              <li><strong>CSE</strong> &ndash; Computer Science Engineering</li>
-              <li><strong>IT</strong> &ndash; Information Technology</li>
-              <li><strong>ECE</strong> &ndash; Electronics &amp; Communication</li>
-              <li><strong>CSAI</strong> &ndash; Artificial Intelligence</li>
-              <li><strong>CSML</strong> &ndash; Machine Learning</li>
-              <li><strong>CSDS</strong> &ndash; Data Science</li>
-              <li><strong>EEE</strong> &ndash; Electrical Engineering</li>
-              <li><strong>Mechanical Engineering</strong></li>
-            </ul>
-            <h3>Other Programs at MAIT</h3>
-            <div class="course-pills">
-              <span class="course-pill">BCA</span>
-              <span class="course-pill">BBA</span>
-              <span class="course-pill">BBA LL.B</span>
-              <span class="course-pill">MBA</span>
-            </div>
-          </div>
-
-          <hr>
-
-          <!-- SECTION 3: Courses at MAIMS -->
-          <div class="section-block">
-            <h2>Courses Offered at MAIMS</h2>
-            <div class="course-pills">
-              <span class="course-pill">BBA</span>
-              <span class="course-pill">BJMC</span>
-              <span class="course-pill">B.Com</span>
-              <span class="course-pill">BA Economics (Hons)</span>
-              <span class="course-pill">BA LL.B</span>
-              <span class="course-pill">BBA LL.B</span>
-            </div>
-          </div>
-
-          <hr>
-
-          <!-- SECTION 4: Management Quota -->
-          <div class="section-block">
-            <h2>Management Quota Admission at MAIT &amp; MAIMS</h2>
-            <p>Selected private colleges under IP University, including MAIT and MAIMS, allow approximately <strong>10% seats under Management Quota</strong> as per university regulations. This route is useful for students who could not secure a seat through central counselling but meet the eligibility criteria.</p>
-            <div class="info-box">
-              <strong>Important:</strong> Management quota is an alternative admission pathway &mdash; it does <strong>not</strong> replace centralised counselling conducted by IP University. Always attempt counselling first.
-            </div>
-            <h3>Key Rules Students Must Know</h3>
-            <ul>
-              <li>Available <strong>only in private affiliated institutes</strong> &mdash; government institutes do not offer management seats.</li>
-              <li>Eligibility criteria for the chosen course remains <strong>mandatory</strong> &mdash; management quota does not waive academic requirements.</li>
-              <li>Seats are <strong>limited in number</strong> and the exact count varies every year.</li>
-              <li>University verification and approval is <strong>compulsory</strong> before admission is confirmed.</li>
-              <li>Participating in <strong>centralised IPU counselling is strongly recommended</strong> to maximise your chances.</li>
-              <li>Providing false information can lead to <strong>immediate cancellation</strong> of admission.</li>
-            </ul>
-            <h3>How Management Quota Admission Works</h3>
-            <div class="steps-wrapper">
-              <div class="step">
-                <div class="step-num">1</div>
-                <div class="step-text"><strong>Seat Declaration</strong><br>The college declares available management quota seats for the academic year.</div>
-              </div>
-              <div class="step">
-                <div class="step-num">2</div>
-                <div class="step-text"><strong>Direct Application</strong><br>Students apply directly to the institute&rsquo;s admission office with required documents.</div>
-              </div>
-              <div class="step">
-                <div class="step-num">3</div>
-                <div class="step-text"><strong>Merit Preparation</strong><br>Institute prepares a merit list based on eligibility criteria and entrance exam scores.</div>
-              </div>
-              <div class="step">
-                <div class="step-num">4</div>
-                <div class="step-text"><strong>Institute Selection</strong><br>Shortlisted students go through institute-level selection and document verification.</div>
-              </div>
-              <div class="step">
-                <div class="step-num">5</div>
-                <div class="step-text"><strong>University Approval</strong><br>Final admission requires approval from IP University (GGSIPU) &mdash; this step is mandatory.</div>
-              </div>
-            </div>
-            <p class="mt-3">&rarr; <a href="IP-University-management-quota-admission-eligibility-criteria.php">Read the Complete Management Quota Guide for IP University</a></p>
-          </div>
-
-          <hr>
-
-          <!-- SECTION 5: Why Choose -->
-          <div class="section-block">
-            <h2>Why Choose MAIT &amp; MAIMS?</h2>
-            <ul>
-              <li><strong>Strong academic reputation</strong> under GGSIPU with consistent performance records.</li>
-              <li><strong>Industry-focused curriculum</strong> with modern CSE specializations like AI, ML and Data Science.</li>
-              <li><strong>Good placement exposure</strong> with reputed companies visiting campus every year.</li>
-              <li><strong>Modern infrastructure &amp; labs</strong> supporting hands-on learning and research.</li>
-              <li><strong>Strategic Rohini location</strong> &ndash; well connected by Delhi Metro (Yellow Line) and road.</li>
-            </ul>
-          </div>
-
-          <hr>
-
-          <!-- SECTION 6: Nearby Colleges -->
-          <div class="section-block">
-            <h2>Other Top Colleges Near MAIT in Rohini &amp; Delhi</h2>
-            <div class="row g-3 mt-2">
-              <div class="col-md-6">
-                <a href="explore-MSIT-and-MSI-janakpuri.php" class="college-card">
-                  <span class="college-tag">Janakpuri</span>
-                  <h4>MSIT</h4>
-                  <p>Maharaja Surajmal Institute of Technology</p>
-                </a>
-              </div>
-              <div class="col-md-6">
-                <a href="BPIT.php" class="college-card">
-                  <span class="college-tag">Rohini</span>
-                  <h4>BPIT</h4>
-                  <p>Bhagwan Parshuram Institute of Technology</p>
-                </a>
-              </div>
-              <div class="col-md-6">
-                <a href="BVP.php" class="college-card">
-                  <span class="college-tag">Paschim Vihar</span>
-                  <h4>BVP</h4>
-                  <p>Bharati Vidyapeeth College of Engineering</p>
-                </a>
-              </div>
-              <div class="col-md-6">
-                <a href="vips-admission.php" class="college-card">
-                  <span class="college-tag">Pitampura</span>
-                  <h4>VIPS</h4>
-                  <p>Vivekananda Institute of Professional Studies</p>
-                </a>
-              </div>
-            </div>
-          </div>
-
-          <hr>
-
-          <!-- SECTION 7: Related Guides -->
-          <div class="section-block">
-            <h2>Recommended Guides for Students</h2>
-            <div class="guide-links">
-              <a href="IPU-B-Tech-admission-2026.php" class="guide-link-item">&rarr; IPU B.Tech Admission Guide 2026</a>
-              <a href="b-tech-colleges-under-IP-university.php" class="guide-link-item">&rarr; Top B.Tech Colleges under IP University</a>
-              <a href="GGSIPU-counselling-for-B-Tech-admission.php" class="guide-link-item">&rarr; IPU Counselling Process &ndash; Step by Step</a>
-              <a href="IP-University-management-quota-admission-eligibility-criteria.php" class="guide-link-item">&rarr; Management Quota Admission Guide</a>
-            </div>
-          </div>
-
-          <hr>
-
-          <!-- SECTION 8: FAQ Accordion -->
-          <div class="section-block">
-            <h2>Frequently Asked Questions</h2>
-            <div class="accordion mt-3" id="maitFaq">
-
-              <div class="accordion-item">
-                <h3 class="accordion-header">
-                  <button class="accordion-button" type="button" data-bs-toggle="collapse" data-bs-target="#faq1">
-                    Is MAIT good for B.Tech under IP University?
-                  </button>
-                </h3>
-                <div id="faq1" class="accordion-collapse collapse show" data-bs-parent="#maitFaq">
-                  <div class="accordion-body">Yes, MAIT is among the top private engineering colleges under IPU. It offers multiple CSE specialization branches including AI, ML and Data Science, along with strong placement opportunities and modern infrastructure.</div>
-                </div>
-              </div>
-
-              <div class="accordion-item">
-                <h3 class="accordion-header">
-                  <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#faq2">
-                    Does MAIMS offer management and law courses?
-                  </button>
-                </h3>
-                <div id="faq2" class="accordion-collapse collapse" data-bs-parent="#maitFaq">
-                  <div class="accordion-body">MAIMS offers BBA, BJMC, B.Com, BA Economics (Hons) and integrated law programs including BA LL.B and BBA LL.B. The MBA of the Maharaja Agrasen group runs at MAIT, not MAIMS.</div>
-                </div>
-              </div>
-
-              <div class="accordion-item">
-                <h3 class="accordion-header">
-                  <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#faq3">
-                    Is management quota available in MAIT?
-                  </button>
-                </h3>
-                <div id="faq3" class="accordion-collapse collapse" data-bs-parent="#maitFaq">
-                  <div class="accordion-body">Yes, limited seats (approximately 10%) may be available under management quota at MAIT as per IP University rules. Students must meet eligibility criteria and are also encouraged to participate in central IPU counselling.</div>
-                </div>
-              </div>
-
-              <div class="accordion-item">
-                <h3 class="accordion-header">
-                  <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#faq4">
-                    Where is MAIT located?
-                  </button>
-                </h3>
-                <div id="faq4" class="accordion-collapse collapse" data-bs-parent="#maitFaq">
-                  <div class="accordion-body">MAIT is located in Sector 22, Rohini, Delhi, and is affiliated with Guru Gobind Singh Indraprastha University (GGSIPU).</div>
-                </div>
-              </div>
-
-              <div class="accordion-item">
-                <h3 class="accordion-header">
-                  <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#faq5">
-                    What is the cutoff rank for MAIT B.Tech CSE?
-                  </button>
-                </h3>
-                <div id="faq5" class="accordion-collapse collapse" data-bs-parent="#maitFaq">
-                  <div class="accordion-body">MAIT B.Tech CSE cutoff varies each year based on IPU CET rank. Generally a rank within the top few thousand in IPU CET is required. Check the latest IPU counselling seat matrix for current year cutoffs.</div>
-                </div>
-              </div>
-
-            </div>
-          </div>
-
-          <!-- CTA BOX -->
-          <div class="cta-box">
-            <h3>Need Expert Guidance for MAIT / MAIMS Admission?</h3>
-            <p>Get help with rank analysis, college shortlisting, management quota options and choice filling strategy for IP University 2026.</p>
-            <a href="tel:+919899991342" class="btn-cta">&#128222; Call Now</a>
-          </div>
-
-        
-      
-  </div>
-
-</div>
-
-<!-- TRUST STRIP / COUNTER -->
-<section class="counter-area pt-60 pb-60 bg_cover" style="background-image:url(assets/images/counter-bg-2.jpg);">
-  <div class="container">
-    <div class="trust-strip">
-      <div class="trust-item">
-        <span class="trust-num">500+</span>
-        <span class="trust-label">Students Counselled</span>
-      </div>
-      <div class="trust-item">
-        <span class="trust-num">8+</span>
-        <span class="trust-label">Years of Experience</span>
-      </div>
-      <div class="trust-item">
-        <span class="trust-num">20+</span>
-        <span class="trust-label">IPU Colleges Covered</span>
-      </div>
-      <div class="trust-item">
-        <span class="trust-num">&#128222;</span>
-        <span class="trust-label"><a href="tel:+919899991342">+91-9899991342</a></span>
-      </div>
-    </div>
-  </div>
-</section>
-
 <?php
-$related_pages = [
-    ['title' => 'IPU B.Tech Admission 2026', 'url' => '/IPU-B-Tech-admission-2026.php', 'desc' => 'JEE Main eligibility, top colleges, cutoffs & counselling process'],
-    ['title' => 'All IPU Colleges List 2026', 'url' => '/ipu-colleges-list.php', 'desc' => 'Complete list of 60+ IPU affiliated colleges in Delhi'],
-    ['title' => 'IPU Management Quota Admission', 'url' => '/IP-University-management-quota-admission-eligibility-criteria.php', 'desc' => 'Direct admission to B.Tech, BBA, Law & MBA at IPU colleges'],
+require_once 'include/components/official-tables.php';
+$pf = [
+  'enquiry' => 'B.Tech',
+  'answer'  => 'MAIT and MAIMS are two colleges of the Maharaja Agrasen group on the same Rohini campus, both under IP University (GGSIPU). MAIT runs B.Tech (1,440 seats), MBA and BBA. MAIMS runs BBA, B.Com, BCA, BJMC, BA Economics and law. B.Tech uses JEE Main, law uses CLAT, and most other courses use the GGSIPU CET.',
+  'intro'   => '<p>For full details, see <a href="/mait-admission.php">MAIT admission</a> or <a href="/maims-admission.php">MAIMS admission</a>.</p>',
+  'sections' => [
+    ['courses', 'Courses', 'Courses and seats at MAIT and MAIMS', function () { ?>
+<h3>MAIT</h3>
+<?php off_seats('mait'); ?>
+<h3>MAIMS</h3>
+<?php off_seats('maims'); }],
+    ['strip', 'MAIT or MAIMS?', 'Tell us your course and rank, and we will tell you which one fits', 'Call about MAIT and MAIMS'],
+    ['cutoff', 'Cutoff', 'MAIT and MAIMS cutoff 2026', function () { ?>
+<h3>MAIT</h3>
+<?php off_cutoff_college('mait'); ?>
+<h3>MAIMS</h3>
+<?php off_cutoff_college('maims'); }],
+    ['fees', 'Fees', 'MAIT and MAIMS fees', function () { off_table(['College', 'Course', 'Tuition a year (2025-26 order)'], [['MAIT', 'MBA', 'Rs. 1,88,700'], ['MAIT', 'B.Tech', 'Rs. 1,53,500'], ['MAIT', 'BBA', 'Rs. 1,15,300'], ['MAIMS', 'BA LLB and BBA LLB', 'Rs. 1,15,000'], ['MAIMS', 'BBA and BJMC', 'Rs. 1,13,200'], ['MAIMS', 'BCA', 'Rs. 1,11,100'], ['MAIMS', 'B.Com (Hons) and BA Economics', 'Rs. 1,07,800']], 'Fees at MAIT and MAIMS'); off_fee_note(); off_src('fee'); }],
+    ['quota', 'Management quota', 'Management quota at MAIT and MAIMS', '<p>In the 2026-27 notice, MAIT has 144 management-quota seats for B.Tech and 18 for MBA. MAIMS has 24 for B.Com, 18 for BA LLB, and 12 each for BBA LLB, BJMC and BA Economics. You still need a valid entrance score, and tuition is the same as for a counselling seat. The rules are in <a href="/IP-University-management-quota-admission-eligibility-criteria.php">management quota admission in IP University</a>.</p>'],
+    ['strip', 'Not sure where your rank fits?', 'We will check it against the 2026 lists for both colleges', 'Call about MAIT and MAIMS'],
+  ],
+  'faqs' => [
+    ['question' => 'Is MAIT good for B.Tech under IP University?', 'answer' => 'By closing rank, yes. In 2026 its CSE seats filled at earlier ranks than at any other affiliated college of the university.'],
+    ['question' => 'Does MAIMS offer management and law courses?', 'answer' => 'Yes. MAIMS offers BBA, BA LLB and BBA LLB, along with B.Com, BCA, BJMC and BA Economics. The MBA of the Maharaja Agrasen group runs at MAIT, not MAIMS.'],
+    ['question' => 'Is management quota available in MAIT?', 'answer' => 'Yes. MAIT has 144 management-quota seats for B.Tech and 18 for MBA in the 2026-27 notice. You still need an entrance score.'],
+    ['question' => 'Where is MAIT located?', 'answer' => 'In Sector 22, Rohini, north-west Delhi. Rithala, on the Red Line, is the usual metro station.'],
+    ['question' => 'What is the cutoff rank for MAIT B.Tech CSE?', 'answer' => 'It goes by JEE Main rank. In round 3 of 2026, MAIT CSE closed at 97,331 for Delhi general students and 58,737 for students from outside Delhi.'],
+  ],
+  'end' => ['Need help with MAIT or MAIMS admission?', 'Rank check, choice filling and management quota', 'Call about MAIT and MAIMS'],
+  'related' => [
+    ['title' => 'MAIT Admission', 'url' => '/mait-admission.php', 'desc' => 'B.Tech, MBA and BBA'],
+    ['title' => 'MAIMS Admission', 'url' => '/maims-admission.php', 'desc' => 'BBA, B.Com, BJMC and law'],
+    ['title' => 'MAIT Cutoff', 'url' => '/mait-cutoff.php', 'desc' => 'Closing ranks by branch'],
+    ['title' => 'MSIT and MSI Janakpuri', 'url' => '/explore-MSIT-and-MSI-janakpuri.php', 'desc' => 'The other pair with similar names'],
+  ],
 ];
-include 'include/components/related-pages.php';
 ?>
+
+<?php include 'include/templates/page-frame.php'; ?>
 
 <?php include_once("include/base-footer.php") ?>
 

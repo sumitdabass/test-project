@@ -173,7 +173,7 @@ unset($hero_title, $hero_breadcrumbs, $hero_compact);
   <h1><?= htmlspecialchars($short_name) ?> IPU Admission 2026 – Complete Guide</h1>
 
   <!-- About -->
-  <?= $cd['about_text'] ?? '' ?>
+  <?= str_replace('\n', "\n", $cd['about_text'] ?? '') ?>
 
   <!-- Courses Table -->
   <?php if (!empty($cd['courses'])): ?>
@@ -201,7 +201,7 @@ unset($hero_title, $hero_breadcrumbs, $hero_compact);
   <!-- Admission Process -->
   <?php if (!empty($cd['admission_text'])): ?>
   <h2><?= htmlspecialchars($short_name) ?> Admission Process 2026</h2>
-  <?= $cd['admission_text'] ?>
+  <?= str_replace('\n', "\n", $cd['admission_text']) ?>
   <?php endif; ?>
 
   <!-- Cutoffs Table (optional) -->
@@ -230,7 +230,7 @@ unset($hero_title, $hero_breadcrumbs, $hero_compact);
   <!-- Placements -->
   <?php if (!empty($cd['placements'])): ?>
   <h2>Placements at <?= htmlspecialchars($short_name) ?></h2>
-  <p><?= htmlspecialchars($short_name) ?> has a strong placement record among IPU-affiliated colleges. Key highlights:</p>
+  <p><?= htmlspecialchars($short_name) ?> placement information:</p>
   <ul>
     <?php foreach ($cd['placements'] as $item): ?>
     <li><strong><?= htmlspecialchars($item['label']) ?>:</strong> <?= htmlspecialchars($item['value']) ?></li>
@@ -249,7 +249,7 @@ unset($hero_title, $hero_breadcrumbs, $hero_compact);
   <?php endif; ?>
 
   <!-- CTA paragraph -->
-  <p><?= htmlspecialchars($short_name) ?> is a top choice for students targeting admission under IPU. For personalised admission guidance, call <a href="tel:+919899991342">9899991342</a> today.</p>
+  <p>For help with <?= htmlspecialchars($short_name) ?> admission, call <a href="tel:+919899991342">9899991342</a> today.</p>
 
   <!-- Fee & Seat Intake (optional) -->
   <?php if (!empty($cd['fees'])): ?>

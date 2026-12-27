@@ -19,47 +19,14 @@ include_once("include/form-handler.php");
 
 
 
+<?php include 'include/components/article-frame-css.php'; ?>
 <script type="application/ld+json">
-{
-  "@context": "https://schema.org",
-  "@type": "FAQPage",
-  "mainEntity": [
-    {
-      "@type": "Question",
-      "name": "What is Management Quota for BBA at IP University?",
-      "acceptedAnswer": {
-        "@type": "Answer",
-        "text": "Management Quota for BBA at IP University (GGSIPU) refers to seats reserved for direct admission by BBA colleges under IPU without going through the regular IPU CET-based counselling process."
-      }
-    },
-    {
-      "@type": "Question",
-      "name": "How to get BBA Management Quota admission at IPU?",
-      "acceptedAnswer": {
-        "@type": "Answer",
-        "text": "To get BBA Management Quota admission at IPU, contact the BBA college directly or call the helpline at 9899991342. The process involves submitting an application, attending a meeting with the college, and paying the required fee."
-      }
-    },
-    {
-      "@type": "Question",
-      "name": "What is the fee for BBA under Management Quota at IPU?",
-      "acceptedAnswer": {
-        "@type": "Answer",
-        "text": "The fee for BBA under Management Quota at IPU affiliated colleges varies by college. Contact the college directly or call 9899991342 for the latest fee structure for management quota BBA seats."
-      }
-    },
-    {
-      "@type": "Question",
-      "name": "Is IPU CET required for BBA Management Quota at IPU?",
-      "acceptedAnswer": {
-        "@type": "Answer",
-        "text": "IPU CET is not required for Management Quota seats in BBA at IPU. These seats are filled by the college management directly. However, candidates must meet basic eligibility criteria of Class 12 pass with minimum required percentage."
-      }
-    }
-  ]
-}
+{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[
+    {"@type":"ListItem","position":1,"name":"Home","item":"https://ipu.co.in/"},
+    {"@type":"ListItem","position":2,"name":"Management Quota","item":"https://ipu.co.in/IP-University-management-quota-admission-eligibility-criteria.php"},
+    {"@type":"ListItem","position":3,"name":"BBA Management Quota","item":"https://ipu.co.in/bba-management-quota-ipu.php"}
+]}
 </script>
-
 </head>
 
 <body>
@@ -74,143 +41,59 @@ $hero_h1 = 'BBA Management Quota Admission in IP University (GGSIPU)';
 $hero_intro = 'Top Colleges • Eligibility • CET / CUET • Counselling Strategy';
 $hero_show_form = false;
 $hero_show_enquire = true;
+$hero_call_label = 'Call about BBA seats';
+$last_updated = '2026-12-27';
 include __DIR__ . '/include/components/page-hero.php';
 ?>
 
-
-<!-- ===== CONTENT ===== -->
-
-<div class="ipu-body">
-
-  <div class="ipu-body__intro">
-<h2>What is Management Quota in IP University BBA Admission?</h2>
-
-<p>
-Some private affiliated colleges under Guru Gobind Singh Indraprastha University (GGSIPU) offer limited management quota seats (approx. 10%). These seats provide an alternative admission route for students who may miss counselling cutoffs but still meet eligibility criteria.
-</p>
-
-<p>
-Management quota does NOT bypass university eligibility rules. Students must still fulfil academic and entrance exam requirements.
-</p>
-
-<hr>
-  </div>
-
-  <div class="ipu-body__aside">
-    <?php include __DIR__ . '/include/components/sidebar-enquiry.php'; ?>
-  </div>
-
-  <div class="ipu-body__rest">
-<?php $cta_card = true; include 'include/components/cta-strip.php'; ?>
-<h2>BBA Admission Criteria in IP University</h2>
-
-<ul>
-<li>Class 12 from recognised board.</li>
-<li>Admission primarily based on IPU CET or CUET (as per university notification).</li>
-<li>Participation in counselling process recommended.</li>
-</ul>
-
-Complete admission guide:
-<a href="comprehensive-guide-to-bba-colleges-under-ip-university-top-10-institutions.php">BBA Colleges under IP University</a>
-
-<hr>
-
-<h2>Top BBA Colleges under IP University (Management Quota Availability)</h2>
-
-<ul>
-<li><a href="vips-admission.php">Vivekananda Institute of Professional Studies (VIPS)</a></li>
-<li><a href="exploring-MAIT-and-MAIMS.php">MAIMS Rohini (Maharaja Agrasen Institute of Management Studies)</a></li>
-<li><a href="explore-MSIT-and-MSI-janakpuri.php">MSIT / MSI Janakpuri</a></li>
-<li>JIMS Rohini</li>
-<li>JIMS Vasant Kunj</li>
-</ul>
-
-<p>
-These colleges are popular due to strong academic environment, placements and Delhi NCR location advantages.
-</p>
-
-<hr>
-
-<h2>BBA Management Quota Admission Process</h2>
-
-<ol>
-<li>Check eligibility and entrance exam qualification.</li>
-<li>Participate in regular counselling.</li>
-<li>Check institute-level management quota availability.</li>
-<li>Apply directly to college admission office.</li>
-<li>Document verification and admission confirmation.</li>
-</ol>
-
-<hr>
-
-<h2>Regular Counselling vs Management Quota</h2>
-
-<ul>
-<li>Regular counselling based on merit rank.</li>
-<li>Management quota helps if cutoff not achieved.</li>
-<li>Seats limited and vary yearly.</li>
-</ul>
-
-Counselling strategy guide:
-<a href="ipu-choice-filling-strategy.php">IPU Choice Filling Strategy</a>
-
-<hr>
-
-<h2>Important Advice for Students</h2>
-
-<ul>
-<li>Students can select any college or branch during choice filling.</li>
-<li>Choice order must be carefully planned.</li>
-<li>One wrong preference decision may impact admission outcome.</li>
-<li>If confused, seek expert counselling guidance.</li>
-</ul>
-
-<hr>
-
-<h2>Need Help with BBA Management Quota?</h2>
-
-<ul>
-<li>College comparison</li>
-<li>Choice filling strategy</li>
-<li>Management quota availability</li>
-<li>Counselling guidance</li>
-</ul>
-
-<p>
-<b>Call Now:
-<a href="tel:+919899991342">+91-9899991342</a>
-</b>
-</p>
-  </div>
-
-</div>
-
-
-<!-- ===== CTA ===== -->
-
-<section class="counter-area pt-60 bg_cover" style="background-image:url(assets/images/counter-bg-2.jpg);">
-<div class="container text-center">
-<h3>BBA Admission Help:
-<a href="tel:+919899991342">+91-9899991342</a>
-</h3>
-</div>
-</section>
-
-
 <?php
-$related_pages = [
-    ['title' => 'Top BBA Colleges in IPU', 'url' => '/comprehensive-guide-to-bba-colleges-under-ip-university-top-10-institutions.php', 'desc' => 'Top 10 BBA colleges under IPU with fees & placements'],
-    ['title' => 'IPU Helpline – Call 9899991342', 'url' => '/ipu-helpline-contact-number.php', 'desc' => 'Free admission guidance from our expert team. Mon-Sat 9AM-7PM'],
-    ['title' => 'IPU Cutoff Analysis 2025', 'url' => '/ipu-cutoff-analysis.php', 'desc' => 'Course-wise GGSIPU cutoff data for B.Tech, BBA, Law, MBA & more'],
-    ['title' => 'IPU Management Quota Hub', 'url' => '/IP-University-management-quota-admission-eligibility-criteria.php', 'desc' => 'Eligibility, fees, college list & process for management quota seats'],
-    ['title' => 'B.Tech Management Quota in IPU', 'url' => '/btech-management-quota-ipu.php', 'desc' => 'Direct B.Tech admission via management seats — colleges & eligibility'],
-    ['title' => 'BA-LLB Management Quota in IPU', 'url' => '/ballb-management-quota-ipu.php', 'desc' => 'Integrated 5-year Law admission via management quota'],
+require_once 'include/components/official-tables.php';
+$pf = [
+  'enquiry' => 'BBA',
+  'answer'  => 'Private BBA colleges in IP University (GGSIPU), such as VIPS-TC, MAIMS, MSI, GIBS and RDIAS, may fill up to 10% of their seats through the management quota. You need 50% in Class 12 and a GGSIPU CET or CUET score. Seats go by a merit list, and tuition is the same as for counselling seats: Rs. 69,400 to Rs. 1,15,300 a year.',
+  'intro'   => '<p>For the rules that apply to every course, see <a href="/IP-University-management-quota-admission-eligibility-criteria.php">management quota admission in IP University</a>.</p>',
+  'sections' => [
+    ['seats', 'Seats', 'BBA management-quota seats by college', function () { ?>
+<p>Private unaided colleges may fill up to 10% of their BBA seats this way, so a college with 360 seats can have up to 36. Minority and government colleges have none. GGSIPU has not printed a separate BBA management-seat count for 2026-27, so ask the college for its number.</p>
+<?php off_colleges('bba'); }],
+    ['strip', 'Which management seats are open?', 'Tell us your course, score and budget, and we will tell you where to apply', 'Call about BBA management quota'],
+    ['eligibility', 'Eligibility', 'Who can apply for BBA management quota', '<ul>
+<li>50% in Class 12 with a pass in English.</li>
+<li>A valid score in the entrance test: GGSIPU CET, or CUET UG. The college cannot waive this.</li>
+<li>SC, ST, defence and PwD candidates get a 5% relaxation in marks. The brochure does not give it to OBC candidates.</li>
+</ul>'],
+    ['process', 'How to apply', 'How to apply, step by step', '<ol>
+<li>Register for GGSIPU counselling as well. A counselling seat is the same course at the same tuition, so try for it first.</li>
+<li>Watch for the college\'s management-quota notice, on its website and in the newspapers.</li>
+<li>Apply on the college\'s portal with your score card and marksheets. The registration fee is capped at Rs. 2,500.</li>
+<li>Check the merit list that the college publishes, and attend its counselling on the given date.</li>
+<li>Pay the fee, get a receipt and submit your documents. GGSIPU checks and confirms the admission.</li>
+</ol>
+<p>The 2027-28 brochure is not out yet, so these steps are from the 2026-27 one. We checked on 27 December 2026.</p>
+<p class="ipu-src">Source: Section 12(1)(a) of the Delhi Professional Colleges Act, 2007, and Chapter 12 of the GGSIPU admission brochure 2026-27.</p>'],
+    ['fees', 'Fees', 'BBA management quota fees', '<p>BBA tuition is Rs. 1,15,300 a year at VIPS-TC and MAIT, Rs. 1,13,200 at MAIMS, GIBS, RDIAS and JIMS, and Rs. 88,400 at MSI. That is the 2025-26 government fee order, and it is the same for management and counselling seats. University charges of about Rs. 24,500 a year are extra, and the fee rises each year.</p>
+<p>Ask for the fee in writing before you pay, and take a receipt for every payment. If anyone asks for a donation or capitation fee, do not pay it: the law does not allow it.</p>'],
+    ['strip', 'Not sure if you need a management seat?', 'Tell us your rank first. Many students get a counselling seat they did not expect', 'Call about BBA admission'],
+  ],
+  'faqs' => [
+    ['question' => 'What is management quota in IPU BBA?', 'answer' => 'It is a share of seats, up to 10%, that a private affiliated college fills itself on a merit list, outside the regular GGSIPU counselling rounds. You must still meet the eligibility and hold an entrance score.'],
+    ['question' => 'Can I get BBA in IPU without an entrance test?', 'answer' => 'No. The brochure asks for a valid entrance score for management seats too: GGSIPU CET, or CUET UG.'],
+    ['question' => 'Is the BBA management quota fee higher?', 'answer' => 'No. Tuition is the same as for a counselling seat, because the government fee order covers both. Capitation fees are not allowed. The registration fee for the management process is capped at Rs. 2,500.'],
+    ['question' => 'Do IP University\'s own schools have management quota?', 'answer' => 'No. USMS has no management quota. All its 60 BBA seats are filled through GGSIPU counselling.'],
+  ],
+  'end' => ['Need help with a BBA management seat?', 'Eligibility, open seats, dates and documents', 'Call about BBA management quota'],
+  'related' => [
+    ['title' => 'Management Quota in IPU', 'url' => '/IP-University-management-quota-admission-eligibility-criteria.php', 'desc' => 'Rules, seats and steps for every course'],
+    ['title' => 'BBA Admission in IPU', 'url' => '/comprehensive-guide-to-bba-colleges-under-ip-university-top-10-institutions.php', 'desc' => 'Eligibility, fees, cutoff and colleges'],
+    ['title' => 'IPU BBA Cutoff', 'url' => '/ipu-bba-cutoff.php', 'desc' => 'Closing ranks by college'],
+    ['title' => 'Top BBA Colleges in IPU', 'url' => '/top-bba-colleges-ipu.php', 'desc' => 'Seats, fees and cutoff'],
+    ['title' => 'GIBS Rohini', 'url' => '/gibs-admission.php', 'desc' => 'BBA, MBA and law'],
+    ['title' => 'IPU Counselling', 'url' => '/ipu-counselling.php', 'desc' => 'Rounds, choice filling and documents'],
+  ],
 ];
-include 'include/components/related-pages.php';
 ?>
 
-<?php include_once("include/base-footer.php"); ?>
-
+<?php include 'include/templates/page-frame.php'; ?>
 
 <!-- ===== SCHEMA ===== -->
 
@@ -224,6 +107,8 @@ include 'include/components/related-pages.php';
 "mainEntityOfPage":{"@type":"WebPage","@id":"https://ipu.co.in/bba-management-quota-ipu.php"}
 }
 </script>
+
+<?php include_once("include/base-footer.php"); ?>
 
 
 </body>

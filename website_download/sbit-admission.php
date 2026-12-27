@@ -9,7 +9,7 @@ $college_data = [
     'meta_desc' => 'Shri Balwant Institute of Technology (SBIT) – IPU affiliated B.Tech college. 2025 round-wise JEE Main cutoffs, courses, admission process. Free counselling: 9899991342.',
     'og_title' => 'SBIT Admission 2026 | B.Tech Courses, Cutoff & IPU Counselling',
     'og_desc' => 'Shri Balwant Institute of Technology (SBIT) – IPU affiliated B.Tech college. 2025 round-wise JEE Main cutoffs, courses, admission process. Free counselling: 9899991342.',
-    'address' => 'Sonepat / Delhi NCR (verify with helpline)',
+    'address' => 'Sonipat, Haryana',
     'last_updated' => '2026-04-30',
     'ai_summary' => 'Shri Balwant Institute of Technology (SBIT) is an IPU-affiliated college offering B.Tech programmes under GGSIPU Delhi. The college takes admissions through the centralised IPU counselling on JEE Main rank. The 2025 round-wise cut-offs (Delhi and Outside Delhi quotas) are documented on this page. For verified fees, placements and current admission help, call 9899991342.',
     'about_text' => '<h2>About SBIT &ndash; IPU Affiliated B.Tech College</h2>\n<p>Shri Balwant Institute of Technology is an IPU-affiliated engineering college operating under Guru Gobind Singh Indraprastha University (GGSIPU). Admissions are conducted through the centralised IPU counselling process based on JEE Main All India Rank.</p>\n<p>The B.Tech round-wise cutoffs published below cover the 2025-26 GGSIPU counselling cycle. They show the JEE Main rank range (Min &ndash; Max) at which seats closed for Delhi Region and Outside Delhi Region candidates across each branch in Rounds 1, 2 and 3. Use these as guidance when planning your 2026 choice list. Call <a href="tel:+919899991342">9899991342</a> for free choice-filling support.</p>',

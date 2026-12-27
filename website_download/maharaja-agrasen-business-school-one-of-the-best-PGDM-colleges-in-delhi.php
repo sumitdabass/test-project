@@ -9,6 +9,12 @@ include_once("include/form-handler.php");
 <meta name="description" content="Maharaja Agrasen Business School (MABS), Delhi – PGDM courses, specialisations, fees, admission process & placements. Call 9899991342 for free admission guidance.">
 <link rel="canonical" href="https://ipu.co.in/maharaja-agrasen-business-school-one-of-the-best-PGDM-colleges-in-delhi.php">
 
+<script type="application/ld+json">
+{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[
+    {"@type":"ListItem","position":1,"name":"Home","item":"https://ipu.co.in/"},
+    {"@type":"ListItem","position":2,"name":"Maharaja Agrasen Business School","item":"https://ipu.co.in/maharaja-agrasen-business-school-one-of-the-best-PGDM-colleges-in-delhi.php"}
+]}
+</script>
 </head>
 
 <body>

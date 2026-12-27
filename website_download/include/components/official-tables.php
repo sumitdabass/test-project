@@ -236,3 +236,76 @@ function off_session_note(string $exam = ''): void
 }
 
 }
+
+/** The $n colleges of a course that closed first in 2026 (round 3, Delhi general, first shift), with seats and tuition. */
+function off_top_rows(string $code, string $cutkey, string $label, int $n = 10): array
+{
+    $d = off_data(); $fk = off_courses()[$code][3]; $rows = [];
+    foreach (off_cut()[$cutkey] as $key => $bs) {
+        $e = $bs[$label] ?? null; $c = $d['colleges'][$key] ?? null;
+        if (!$c || empty($e['d'][2])) continue;
+        $seats = $code === 'btech' ? array_sum(array_map(fn($b) => (int) $b[1] + (int) $b[2], $c['btech'])) : (isset($c['seats'][$code]) ? off_total($c['seats'][$code]) : 0);
+        $rows[] = ['rank' => $e['d'][2][1], 'out' => $e['o'][2][1] ?? null, 'c' => $c, 'seats' => $seats, 'fee' => $c['fee'][$fk] ?? null];
+    }
+    usort($rows, fn($a, $b) => $a['rank'] <=> $b['rank']);
+    return array_slice($rows, 0, $n);
+}
+
+function off_top(string $code, string $cutkey, string $label, string $unit, int $n = 10): void
+{
+    $rows = [];
+    foreach (off_top_rows($code, $cutkey, $label, $n) as $i => $r) {
+        $name = htmlspecialchars($r['c']['short']);
+        if ($r['c']['page']) $name = '<a href="' . $r['c']['page'] . '">' . $name . '</a>';
+        $rows[] = [$i + 1, $name . ', ' . htmlspecialchars($r['c']['area']), off_inr($r['rank']), $r['out'] ? off_inr($r['out']) : '&ndash;', $r['seats'] ? off_inr($r['seats']) : 'Ask the college', $r['fee'] ? 'Rs. ' . off_inr($r['fee']) . (($r['c']['uss'] ?? false) ? ' (2026-27)' : '') : 'Ask the college'];
+    }
+    off_table(['No.', 'College', 'Closing ' . $unit . ', Delhi', 'Closing ' . $unit . ', outside Delhi', $code === 'bba' ? 'Seats (2025-26)' : 'Seats (2026-27)', 'Tuition a year (2025-26 order)'], $rows, 'Top ' . $n . ' ' . off_courses()[$code][0] . ' colleges by 2026 closing rank');
+    echo '<p>Closing ranks are for the general category in round 3 of 2026' . ($code === 'btech' ? ', for CSE' : '') . ', first shift. A lower number means the college filled earlier. Yearly university charges of about Rs. 24,500 are extra at affiliated colleges.</p>' . "\n";
+    echo '<p class="ipu-src">Cutoff source: GGSIPU cutoff lists for 2026-27: ' . off_cut_src($cutkey) . ".</p>\n";
+    off_src($code === 'bba' ? 'seatbba' : 'seats', 'fee', 'feencr');
+}
+
+/** Our own order of colleges ($keys), with the official 2026 closing rank, seats and tuition beside each. */
+function off_own_list(string $code, ?string $cutkey, string $label, array $keys, array $extra = []): void
+{
+    $d = off_data(); $fk = off_courses()[$code][3]; $rows = [];
+    foreach ($keys as $i => $k) {
+        if (isset($extra[$k])) { $rows[] = array_merge([$i + 1], $extra[$k]); continue; }
+        $c = $d['colleges'][$k]; $e = $cutkey ? (off_cut()[$cutkey][$k][$label] ?? null) : null;
+        $name = htmlspecialchars($c['short']);
+        if ($c['page']) $name = '<a href="' . $c['page'] . '">' . $name . '</a>';
+        $row = [$i + 1, $name . ', ' . htmlspecialchars($c['area']), off_seat_text($c['seats'][$code]), isset($c['fee'][$fk]) ? 'Rs. ' . off_inr($c['fee'][$fk]) . (($c['uss'] ?? false) ? ' (2026-27)' : '') : 'See the college page'];
+        if ($cutkey) { $row[] = off_closing($e['d'][2] ?? null); $row[] = off_closing($e['o'][2] ?? null); }
+        $rows[] = $row;
+    }
+    $head = ['No.', 'College', $code === 'bba' ? 'Seats (2025-26)' : 'Seats (2026-27)', 'Tuition a year (2025-26 order)'];
+    if ($cutkey) { $head[] = 'Closing CET rank, Delhi'; $head[] = 'Closing CET rank, outside Delhi'; }
+    off_table($head, $rows, 'Top ' . count($rows) . ' ' . off_courses()[$code][0] . ' colleges');
+    if ($cutkey) echo '<p>Closing ranks are for the general category in round 3 of 2026, first shift. A lower number means the college filled earlier. Yearly university charges of about Rs. 24,500 are extra at affiliated colleges.</p>' . "\n" . '<p class="ipu-src">Cutoff source: GGSIPU cutoff lists for 2026-27: ' . off_cut_src($cutkey) . ".</p>\n";
+    off_src($code === 'bba' ? 'seatbba' : 'seats', 'fee', 'feencr');
+}
+
+/** Management-quota seats of one course, college by college. */
+function off_quota_course(string $code, int $open = 12): void
+{
+    $rows = [];
+    foreach (off_data()['colleges'] as $c) {
+        if ($c['uss'] ?? false) continue;
+        if ($code === 'btech') {
+            if (empty($c['btech'])) continue;
+            $n = array_sum(array_map(fn($b) => (int) $b[1] + (int) $b[2], $c['btech']));
+            $given = array_filter(array_column($c['btech'], 3), fn($v) => $v !== null);
+            $q = $given ? array_sum($given) : null; $part = $given && count($given) < count($c['btech']);
+        } else {
+            $part = false;
+            if (!isset($c['seats'][$code])) continue;
+            $n = off_total($c['seats'][$code]); $q = $c['seats'][$code][2];
+        }
+        $name = htmlspecialchars($c['short']);
+        if ($c['page']) $name = '<a href="' . $c['page'] . '">' . $name . '</a>';
+        $rows[] = [$q === null ? 0 : ($q > 0 ? 1 : -1), $q ?? $n, [$name, htmlspecialchars($c['area']), off_inr($n), $q === null ? 'Not printed; ask the college' : ($q ? $q . ($part ? ' (printed for some branches only)' : '') : 'None')]];
+    }
+    usort($rows, fn($a, $b) => [$b[0], $b[1]] <=> [$a[0], $a[1]]);
+    off_long_table(['College', 'Area', 'Total seats', 'Management-quota seats'], array_column($rows, 2), 'Management-quota seats for ' . off_courses()[$code][0], $open);
+    off_src($code === 'bba' ? 'seatbba' : 'seats');
+}

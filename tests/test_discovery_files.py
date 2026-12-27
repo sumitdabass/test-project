@@ -24,10 +24,9 @@ def test_llms_txt_lists_new_pages():
 
 def test_llms_txt_does_not_place_usar_in_dwarka():
     text = (WEB / "llms.txt").read_text()
-    m = re.search(r"### USAR[^\n]*\nURL:[^\n]*\nLocation: ([^\n]*)", text)
+    m = re.search(r"### [^\n]*\(USAR\)\nURL:[^\n]*\nLocation: ([^\n]*)", text)
     assert m and "Surajmal Vihar" in m.group(1), m and m.group(1)
-    row = re.search(r"\| \d+ \| USAR \|[^\n]*", text).group(0)
-    assert "Dwarka" not in row and "Surajmal Vihar" in row, row
+    assert "Dwarka" not in m.group(1)
 
 
 def test_every_new_page_has_at_least_three_inbound_links():

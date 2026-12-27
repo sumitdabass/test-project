@@ -32,8 +32,9 @@ def test_fee_answers_carry_the_table_scope_qualifier():
 
 def test_mba_mq_page_does_not_present_usms_fee_as_quota_fee():
     t = read("mba-management-quota-ipu.php")
-    sec = t[t.index("<h2>MBA Fees at IPU</h2>"): t.index("<h2>Need Help with MBA Admission?</h2>")]
-    assert "USMS" in sec and "affiliated" in sec.lower()
+    sec = t[t.index("MBA management quota fees"): t.index("Not sure if you need a management seat?")]
+    assert "USMS" not in sec and "1,93,600" not in sec
+    assert "USMS has no management quota" in t
 
 
 def test_conflicting_fee_faqs_not_added_to_bba_and_bcom_pages():

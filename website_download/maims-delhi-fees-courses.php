@@ -88,7 +88,7 @@ $pf = [
     ['question' => 'Is there a MAIMS full form in medical?', 'answer' => 'Not for this college. MAIMS Rohini has no medical, dental or nursing course. If you saw MAIMS in a medical context, it was a different institute.'],
     ['question' => 'What are the MAIMS BBA fees?', 'answer' => 'BBA tuition is Rs. 1,13,200 a year in the 2025-26 fee order. With yearly university charges of Rs. 24,500 it comes to Rs. 1,37,700. BBA is a four-year course, and the fee rises each year.'],
     ['question' => 'What are the MAIMS MBA fees?', 'answer' => 'MAIMS does not offer an MBA. The MBA is at MAIT, the sister college, where tuition is Rs. 1,88,700 a year in the 2025-26 fee order.'],
-    ['question' => 'What courses are offered at MAIMS Rohini?', 'answer' => 'BBA (420 seats), B.Com Hons (240), BCA (120), BA JMC (120), BA Economics (120), BA LLB (180), BBA LLB (120), LLM and a five-year BBA-MBA, in the 2026-27 lists.'],
+    ['question' => 'What courses are offered at MAIMS Rohini?', 'answer' => 'BBA (420 seats), B.Com Hons (240), BCA (120), BA JMC (120), BA Economics (120), BA LLB (180), BBA LLB (120), LLM and a five-year BBA-MBA. The BBA number is from the 2025-26 list and the rest are from 2026-27.'],
     ['question' => 'Where is Maharaja Agrasen College in Delhi located?', 'answer' => 'MAIMS and MAIT are in Sector 22, Rohini, Delhi-110086. Maharaja Agrasen College under Delhi University is a different college, in Vasundhara Enclave.'],
   ],
   'end' => ['Need help with MAIMS admission?', 'BBA, B.Com, law and BJMC: cutoff check, choice filling and management quota', 'Call about MAIMS'],

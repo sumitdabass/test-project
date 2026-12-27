@@ -38,9 +38,11 @@ def test_top_pages_no_longer_show_btech_fee_as_mba_fee_or_stale_fee():
 
 
 def test_range_sentences_cite_the_colleges_notices():
-    for n in ("IPU-B-Tech-admission-2026", "btech-management-quota-ipu", "cuet-btech-admission-ipu", "ipu-btech-via-cuet"):
+    for n in ("IPU-B-Tech-admission-2026", "cuet-btech-admission-ipu", "ipu-btech-via-cuet"):
         t = read(n)
         assert "1,60,100" in t and "1,65,770" in t, n
+    mq = read("btech-management-quota-ipu")   # college by college, each figure with its year
+    assert "Rs. 1,65,770 for 2026-27" in mq and "2025-26 government fee order" in mq
     assert "Rs. 1,53,500 a year in the 2025-26" in read("mait-delhi-fees-courses-placements")   # MAIT's own row in the fee order
     assert "7.17 lakh" not in read("mait-delhi-fees-courses-placements")   # derived from the old figure
 

@@ -15,45 +15,13 @@ include_once("include/form-handler.php");
 
 
 
+<?php include 'include/components/article-frame-css.php'; ?>
 <script type="application/ld+json">
-{
-  "@context": "https://schema.org",
-  "@type": "FAQPage",
-  "mainEntity": [
-    {
-      "@type": "Question",
-      "name": "What is Management Quota for MBA at IP University?",
-      "acceptedAnswer": {
-        "@type": "Answer",
-        "text": "Management Quota for MBA at IP University (GGSIPU) refers to seats reserved for direct admission by MBA colleges under IPU without going through the regular CAT/CMAT-based counselling process."
-      }
-    },
-    {
-      "@type": "Question",
-      "name": "How many Management Quota seats are available for MBA at IPU?",
-      "acceptedAnswer": {
-        "@type": "Answer",
-        "text": "10% of the total seats in IPU affiliated MBA colleges are reserved as Management Quota per Section 12(1)(a) of the Delhi Professional Colleges Act, 2007 (Chapter 12 of the GGSIPU Brochure 2026-27). University Schools (including USMS), minority and government institutions are excluded."
-      }
-    },
-    {
-      "@type": "Question",
-      "name": "Is CAT score required for MBA Management Quota at IPU?",
-      "acceptedAnswer": {
-        "@type": "Answer",
-        "text": "A valid CAT, CMAT or GGSIPU CET score IS mandatory per Important Instruction #21 + Chapter 12 Note 2 of the GGSIPU Brochure 2026-27. The college runs the management-quota counselling but cannot waive the entrance qualifier. Tuition is regulated per the 6th SFRC Notification dated 14.07.2025; capitation fee is prohibited under the Delhi Professional Colleges Act 2007."
-      }
-    },
-    {
-      "@type": "Question",
-      "name": "What is the fee for MBA under Management Quota at IPU?",
-      "acceptedAnswer": {
-        "@type": "Answer",
-        "text": "Affiliated MBA colleges charge fees regulated under the 6th SFRC Notification dated 14.07.2025, and capitation fee is prohibited under the Delhi Professional Colleges Act, 2007. Ask the college for its exact fee in writing. USMS, the university school, has no management quota; its 2026-27 tuition is Rs. 1,93,600 per year per the PG Brochure 2026-27."
-      }
-    }
-  ]
-}
+{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[
+    {"@type":"ListItem","position":1,"name":"Home","item":"https://ipu.co.in/"},
+    {"@type":"ListItem","position":2,"name":"Management Quota","item":"https://ipu.co.in/IP-University-management-quota-admission-eligibility-criteria.php"},
+    {"@type":"ListItem","position":3,"name":"MBA Management Quota","item":"https://ipu.co.in/mba-management-quota-ipu.php"}
+]}
 </script>
 </head>
 
@@ -69,217 +37,59 @@ $hero_h1 = 'MBA Management Quota Admission in IP University (GGSIPU)';
 $hero_intro = 'Top Colleges • Specialisations • CAT Admission • Counselling Strategy';
 $hero_show_form = false;
 $hero_show_enquire = true;
+$hero_call_label = 'Call about MBA seats';
+$last_updated = '2026-12-27';
 include __DIR__ . '/include/components/page-hero.php';
 ?>
 
-
-<!-- ===== CONTENT ===== -->
-
-<div class="ipu-body">
-
-  <div class="ipu-body__intro">
-<h2>MBA Admission in IP University (GGSIPU)</h2>
-
-<p>
-Guru Gobind Singh Indraprastha University (GGSIPU) offers MBA programmes through its university school and affiliated management institutes. MBA admission is generally based on national-level entrance exams like CAT and centralised counselling.
-</p>
-
-<p>
-Some private colleges may offer limited management quota seats (approx. 10%) subject to university norms and eligibility.
-</p>
-
-<hr>
-  </div>
-
-  <div class="ipu-body__aside">
-    <?php include __DIR__ . '/include/components/sidebar-enquiry.php'; ?>
-  </div>
-
-  <div class="ipu-body__rest">
-<?php $cta_card = true; include 'include/components/cta-strip.php'; ?>
-<h2>Top MBA Colleges under IP University</h2>
-
-<ul>
-<li><strong>USMS (University School of Management Studies)</strong></li>
-<li><a href="/mait-admission.php">MAIT Rohini</a></li>
-<li><a href="explore-MSIT-and-MSI-janakpuri.php">MSIT / MSI Janakpuri</a></li>
-</ul>
-
-<p>
-These institutes are among the most preferred MBA colleges under IP University due to strong academics, industry exposure and placement opportunities.
-</p>
-
-<hr>
-
-<h2>MBA Specialisations Offered</h2>
-
-<ul>
-<li>Human Resource Management (HR)</li>
-<li>Marketing Management</li>
-<li>Finance</li>
-<li>International Business</li>
-</ul>
-
-<hr>
-
-<h2>Average MBA Placement Package</h2>
-
-<ul>
-<li>Average Package: ₹4 LPA – ₹8 LPA</li>
-<li>Top recruiters from consulting, marketing, banking and analytics sectors</li>
-</ul>
-
-<hr>
-
-<h2>MBA Management Quota Admission Process</h2>
-
-<ol>
-<li>Check eligibility and entrance exam qualification (CAT / CMAT).</li>
-<li>Participate in IP University counselling.</li>
-<li>Check institute-level management quota availability.</li>
-<li>Apply directly to affiliated college admission office.</li>
-<li>Complete document verification and admission formalities.</li>
-</ol>
-
-<hr>
-
-<h2>Eligibility Criteria</h2>
-
-<ul>
-<li>Bachelor degree (minimum 3 years)</li>
-<li>Minimum 50% aggregate marks</li>
-<li>Valid CAT score (primary criteria)</li>
-</ul>
-
- Complete MBA admission guide:
-<a href="mba-admission-ip-university.php">MBA Admission in IP University</a>
-
-<hr>
-
-<h2>Counselling & Choice Filling Strategy</h2>
-
-<ul>
-<li>Students can choose any college during counselling.</li>
-<li>Choice order plays a critical role in seat allotment.</li>
-<li>Wrong preference order may result in losing better options.</li>
-</ul>
-
- Strategy explained here:
-<a href="ipu-choice-filling-strategy.php">IPU Choice Filling Strategy</a>
-
-<hr>
-
-<h2>Important Advice for MBA Aspirants</h2>
-
-<ul>
-<li>Always participate in counselling even if considering management quota.</li>
-<li>Research college placement trends and specialisations.</li>
-<li>Seek expert guidance before finalising choices.</li>
-</ul>
-
-<hr>
-
-<h2>Which IPU Colleges Offer MBA Management Quota Seats?</h2>
-
-<p>
-Every unaided affiliated MBA college under IPU reserves 10 percent of its seats as management quota (PG Brochure 2026-27, Chapter 12). The MBA colleges listed on this site include MAIT Rohini, MSI Janakpuri, RDIAS Rohini, BVIMR Paschim Vihar, IINTM Janakpuri and Tecnia Institute; compare them in the <a href="/top-mba-colleges-ipu.php">top MBA colleges under IPU</a> guide. USMS is a university school, so it fills all its seats through GGSIPU centralised counselling and has no management quota. For the university route, see <a href="/usms-admission.php">USMS admission</a>.
-</p>
-
-<p>
-<strong>Why USMS still appears on this page:</strong> USMS (University School of Management Studies, Dwarka) is GGSIPU's own MBA school, which is why it is listed among the top colleges above. It has no management quota: as a university school, all its MBA seats are filled through GGSIPU centralised counselling on CAT, CMAT, CET or CUET PG scores. The 10% management quota applies only to unaided affiliated institutes (<a href="https://www.ipu.ac.in/adm2026/adm2026br/br280126pgprg/ch12.pdf" target="_blank" rel="noopener">PG Brochure 2026-27, Chapter 12</a>). To see which colleges filled and which had seats left in 2025 and 2026, check the <a href="/ipu-mba-cutoff-2025.php">IPU MBA cutoff and vacancy</a> page.
-</p>
-
-<hr>
-
-<h2>Entrance Scores Accepted for IPU MBA (Code 101)</h2>
-
-<p>
-The PG Brochure 2026-27 (Section 1.1) accepts MBA entrance scores in this order of priority: CAT 2025, then CMAT 2026 for seats left vacant after CAT counselling, then GGSIPU CET 2026, then CUET PG. MAT is not in the brochure's accepted list for Programme Code 101. Management-quota applicants need one of these valid scores as well.
-</p>
-
-<hr>
-
-<h2>How to Apply for an MBA Management Quota Seat</h2>
-
-<ol>
-<li>Register on the official GGSIPU admission portal and keep your CAT, CMAT, CET or CUET PG score card ready.</li>
-<li>Shortlist affiliated colleges that run a management-quota window and ask each admission office for its dates, seat count and fee.</li>
-<li>Submit the college's management-quota form with your score card and academic documents.</li>
-<li>Pay only the registration fee the college is allowed to charge (the Admission Regulatory Committee cap is Rs. 2,500) and get a receipt.</li>
-<li>Complete document verification and admission formalities at the college.</li>
-</ol>
-
-<hr>
-
-<h2>How Many MBA Management Quota Seats Are There at IPU?</h2>
-
-<p>
-10% of the total seats in IPU affiliated MBA colleges are reserved as management quota under Section 12(1)(a) of the Delhi Professional Colleges Act, 2007 (Chapter 12 of the GGSIPU Brochure 2026-27). University Schools, including USMS, minority institutions and government institutions are excluded from this quota.
-</p>
-
-<hr>
-
-<h2>Is an Entrance Score Mandatory for MBA Management Quota?</h2>
-
-<p>
-Yes. A valid CAT, CMAT or GGSIPU CET score is mandatory (Important Instruction #21 and Chapter 12 Note 2 of the GGSIPU Brochure 2026-27). The college runs the management-quota counselling but cannot waive the entrance qualifier. Capitation fee is prohibited under the Delhi Professional Colleges Act, 2007.
-</p>
-
-<hr>
-
-<h2>MBA Fees at IPU</h2>
-
-<p>
-Tuition at USMS (the university school, which is outside the management quota) is Rs. 1,93,600 per year for 2026-27 (PG Brochure 2026-27, Chapter 14, Section 14.1(H)); university, exam and other charges are extra. Affiliated MBA colleges, where management-quota seats exist, charge fees regulated under the 6th SFRC Notification dated 14.07.2025, and a management-quota seat carries no separate capitation fee, so ask the college for its exact figure in writing. See the <a href="/mba-admission-ip-university.php">MBA admission guide</a> for the fee breakdown and the <a href="/top-mba-colleges-ipu.php">top MBA colleges under IPU</a> before you decide.
-</p>
-
-<hr>
-
-<h2>Need Help with MBA Admission?</h2>
-
-<ul>
-<li>College comparison</li>
-<li>Management quota availability</li>
-<li>Choice filling strategy</li>
-<li>Admission counselling support</li>
-</ul>
-
-<p>
-<b>Call Now:
-<a href="tel:+919899991342"><?php include("include/phone.php"); ?></a>
-</b>
-</p>
-  </div>
-
-</div>
-
-
-<!-- ===== CTA ===== -->
-
-<section class="counter-area pt-60 bg_cover" style="background-image:url(assets/images/counter-bg-2.jpg);">
-<div class="container text-center">
-<h3>MBA Admission Help:
-<a href="tel:+919899991342">+91-9899991342</a>
-</h3>
-</div>
-</section>
-
-
 <?php
-$related_pages = [
-    ['title' => 'IPU MBA Admission 2027', 'url' => '/mba-admission-ip-university.php', 'desc' => 'CAT/CMAT requirements, top MBA colleges & placement details'],
-    ['title' => 'IPU MBA Cutoff', 'url' => '/ipu-mba-cutoff-2025.php', 'desc' => 'Official 2025 MBA closing ranks and 2026 vacant seats, college by college'],
-    ['title' => 'IPU Helpline – Call 9899991342', 'url' => '/ipu-helpline-contact-number.php', 'desc' => 'Free admission guidance from our expert team. Mon-Sat 9AM-7PM'],
-    ['title' => 'IPU Cutoff Analysis 2025', 'url' => '/ipu-cutoff-analysis.php', 'desc' => 'Course-wise GGSIPU cutoff data for B.Tech, BBA, Law, MBA & more'],
-    ['title' => 'IPU Management Quota Hub', 'url' => '/IP-University-management-quota-admission-eligibility-criteria.php', 'desc' => 'Eligibility, fees, college list & process for management quota seats'],
-    ['title' => 'B.Tech Management Quota in IPU', 'url' => '/btech-management-quota-ipu.php', 'desc' => 'Direct B.Tech admission via management seats — colleges & eligibility'],
-    ['title' => 'BBA Management Quota in IPU', 'url' => '/bba-management-quota-ipu.php', 'desc' => 'Direct BBA admission process & top BBA management colleges'],
+require_once 'include/components/official-tables.php';
+$pf = [
+  'enquiry' => 'MBA',
+  'answer'  => 'Private MBA colleges in IP University (GGSIPU) may fill up to 10% of their seats through the management quota. MAIT and RDIAS have 18 such seats each, and GIBS, MERI and MSI have 12 each in the 2026-27 notice. You still need a CAT, CMAT, GGSIPU CET or CUET PG score. Tuition is the same as for counselling seats.',
+  'intro'   => '<p>For the rules that apply to every course, see <a href="/IP-University-management-quota-admission-eligibility-criteria.php">management quota admission in IP University</a>.</p>',
+  'sections' => [
+    ['seats', 'Seats', 'MBA management-quota seats by college', function () { ?>
+<p>Private unaided colleges may fill up to 10% of their seats this way. University Schools, government colleges and minority colleges have none. The numbers are from the GGSIPU seat notice for 2026-27.</p>
+<?php off_quota_course('mba'); }],
+    ['strip', 'Which management seats are open?', 'Tell us your course, score and budget, and we will tell you where to apply', 'Call about MBA management quota'],
+    ['eligibility', 'Eligibility', 'Who can apply for MBA management quota', '<ul>
+<li>A bachelor\'s degree with 50% marks.</li>
+<li>A valid score in the entrance test: CAT, CMAT, GGSIPU CET or CUET PG. The college cannot waive this.</li>
+<li>SC, ST, defence and PwD candidates get a 5% relaxation in marks. The brochure does not give it to OBC candidates.</li>
+</ul>'],
+    ['process', 'How to apply', 'How to apply, step by step', '<ol>
+<li>Register for GGSIPU counselling as well. A counselling seat is the same course at the same tuition, so try for it first.</li>
+<li>Watch for the college\'s management-quota notice, on its website and in the newspapers.</li>
+<li>Apply on the college\'s portal with your score card and marksheets. The registration fee is capped at Rs. 2,500.</li>
+<li>Check the merit list that the college publishes, and attend its counselling on the given date.</li>
+<li>Pay the fee, get a receipt and submit your documents. GGSIPU checks and confirms the admission.</li>
+</ol>
+<p>The 2027-28 brochure is not out yet, so these steps are from the 2026-27 one. We checked on 27 December 2026.</p>
+<p class="ipu-src">Source: Section 12(1)(a) of the Delhi Professional Colleges Act, 2007, and Chapter 12 of the GGSIPU admission brochure 2026-27.</p>'],
+    ['fees', 'Fees', 'MBA management quota fees', '<p>MBA tuition is Rs. 1,88,700 a year at MAIT, Rs. 1,85,200 at BPIT, GIBS, IITM and RDIAS, and Rs. 1,37,500 at MSI, MERI, DIAS and Tecnia. That is the 2025-26 government fee order, and it is the same for management and counselling seats. University charges of about Rs. 24,500 a year are extra, and the fee rises each year.</p>
+<p>Ask for the fee in writing before you pay, and take a receipt for every payment. If anyone asks for a donation or capitation fee, do not pay it: the law does not allow it.</p>'],
+    ['strip', 'Not sure if you need a management seat?', 'Tell us your rank first. Many students get a counselling seat they did not expect', 'Call about MBA admission'],
+  ],
+  'faqs' => [
+    ['question' => 'What is management quota in IPU MBA?', 'answer' => 'It is a share of seats, up to 10%, that a private affiliated college fills itself on a merit list, outside the regular GGSIPU counselling rounds. You must still meet the eligibility and hold an entrance score.'],
+    ['question' => 'Can I get MBA in IPU without an entrance test?', 'answer' => 'No. The brochure asks for a valid entrance score for management seats too: CAT, CMAT, GGSIPU CET or CUET PG.'],
+    ['question' => 'Is the MBA management quota fee higher?', 'answer' => 'No. Tuition is the same as for a counselling seat, because the government fee order covers both. Capitation fees are not allowed. The registration fee for the management process is capped at Rs. 2,500.'],
+    ['question' => 'Do IP University\'s own schools have management quota?', 'answer' => 'No. USMS has no management quota. All its MBA seats are filled through GGSIPU counselling. Its tuition is Rs. 1,93,600 a year for the 2026-27 batch.'],
+  ],
+  'end' => ['Need help with a MBA management seat?', 'Eligibility, open seats, dates and documents', 'Call about MBA management quota'],
+  'related' => [
+    ['title' => 'Management Quota in IPU', 'url' => '/IP-University-management-quota-admission-eligibility-criteria.php', 'desc' => 'Rules, seats and steps for every course'],
+    ['title' => 'IPU MBA Admission', 'url' => '/mba-admission-ip-university.php', 'desc' => 'Exams, fees, dates and colleges'],
+    ['title' => 'Top MBA Colleges in IPU', 'url' => '/top-mba-colleges-ipu.php', 'desc' => 'Compare the leading colleges'],
+    ['title' => 'IPU MBA Cutoff', 'url' => '/ipu-mba-cutoff-2025.php', 'desc' => 'Official closing ranks'],
+    ['title' => 'GIBS Rohini', 'url' => '/gibs-admission.php', 'desc' => 'MBA, BBA and law'],
+    ['title' => 'IPU Counselling', 'url' => '/ipu-counselling.php', 'desc' => 'Rounds, choice filling and documents'],
+  ],
 ];
-include 'include/components/related-pages.php';
 ?>
 
-<?php include_once("include/base-footer.php"); ?>
-
+<?php include 'include/templates/page-frame.php'; ?>
 
 <!-- ===== SCHEMA ===== -->
 
@@ -293,6 +103,8 @@ include 'include/components/related-pages.php';
 "mainEntityOfPage":{"@type":"WebPage","@id":"https://ipu.co.in/mba-management-quota-ipu.php"}
 }
 </script>
+
+<?php include_once("include/base-footer.php"); ?>
 
 
 </body>

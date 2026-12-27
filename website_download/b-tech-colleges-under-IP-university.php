@@ -43,55 +43,6 @@ include_once("include/form-handler.php");
   "mainEntityOfPage": {"@type":"WebPage","@id":"https://ipu.co.in/b-tech-colleges-under-IP-university.php"}
 }
 </script>
-<script type="application/ld+json">
-{
-  "@context": "https://schema.org",
-  "@type": "FAQPage",
-  "mainEntity": [
-    {
-      "@type": "Question",
-      "name": "Which is the best B.Tech college under IP University?",
-      "acceptedAnswer": {"@type":"Answer","text":"USICT, MAIT, MSIT and BPIT are among the top-ranked B.Tech colleges under GGSIPU. USICT being a university school has the most competitive cutoffs. Choice depends on your branch preference, budget and CRL rank."}
-    },
-    {
-      "@type": "Question",
-      "name": "What is the B.Tech fee in IP University colleges?",
-      "acceptedAnswer": {"@type":"Answer","text":"B.Tech annual fees in GGSIPU affiliated colleges ranges from approximately \u20b91.25 lakh to \u20b91.85 lakh per year depending on the college and branch."}
-    },
-    {
-      "@type": "Question",
-      "name": "How many seats are available in B.Tech under IP University?",
-      "acceptedAnswer": {"@type":"Answer","text":"Total B.Tech seats across all GGSIPU affiliated colleges is approximately 8,000+ across various branches and colleges."}
-    },
-    {
-      "@type": "Question",
-      "name": "What is the cutoff rank for B.Tech admission in IP University?",
-      "acceptedAnswer": {"@type":"Answer","text":"Cutoff ranks vary by college and branch. Top colleges like MAIT CSE close around CRL 1500-2000 while less competitive branches close much later. Call 9899991342 for your personalised cutoff analysis."}
-    },
-    {
-      "@type": "Question",
-      "name": "What is the counselling process for B.Tech in IP University?",
-      "acceptedAnswer": {"@type":"Answer","text":"GGSIPU conducts centralised counselling based on JEE Main scores. Students register online, participate in mock rounds, then actual choice filling and seat allotment. Our experts guide you through every step."}
-    },
-    {
-      "@type": "Question",
-      "name": "Can I get B.Tech admission without JEE in IP University?",
-      "acceptedAnswer": {"@type":"Answer","text":"No. GGSIPU B.Tech admission is based on JEE Main scores. There is no direct admission route without appearing in JEE Main."}
-    },
-    {
-      "@type": "Question",
-      "name": "Which branch is best for B.Tech in IP University colleges?",
-      "acceptedAnswer": {"@type":"Answer","text":"Computer Science (CSE) and IT branches have the highest demand and best placement records. ECE and Mechanical are also strong options depending on your career goals."}
-    },
-    {
-      "@type": "Question",
-      "name": "How do I get help with IP University B.Tech counselling?",
-      "acceptedAnswer": {"@type":"Answer","text":"Call 9899991342 for free expert guidance on college selection, choice filling strategy, fee structure and seat allotment under GGSIPU B.Tech counselling."}
-    }
-  ]
-}
-</script>
-
 <style>
 .breadcrumb-nav{background:#f8f9fa;padding:10px 0;border-bottom:1px solid #e9ecef;font-size:14px;}
 .breadcrumb-nav ol{margin:0;padding:0;list-style:none;display:flex;flex-wrap:wrap;gap:5px;}
@@ -132,6 +83,7 @@ table.fees-table td,table.cutoff-table td{padding:9px 12px;border-bottom:1px sol
 table.fees-table tr:nth-child(even),table.cutoff-table tr:nth-child(even){background:#f8f9fa;}
 table.fees-table tr:hover,table.cutoff-table tr:hover{background:#fff3e6;}
 </style>
+<?php include 'include/components/article-frame-css.php'; ?>
 </head>
 <body>
 <?php include_once("include/base-nav.php"); ?>
@@ -141,7 +93,7 @@ table.fees-table tr:hover,table.cutoff-table tr:hover{background:#fff3e6;}
 <div class="container">
 <ol>
 <li><a href="/">Home</a></li>
-<li><a href="/">Admissions</a></li>
+<li><a href="/IPU-B-Tech-admission-2026.php">B.Tech Admission</a></li>
 <li>B.Tech Colleges under IP University</li>
 </ol>
 </div>
@@ -151,247 +103,49 @@ table.fees-table tr:hover,table.cutoff-table tr:hover{background:#fff3e6;}
 <section style="background:linear-gradient(135deg,#1a1a2e 0%,#16213e 50%,#0f3460 100%);color:#fff;padding:48px 0 36px;text-align:center;">
 <div class="container">
 <h1 style="font-size:2rem;font-weight:800;margin-bottom:12px;color:#fff;">Best B.Tech Colleges under IP University (GGSIPU)</h1>
-<p style="font-size:1.1rem;opacity:0.9;max-width:680px;margin:0 auto 20px;">Complete 2026 Guide — Fees, Seats, NAAC Grades, Cutoffs &amp; Placements</p>
-<a href="tel:+919899991342" style="background:#e87722;color:#fff;padding:12px 30px;border-radius:6px;text-decoration:none;font-weight:700;font-size:16px;display:inline-block;">📞 Free Expert Help: 9899991342</a>
+<p style="color:#fff;font-size:1.1rem;opacity:0.9;max-width:680px;margin:0 auto 20px;">Seats, fees and the official 2026 cutoff, for 2027 admission</p>
+<a href="tel:+919899991342" style="background:#f59e0b;color:#0d1b6e;padding:14px 30px;border-radius:6px;text-decoration:none;font-weight:700;font-size:16px;display:inline-block;">Call about B.Tech: 9899991342</a>
 </div>
 </section>
-
-<!-- Main Content -->
-<section class="blog-wrapper" style="padding:40px 0;">
-<div class="container">
-<div class="row">
-
-<!-- Main Column -->
-<div class="col-lg-8">
-
-<p style="font-size:15px;line-height:1.8;color:#444;margin-bottom:20px;">
-Choosing the right B.Tech college under <strong>Guru Gobind Singh Indraprastha University (GGSIPU)</strong> is one of the most important decisions of your career. With 28+ affiliated engineering colleges offering B.Tech programmes in Delhi-NCR, navigating fees, seats, cutoffs and placements can be overwhelming. This expert guide gives you everything you need — from NAAC grades to branch-wise cutoffs — so you can make a confident, informed decision.
-</p>
-
-<h2 style="color:#1a1a2e;border-bottom:3px solid #e87722;padding-bottom:8px;margin-bottom:20px;">Top 7 B.Tech Colleges under IP University 2026</h2>
-
-<!-- College Cards -->
-<div class="college-card">
-<h3>1. University School of ICT (USICT)</h3>
-<div class="stats">
-<span class="stat-badge">📍 <strong>Dwarka Sector 16C, Delhi</strong></span>
-<span class="stat-badge">NAAC: <strong>A++</strong></span>
-<span class="stat-badge">Seats: <strong>360</strong></span>
-<span class="stat-badge">Fees: <strong>~₹1.25L/yr</strong></span>
-<span class="stat-badge">Placement: <strong>92%+</strong></span>
-</div>
-<p style="font-size:14px;color:#555;margin:8px 0;">USICT is the flagship engineering school of GGSIPU, offering highly competitive B.Tech programmes in Computer Science, IT, and ECE. It has the best academic environment and placement record among all IP University colleges.</p>
-<a href="usict-admission.php" class="learn-more">Learn More →</a>
-</div>
-
-<div class="college-card">
-<h3>2. Maharaja Agrasen Institute of Technology (MAIT)</h3>
-<div class="stats">
-<span class="stat-badge">📍 <strong>Rohini, Delhi</strong></span>
-<span class="stat-badge">NAAC: <strong>A</strong></span>
-<span class="stat-badge">Seats: <strong>540</strong></span>
-<span class="stat-badge">Fees: <strong>~₹1.65L/yr</strong></span>
-<span class="stat-badge">Placement: <strong>90%+</strong></span>
-</div>
-<p style="font-size:14px;color:#555;margin:8px 0;">MAIT is consistently ranked among the top IP University colleges. Strong placement record with companies like TCS, Wipro, Infosys, HCL and top startups. Excellent infrastructure and active student bodies. CSE and IT are the most sought-after branches here.</p>
-<a href="mait-admission.php" class="learn-more">Learn More →</a>
-</div>
-
-<div class="college-card">
-<h3>3. Maharaja Surajmal Institute of Technology (MSIT)</h3>
-<div class="stats">
-<span class="stat-badge">📍 <strong>Janakpuri, Delhi</strong></span>
-<span class="stat-badge">NAAC: <strong>A</strong></span>
-<span class="stat-badge">Seats: <strong>540</strong></span>
-<span class="stat-badge">Fees: <strong>~₹1.65L/yr</strong></span>
-<span class="stat-badge">Placement: <strong>88%+</strong></span>
-</div>
-<p style="font-size:14px;color:#555;margin:8px 0;">MSIT in West Delhi is famous for its strong academics and consistent placement performance. The college has a vibrant tech culture with annual fests, hackathons and inter-college competitions. CSE, IT and ECE are top-performing branches.</p>
-<a href="msit-admission.php" class="learn-more">Learn More →</a>
-</div>
-
-<div class="college-card">
-<h3>4. Bharati Vidyapeeth's College of Engineering (BVP)</h3>
-<div class="stats">
-<span class="stat-badge">📍 <strong>Paschim Vihar, Delhi</strong></span>
-<span class="stat-badge">NAAC: <strong>A</strong></span>
-<span class="stat-badge">Seats: <strong>480</strong></span>
-<span class="stat-badge">Fees: <strong>~₹1.60-1.66L (yr 1)</strong></span>
-<span class="stat-badge">Placement: <strong>85%+</strong></span>
-</div>
-<p style="font-size:14px;color:#555;margin:8px 0;">BVCOE offers strong engineering programmes backed by a well-equipped campus. The college is known for quality faculty and an active placement cell that consistently attracts leading IT and core engineering companies.</p>
-<a href="#" class="learn-more">Learn More →</a>
-</div>
-
-<div class="college-card">
-<h3>5. Bhagwan Parshuram Institute of Technology (BPIT)</h3>
-<div class="stats">
-<span class="stat-badge">📍 <strong>Rohini, Delhi</strong></span>
-<span class="stat-badge">NAAC: <strong>B++</strong></span>
-<span class="stat-badge">Seats: <strong>360</strong></span>
-<span class="stat-badge">Fees: <strong>~₹1.45L/yr</strong></span>
-<span class="stat-badge">Placement: <strong>82%+</strong></span>
-</div>
-<p style="font-size:14px;color:#555;margin:8px 0;">BPIT is a well-recognised name in the GGSIPU ecosystem with good infrastructure and a dedicated placement team. It is especially popular for Computer Science and Electronics &amp; Communication Engineering programmes.</p>
-<a href="BPIT.php" class="learn-more">Learn More →</a>
-</div>
-
-<div class="college-card">
-<h3>6. University School of Automation &amp; Robotics (USAR)</h3>
-<div class="stats">
-<span class="stat-badge">📍 <strong>Dwarka Sector 16C, Delhi</strong></span>
-<span class="stat-badge">NAAC: <strong>A++</strong></span>
-<span class="stat-badge">Seats: <strong>120</strong></span>
-<span class="stat-badge">Fees: <strong>~₹1.30L/yr</strong></span>
-<span class="stat-badge">Placement: <strong>85%+</strong></span>
-</div>
-<p style="font-size:14px;color:#555;margin:8px 0;">USAR offers specialised B.Tech programmes in Robotics and Automation under GGSIPU. Being a university school, it offers the advantage of direct university faculty, modern labs, and strong industry connections in emerging technology areas.</p>
-<a href="#" class="learn-more">Learn More →</a>
-</div>
-
-<div class="college-card">
-<h3>7. Vivekananda Institute of Professional Studies (VIPS)</h3>
-<div class="stats">
-<span class="stat-badge">📍 <strong>Pitampura, Delhi</strong></span>
-<span class="stat-badge">NAAC: <strong>A</strong></span>
-<span class="stat-badge">Seats: <strong>360</strong></span>
-<span class="stat-badge">Fees: <strong>~₹1.45L/yr</strong></span>
-<span class="stat-badge">Placement: <strong>80%+</strong></span>
-</div>
-<p style="font-size:14px;color:#555;margin:8px 0;">VIPS is a reputed IP University affiliated college in North Delhi offering B.Tech in CSE, IT and ECE. The college is known for its disciplined academic environment, experienced faculty and good placement assistance for students.</p>
-<a href="#" class="learn-more">Learn More →</a>
-</div>
-
-<!-- Mid-page Call CTA Strip -->
-<div class="call-strip">
-📞 Confused which college to choose? <a href="tel:+919899991342">Call 9899991342 — Free Expert Guidance</a>
-</div>
-
-<h2 style="color:#1a1a2e;border-bottom:3px solid #e87722;padding-bottom:8px;margin-bottom:20px;">B.Tech Fees in IP University Colleges 2026</h2>
-<p style="font-size:14px;color:#555;margin-bottom:12px;">Annual B.Tech fees across GGSIPU affiliated colleges (approximate, including tuition + development fees):</p>
-<table class="fees-table">
-<thead><tr><th>College</th><th>Annual Fees (Approx)</th><th>4-Year Total</th></tr></thead>
-<tbody>
-<tr><td>USICT</td><td>₹1,25,000</td><td>₹5,00,000</td></tr>
-<tr><td>MAIT</td><td>₹1,65,000</td><td>₹6,60,000</td></tr>
-<tr><td>MSIT</td><td>₹1,65,000</td><td>₹6,60,000</td></tr>
-<tr><td>BVP</td><td>₹1,55,000</td><td>₹6,20,000</td></tr>
-<tr><td>BPIT</td><td>₹1,45,000</td><td>₹5,80,000</td></tr>
-<tr><td>USAR</td><td>₹1,30,000</td><td>₹5,20,000</td></tr>
-<tr><td>VIPS</td><td>₹1,45,000</td><td>₹5,80,000</td></tr>
-</tbody>
-</table>
-<p style="font-size:13px;color:#888;font-style:italic;">* Fees are indicative. Confirm exact fees with the college at time of admission.</p>
-
-<h2 style="color:#1a1a2e;border-bottom:3px solid #e87722;padding-bottom:8px;margin-top:30px;margin-bottom:20px;">B.Tech IP University Cutoff Ranks 2025 (CRL)</h2>
-<p style="font-size:14px;color:#555;margin-bottom:12px;">Approximate closing CRL ranks for last round of counselling 2025 — General category:</p>
-<table class="cutoff-table">
-<thead><tr><th>College</th><th>CSE</th><th>IT</th><th>ECE</th><th>Mech</th></tr></thead>
-<tbody>
-<tr><td><strong>USICT</strong></td><td>___</td><td>___</td><td>___</td><td>N/A</td></tr>
-<tr><td><strong>MAIT</strong></td><td>___</td><td>___</td><td>___</td><td>___</td></tr>
-<tr><td><strong>MSIT</strong></td><td>___</td><td>___</td><td>___</td><td>___</td></tr>
-<tr><td><strong>BVP</strong></td><td>___</td><td>___</td><td>___</td><td>N/A</td></tr>
-<tr><td><strong>BPIT</strong></td><td>___</td><td>___</td><td>___</td><td>___</td></tr>
-<tr><td><strong>USAR</strong></td><td>___</td><td>N/A</td><td>N/A</td><td>N/A</td></tr>
-<tr><td><strong>VIPS</strong></td><td>___</td><td>___</td><td>___</td><td>N/A</td></tr>
-</tbody>
-</table>
-<p style="font-size:13px;color:#888;font-style:italic;margin-bottom:4px;">* SC/ST/OBC category cutoffs are significantly more relaxed. Call us for category-wise analysis.</p>
-<p style="font-size:13px;color:#888;font-style:italic;">* Cutoffs vary year to year. The above are indicative based on 2025 data.</p>
-
-<h2 style="color:#1a1a2e;border-bottom:3px solid #e87722;padding-bottom:8px;margin-top:30px;margin-bottom:20px;">How IP University B.Tech Counselling Works</h2>
-<p style="font-size:15px;line-height:1.8;color:#444;">GGSIPU conducts centralised counselling for B.Tech admissions based on <strong>JEE Main scores</strong>. The process involves online registration, document verification, mock rounds for practice, followed by actual choice-filling rounds and seat allotment. There are typically 3 rounds before spot rounds begin. Getting your choice order right is <strong>the single most important factor</strong> in securing your preferred college and branch. Our experts help you build a winning choice-filling strategy based on your rank and preferences.</p>
-<div class="call-strip" style="margin:20px 0;">
-🎯 Want a personalised cutoff analysis? <a href="tel:+919899991342">Call 9899991342 — Our Experts Will Help You</a>
-</div>
-
-<!-- FAQ Section -->
-<div class="faq-section">
-<h2>Frequently Asked Questions — B.Tech Colleges under IP University</h2>
-<div class="faq-item"><div class="faq-q">Which is the best B.Tech college under IP University?</div><div class="faq-a">MAIT, MSIT, BVCOE and BPIT are consistently among the top-ranked B.Tech colleges under GGSIPU. The best college for you depends on your CRL rank, preferred branch, budget and location preference. Our experts help you identify the best fit for your profile. Call 9899991342.</div></div>
-<div class="faq-item"><div class="faq-q">What is the B.Tech fee in IP University colleges?</div><div class="faq-a">Annual B.Tech fees in GGSIPU affiliated colleges ranges from approximately ₹1.30 lakh to ₹1.85 lakh per year depending on the college and branch. The 4-year total cost ranges from roughly ₹5.2 lakh to ₹7.4 lakh.</div></div>
-<div class="faq-item"><div class="faq-q">What is the cutoff rank for B.Tech in IP University?</div><div class="faq-a">Cutoff CRL ranks vary significantly by college and branch. CSE in MAIT closes around 2,000 while less competitive branches in newer colleges close much later. Call 9899991342 for your personalised cutoff analysis based on your JEE rank and category.</div></div>
-<div class="faq-item"><div class="faq-q">How many total seats are available for B.Tech in IP University?</div><div class="faq-a">GGSIPU has 8,000+ B.Tech seats across 28+ affiliated engineering colleges. The exact number varies each year as seats are adjusted based on AICTE approval and college-wise intake.</div></div>
-<div class="faq-item"><div class="faq-q">Which branch is best for B.Tech in IP University?</div><div class="faq-a">Computer Science Engineering (CSE) and Information Technology (IT) have the highest demand and best placement packages. ECE is strong for core engineering placements while Mechanical suits students targeting PSUs and manufacturing sector.</div></div>
-<div class="faq-item"><div class="faq-q">Can I get B.Tech admission without JEE in IP University?</div><div class="faq-a">No. GGSIPU mandates JEE Main scores for all B.Tech admissions. Direct admission without JEE Main is not available for the B.Tech programme.</div></div>
-<div class="faq-item"><div class="faq-q">How do I get expert help for IP University B.Tech counselling?</div><div class="faq-a">Call 9899991342 — our admission experts provide free guidance on college selection, choice-filling strategy, document preparation and seat allotment. You can also WhatsApp us for quick answers anytime.</div></div>
-<div class="faq-item"><div class="faq-q">Does IP University offer B.Tech in Data Science or AI?</div><div class="faq-a">Yes. Several GGSIPU affiliated colleges now offer B.Tech in AI &amp; ML, Data Science and allied emerging technology branches. Seats in these branches are limited and fill up quickly. Call us for availability in your preferred college.</div></div>
-</div>
-
-<!-- Bottom WhatsApp -->
-<div style="text-align:center;margin:30px 0 10px;padding:20px;background:#f0fdf4;border-radius:10px;border:1px solid #bbf7d0;">
-<p style="font-size:16px;font-weight:700;color:#1a1a2e;margin-bottom:10px;">Still have questions? Connect with our experts instantly:</p>
-<a href="tel:+919899991342" style="background:#e87722;color:#fff;padding:11px 24px;border-radius:6px;text-decoration:none;font-weight:700;font-size:15px;display:inline-block;margin:4px;">📞 Call 9899991342</a>
-<a href="https://wa.me/919899991342?text=Hi%2C+I+need+help+with+B.Tech+admission+in+IP+University" class="whatsapp-btn" target="_blank" rel="noopener">💬 WhatsApp Us</a>
-</div>
-
-</div><!-- end col-lg-8 -->
-
-<!-- Sidebar col-lg-4 -->
-<div class="col-lg-4">
-<div style="background:#fff;border:1px solid #e0e0e0;border-radius:10px;overflow:hidden;margin-bottom:25px;box-shadow:0 2px 10px rgba(0,0,0,0.08);">
-<div class="sidebar-expert-badge">🎓 EXPERTS AVAILABLE NOW<span>Free guidance for B.Tech admission 2026</span></div>
-<div style="padding:15px;">
-<a href="tel:+919899991342" class="sidebar-call-btn">📞 Call 9899991342</a>
-<a href="https://wa.me/919899991342?text=Hi%2C+I+need+help+with+B.Tech+admission+in+IP+University" class="sidebar-wa-btn" target="_blank" rel="noopener">💬 WhatsApp Now</a>
-<p style="font-size:12px;color:#888;text-align:center;margin:8px 0 0;">Mon–Sat 9AM–7PM | Free Guidance</p>
-</div>
-</div>
-
-<!-- Enquiry Form -->
-<div style="background:#fff;border:1px solid #e0e0e0;border-radius:10px;padding:20px;margin-bottom:25px;box-shadow:0 2px 10px rgba(0,0,0,0.08);">
-<h3 style="font-size:17px;color:#1a1a2e;margin-bottom:15px;text-align:center;">Enquire Now — Free Help</h3>
-<form method="POST" action="b-tech-colleges-under-IP-university.php#enquiry-form" class="enquiry-form" id="enquiry-form" novalidate>
-<?php $_SESSION['form_loaded_at'] = time(); ?>
-<div style="position:absolute;left:-9999px" aria-hidden="true"><input type="text" name="website" tabindex="-1" autocomplete="off"></div>
-<?php require_once __DIR__ . '/include/helpers/tracking.php'; ipu_tracking_inputs(); ?>
-<div style="margin-bottom:12px;"><input type="text" name="name" placeholder="Your Name *" required autocomplete="name" style="width:100%;padding:10px;border:1px solid #ddd;border-radius:5px;font-size:14px;box-sizing:border-box;"></div>
-<div style="margin-bottom:12px;"><input type="tel" name="phone" placeholder="Mobile Number *" required maxlength="20" inputmode="tel" autocomplete="tel" style="width:100%;padding:10px;border:1px solid #ddd;border-radius:5px;font-size:14px;box-sizing:border-box;"></div>
-<div style="margin-bottom:12px;"><input type="email" name="email" placeholder="Email Address" autocomplete="email" style="width:100%;padding:10px;border:1px solid #ddd;border-radius:5px;font-size:14px;box-sizing:border-box;"></div>
-<div style="margin-bottom:15px;"><select name="course" required style="width:100%;padding:10px;border:1px solid #ddd;border-radius:5px;font-size:14px;background:#fff;box-sizing:border-box;">
-<option value="">Select Course *</option>
-<option value="btech">B.Tech</option>
-<option value="bca">BCA</option>
-<option value="mba">MBA</option>
-<option value="pgdm">PGDM</option>
-<option value="mca">MCA</option>
-<option value="bba">BBA</option>
-</select></div>
-<?php $btech_form_error = ipu_page_form_error($form_error ?? null); if ($btech_form_error !== ''): ?><p role="alert" style="color:#c0392b;font-size:13px;margin:0 0 10px;text-align:center;"><?= htmlspecialchars($btech_form_error) ?></p><?php endif; ?>
-<button type="submit" name="submit" style="width:100%;background:#e87722;color:#fff;padding:12px;border:none;border-radius:6px;font-size:16px;font-weight:700;cursor:pointer;">Get Free Expert Help →</button>
-</form>
-</div>
-
-<!-- Popular Guides -->
-<div style="background:#f8f9fa;border:1px solid #e0e0e0;border-radius:10px;padding:20px;margin-bottom:25px;">
-<h3 style="font-size:16px;color:#1a1a2e;margin-bottom:14px;border-bottom:2px solid #e87722;padding-bottom:6px;">Popular Admission Guides</h3>
-<ul style="list-style:none;padding:0;margin:0;">
-<li style="padding:8px 0;border-bottom:1px solid #e9ecef;"><a href="mait-admission.php" style="color:#e87722;text-decoration:none;font-size:14px;">→ MAIT Delhi — Complete Guide</a></li>
-<li style="padding:8px 0;border-bottom:1px solid #e9ecef;"><a href="msit-admission.php" style="color:#e87722;text-decoration:none;font-size:14px;">→ MSIT Delhi — Complete Guide</a></li>
-<li style="padding:8px 0;border-bottom:1px solid #e9ecef;"><a href="BPIT.php" style="color:#e87722;text-decoration:none;font-size:14px;">→ BPIT Delhi — Complete Guide</a></li>
-<li style="padding:8px 0;border-bottom:1px solid #e9ecef;"><a href="bca-admission-ipu.php" style="color:#e87722;text-decoration:none;font-size:14px;">→ BCA Colleges under IP University</a></li>
-<li style="padding:8px 0;border-bottom:1px solid #e9ecef;"><a href="top-mba-colleges-ipu.php" style="color:#e87722;text-decoration:none;font-size:14px;">→ MBA Colleges under IP University</a></li>
-<li style="padding:8px 0;"><a href="blog.php" style="color:#e87722;text-decoration:none;font-size:14px;">→ IPU Admission Blog</a></li>
-</ul>
-</div>
-
-</div><!-- end col-lg-4 -->
-</div><!-- end row -->
-</div><!-- end container -->
-</section>
-
-<!-- WhatsApp Floating Button -->
-<a href="https://wa.me/919899991342?text=Hi%2C+I+need+help+with+B.Tech+admission+in+IP+University" class="wa-float" target="_blank" rel="noopener">💬 WhatsApp Us</a>
 
 <?php
-$related_pages = [
-    ['title' => 'IPU B.Tech Admission 2026', 'url' => '/IPU-B-Tech-admission-2026.php', 'desc' => 'JEE Main eligibility, top colleges, cutoffs & counselling process'],
-    ['title' => 'All IPU Colleges List 2026', 'url' => '/ipu-colleges-list.php', 'desc' => 'Complete list of 60+ IPU affiliated colleges in Delhi'],
-    ['title' => 'IPU Management Quota Admission', 'url' => '/IP-University-management-quota-admission-eligibility-criteria.php', 'desc' => 'Direct admission to B.Tech, BBA, Law & MBA at IPU colleges'],
+require_once 'include/components/official-tables.php';
+$pf = [
+  'enquiry' => 'B.Tech',
+  'answer'  => 'IP University (GGSIPU) has four University Schools and 17 affiliated colleges with B.Tech, about 11,800 seats in all. MAIT has the most seats among affiliated colleges, 1,440, then ADGIPS, BVCOE and VIPS-TC. Tuition is Rs. 1,23,600 to Rs. 1,53,500 a year at most affiliated colleges and Rs. 1,69,400 at the University Schools.',
+  'intro'   => '<p>This page lists every college. For a ranking by cutoff, see <a href="/top-btech-colleges-delhi.php">top B.Tech colleges in Delhi</a>.</p>',
+  'sections' => [
+    ['colleges', 'Colleges', 'All B.Tech colleges under IP University', function () { off_colleges('btech', 25); }],
+    ['strip', 'Which of these can you get?', 'Tell us your JEE Main rank and category, and we will check it against the 2026 list', 'Call about B.Tech colleges'],
+    ['cutoff', 'Cutoff', 'CSE cutoff 2026 by college', function () { off_cutoff_course('btech', 'JEE Main rank', 'Computer Science & Engineering (CSE)', 25); }],
+    ['process', 'Counselling', 'How B.Tech counselling works', '<ol>
+<li>Take JEE Main. Session 1 of 2027 is on 20, 21, 22, 23, 24 and 28 January, and Session 2 is in April.</li>
+<li>Register for GGSIPU counselling when it opens.</li>
+<li>Fill your choices, the college and branch you want most first.</li>
+<li>Follow the rounds, pay the seat fee on time and report with your documents.</li>
+<li>Seats left vacant after JEE Main go by CUET UG score.</li>
+</ol>'],
+  ],
+  'faqs' => [
+    ['question' => 'Which is the best B.Tech college under IP University?', 'answer' => 'By closing rank, USICT filled first for CSE in 2026. Among affiliated colleges, MAIT came first, then MSIT.'],
+    ['question' => 'What is the B.Tech fee in IP University colleges?', 'answer' => 'Tuition is Rs. 1,23,600 to Rs. 1,53,500 a year at affiliated colleges in the 2025-26 fee order, and Rs. 1,69,400 at the University Schools for the 2026-27 batch. University charges of about Rs. 24,500 a year are extra at affiliated colleges.'],
+    ['question' => 'What is the cutoff rank for B.Tech in IP University?', 'answer' => 'For CSE in round 3 of 2026, Delhi general: USICT 60,416, MAIT 97,331, MSIT 1,30,100, BVCOE 1,72,267 and BPIT 1,89,382.'],
+    ['question' => 'How many total seats are available for B.Tech in IP University?', 'answer' => 'About 11,800 in the 2026-27 seat notices.'],
+    ['question' => 'Can I get B.Tech admission without JEE in IP University?', 'answer' => 'Sometimes. Seats left vacant after the JEE Main list go by CUET UG score. You cannot get a seat with no entrance score at all.'],
+    ['question' => 'Does IP University offer B.Tech in Data Science or AI?', 'answer' => 'Yes. MAIT, GTBIT, HMR and VIPS-TC have AI or data science branches, and USAR, the university\'s East Delhi school, teaches AI, data science and robotics.'],
+  ],
+  'end' => ['Need help choosing a B.Tech college?', 'Rank check, branch choice, choice filling and management quota', 'Call about B.Tech'],
+  'related' => [
+    ['title' => 'IPU B.Tech Admission', 'url' => '/IPU-B-Tech-admission-2026.php', 'desc' => 'Eligibility, fees, cutoff and colleges'],
+    ['title' => 'IPU B.Tech Cutoff', 'url' => '/ipu-btech-cutoff-2025.php', 'desc' => 'Round-wise JEE Main ranks'],
+    ['title' => 'Top B.Tech Colleges in Delhi', 'url' => '/top-btech-colleges-delhi.php', 'desc' => 'The top ten by cutoff'],
+    ['title' => 'B.Tech Management Quota', 'url' => '/btech-management-quota-ipu.php', 'desc' => 'Seats college by college'],
+    ['title' => 'IPU Counselling', 'url' => '/ipu-counselling.php', 'desc' => 'Rounds, choice filling and documents'],
+  ],
 ];
-include 'include/components/related-pages.php';
 ?>
+
+<?php include 'include/templates/page-frame.php'; ?>
 
 <?php include_once("include/base-footer.php"); ?>
 </body>

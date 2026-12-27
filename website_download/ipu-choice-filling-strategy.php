@@ -15,6 +15,12 @@ include_once("include/form-handler.php");
 
 
 
+<script type="application/ld+json">
+{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[
+    {"@type":"ListItem","position":1,"name":"Home","item":"https://ipu.co.in/"},
+    {"@type":"ListItem","position":2,"name":"Choice Filling Strategy","item":"https://ipu.co.in/ipu-choice-filling-strategy.php"}
+]}
+</script>
 </head>
 
 <body>
@@ -39,7 +45,7 @@ include __DIR__ . '/include/components/page-hero.php';
 
   <div class="ipu-body__intro">
 <div style="border-left:4px solid #0d1b6e;background:#f5f7ff;padding:14px 16px;border-radius:6px;margin:0 0 22px;">
-<p style="margin:0;line-height:1.7;font-size:0.96rem;"><strong>Round 1 update (25 June 2026):</strong> The GGSIPU Round 1 seat allotment result for 2026-27 has been declared on <a href="https://ipu.admissions.nic.in" target="_blank" rel="noopener">ipu.admissions.nic.in</a>. If you have a seat, this is the moment to decide <strong>Freeze vs Float</strong> (explained below) and pay the fee within the stipulated window; if you missed Round 1 or want an upgrade, plan your choices for Round 2. See the full <a href="/ipu-counselling.php">IPU Counselling 2026 schedule</a> or call <a href="tel:+919899991342"><strong>9899991342</strong></a> for free choice-filling help.</p>
+<p style="margin:0;line-height:1.7;font-size:0.96rem;"><strong>For 2027 admission:</strong> GGSIPU has not announced the 2027 counselling dates yet. We checked on 27 December 2026. Last year the Round 1 result came out on 25 June. See the <a href="/ipu-counselling.php">IPU counselling guide</a>, or call <a href="tel:+919899991342"><strong>9899991342</strong></a> for help with your choice list.</p>
 </div>
 
 <h2>Why Choice Filling Strategy is Important in IPU Counselling</h2>
@@ -194,6 +200,17 @@ If you are confused regarding choice filling strategy, branch selection or colle
 </section>
 
 
+<section class="container" style="max-width:860px;margin:32px auto">
+<?php
+$faqs = [
+  ['question' => 'Is choice filling the same for all IPU courses?', 'answer' => 'The steps are the same. What changes is the rank that counts: JEE Main for B.Tech, GGSIPU CET for BBA, B.Com and BJMC, CLAT for law, and CAT first for MBA.'],
+  ['question' => 'Should I freeze or float in IPU counselling?', 'answer' => 'Freeze if you are happy with the seat. Float if you want to keep it and still try for a choice higher in your list.'],
+  ['question' => 'How many choices should I fill?', 'answer' => 'Fill as many as you would really accept. Put them in the order you want them, not in the order you expect to get them.'],
+];
+include 'include/components/faq-details.php';
+?>
+</section>
+
 <?php
 $related_pages = [
     ['title' => 'GGSIPU Counselling Process', 'url' => '/GGSIPU-counselling-for-B-Tech-admission.php', 'desc' => 'Step-by-step registration, choice filling & seat allotment guide'],
@@ -205,27 +222,6 @@ include 'include/components/related-pages.php';
 
 <?php include_once("include/base-footer.php"); ?>
 
-
-<!-- FAQ SCHEMA -->
-
-<script type="application/ld+json">
-{
-"@context":"https://schema.org",
-"@type":"FAQPage",
-"mainEntity":[
-{
-"@type":"Question",
-"name":"Is choice filling same for all IPU courses?",
-"acceptedAnswer":{"@type":"Answer","text":"Yes, the counselling structure is similar but strategy varies depending on course demand and cutoff trends."}
-},
-{
-"@type":"Question",
-"name":"Should I freeze or float in IPU counselling?",
-"acceptedAnswer":{"@type":"Answer","text":"Freeze when fully satisfied. Float if you want upgrade chances in next rounds."}
-}
-]
-}
-</script>
 
 </body>
 </html>

@@ -8,31 +8,13 @@
     <meta name="robots" content="index, follow">
     <link rel="canonical" href="https://ipu.co.in/ipu-btech-via-jee-main.php">
     <script type="application/ld+json">
-    {
-      "@context": "https://schema.org",
-        "@graph": [
-            {
-                  "@type": "FAQPage",
-                        "mainEntity": [
-                                    {"@type":"Question","name":"Can I get admission to IPU B.Tech with JEE Main?","acceptedAnswer":{"@type":"Answer","text":"Yes. JEE Main is the primary entrance exam for B.Tech admission in IP University (GGSIPU). Students must qualify JEE Main and participate in centralized counselling."}},
-                                            {"@type":"Question","name":"What is the minimum JEE Main score for IPU B.Tech?","acceptedAnswer":{"@type":"Answer","text":"There is no fixed minimum score, but admission is merit-based. Cutoffs vary by college and branch. Top colleges like MAIT and MSIT typically require higher percentiles."}},
-                                                    {"@type":"Question","name":"What is the IPU B.Tech JEE counselling process?","acceptedAnswer":{"@type":"Answer","text":"After JEE Main results, students register on GGSIPU admission portal, fill choices, participate in seat allotment rounds and report to the allotted college."}},
-                                                            {"@type":"Question","name":"Which is the best college for B.Tech under IPU via JEE Main?","acceptedAnswer":{"@type":"Answer","text":"Top colleges include MAIT Rohini, MSIT Janakpuri, BPIT Rohini, Bharati Vidyapeeth Engineering College and VIPS Pitampura."}}
-                                                                  ]
-                                                                      },
-                                                                          {
-                                                                                "@type": "BreadcrumbList",
-                                                                                      "itemListElement": [
-                                                                                                  {"@type":"ListItem","position":1,"name":"Home","item":"https://ipu.co.in/"},
-                                                                                                          {"@type":"ListItem","position":2,"name":"B.Tech Admission","item":"https://ipu.co.in/IPU-B-Tech-admission-2026.php"},
-                                                                                                                  {"@type":"ListItem","position":3,"name":"IPU B.Tech via JEE Main","item":"https://ipu.co.in/ipu-btech-via-jee-main.php"}
-                                                                                                                        ]
-                                                                                                                            }
-                                                                                                                              ]
-                                                                                                                              }
-                                                                                                                              </script>
-                                                                                                                              
-                                                                                                                              </head>
+{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[
+    {"@type":"ListItem","position":1,"name":"Home","item":"https://ipu.co.in/"},
+    {"@type":"ListItem","position":2,"name":"B.Tech Admission","item":"https://ipu.co.in/IPU-B-Tech-admission-2026.php"},
+    {"@type":"ListItem","position":3,"name":"B.Tech via JEE Main","item":"https://ipu.co.in/ipu-btech-via-jee-main.php"}
+]}
+</script>
+</head>
                                                                                                                               <body>
                                                                                                                                   <?php include_once("include/base-nav.php"); ?>
                                                                                                                                   
@@ -121,7 +103,19 @@
                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                 </div>
                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                 </section>
                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                 
-                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                <?php
+                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                <section class="container" style="max-width:860px;margin:32px auto">
+<?php
+$faqs = [
+  ['question' => 'Can I get IPU B.Tech with JEE Main?', 'answer' => 'Yes. JEE Main is the first route. Seats go by JEE Main rank through GGSIPU counselling.'],
+  ['question' => 'What JEE Main rank is needed for IPU B.Tech?', 'answer' => 'It depends on the college and branch. For CSE in round 3 of 2026, Delhi general, USICT closed at 60,416, MAIT at 97,331, MSIT at 1,30,100 and BPIT at 1,89,382.'],
+  ['question' => 'When is JEE Main 2027?', 'answer' => 'Session 1 is on 20, 21, 22, 23, 24 and 28 January 2027. Session 2 is in April 2027.'],
+  ['question' => 'What if I did not take JEE Main?', 'answer' => 'Take CUET UG. It is used for B.Tech seats left vacant after the JEE Main list.'],
+];
+include 'include/components/faq-details.php';
+?>
+</section>
+
+<?php
 $related_pages = [
     ['title' => 'IPU B.Tech Admission 2026', 'url' => '/IPU-B-Tech-admission-2026.php', 'desc' => 'JEE Main eligibility, top colleges, cutoffs & admission process'],
     ['title' => 'IPU Cutoff Analysis 2025', 'url' => '/ipu-cutoff-analysis.php', 'desc' => 'Course-wise GGSIPU cutoff data for B.Tech, BBA, Law, MBA & more'],

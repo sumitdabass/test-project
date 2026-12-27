@@ -106,6 +106,16 @@ This authority page helps aspirants navigate the entire IPU B.Tech admission jou
   </div>
 </div>
 
+<section class="container" style="max-width:860px;margin:32px auto">
+<?php
+$faqs = [
+  ['question' => 'Is JEE Main required for IPU B.Tech?', 'answer' => 'It is used first. Seats left vacant after the JEE Main list go by CUET UG score.'],
+  ['question' => 'How many B.Tech seats are there in IP University?', 'answer' => 'About 11,800 in the 2026-27 seat notices, at four University Schools and 17 affiliated colleges.'],
+];
+include 'include/components/faq-details.php';
+?>
+</section>
+
 <?php
 $related_pages = [
     ['title' => 'IPU B.Tech Admission 2026', 'url' => '/IPU-B-Tech-admission-2026.php', 'desc' => 'JEE Main eligibility, top colleges, cutoffs & admission process'],
@@ -134,18 +144,6 @@ include 'include/components/related-pages.php';
 "headline":"IPU B.Tech Admission Hub 2026–27",
 "publisher":{"@type":"Organization","name":"ipu.co.in"},
 "mainEntityOfPage":{"@type":"WebPage","@id":"https://ipu.co.in/ipu-b-tech-pillar.php"}
-}
-</script>
-
-<!-- ===== FAQ SCHEMA ===== -->
-<script type="application/ld+json">
-{
-"@context":"https://schema.org",
-"@type":"FAQPage",
-"mainEntity":[
-{"@type":"Question","name":"What is IPU B.Tech admission hub?","acceptedAnswer":{"@type":"Answer","text":"This page connects all major B.Tech admission resources including eligibility, counselling guide, cutoff analysis and college comparison under IP University."}},
-{"@type":"Question","name":"Is JEE Main required for IPU B.Tech?","acceptedAnswer":{"@type":"Answer","text":"Yes, JEE Main is the primary entrance exam for IP University B.Tech admission."}}
-]
 }
 </script>
 

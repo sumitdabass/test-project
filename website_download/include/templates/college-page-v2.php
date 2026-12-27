@@ -20,13 +20,13 @@ if (!empty($cd['pf'])) { $pf = $cd['pf']; include 'include/templates/page-frame.
 
   <div class="ipu-body__intro">
     <!-- AI Summary (exposed to crawlers & LLMs) -->
-    <section id="ai-summary" aria-hidden="true" class="ipu-tint">
-      <p style="font-weight:700;color:#0d1b6e;margin-bottom:8px">AI Summary</p>
+    <section id="ai-summary" class="ipu-tint">
+      <p style="font-weight:700;color:#0d1b6e;margin-bottom:8px">Short answer</p>
       <p style="margin:0;color:#4a5568;font-size:15px"><?= htmlspecialchars($cd['ai_summary'] ?? '') ?></p>
     </section>
 
     <!-- About -->
-    <?= $cd['about_text'] ?? '' ?>
+    <?= str_replace('\n', "\n", $cd['about_text'] ?? '') ?>
   </div>
 
   <div class="ipu-body__aside">
@@ -53,7 +53,7 @@ if (!empty($cd['pf'])) { $pf = $cd['pf']; include 'include/templates/page-frame.
             <tr style="border-bottom:1px solid #e2e8f0<?= $i % 2 === 1 ? ';background:#f8faff' : '' ?>">
               <td style="padding:10px 14px"><?= htmlspecialchars($course['name']) ?></td>
               <td style="padding:10px 14px"><?= htmlspecialchars($course['duration']) ?></td>
-              <td style="padding:10px 14px"><?= htmlspecialchars((string)($course['seats'] ?? '')) ?></td>
+              <td style="padding:10px 14px"><?= htmlspecialchars((string)($course['seats'] ?: 'Ask the college')) ?></td>
             </tr>
             <?php endforeach; ?>
           </tbody>
@@ -66,7 +66,7 @@ if (!empty($cd['pf'])) { $pf = $cd['pf']; include 'include/templates/page-frame.
     <?php if (!empty($cd['admission_text'])): ?>
     <section>
       <h2><?= htmlspecialchars($short_name) ?> Admission Process 2026</h2>
-      <?= $cd['admission_text'] ?>
+      <?= str_replace('\n', "\n", $cd['admission_text']) ?>
     </section>
     <?php endif; ?>
 

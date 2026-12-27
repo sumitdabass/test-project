@@ -16,6 +16,12 @@ include_once("include/form-handler.php");
 
 
 <link rel="canonical" href="https://ipu.co.in/ipu-cet-admit-card-exam-date-examination-schedule-and-admit-card.php" />
+<script type="application/ld+json">
+{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[
+    {"@type":"ListItem","position":1,"name":"Home","item":"https://ipu.co.in/"},
+    {"@type":"ListItem","position":2,"name":"IPU CET Admit Card","item":"https://ipu.co.in/ipu-cet-admit-card-exam-date-examination-schedule-and-admit-card.php"}
+]}
+</script>
 </head>
 
 <body>
