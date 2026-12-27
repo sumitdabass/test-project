@@ -44,15 +44,13 @@ include __DIR__ . '/include/components/page-hero.php';
 <div class="ipu-body">
 
   <div class="ipu-body__intro">
-<?php webp_img('assets/images/IPU-Law-Admission-2025.jpg', 'IPU Law Admission Guide', 'main-img', false, ['fetchpriority'=>'high','decoding'=>'async']); ?>
-
 <?php require_once __DIR__ . '/include/components/official-tables.php'; off_session_note('clat'); ?>
 <!-- AI Summary (sourced from GGSIPU UG Admission Brochure 2026-27) -->
 <section id="ai-summary" style="display:none">
 <p>Integrated 5-year law (BA-LLB and BBA-LLB) admission at Guru Gobind Singh Indraprastha University (GGSIPU / IP University) is offered for 2026-27 at the on-campus University School of Law &amp; Legal Studies (USL&amp;LS — BA-LLB 120 + BBA-LLB 60) and across 12+ affiliated colleges in Delhi NCR with a combined intake of approximately 2,400+ seats (1,500+ BA-LLB and 900+ BBA-LLB). The largest single-college intake is at VIPS-TC Pitampura (540 seats — BA-LLB 300 + BBA-LLB 240), followed by Fairfield Bijwasan (320) and Delhi Metropolitan Education Noida (300). USL&amp;LS also offers 3-year LLB (60 seats) and four 1-year LLM specialisations. Admission priority per UG Brochure 2026-27 Table 1.1 (Code 121) is <strong>1. CLAT UG 2026 (primary)</strong> / <strong>2. CUET# (vacant-seat fallback per Important Instruction #37)</strong>, followed by centralised online counselling at ipu.ac.in. USL&amp;LS tuition is Rs. 1,45,200/year (total Rs. 1,80,700/year); affiliated colleges charge Rs. 1,15,000-1,55,000/year tuition per the 6th SFRC Delhi Gazette Notification dated 14.07.2025. Eligibility: Class 12 with min 50% (45% reserved), max age 22 (24 reserved) per BCI rules. For free admission counselling call 9899991342.</p>
 </section>
 
-<h2>IPU Law Admission 2026 Overview</h2>
+<h2>IPU Law Admission 2027 Overview</h2>
 
 <p>
 Guru Gobind Singh Indraprastha University (GGSIPU) offers integrated law programmes like BA LL.B and BBA LL.B through affiliated institutes and university schools. Admission is primarily based on CLAT scores followed by centralized counselling.
@@ -367,7 +365,7 @@ include 'include/components/related-pages.php';
     {"@type":"HowToStep","position":1,"name":"Appear for CLAT 2026 or relevant entrance","text":"For BA-LLB/BBA-LLB (5-year integrated), appear for CLAT 2026. For 3-year LL.B., complete graduation. For LL.M., appear for CLAT PG."},
     {"@type":"HowToStep","position":2,"name":"Get entrance result","text":"Wait for CLAT result or IPU CET-Law result. Your rank determines GGSIPU counselling allotment."},
     {"@type":"HowToStep","position":3,"name":"Register for GGSIPU counselling","text":"Visit ipu.admissions.nic.in once counselling registration opens. Create candidate login with CLAT/graduation details."},
-    {"@type":"HowToStep","position":4,"name":"Pay counselling fee","text":"Pay GGSIPU counselling registration fee (Rs.1,500 general, Rs.750 reserved) online."},
+    {"@type":"HowToStep","position":4,"name":"Enrol for counselling","text":"Enrol for GGSIPU online counselling on the admission portal. The 2026-27 brochure charges no participation fee for the online rounds."},
     {"@type":"HowToStep","position":5,"name":"Fill college and programme choices","text":"Add preferred law colleges and programmes in priority order. Lock choices before deadline."},
     {"@type":"HowToStep","position":6,"name":"Accept Round 1 allotment","text":"Round 1 allotment published 5-7 days after registration closes. Accept the seat and report to the allotted college with documents and tuition fee within the reporting window."}
   ]

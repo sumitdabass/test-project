@@ -44,8 +44,6 @@ include __DIR__ . '/include/components/page-hero.php';
 <div class="ipu-body">
 
   <div class="ipu-body__intro">
-<?php webp_img('assets/images/ipu-cet-2025-exam-dates-and-admit-card.jpg', 'IPU CET Exam Guide', 'main-img', false, ['fetchpriority'=>'high','decoding'=>'async']); ?>
-
 <!-- ================= WHAT IS CET ================= -->
 
 <?php require_once __DIR__ . '/include/components/official-tables.php'; off_session_note('cet'); ?>

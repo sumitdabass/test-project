@@ -23,11 +23,11 @@
   "@context": "https://schema.org",
   "@type": "Article",
   "headline": "IPU Counselling 2027: Registration, Fees, Rounds & Process",
-  "description": "Complete guide to GGSIPU Counselling 2026 including registration dates, last date, counselling fees, choice filling and seat allotment for all courses.",
+  "description": "Guide to GGSIPU counselling for 2027 admission, with the 2026 dates, counselling fees, choice filling and seat allotment for all courses.",
   "author": {"@type": "Organization", "name": "IPU Admission Guide"},
   "publisher": {"@type": "Organization", "name": "IPU Admission Guide", "url": "https://ipu.co.in"},
   "datePublished": "2026-04-07",
-  "dateModified": "2026-06-26"
+  "dateModified": "2026-12-27"
 }
 </script>
 <script type="application/ld+json">
@@ -62,7 +62,7 @@ $breadcrumbs = $hero_breadcrumbs;
 include 'include/components/breadcrumb-schema.php';   // hero-banner.php used to emit this; the guard skips it if already emitted
 $hero_show_form = false;
 $hero_show_enquire = true;
-$last_updated = '2026-06-26';
+$last_updated = '2026-12-27';
 include __DIR__ . '/include/components/page-hero.php';
 ?>
 
@@ -73,18 +73,18 @@ include __DIR__ . '/include/components/page-hero.php';
 <?php require_once __DIR__ . '/include/components/official-tables.php'; off_session_note(''); ?>
   <!-- AI Summary (visually hidden, indexed by AI/search) -->
   <section id="ai-summary" aria-label="AI Summary" style="position:absolute;width:1px;height:1px;padding:0;margin:-1px;overflow:hidden;clip:rect(0,0,0,0);white-space:nowrap;border:0">
-    <p><strong>AI Summary:</strong> IPU Counselling 2026 is the centralized admission process at Guru Gobind Singh Indraprastha University (GGSIPU) Delhi. Centralized online counselling enrolment opened on 8 June 2026 (Notification 26/2026), Round 1 choice filling ran from 10 June 2026 (Notification 34/2026, later extended), and the GGSIPU Round 1 seat allotment result was declared on 25 June 2026 on ipu.ac.in / ipu.admissions.nic.in. Counselling is conducted in multiple rounds for B.Tech, BBA, BCA, Law (BA LLB / BBA LLB / LLB / LLM), BJMC, B.Com, MBA, MCA and other programmes. The counselling fee is Rs. 1,500 for General/OBC and Rs. 750 for SC/ST. The process includes online registration, fee payment, choice filling, seat allotment, document verification and reporting to the allotted college. For free expert help on choice filling and seat predictions, call 9899991342.</p>
+    <p><strong>AI Summary:</strong> IPU (GGSIPU) counselling for 2027-28 has not started and its dates are not out yet. In 2026, enrolment opened on 8 June, Round 1 choice filling began on 10 June and the Round 1 result came on 25 June. There are three online rounds, the last one with sliding, then spot rounds if seats stay vacant. The 2026-27 brochure charges no participation fee for the online rounds, and Rs. 500 for each spot round. After allotment you pay a part academic fee of Rs. 96,000 or Rs. 60,000, depending on the course. For free help, call 9899991342.</p>
   </section>
 
-  <h2>IPU Counselling 2026 – Complete Schedule, Registration & Process</h2>
+  <h2>IPU Counselling 2027: What We Know So Far</h2>
 
-  <p>IPU Counselling 2026 is the official, centralized admission process conducted by <strong>Guru Gobind Singh Indraprastha University (GGSIPU)</strong>, Delhi for admission to all undergraduate, postgraduate and doctoral programmes at the University Schools of Studies (USS) and 100+ affiliated colleges. If you have appeared for JEE Main, CUET, IPU CET, CLAT, NEET or any other qualifying exam and want a seat at GGSIPU, you must register and participate in the IPU counselling rounds.</p>
+  <p>IPU Counselling is the official, centralized admission process conducted by <strong>Guru Gobind Singh Indraprastha University (GGSIPU)</strong>, Delhi for admission to all undergraduate, postgraduate and doctoral programmes at the University Schools of Studies (USS) and 100+ affiliated colleges. If you have appeared for JEE Main, CUET, IPU CET, CLAT, NEET or any other qualifying exam and want a seat at GGSIPU, you must register and participate in the IPU counselling rounds.</p>
 
   <p>For free expert help on registration, choice filling strategy and seat predictions, call our IPU admission helpline at <a href="tel:+919899991342"><strong>9899991342</strong></a>.</p>
 
   <div style="background:#fff8e6;border:1px solid #f7b731;border-left:5px solid #f7b731;border-radius:8px;padding:16px 18px;margin:18px 0;">
-    <p style="margin:0 0 6px;font-weight:700;color:#0d1b6e;font-size:1.02rem;">&#128226; Counselling Update &mdash; 3 June 2026</p>
-    <p style="margin:0;line-height:1.7;font-size:0.96rem;"><strong>Round 1 update:</strong> Enrolment for <strong>Centralized Online Counselling 2026-27</strong> opened on <strong>8 June 2026</strong> (Notification 26/2026), Round 1 choice filling and document upload began <strong>10 June 2026</strong> (Notification 34/2026, later extended), and the <strong>Round 1 seat allotment result was declared on 25 June 2026</strong>. If you have been allotted a seat, pay the fee and choose Freeze / Float within the stipulated window; if not, wait for Round 2. <strong>MBA (101) and MCA (105)</strong> schedules are announced separately. Confirm dates on <a href="https://ipu.admissions.nic.in" target="_blank" rel="noopener">ipu.admissions.nic.in</a> or call <a href="tel:+919899991342"><strong>9899991342</strong></a>.</p>
+    <p style="margin:0 0 6px;font-weight:700;color:#0d1b6e;font-size:1.02rem;">Counselling 2027 update: dates are not out yet</p>
+    <p style="margin:0;line-height:1.7;font-size:0.96rem;">IPU counselling for 2026-27 is over. The next one is for 2027-28 admission, and GGSIPU has not announced its dates. Last season, enrolment opened on <strong>8 June 2026</strong> and the Round 1 result came on <strong>25 June 2026</strong>, so use that as a guide only. For now, get ready for your entrance test and collect your documents. Check dates on <a href="https://ipu.admissions.nic.in" target="_blank" rel="noopener">ipu.admissions.nic.in</a> or call <a href="tel:+919899991342"><strong>9899991342</strong></a>.</p>
   </div>
 
   
@@ -97,10 +97,10 @@ include __DIR__ . '/include/components/page-hero.php';
   <div class="ipu-body__rest">
 <?php $cta_card = true; include 'include/components/cta-strip.php'; ?>
 <h2>What is IPU Counselling?</h2>
-  <p>IPU Counselling (also called <strong>GGSIPU Online Counselling</strong>) is a multi-round, online admission process. After your qualifying entrance exam result is declared, you need to register on the official IPU admission portal, pay the counselling fee, fill in your college and course preferences (choice filling), and wait for seat allotment based on your rank, category and Delhi/Outside-Delhi region. Once a seat is allotted, you must pay the fee and report to the college for document verification.</p>
+  <p>IPU Counselling (also called <strong>GGSIPU Online Counselling</strong>) is a multi-round, online admission process. After your qualifying entrance exam result is declared, you need to register on the official IPU admission portal, fill in your college and course preferences (choice filling), and wait for seat allotment based on your rank, category and Delhi/Outside-Delhi region. Once a seat is allotted, you must pay the fee and report to the college for document verification.</p>
 
-  <h2>IPU Counselling 2026 Important Dates &amp; Round 1 Schedule</h2>
-  <p>The GGSIPU Round 1 schedule below is based on official University notifications on <a href="https://ipu.admissions.nic.in" target="_blank" rel="noopener">ipu.admissions.nic.in</a>. Round 2/3 and Spot round dates are yet to be notified and will be added once announced. For real-time alerts, save our number <a href="tel:+919899991342">9899991342</a> on WhatsApp.</p>
+  <h2>IPU Counselling Dates: What Happened in 2026</h2>
+  <p>These are last season's dates, from official University notifications on <a href="https://ipu.admissions.nic.in" target="_blank" rel="noopener">ipu.admissions.nic.in</a>. The 2027 dates will be added here when GGSIPU announces them. To be told when they are out, call <a href="tel:+919899991342">9899991342</a>.</p>
 
   <table style="width:100%;border-collapse:collapse;margin:16px 0">
     <thead>
@@ -113,37 +113,37 @@ include __DIR__ . '/include/components/page-hero.php';
       <tr style="border-bottom:1px solid #e2e8f0"><td style="padding:10px 14px">Online Counselling Enrolment Opens</td><td style="padding:10px 14px"><strong>8 June 2026</strong> (Notification 26/2026)</td></tr>
       <tr style="border-bottom:1px solid #e2e8f0;background:#f8faff"><td style="padding:10px 14px">Round 1 Choice Filling &amp; Document Upload</td><td style="padding:10px 14px"><strong>From 10 June 2026</strong> (Notification 34/2026); window later extended</td></tr>
       <tr style="border-bottom:1px solid #e2e8f0"><td style="padding:10px 14px">Round 1 Seat Allotment Result</td><td style="padding:10px 14px"><strong>Declared 25 June 2026</strong></td></tr>
-      <tr style="border-bottom:1px solid #e2e8f0;background:#f8faff"><td style="padding:10px 14px">Round 1 Fee Payment, Freeze / Float &amp; Reporting</td><td style="padding:10px 14px">As per your allotment letter — check portal</td></tr>
-      <tr style="border-bottom:1px solid #e2e8f0"><td style="padding:10px 14px">Round 2 &amp; 3 Seat Allotment</td><td style="padding:10px 14px">To be notified</td></tr>
-      <tr style="border-bottom:1px solid #e2e8f0;background:#f8faff"><td style="padding:10px 14px">Spot / Physical Counselling Round</td><td style="padding:10px 14px">To be notified</td></tr>
-      <tr style="border-bottom:1px solid #e2e8f0"><td style="padding:10px 14px">MBA (101) &amp; MCA (105) Schedule</td><td style="padding:10px 14px">To be announced separately</td></tr>
+      <tr style="border-bottom:1px solid #e2e8f0;background:#f8faff"><td style="padding:10px 14px">Round 1 Fee Payment, Freeze / Float &amp; Reporting</td><td style="padding:10px 14px">Within the dates given on the portal</td></tr>
+      <tr style="border-bottom:1px solid #e2e8f0"><td style="padding:10px 14px">Round 2 &amp; 3 Seat Allotment</td><td style="padding:10px 14px">Completed. See the <a href="/ipu-cutoff-analysis.php">2026 closing ranks</a></td></tr>
+      <tr style="border-bottom:1px solid #e2e8f0;background:#f8faff"><td style="padding:10px 14px">Spot Round (online, for vacant seats)</td><td style="padding:10px 14px">Held after Round 3, course by course</td></tr>
+      <tr style="border-bottom:1px solid #e2e8f0"><td style="padding:10px 14px">MBA (101) &amp; MCA (105) Schedule</td><td style="padding:10px 14px">Separate schedule. See <a href="/ipu-mba-counselling-rounds-explained.php">MBA counselling rounds</a></td></tr>
     </tbody>
   </table>
 
-  <h2>IPU Counselling 2026 Registration – Step-by-Step Process</h2>
-  <p>Follow this 8-step process to register for GGSIPU counselling 2026 online. If you get stuck at any step, call <a href="tel:+919899991342">9899991342</a> for free assistance.</p>
+  <h2>IPU Counselling Registration: Step by Step</h2>
+  <p>These steps are from the 2026-27 process. If you get stuck at any step, call <a href="tel:+919899991342">9899991342</a> for free assistance.</p>
 
   <ol>
-    <li><strong>Visit the official portal:</strong> Go to <a href="https://ipu.ac.in" target="_blank" rel="noopener">ipu.ac.in</a> or <a href="https://ipu.admissions.nic.in" target="_blank" rel="noopener">ipu.admissions.nic.in</a> and click on the "Admissions 2026-27" link.</li>
+    <li><strong>Visit the official portal:</strong> Go to <a href="https://ipu.ac.in" target="_blank" rel="noopener">ipu.ac.in</a> or <a href="https://ipu.admissions.nic.in" target="_blank" rel="noopener">ipu.admissions.nic.in</a> and open the admissions link for your session.</li>
     <li><strong>New Registration:</strong> Enter your name, mobile number, email ID, date of birth and create a strong password. Save your registration number safely.</li>
     <li><strong>Fill Personal & Academic Details:</strong> Enter your category (Gen/OBC/SC/ST/EWS), region (Delhi / Outside Delhi), parent details, 10th/12th marks, and entrance exam score (JEE Main / CUET / IPU CET / CLAT etc.).</li>
     <li><strong>Upload Documents:</strong> Photograph, signature, 10th/12th marksheets, category certificate, JEE/CUET scorecard, region certificate, Aadhaar card.</li>
-    <li><strong>Pay Counselling Fee:</strong> Pay Rs. 1,500 (Gen/OBC) or Rs. 750 (SC/ST) online via UPI, debit/credit card or net banking. This fee is non-refundable but is adjusted against the first-year tuition fee on admission.</li>
+    <li><strong>Enrol for counselling:</strong> Enrolment is compulsory. The 2026-27 brochure charges no participation fee for the online rounds.</li>
     <li><strong>Choice Filling:</strong> Once choice filling opens, log in and fill your preferred colleges and branches in priority order. You can add unlimited choices — the more you add, the higher your chances.</li>
     <li><strong>Seat Allotment:</strong> Wait for the round-wise allotment result. If you get a seat, decide whether to "Freeze", "Float", or "Withdraw".</li>
-    <li><strong>Reporting & Admission:</strong> Pay part-academic fee and report to the allotted college with original documents within the stipulated date.</li>
+    <li><strong>Reporting & Admission:</strong> Pay the part academic fee (Rs. 96,000 or Rs. 60,000 in 2026-27, depending on the course) and report to the allotted college with original documents within the stipulated date.</li>
   </ol>
 
-  <h2>IPU Counselling Fees 2026</h2>
-  <p>The IPU counselling registration fee is one of the lowest among Indian state universities. The fee structure (tentative for 2026, based on 2025 rates) is:</p>
+  <h2>IPU Counselling Fees</h2>
+  <p>These are the 2026-27 rules. The 2027-28 brochure may change them.</p>
   <ul>
-    <li><strong>General / OBC / EWS:</strong> Rs. 1,500</li>
-    <li><strong>SC / ST / PwD:</strong> Rs. 750</li>
-    <li><strong>NRI / Foreign Nationals:</strong> USD 50 (for international applicants)</li>
+    <li><strong>Online rounds (1 to 3):</strong> no participation fee. You only enrol on the portal.</li>
+    <li><strong>Spot rounds:</strong> Rs. 500 for each round, non-refundable.</li>
+    <li><strong>After you get a seat:</strong> a part academic fee of Rs. 96,000 or Rs. 60,000, depending on the course. If you do not pay it, you lose the seat and cannot join later online rounds.</li>
   </ul>
-  <p>This counselling fee is a one-time payment and covers participation in all rounds (Round 1, 2, 3 and Spot). It is adjusted against the first-year tuition fee once you are admitted. For doubts on payment failures or refunds, call <a href="tel:+919899991342">9899991342</a>.</p>
+  <p>Source: <a href="https://www.ipu.ac.in/adm2026/adm2026br/br280126ugprg/ch10.pdf" target="_blank" rel="noopener">GGSIPU UG Brochure 2026-27, Chapter 10</a>. An application or entrance-test form can have its own fee, shown on the portal. For payment problems, call <a href="tel:+919899991342">9899991342</a>.</p>
 
-  <h2>Required Documents for IPU Counselling 2026</h2>
+  <h2>Required Documents for IPU Counselling</h2>
   <p>Keep these 12 documents ready (in PDF/JPEG, max 200 KB each) before starting registration:</p>
   <ol>
     <li>Class 10 marksheet & passing certificate</li>
@@ -160,13 +160,13 @@ include __DIR__ . '/include/components/page-hero.php';
     <li>Disability certificate (for PwD candidates)</li>
   </ol>
 
-  <h2>Course-wise IPU Counselling Schedule 2026</h2>
+  <h2>Course-wise IPU Counselling</h2>
 
   <h3>B.Tech Counselling (JEE Main based)</h3>
-  <p>B.Tech counselling for IPU 2026 is based on JEE Main 2026 percentile/rank. Centralized online enrolment opened on 8 June 2026 (Notification 26/2026), Round 1 choice filling ran from 10 June 2026 (Notification 34/2026), and the Round 1 seat allotment result was declared on 25 June 2026. Top colleges include USICT Dwarka, MAIT Rohini, MSIT Janakpuri, BPIT, GTBIT, BVP, ADGITM, NDIM. Read our <a href="/IPU-B-Tech-admission-2026.php">B.Tech Admission Guide</a> and <a href="/ipu-btech-cutoff-2025.php">B.Tech Cutoff Analysis</a> for branch-wise rank requirements.</p>
+  <p>B.Tech seats go by JEE Main rank first, then CUET for seats left vacant. For 2027 admission, use your JEE Main 2027 rank. Top colleges include USICT Dwarka, MAIT Rohini, MSIT Janakpuri, BPIT, GTBIT, BVP and ADGITM. Read our <a href="/IPU-B-Tech-admission-2026.php">B.Tech Admission Guide</a> and <a href="/ipu-btech-cutoff-analysis.php">B.Tech Cutoff Analysis</a> for branch-wise rank requirements.</p>
 
   <h3>BBA Counselling (GGSIPU CET, then CUET)</h3>
-  <p>BBA seats go by GGSIPU CET rank first; CUET UG is used only for seats left vacant. Centralized online enrolment opened on 8 June 2026 (Notification 26/2026) and the Round 1 seat allotment result was declared on 25 June 2026. Top BBA colleges: VIPS Pitampura, MAIMS Rohini, JIMS Vasant Kunj, TIPS Dwarka, FAIRFIELD Kapashera. See our <a href="/comprehensive-guide-to-bba-colleges-under-ip-university-top-10-institutions.php">BBA Admission Guide</a>.</p>
+  <p>BBA seats go by GGSIPU CET rank first; CUET UG is used only for seats left vacant. Top BBA colleges: VIPS Pitampura, MAIMS Rohini, JIMS Vasant Kunj, TIPS Dwarka, FAIRFIELD Kapashera. See our <a href="/comprehensive-guide-to-bba-colleges-under-ip-university-top-10-institutions.php">BBA Admission Guide</a>.</p>
 
   <h3>Law Counselling (CLAT / IPU CET based)</h3>
   <p>BA LLB, BBA LLB and 3-Year LLB counselling at IPU is based on CLAT-UG / IPU CET scores. The flagship USLLS (University School of Law and Legal Studies) admits 240 students yearly. See our <a href="/IPU-Law-Admission.php">Law Admission Guide</a>.</p>
@@ -175,21 +175,21 @@ include __DIR__ . '/include/components/page-hero.php';
   <p>BJMC, B.Com (H), BA Economics, BA English and BCA admissions also use the GGSIPU CET first, then CUET UG for vacant seats. IPU counselling registration is the same portal — only the qualifying exam differs. Check eligibility and cutoffs in our course-wise guides.</p>
 
   <h3>MBA, MCA, M.Tech, LLM Counselling (PG)</h3>
-  <p>PG counselling for MBA (USMS) is via CAT/MAT/CMAT, MCA via NIMCET/CUET-PG, M.Tech via GATE, LLM via CUET-PG / IPU CET PG. Per Notification 26/2026, the counselling schedule for MBA (code 101) and MCA (code 105) will be announced separately, while LL.M. (112) is part of the enrolment beginning tentatively 8 June 2026.</p>
+  <p>MBA seats go by CAT, CMAT, GGSIPU CET and CUET PG. MCA uses NIMCET, then CET, then CUET PG. M.Tech uses GATE and LLM uses CLAT PG. MBA and MCA had their own counselling schedule in 2026.</p>
 
   <h2>IPU Counselling Rounds Explained</h2>
   <ul>
-    <li><strong>Round 1:</strong> First seat allotment based on choice filling. You can Freeze, Float, or Withdraw your seat.</li>
-    <li><strong>Round 2:</strong> Vacant seats from Round 1 are re-allotted to candidates who chose "Float" or new candidates with lower ranks.</li>
-    <li><strong>Round 3 / Sliding Round:</strong> Internal sliding to upgrade seats based on remaining vacancies. Existing students can get a better branch/college without losing their current seat.</li>
-    <li><strong>Spot / Physical Round:</strong> The last chance for unfilled seats. Conducted offline at the campus. Open to candidates who registered earlier but didn't get a seat.</li>
+    <li><strong>Round 1:</strong> First seat allotment, from the choices you filled. Freeze the seat if you want to stop, float if you want a better one, or withdraw.</li>
+    <li><strong>Round 2:</strong> Vacant seats are allotted again. If you floated and get nothing better, you keep your seat.</li>
+    <li><strong>Round 3 with sliding:</strong> The last online round. Students who paid and did not freeze can move up to a higher choice.</li>
+    <li><strong>Spot rounds:</strong> Held online if seats are still vacant. Each round costs Rs. 500.</li>
   </ul>
 
-  <h2>Important IPU Counselling 2026 Links</h2>
+  <h2>Important IPU Counselling Links</h2>
   <ul>
     <li>Official IPU website: <a href="https://ipu.ac.in" target="_blank" rel="noopener">ipu.ac.in</a></li>
     <li>IPU Admissions portal: <a href="https://ipu.admissions.nic.in" target="_blank" rel="noopener">ipu.admissions.nic.in</a></li>
-    <li>GGSIPU Admission Brochure 2026-27 (PDF — released April 2026)</li>
+    <li><a href="https://www.ipu.ac.in/adm2026/adm2026br/br280126ugprg/ch10.pdf" target="_blank" rel="noopener">GGSIPU UG Brochure 2026-27, Chapter 10</a> (counselling rules)</li>
     <li>IPU Result Portal: <a href="https://ipuresults.nic.in" target="_blank" rel="noopener">ipuresults.nic.in</a></li>
   </ul>
 
@@ -199,21 +199,21 @@ include __DIR__ . '/include/components/page-hero.php';
 </div>
 
 <!-- CTA Strip -->
-<?php $cta_heading = "Need Help with IPU Counselling 2026?"; $cta_subtext = "Talk to our admission expert for free choice filling strategy and seat predictions"; include 'include/components/cta-strip.php'; ?>
+<?php $cta_heading = "Need Help with IPU Counselling 2027?"; $cta_subtext = "Talk to our admission expert for free choice filling strategy and seat predictions"; include 'include/components/cta-strip.php'; ?>
 
 <!-- FAQ Section -->
 <?php
 $faqs = [
-  ['question' => 'When did IPU Counselling 2026 start and what is the latest update?', 'answer' => 'Enrolment for IPU centralized online counselling 2026-27 opened on 8 June 2026 (Notification 26/2026), Round 1 choice filling began on 10 June 2026 (Notification 34/2026, later extended), and the Round 1 seat allotment result was declared on 25 June 2026. Round 2 dates are yet to be notified. Save 9899991342 on WhatsApp for real-time alerts.'],
-  ['question' => 'How do I register for GGSIPU Counselling 2026?', 'answer' => 'Visit ipu.ac.in or ipu.admissions.nic.in, click "Admissions 2026-27", create a new account with your mobile/email, fill personal and academic details, upload documents, and pay the counselling fee online. The full step-by-step process is in our guide above. For free help, call 9899991342.'],
-  ['question' => 'What is the IPU counselling fee 2026?', 'answer' => 'The IPU counselling registration fee for 2026 is Rs. 1,500 for General/OBC/EWS candidates and Rs. 750 for SC/ST/PwD candidates. NRI candidates pay USD 50. This fee is one-time and is adjusted against your first-year tuition on admission.'],
-  ['question' => 'What is the last date for IPU counselling 2026?', 'answer' => 'Round 1 enrolment and choice filling closed in June 2026 (Round 1 result declared 25 June 2026). If you missed Round 1, the last dates for Round 2 and the Spot round are yet to be officially notified and will be announced on ipu.admissions.nic.in. Late registration is usually not allowed, so register as early as possible.'],
-  ['question' => 'How many rounds are there in IPU counselling?', 'answer' => 'IPU conducts 3 main online counselling rounds (Round 1, Round 2, Round 3/Sliding Round) followed by a Spot/Physical round for unfilled seats. Sliding allows existing students to upgrade to a better branch or college.'],
+  ['question' => 'When will IPU Counselling 2027 start?', 'answer' => 'GGSIPU has not announced the 2027 dates yet. In 2026, enrolment opened on 8 June, Round 1 choice filling began on 10 June and the Round 1 result came on 25 June. Call 9899991342 for the latest update.'],
+  ['question' => 'How do I register for GGSIPU Counselling 2027?', 'answer' => 'When the portal opens, go to ipu.admissions.nic.in, create a login, fill your personal and academic details, upload your documents, enrol for counselling and fill your choices. The steps are in our guide above. For free help, call 9899991342.'],
+  ['question' => 'What is the IPU counselling fee?', 'answer' => 'The 2026-27 brochure charges no participation fee for the online rounds. Each spot round costs Rs. 500, non-refundable. After you get a seat, you pay a part academic fee of Rs. 96,000 or Rs. 60,000, depending on the course.'],
+  ['question' => 'What is the last date for IPU counselling 2027?', 'answer' => 'It has not been announced. Counselling for 2026-27 is over. GGSIPU gives a last date for each step on ipu.admissions.nic.in, so enrol and fill your choices early.'],
+  ['question' => 'How many rounds are there in IPU counselling?', 'answer' => 'There are three online rounds, and the third includes sliding. If seats stay vacant, GGSIPU may hold spot rounds online.'],
   ['question' => 'What documents are required for IPU counselling?', 'answer' => 'You need: Class 10 & 12 marksheets, entrance exam scorecard (JEE Main/CUET/CLAT/IPU CET), photograph, signature, category certificate, proof of the school where you passed Class 12 (for the Delhi list), Aadhaar card, and EWS/income certificate if applicable. Keep all in PDF/JPEG under 200 KB each.'],
   ['question' => 'What is IPU choice filling and how does it work?', 'answer' => 'After registration, you log in to the portal and select your preferred colleges and courses in order of priority. You can add unlimited choices. The system allots seats based on your rank, category, region and choice priority. Always fill maximum choices to maximise admission chances.'],
-  ['question' => 'What is the IPU counselling cutoff for B.Tech CSE?', 'answer' => 'For top colleges like USICT Dwarka, the JEE Main cutoff is around the 35,000 All India Rank for CSE in Round 1 (Delhi quota). MAIT and MSIT close around 85,000-90,000 for CSE. Cutoffs relax by 20-30% by Round 3. See our IPU B.Tech Cutoff Analysis for branch-wise data.'],
-  ['question' => 'Can I get a refund of IPU counselling fee?', 'answer' => 'The Rs. 1,500 counselling registration fee is non-refundable. However, if you take admission, the amount is adjusted against your first-year tuition fee. The academic fee (paid after seat allotment) is refundable as per UGC slabs if you withdraw before classes start.'],
-  ['question' => 'What is IPU sliding round and should I participate?', 'answer' => 'The sliding round (also called upward movement round) lets existing IPU students upgrade to a higher-preferred branch or college without losing their current seat. If you got a low-preference seat in Round 1 or 2, you should definitely participate in sliding to improve your branch.']
+  ['question' => 'What is the IPU counselling cutoff for B.Tech CSE?', 'answer' => 'In round 3 of 2026, CSE closed at JEE Main rank 60,416 at USICT, 97,331 at MAIT and 1,30,100 at MSIT for Delhi general students. See our IPU B.Tech cutoff page for every college.'],
+  ['question' => 'Can I get a refund of the IPU counselling fee?', 'answer' => 'The Rs. 500 spot round fee is not refundable. The online rounds have no participation fee. If you withdraw after paying the part academic fee, apply on the portal within the dates given; the refund follows the policy in the GGSIPU brochure.'],
+  ['question' => 'What is the IPU sliding round and should I join?', 'answer' => 'Sliding happens in the last online round. If you paid the part academic fee and did not freeze or withdraw, you can move up to a college or branch higher in your list. If you are happy with your seat, freeze it.']
 ];
 include 'include/components/faq-section.php';
 ?>
