@@ -36,3 +36,10 @@ def test_med_and_bed_fees_match_official_sources():
         assert v in t, v
     for old in ("65,000", "80,000", "1,20,000"):
         assert old not in t, old
+
+
+def test_med_is_not_claimed_at_affiliated_colleges():
+    # 2026-27 brochure ch 13: M.Ed at USE (50) and M.Ed Spl. Edn. (ID) at NIEPID (7) only
+    t = (WEB / "med-admission-ipu.php").read_text()
+    assert "several affiliated" not in t and "Top M.Ed / B.Ed" not in t
+    assert "NIEPID has 7 seats" in t

@@ -73,11 +73,11 @@ include __DIR__ . '/include/components/page-hero.php';
   <!-- AI Summary -->
   <section id="ai-summary" style="background:#f0f7ff;border-left:4px solid #1a3a9c;padding:20px 24px;border-radius:0 8px 8px 0;margin-bottom:32px">
     <p style="font-weight:700;color:#0d1b6e;margin-bottom:8px">AI Summary</p>
-    <p style="margin:0;color:#4a5568;font-size:15px">M.Ed admission IPU 2026 is offered under Programme Code 120 as a 2-year PG programme at the University School of Education (USE) and several affiliated B.Ed colleges. Eligibility requires a B.Ed degree with 50% aggregate (45% SC/ST). Admission is via IPU CET PG 2026 or CUET PG. M.Ed at USE costs Rs 1,32,300 in year 1 (2026-27), of which tuition is Rs 96,800. B.Ed tuition at affiliated colleges is Rs 56,500 to Rs 98,100 a year in the 2025-26 fee order. Call 9899991342 for free counselling.</p>
+    <p style="margin:0;color:#4a5568;font-size:15px">M.Ed admission IPU 2026 is offered under Programme Code 120 as a 2-year PG programme at the University School of Education (USE), which has 50 seats. Eligibility requires a B.Ed degree with 50% aggregate (45% SC/ST). Admission is via IPU CET PG 2026 or CUET PG. M.Ed at USE costs Rs 1,32,300 in year 1 (2026-27), of which tuition is Rs 96,800. B.Ed tuition at affiliated colleges is Rs 56,500 to Rs 98,100 a year in the 2025-26 fee order. Call 9899991342 for free counselling.</p>
   </section>
   <h2>M.Ed Admission IPU 2026 &ndash; Programme Code 120 Complete Guide</h2>
 
-  <p>The Master of Education (M.Ed) at Guru Gobind Singh Indraprastha University is a 2-year postgraduate programme designed for B.Ed graduates aspiring to teach at higher levels, take up leadership roles in schools or pursue education research. Offered through <strong>Programme Code 120</strong> at the University School of Education (USE) and several affiliated colleges, M.Ed admission IPU 2026 is one of the most respected teacher-training PG pathways in Delhi NCR.</p>
+  <p>The Master of Education (M.Ed) at Guru Gobind Singh Indraprastha University is a 2-year postgraduate programme designed for B.Ed graduates aspiring to teach at higher levels, take up leadership roles in schools or pursue education research. Offered through <strong>Programme Code 120</strong> at the University School of Education (USE), it has 50 seats in the 2026-27 brochure. Affiliated colleges offer B.Ed. The one exception is the National Institute for the Empowerment of Persons with Intellectual Disabilities (NIEPID), which has 7 seats in M.Ed Special Education.</p>
 
   <p>Want a seat in M.Ed at IPU 2026? Call <a href="tel:+919899991342"><strong>9899991342</strong></a> for free expert guidance on eligibility, IPU CET PG preparation and college selection.</p>
 
@@ -112,7 +112,8 @@ include __DIR__ . '/include/components/page-hero.php';
     <li><strong>CUET PG 2026</strong> &mdash; accepted where applicable.</li>
   </ul>
 
-  <h2>Top M.Ed / B.Ed Affiliated Colleges (19)</h2>
+  <h2>Where to study M.Ed and B.Ed under IPU</h2>
+  <p>M.Ed is at USE and, for Special Education, at NIEPID. The 19 affiliated colleges below offer B.Ed. Seats are from the 2026-27 brochure.</p>
   <div style="overflow-x:auto">
   <table style="width:100%;border-collapse:collapse;margin:16px 0;min-width:560px">
     <thead>
@@ -124,6 +125,7 @@ include __DIR__ . '/include/components/page-hero.php';
     </thead>
     <tbody>
       <tr style="border-bottom:1px solid #e2e8f0"><td style="padding:10px 14px">University School of Education (USE)</td><td style="padding:10px 14px">M.Ed</td><td style="padding:10px 14px">50</td></tr>
+      <tr style="border-bottom:1px solid #e2e8f0"><td style="padding:10px 14px">NIEPID Regional Centre</td><td style="padding:10px 14px">M.Ed Special Education (ID)</td><td style="padding:10px 14px">7</td></tr>
       <tr style="border-bottom:1px solid #e2e8f0;background:#f8faff"><td style="padding:10px 14px">Army Institute of Education</td><td style="padding:10px 14px">B.Ed</td><td style="padding:10px 14px">100</td></tr>
       <tr style="border-bottom:1px solid #e2e8f0"><td style="padding:10px 14px">Delhi Teachers Training College</td><td style="padding:10px 14px">B.Ed</td><td style="padding:10px 14px">100</td></tr>
       <tr style="border-bottom:1px solid #e2e8f0;background:#f8faff"><td style="padding:10px 14px">Fairfield Institute (Kapashera)</td><td style="padding:10px 14px">B.Ed</td><td style="padding:10px 14px">100</td></tr>
@@ -179,7 +181,7 @@ include __DIR__ . '/include/components/page-hero.php';
   <h2>Refund Policy</h2>
 <?php $refund_brochure = 'pg'; include __DIR__ . '/include/components/refund-rules.php'; ?>
 
-  <p>For complete M.Ed admission guidance &mdash; from CET PG strategy to choice filling at USE and other affiliated colleges &mdash; call <a href="tel:+919899991342"><strong>9899991342</strong></a>.</p>
+  <p>For complete M.Ed admission guidance &mdash; from CET PG strategy to counselling at USE &mdash; call <a href="tel:+919899991342"><strong>9899991342</strong></a>.</p>
 
   <p style="font-size:13px;color:#64748b;margin-top:32px;font-style:italic">Source: Official GGSIPU PG Admission Brochure 2026-27.</p>
   </div>
@@ -194,7 +196,7 @@ include __DIR__ . '/include/components/page-hero.php';
 $faqs = [
   ['question' => 'What is the eligibility for M.Ed at IPU?', 'answer' => 'You need a B.Ed (or equivalent like B.A. B.Ed., B.Sc. B.Ed., B.El.Ed.) from a recognised university with at least 50% aggregate (45% for SC/ST). For Special Education M.Ed, B.Ed (Special Education) is required. Call 9899991342 for free eligibility check.'],
   ['question' => 'Which entrance exam is needed for M.Ed admission?', 'answer' => 'M.Ed admission IPU 2026 is primarily through IPU CET PG 2026, with CUET PG also accepted where applicable. Call 9899991342 for entrance preparation guidance.'],
-  ['question' => 'Which colleges offer M.Ed under IPU?', 'answer' => 'University School of Education (USE) is the flagship M.Ed institution under IPU with 50 seats. B.Ed is offered at 19 affiliated colleges including MSI, Army Institute of Education, Fairfield, Kasturi Ram, Kalka, Lingayas and SCERT. Call 9899991342 for college recommendations.'],
+  ['question' => 'Which colleges offer M.Ed under IPU?', 'answer' => 'M.Ed is offered at the University School of Education (USE), with 50 seats in 2026-27. NIEPID has 7 seats in M.Ed Special Education. B.Ed is offered at 19 affiliated colleges including MSI, Army Institute of Education, Fairfield, Kasturi Ram, Kalka, Lingayas and SCERT. Call 9899991342 for college recommendations.'],
   ['question' => 'What is the difference between M.Ed and B.Ed?', 'answer' => 'B.Ed is the basic 2-year teacher-training degree required to become a school teacher, while M.Ed is the 2-year postgraduate education degree for those who want to specialise further, become teacher educators, school leaders, education researchers or pursue M.Phil/PhD. Call 9899991342 to discuss your career path.'],
   ['question' => 'What is the M.Ed fee at IPU?', 'answer' => 'M.Ed tuition at USE is Rs 96,800 in year 1 (2026-27) and Rs 1,06,480 in year 2. With all charges it comes to Rs 1,32,300 and Rs 1,39,980. B.Ed tuition at affiliated colleges is Rs 56,500 to Rs 98,100 a year in the 2025-26 fee order. Call 9899991342 for the latest fee details.']
 ];
