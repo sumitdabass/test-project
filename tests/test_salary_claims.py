@@ -57,3 +57,10 @@ def test_trust_strip_has_no_unsourced_student_count():
     t = (SITE / "include/components/trust-bar.php").read_text()
     assert "100,000" not in t and "Graduated" not in t
     assert "NAAC A++" in t and "60+" in t and "15+" in t
+
+
+def test_homepage_does_not_say_2026_admission_is_open():
+    t = (SITE / "index.php").read_text()
+    assert "Admission 2026 open" not in t and "Limited seats" not in t
+    assert "counselling 2026 has been announced" not in t
+    assert "Has IPU counselling 2027 started?" in t

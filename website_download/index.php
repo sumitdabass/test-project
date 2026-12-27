@@ -145,7 +145,7 @@ include_once("include/form-handler.php");
         </p>
 
         <div style="background:rgba(245,158,11,.15);border-left:3px solid #f59e0b;padding:10px 14px;border-radius:6px;margin-bottom:20px;max-width:500px">
-          <p style="color:#fff;font-size:14px;margin:0;font-weight:500">IPU Admission 2026 open — Limited seats, apply early!</p>
+          <p style="color:#fff;font-size:14px;margin:0;font-weight:500">Planning for IPU Admission 2027? <a href="tel:+919899991342" style="color:#fff;text-decoration:underline">Call</a> for free guidance on courses, colleges and dates.</p>
         </div>
 
         <div style="display:flex;gap:12px;flex-wrap:wrap">
@@ -378,7 +378,7 @@ $faqs = [
     ['question' => 'How to apply for BA LLB or BBA LLB in IP University?', 'answer' => 'BA LLB and BBA LLB admissions in IPU are through CLAT score. Register on the GGSIPU portal and participate in counselling. Top law colleges include USLLS, VIPS, and JIMS. Call <a href="tel:+919899991342">9899991342</a> for step-by-step guidance.'],
     ['question' => 'What courses are offered under IP University admission 2026?', 'answer' => 'IP University offers B.Tech, MBA, BBA, MCA, BA LLB, BBA LLB, B.Com, BA Economics, BA English, BCA, BJMC and more through 60+ GGSIPU affiliated colleges across Delhi.'],
     ['question' => 'What is IPU management quota / management seat admission?', 'answer' => 'IPU management quota (also called management seat) refers to a limited percentage of seats in IP University affiliated colleges filled directly, outside centralised counselling. Eligibility and valid entrance score (JEE Main / CUET / CLAT) is still required. See our <a href="/IP-University-management-quota-admission-eligibility-criteria.php">management seat guide</a> or call <a href="tel:+919899991342">9899991342</a> to check eligibility and available seats.'],
-    ['question' => 'Is IPU counselling 2026 started?', 'answer' => 'IPU counselling 2026 has been announced. Seats are limited and fill quickly. Contact our helpline at <a href="tel:+919899991342">9899991342</a> for the latest schedule and free guidance on choice filling strategy.'],
+    ['question' => 'Has IPU counselling 2027 started?', 'answer' => 'Not yet. GGSIPU has not published the 2027-28 counselling schedule. Call <a href="tel:+919899991342">9899991342</a> for free help with planning your exams and college choices.'],
     // Day 6 — brand + informational cluster
     ['question' => 'What is GGSIPU / IP University?', 'answer' => 'Guru Gobind Singh Indraprastha University (GGSIPU), also known as IP University, is a state university established by the Government of NCT of Delhi in 1998. The university is named after the tenth Sikh Guru, Guru Gobind Singh, and is recognised by the University Grants Commission (UGC) and accredited NAAC A++. Call <a href="tel:+919899991342">9899991342</a> for admission guidance.'],
     ['question' => 'Where is IP University located?', 'answer' => 'The main campus is at Sector 16C, Dwarka, Delhi-110078. GGSIPU has 60+ affiliated colleges spread across Delhi NCR, including East, West, North and South Delhi, Greater Noida, and Ghaziabad. The university operates through 5+ on-campus university schools (USICT for tech, USLLS for law, USMS for management, USS for education, USCT for medical). Call <a href="tel:+919899991342">9899991342</a> for college-fit consultation.'],
