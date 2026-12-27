@@ -36,19 +36,20 @@
 
 <!-- Hero -->
 <?php
-$hero_title = "IPU B.Tech Cutoff 2025 – Round 1, 2 & 3 (JEE Main Rank)";
-$hero_subtitle = "College-wise closing ranks for CSE, IT & ECE – General Category, Delhi Quota";
+$hero_h1 = "IPU B.Tech Cutoff 2025 – Round 1, 2 & 3 (JEE Main Rank)";
+$hero_intro = "College-wise closing ranks for CSE, IT & ECE – General Category, Delhi Quota";
 $hero_breadcrumbs = [['Home', '/'], ['B.Tech Admission', '/IPU-B-Tech-admission-2026.php'], ['B.Tech Cutoff 2025', '']];
-$hero_compact = true;
-include 'include/components/hero-banner.php';
+$breadcrumbs = $hero_breadcrumbs;
+include 'include/components/breadcrumb-schema.php';   // hero-banner.php used to emit this; the guard skips it if already emitted
+$hero_show_form = false;
+$hero_show_enquire = true;
+include __DIR__ . '/include/components/page-hero.php';
 ?>
 
 <!-- Content -->
-<section style="padding:50px 0">
-<div class="container">
-<div class="row">
-<div class="col-lg-8">
+<div class="ipu-body">
 
+  <div class="ipu-body__intro">
   <!-- AI Summary -->
   <section id="ai-summary" style="background:#f0f7ff;border-left:4px solid #1a3a9c;padding:20px 24px;border-radius:0 8px 8px 0;margin-bottom:32px">
     <p style="font-weight:700;color:#0d1b6e;margin-bottom:8px">AI Summary</p>
@@ -158,7 +159,16 @@ include 'include/components/hero-banner.php';
   </div>
 
   <!-- ===== How to Use Cutoff Data ===== -->
-  <h2>How to Use Cutoff Data for 2026 Admission</h2>
+  
+  </div>
+
+  <div class="ipu-body__aside">
+    <?php include __DIR__ . '/include/components/sidebar-enquiry.php'; ?>
+  </div>
+
+  <div class="ipu-body__rest">
+<?php $cta_card = true; include 'include/components/cta-strip.php'; ?>
+<h2>How to Use Cutoff Data for 2026 Admission</h2>
   <p>Cutoff data from 2025 serves as the best reference point for 2026 counselling strategy. Here is how to use it effectively:</p>
   <ul>
     <li><strong>Identify your range:</strong> Check which colleges had closing ranks near your JEE Main rank. These are your realistic targets.</li>
@@ -193,14 +203,9 @@ include 'include/components/hero-banner.php';
       <li style="margin-bottom:0">For personalized rank analysis and college prediction, call <a href="tel:+919899991342" style="color:#1a3a9c;font-weight:600">9899991342</a>.</li>
     </ul>
   </div>
+  </div>
 
 </div>
-<div class="col-lg-4">
-  <?php include __DIR__ . '/include/components/sidebar-enquiry.php'; ?>
-</div>
-</div>
-</div>
-</section>
 
 <!-- CTA Strip -->
 <?php $cta_heading = "Need Help with B.Tech Cutoff Analysis?"; $cta_subtext = "Call for free personalized rank analysis and college prediction based on your JEE Main score"; include 'include/components/cta-strip.php'; ?>

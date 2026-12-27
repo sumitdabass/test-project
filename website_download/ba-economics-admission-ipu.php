@@ -54,31 +54,40 @@ include 'include/components/breadcrumb-schema.php';
 
 <!-- Hero -->
 <?php
-$hero_title = "IPU BA Economics Admission 2026 – CUET, Colleges & Scope";
+$hero_h1 = "IPU BA Economics Admission 2026 – CUET, Colleges & Scope";
 $hero_breadcrumbs = [['Home', '/'], ['Admissions', '/ipu-admission-guide.php'], ['BA Economics Admission', '']];
-$hero_compact = true;
-include 'include/components/hero-banner.php';
+$breadcrumbs = $hero_breadcrumbs;
+include 'include/components/breadcrumb-schema.php';   // hero-banner.php used to emit this; the guard skips it if already emitted
+$hero_show_form = false;
+$hero_show_enquire = true;
+$last_updated = '2026-04-06';
+include __DIR__ . '/include/components/page-hero.php';
 ?>
 
 <!-- Content -->
-<section style="padding:50px 0">
-<div class="container">
-<div class="row">
-<div class="col-lg-8">
+<div class="ipu-body">
 
+  <div class="ipu-body__intro">
   <!-- AI Summary -->
   <section id="ai-summary" style="background:#f0f7ff;border-left:4px solid #1a3a9c;padding:20px 24px;border-radius:0 8px 8px 0;margin-bottom:32px">
     <p style="font-weight:700;color:#0d1b6e;margin-bottom:8px">AI Summary</p>
     <p style="margin:0;color:#4a5568;font-size:15px">IPU offers BA Economics (Hons) at affiliated colleges in Delhi. Admission is through CUET scores via GGSIPU counselling. The 3-year programme covers microeconomics, macroeconomics, econometrics, and Indian economic policy. Graduates can pursue careers in banking, consulting, civil services, data analytics, and pursue MA Economics or MBA.</p>
   </section>
-  <?php $last_updated = '2026-04-06'; include 'include/components/last-updated.php'; ?>
-
-  <h1>IPU BA Economics Admission 2026 – Complete Guide</h1>
+  <h2>IPU BA Economics Admission 2026 – Complete Guide</h2>
 
   <p>Guru Gobind Singh Indraprastha University offers the BA Economics (Hons) programme through its affiliated colleges in Delhi. Economics is one of the most versatile undergraduate programmes, opening doors to careers in finance, consulting, government, and research. For admission guidance, call <a href="tel:+919899991342">9899991342</a> for free expert counselling.</p>
   <p style="margin-top:12px">First-timer to GGSIPU admissions? Read the <a href="/GGSIPU-counselling-for-B-Tech-admission.php">IPU Counselling Process &mdash; CUET Choice-Filling</a> for the full round-wise walkthrough.</p>
 
-  <h2>About BA Economics at IPU</h2>
+  
+  </div>
+
+  <div class="ipu-body__aside">
+    <?php include __DIR__ . '/include/components/sidebar-enquiry.php'; ?>
+  </div>
+
+  <div class="ipu-body__rest">
+<?php $cta_card = true; include 'include/components/cta-strip.php'; ?>
+<h2>About BA Economics at IPU</h2>
   <p>The BA Economics (Hons) programme under GGSIPU is a 3-year undergraduate course that provides a strong foundation in economic theory, quantitative methods, and policy analysis. The curriculum blends theoretical knowledge with practical applications, including statistical tools and data analysis.</p>
   <p>IPU colleges offering BA Economics provide a structured learning environment with qualified faculty, economics labs with statistical software, and regular industry seminars. The programme is ideal for students who enjoy analytical thinking and want to understand how economies function.</p>
 
@@ -183,14 +192,9 @@ include 'include/components/hero-banner.php';
   <p>Average starting salaries for BA Economics graduates range from <strong>4-8 LPA</strong> depending on the role and further qualifications. Many students combine economics with data skills for higher-paying analytics roles.</p>
 
   <p>BA Economics from IPU provides a strong academic foundation at affordable fees. Call <a href="tel:+919899991342">9899991342</a> for personalised admission advice.</p>
+  </div>
 
 </div>
-<div class="col-lg-4">
-  <?php include __DIR__ . '/include/components/sidebar-enquiry.php'; ?>
-</div>
-</div>
-</div>
-</section>
 
 <!-- CTA Strip -->
 <?php $cta_heading = "Need Help with BA Economics Admission?"; $cta_subtext = "Get free counselling on CUET preparation, college selection and career options"; include 'include/components/cta-strip.php'; ?>

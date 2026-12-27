@@ -6,7 +6,7 @@
     <?php include_once("include/base-head.php"); ?>
     <?php include_once("include/form-handler.php"); ?>
     
-    <title>IPU Helpline Number 9899991342 | GGSIPU Contact, Email &amp; Helpdesk 2026</title>
+    <title>IPU Helpline Number 9899991342: Admission Help Desk 2026</title>
 
     <meta name="description" content="IPU helpline number 9899991342 (Mon-Sat 9AM-7PM). GGSIPU / IP University admission contact number, email, helpdesk hours &amp; counselling help for 2026 — free expert guidance.">
     <meta name="keywords" content="ipu helpline number, ipu contact number, ggsipu contact number, ip university contact number, ip university helpline number, ggsipu helpline number, guru gobind singh indraprastha university contact number, indraprastha university contact number, ipu cet helpline number, ggsipu helpline email, ipu admission help desk, ipu helpline email id">

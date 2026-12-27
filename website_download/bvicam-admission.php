@@ -18,22 +18,23 @@ include 'include/components/breadcrumb-schema.php';
 <?php include_once("include/base-nav.php"); ?>
 
 <?php
-$hero_title = "BVICAM Paschim Vihar Admission 2026 &ndash; BA(JMC) &amp; MCA at IPU";
+$hero_h1 = "BVICAM Paschim Vihar Admission 2026 &ndash; BA(JMC) &amp; MCA at IPU";
 $hero_breadcrumbs = [['Home', '/'], ['Colleges', '/ipu-colleges-list.php'], ['BVICAM', '']];
-$hero_compact = true;
-include 'include/components/hero-banner.php';
+$breadcrumbs = $hero_breadcrumbs;
+include 'include/components/breadcrumb-schema.php';   // hero-banner.php used to emit this; the guard skips it if already emitted
+$hero_show_form = false;
+$hero_show_enquire = true;
+$last_updated = '2026-05-05';
+include __DIR__ . '/include/components/page-hero.php';
 ?>
 
-<section style="padding:50px 0">
-<div class="container"><div class="row">
-<div class="col-lg-8">
+<div class="ipu-body">
 
+  <div class="ipu-body__intro">
 <!-- AI Summary -->
 <section id="ai-summary" style="display:none">
 <p>Bharati Vidyapeeth's Institute of Computer Applications &amp; Management (BVICAM) is an IPU-affiliated institute located at A4, Paschim Vihar, Rohtak Road, New Delhi-110063. Per the GGSIPU UG Admission Brochure 2026-27 (Chapter 13, Sl. No. 12), BVICAM offers BA(JMC) (120+120 across two shifts) and MCA (120). It is part of the larger Bharati Vidyapeeth education group, which also runs Bharati Vidyapeeth's College of Engineering (BVP, Sl. No. 11) on the same Paschim Vihar campus. Admission is through CUET (UG) for BA(JMC) and IPU CET (MCA) for MCA. Call 9899991342 for free admission counselling.</p>
 </section>
-<?php $last_updated = '2026-05-05'; include 'include/components/last-updated.php'; ?>
-
 <h2>About BVICAM &ndash; Bharati Vidyapeeth's Institute of Computer Applications &amp; Management</h2>
 
 <p>Bharati Vidyapeeth's Institute of Computer Applications and Management (BVICAM) is one of two IPU-affiliated institutes of the Bharati Vidyapeeth Education Society in Paschim Vihar, the other being <a href="BVP.php">Bharati Vidyapeeth's College of Engineering (BVP)</a>. While BVP focuses on B.Tech engineering programmes, <strong>BVICAM is the dedicated centre for journalism &amp; mass communication and computer applications</strong> &mdash; offering BA(JMC) at the undergraduate level and MCA at the postgraduate level under GGSIPU.</p>
@@ -43,7 +44,14 @@ include 'include/components/hero-banner.php';
 <p>For step-by-step BVICAM admission guidance, call <a href="tel:+919899991342"><strong>9899991342</strong></a>.</p>
 
 <hr>
+  </div>
 
+  <div class="ipu-body__aside">
+    <?php include __DIR__ . '/include/components/sidebar-enquiry.php'; ?>
+  </div>
+
+  <div class="ipu-body__rest">
+<?php $cta_card = true; include 'include/components/cta-strip.php'; ?>
 <h2>BVICAM Location &amp; Campus</h2>
 
 <p>BVICAM is at A4, Paschim Vihar, Rohtak Road, New Delhi-110063. The campus shares its premises with Bharati Vidyapeeth's College of Engineering (BVP). The location is highly accessible via the Paschim Vihar East and Paschim Vihar West metro stations on the Green Line, with easy connectivity to Punjabi Bagh, Rohini, Pitampura, Janakpuri, Tilak Nagar and central Delhi.</p>
@@ -106,13 +114,9 @@ include 'include/components/hero-banner.php';
   </table>
   <p style="font-size:12px;color:#94a3b8;margin:12px 0 0">Other charges: University fee Rs. 20,000/yr + Exam fee Rs. 3,000/yr + Innovation &amp; Incubation Rs. 500/yr + Alumni Contribution Rs. 2,000 (one-time) + Student Welfare Rs. 1,000/yr (non-refundable). Exact 2026-27 fee will be the SFRC-notified fee for affiliated colleges in Delhi.</p>
 </div>
+  </div>
 
 </div>
-<div class="col-lg-4">
-<?php include __DIR__ . '/include/components/sidebar-enquiry.php'; ?>
-</div>
-</div></div>
-</section>
 
 <?php $cta_heading = "Need Help with BVICAM Admission?"; include 'include/components/cta-strip.php'; ?>
 

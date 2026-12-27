@@ -44,23 +44,23 @@ include 'include/components/breadcrumb-schema.php';
 <?php include_once("include/base-nav.php"); ?>
 
 <?php
-$hero_title = "MBS College Dwarka Admission – Courses & Admission Process";
+$hero_h1 = "MBS College Dwarka Admission – Courses & Admission Process";
 $hero_breadcrumbs = $breadcrumbs;
-$hero_compact = true;
-include 'include/components/hero-banner.php';
+$breadcrumbs = $hero_breadcrumbs;
+include 'include/components/breadcrumb-schema.php';   // hero-banner.php used to emit this; the guard skips it if already emitted
+$hero_show_form = false;
+$hero_show_enquire = true;
+$last_updated = '2026-11-27';
+include __DIR__ . '/include/components/page-hero.php';
 ?>
 
-<section style="padding:50px 0">
-<div class="container">
-<div class="row">
-<div class="col-lg-8">
+<div class="ipu-body">
 
+  <div class="ipu-body__intro">
   <section id="ai-summary" style="background:#f0f7ff;border-left:4px solid #1a3a9c;padding:20px 24px;border-radius:0 8px 8px 0;margin-bottom:32px">
     <p style="font-weight:700;color:#0d1b6e;margin-bottom:8px">AI Summary</p>
     <p style="margin:0;color:#4a5568;font-size:15px">MBS College is a GGSIPU-affiliated college in Sector 9, Dwarka, New Delhi, approved by COA and AICTE. It offers B.Arch (5-year), B.Tech in Computer Science, AI &amp; ML, Electronics &amp; Communication and Civil Engineering, plus BBA, BCA and B.Com (Hons). Admission follows the GGSIPU counselling process for each programme.</p>
   </section>
-  <?php $last_updated = '2026-11-27'; include 'include/components/last-updated.php'; ?>
-
   <h2>MBS College Dwarka at a Glance</h2>
   <ul>
     <li><strong>Affiliation:</strong> Guru Gobind Singh Indraprastha University (GGSIPU)</li>
@@ -70,7 +70,16 @@ include 'include/components/hero-banner.php';
     <li><strong>Experience:</strong> the college describes 17+ years of academic work</li>
   </ul>
 
-  <h2>Courses Offered</h2>
+  
+  </div>
+
+  <div class="ipu-body__aside">
+    <?php include __DIR__ . '/include/components/sidebar-enquiry.php'; ?>
+  </div>
+
+  <div class="ipu-body__rest">
+<?php $cta_card = true; include 'include/components/cta-strip.php'; ?>
+<h2>Courses Offered</h2>
   <div style="overflow-x:auto">
   <table style="width:100%;border-collapse:collapse;margin:16px 0;font-size:14px;min-width:420px">
     <thead><tr style="background:#0d1b6e;color:#fff"><th style="padding:10px 14px;text-align:left">Stream</th><th style="padding:10px 14px;text-align:left">Programme</th></tr></thead>
@@ -103,14 +112,9 @@ include 'include/components/hero-banner.php';
   <p>Earlier IPU listings on this site refer to this institution as MBS School of Planning &amp; Architecture. If you see either name in GGSIPU notices, it is the same Dwarka college.</p>
 
   <p>For personal guidance on seats and counselling at MBS College, call <a href="tel:+919899991342">9899991342</a>.</p>
+  </div>
 
 </div>
-<div class="col-lg-4">
-  <?php include __DIR__ . '/include/components/sidebar-enquiry.php'; ?>
-</div>
-</div>
-</div>
-</section>
 
 <?php $cta_heading = "Need Help with MBS College Admission?"; $cta_subtext = "Get free counselling on seats, rounds and choice filling"; include 'include/components/cta-strip.php'; ?>
 

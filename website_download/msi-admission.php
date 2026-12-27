@@ -18,22 +18,23 @@ include 'include/components/breadcrumb-schema.php';
 <?php include_once("include/base-nav.php"); ?>
 
 <?php
-$hero_title = "MSI Janakpuri Admission 2026 &ndash; Commerce, BBA &amp; Humanities";
+$hero_h1 = "MSI Janakpuri Admission 2026 &ndash; Commerce, BBA &amp; Humanities";
 $hero_breadcrumbs = [['Home', '/'], ['Colleges', '/ipu-colleges-list.php'], ['MSI', '']];
-$hero_compact = true;
-include 'include/components/hero-banner.php';
+$breadcrumbs = $hero_breadcrumbs;
+include 'include/components/breadcrumb-schema.php';   // hero-banner.php used to emit this; the guard skips it if already emitted
+$hero_show_form = false;
+$hero_show_enquire = true;
+$last_updated = '2026-04-06';
+include __DIR__ . '/include/components/page-hero.php';
 ?>
 
-<section style="padding:50px 0">
-<div class="container"><div class="row">
-<div class="col-lg-8">
+<div class="ipu-body">
 
+  <div class="ipu-body__intro">
 <!-- AI Summary -->
 <section id="ai-summary" style="display:none">
 <p>Maharaja Surajmal Institute (MSI) is a well-established commerce and humanities college in C-4, Janakpuri, New Delhi, affiliated to GGSIPU. Located on the same campus area as MSIT, MSI offers BBA, B.Com, BA Economics, BA English, and BCA. It is known as one of the strongest IPU colleges for commerce and management studies. For free admission counselling, call 9899991342.</p>
 </section>
-<?php $last_updated = '2026-04-06'; include 'include/components/last-updated.php'; ?>
-
 <h2>About MSI &ndash; Maharaja Surajmal Institute</h2>
 
 <p>Maharaja Surajmal Institute (MSI) is a well-recognised institution for commerce, management, and humanities education under Guru Gobind Singh Indraprastha University (GGSIPU). Located at C-4, Janakpuri, New Delhi, MSI shares the campus area with Maharaja Surajmal Institute of Technology (MSIT), creating a vibrant academic ecosystem for students across disciplines.</p>
@@ -43,7 +44,14 @@ include 'include/components/hero-banner.php';
 <p>The Janakpuri location is a significant advantage, offering excellent metro connectivity and proximity to commercial centres in West Delhi. For students interested in commerce, business studies, or humanities under IP University, MSI is consistently among the top choices. Call 9899991342 for free admission guidance.</p>
 
 <hr>
+  </div>
 
+  <div class="ipu-body__aside">
+    <?php include __DIR__ . '/include/components/sidebar-enquiry.php'; ?>
+  </div>
+
+  <div class="ipu-body__rest">
+<?php $cta_card = true; include 'include/components/cta-strip.php'; ?>
 <h2>MSI Location &amp; Campus Details</h2>
 
 <p>MSI is situated at C-4, Janakpuri, New Delhi-110058 &mdash; a well-developed residential and commercial locality in West Delhi. The Janakpuri West Metro Station on the Blue Line is within easy reach, and the area is well-connected by DTC buses and autos. Students commuting from across Delhi, Dwarka, and West Delhi find the location particularly convenient.</p>
@@ -126,13 +134,9 @@ include 'include/components/hero-banner.php';
   </table>
   <p style="font-size:12px;color:#94a3b8;margin:12px 0 0">Source: GGSIPU Official Notification. Additional charges: University fee Rs. 20,000/yr + Exam fee Rs. 3,000/yr + Innovation fee Rs. 500/yr. Alumni contribution Rs. 2,000 (one-time). Seat numbers marked '-' are to be confirmed from official counselling brochure.</p>
 </div>
+  </div>
 
 </div>
-<div class="col-lg-4">
-<?php include __DIR__ . '/include/components/sidebar-enquiry.php'; ?>
-</div>
-</div></div>
-</section>
 
 <?php $cta_heading = "Need Help with MSI Admission?"; include 'include/components/cta-strip.php'; ?>
 

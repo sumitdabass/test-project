@@ -18,22 +18,23 @@ include 'include/components/breadcrumb-schema.php';
 <?php include_once("include/base-nav.php"); ?>
 
 <?php
-$hero_title = "VIPS-TC Pitampura Admission 2026 &ndash; BBA, BCA, BCom, BJMC, Law &amp; B.Tech";
+$hero_h1 = "VIPS-TC Pitampura Admission 2026 &ndash; BBA, BCA, BCom, BJMC, Law &amp; B.Tech";
 $hero_breadcrumbs = [['Home', '/'], ['Colleges', '/ipu-colleges-list.php'], ['VIPS-TC', '']];
-$hero_compact = true;
-include 'include/components/hero-banner.php';
+$breadcrumbs = $hero_breadcrumbs;
+include 'include/components/breadcrumb-schema.php';   // hero-banner.php used to emit this; the guard skips it if already emitted
+$hero_show_form = false;
+$hero_show_enquire = true;
+$last_updated = '2026-05-05';
+include __DIR__ . '/include/components/page-hero.php';
 ?>
 
-<section style="padding:50px 0">
-<div class="container"><div class="row">
-<div class="col-lg-8">
+<div class="ipu-body">
 
+  <div class="ipu-body__intro">
 <!-- AI Summary -->
 <section id="ai-summary" style="display:none">
 <p>Vivekananda Institute of Professional Studies &mdash; Technical Campus (VIPS-TC) is the single largest IPU-affiliated college, located in AU Block, Outer Ring Road, Pitampura, New Delhi-110034. Per the GGSIPU UG Admission Brochure 2026-27 (Chapter 13, Sl. No. 66), VIPS-TC offers the widest programme menu in IPU &mdash; covering BBA, BCA, B.Com (Hons.), BA(JMC), BA (Eco. Hons.), BA (Eng. Hons.), Integrated BA-LLB (Hons.) 5-year, Integrated BBA-LLB (Hons.) 5-year, B.Tech (CSE / AI&amp;ML / AI&amp;DS / IIOT / VLSI / Cyber Security / CS &amp; Applied Mathematics), 3-year LLB, MA(MC), MA(Eco), MA(Eng), MCA and LLM (Corporate Law / ADR). For free admission counselling call 9899991342.</p>
 </section>
-<?php $last_updated = '2026-05-05'; include 'include/components/last-updated.php'; ?>
-
 <h2>About VIPS-TC &ndash; Vivekananda Institute of Professional Studies, Technical Campus</h2>
 
 <p>Vivekananda Institute of Professional Studies &mdash; Technical Campus (commonly VIPS-TC or VIPS Pitampura) is one of the most reputed and largest IPU-affiliated institutions in Delhi. Located on the Outer Ring Road in AU Block, Pitampura, the institute is run by the Vivekananda Institute of Professional Studies society and has been continuously affiliated with Guru Gobind Singh Indraprastha University (GGSIPU) since its inception.</p>
@@ -43,7 +44,14 @@ include 'include/components/hero-banner.php';
 <p>The Pitampura campus is well-connected via the Pitampura and Netaji Subhash Place metro stations on the Red and Pink Lines respectively, and is one of the most visible educational landmarks in North-West Delhi. For step-by-step VIPS admission guidance, call 9899991342.</p>
 
 <hr>
+  </div>
 
+  <div class="ipu-body__aside">
+    <?php include __DIR__ . '/include/components/sidebar-enquiry.php'; ?>
+  </div>
+
+  <div class="ipu-body__rest">
+<?php $cta_card = true; include 'include/components/cta-strip.php'; ?>
 <h2>VIPS-TC Location &amp; Campus</h2>
 
 <p>VIPS-TC is located at AU Block (Outer Ring Road), Pitampura, New Delhi-110034. The campus is a multi-storey academic facility with separate blocks for law, management, journalism, engineering and computer applications. Students benefit from a moot court, broadcast media studios, computer labs, well-stocked central library, sports facilities, an auditorium, and a busy commercial neighbourhood that supports internships and part-time work.</p>
@@ -148,13 +156,9 @@ include 'include/components/hero-banner.php';
   </table>
   <p style="font-size:12px;color:#94a3b8;margin:12px 0 0">Other charges: University fee Rs. 20,000/yr + Exam fee Rs. 3,000/yr + Innovation &amp; Incubation Rs. 500/yr + Development &amp; Infrastructure (where applicable) + Alumni Contribution Rs. 2,000 (one-time) + Student Welfare Rs. 1,000/yr (non-refundable). Final fee for 2026-27 will be the SFRC-notified fee for affiliated colleges in Delhi.</p>
 </div>
+  </div>
 
 </div>
-<div class="col-lg-4">
-<?php include __DIR__ . '/include/components/sidebar-enquiry.php'; ?>
-</div>
-</div></div>
-</section>
 
 <?php $cta_heading = "Need Help with VIPS-TC Admission?"; include 'include/components/cta-strip.php'; ?>
 

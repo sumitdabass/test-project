@@ -54,36 +54,45 @@ include 'include/components/breadcrumb-schema.php';
 
 <!-- Hero -->
 <?php
-$hero_title = "IPU B.Com Admission 2026 – Colleges, Fees & Cutoff";
+$hero_h1 = "IPU B.Com Admission 2026 – Colleges, Fees & Cutoff";
 $hero_breadcrumbs = [['Home', '/'], ['Admissions', '/ipu-admission-guide.php'], ['B.Com Admission', '']];
-$hero_compact = true;
-include 'include/components/hero-banner.php';
+$breadcrumbs = $hero_breadcrumbs;
+include 'include/components/breadcrumb-schema.php';   // hero-banner.php used to emit this; the guard skips it if already emitted
+$hero_show_form = false;
+$hero_show_enquire = true;
+$last_updated = '2026-05-05';
+include __DIR__ . '/include/components/page-hero.php';
 ?>
 
 <!-- Content -->
-<section style="padding:50px 0">
-<div class="container">
-<div class="row">
-<div class="col-lg-8">
+<div class="ipu-body">
 
+  <div class="ipu-body__intro">
   <!-- AI Summary -->
   <section id="ai-summary" style="background:#f0f7ff;border-left:4px solid #1a3a9c;padding:20px 24px;border-radius:0 8px 8px 0;margin-bottom:32px">
     <p style="font-weight:700;color:#0d1b6e;margin-bottom:8px">AI Summary</p>
     <p style="margin:0;color:#4a5568;font-size:15px">IPU offers B.Com (Hons) at USMS (on-campus, 60 seats) and several affiliated colleges in Delhi. Admission priority per UG Brochure 2026-27 Table 1.1 (Code 146): <strong>1. GGSIPU CET</strong> / <strong>2. CUET#</strong> (CUET fills vacant seats per Important Instruction #37). The programme is 4 years (NEP 2020 four-year UG framework), with annual fees ranging from Rs 70,000 to Rs 1.2 lakh at affiliated colleges and Rs 1,21,000/year tuition at USMS. B.Com from IPU colleges provides a strong foundation for CA, CS, CMA, and MBA careers.</p>
   </section>
-  <?php $last_updated = '2026-05-05'; include 'include/components/last-updated.php'; ?>
-
   <!-- AI Summary (sourced from GGSIPU UG Admission Brochure 2026-27) -->
   <section id="ai-summary" style="display:none">
   <p>B.Com (Hons.) admission at Guru Gobind Singh Indraprastha University (GGSIPU / IP University) is offered for 2026-27 at the on-campus University School of Management Studies (USMS, 60 seats) and across 25+ affiliated colleges in Delhi NCR with a combined intake of approximately 2,000+ seats. The largest single-college intake is at VIPS-TC Pitampura (300 seats — 180 Shift 1 + 120 Shift 2), followed by MAIMS Rohini (240). Admission priority per UG Brochure 2026-27 Table 1.1 (Code 146) is <strong>1. GGSIPU CET</strong> / <strong>2. CUET#</strong> (CUET fills vacant seats per Important Instruction #37), followed by centralised online counselling at ipu.ac.in. USMS tuition is Rs. 1,21,000/year (total Rs. 1,56,500/year incl. all charges); affiliated colleges charge Rs. 70,000-1,20,000/year tuition per the 6th SFRC Delhi Gazette Notification dated 14.07.2025. Eligibility: 50% in aggregate in 10+2 with pass in five subjects (one language + four electives) and English pass (45% reserved). The programme is 4 years (NEP 2020). For free admission counselling call 9899991342.</p>
   </section>
 
-  <h1>IPU B.Com Admission 2026 – Complete Guide</h1>
+  <h2>IPU B.Com Admission 2026 – Complete Guide</h2>
 
   <p>Guru Gobind Singh Indraprastha University (GGSIPU) offers the Bachelor of Commerce (Honours) programme (Programme Code 146) at USMS (on-campus, 60 seats) and through its network of 25+ affiliated colleges across Delhi NCR. Admission priority per UG Brochure 2026-27 Table 1.1: <strong>1. GGSIPU CET (primary)</strong> / <strong>2. CUET# (vacant-seat fallback)</strong>. With competitive fees, IPU B.Com is a popular choice for commerce students who want quality education in the national capital. For admission guidance, call <a href="tel:+919899991342">9899991342</a> for free counselling.</p>
   <p style="margin-top:12px">First-timer to GGSIPU admissions? Read the <a href="/GGSIPU-counselling-for-B-Tech-admission.php">GGSIPU Counselling Process</a> for the full round-wise walkthrough.</p>
 
-  <h2>B.Com Programme at IPU – Overview</h2>
+  
+  </div>
+
+  <div class="ipu-body__aside">
+    <?php include __DIR__ . '/include/components/sidebar-enquiry.php'; ?>
+  </div>
+
+  <div class="ipu-body__rest">
+<?php $cta_card = true; include 'include/components/cta-strip.php'; ?>
+<h2>B.Com Programme at IPU – Overview</h2>
   <p>The B.Com (Hons) programme under IPU is a 4-year undergraduate course (NEP 2020 four-year UG framework, Programme Code 146) that covers core commerce subjects including accounting, business law, taxation, economics, and financial management. The curriculum is aligned with UGC guidelines and prepares students for professional exams like CA, CS, and CMA.</p>
   <p>IPU's B.Com programme stands out for its practical orientation, industry exposure through affiliated colleges, and affordable fee structure compared to private universities.</p>
 
@@ -117,7 +126,7 @@ include 'include/components/hero-banner.php';
   </ol>
   <p>Not sure which entrance test to focus on? Call <a href="tel:+919899991342">9899991342</a> for free expert advice.</p>
 
-  <p>👉 Detailed CUET-specific guide: <a href="cuet-bcom-admission-ipu.php"><strong>IPU B.Com Admission Through CUET (UG) &mdash; papers, vacant seats &amp; management quota</strong></a></p>
+  <p>Detailed CUET-specific guide: <a href="cuet-bcom-admission-ipu.php"><strong>IPU B.Com Admission Through CUET (UG) &mdash; papers, vacant seats &amp; management quota</strong></a></p>
 
   <h2>Eligibility Criteria</h2>
   <ul>
@@ -163,14 +172,9 @@ include 'include/components/hero-banner.php';
   </ul>
 
   <p>IPU B.Com is a smart choice for students who want quality commerce education in Delhi at affordable fees. Call <a href="tel:+919899991342">9899991342</a> for personalised admission guidance.</p>
+  </div>
 
 </div>
-<div class="col-lg-4">
-  <?php include __DIR__ . '/include/components/sidebar-enquiry.php'; ?>
-</div>
-</div>
-</div>
-</section>
 
 <!-- CTA Strip -->
 <?php $cta_heading = "Need Help with B.Com Admission at IPU?"; $cta_subtext = "Get free counselling on CUET preparation, college selection and fees"; include 'include/components/cta-strip.php'; ?>

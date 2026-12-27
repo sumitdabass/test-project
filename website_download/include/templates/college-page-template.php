@@ -45,6 +45,8 @@ $name        = $cd['name']        ?? '';
 $short_name  = $cd['short_name']  ?? $name;
 $page_url    = 'https://ipu.co.in/' . $slug . '.php';
 $last_updated = $cd['last_updated'] ?? date('Y-m-d');
+$layout       = $cd['layout']       ?? 'v1';                  // 'v1' (legacy) or 'v2' (unified shell)
+$crumb_label  = preg_match('/\bCollege$/i', $short_name) ? $short_name : $short_name . ' College';  // v2 breadcrumb leaf, used by schema AND hero
 
 // ── Head ─────────────────────────────────────────────────────────────────────
 include_once("include/base-head.php");
@@ -96,7 +98,9 @@ include_once("include/base-head.php");
 
 <?php
 // ── Breadcrumb Schema Component ───────────────────────────────────────────────
-$breadcrumbs = [
+$breadcrumbs = $layout === 'v2'
+    ? [['Home', '/'], ['Colleges', '/ipu-colleges-list.php'], [$crumb_label, '']]
+    : [
     ['Home',       '/'],
     ['Admissions', '/ipu-admission-guide.php'],
     [$short_name . ' Admission', ''],
@@ -106,8 +110,9 @@ unset($breadcrumbs);
 
 // ── College Schema Component ──────────────────────────────────────────────────
 $college = [
-    'name'        => $name,
-    'short_name'  => $short_name,
+    // from $cd, not the aliases: breadcrumb-schema.php overwrites $name with the last crumb label
+    'name'        => $cd['name'] ?? '',
+    'short_name'  => $cd['short_name'] ?? ($cd['name'] ?? ''),
     'url'         => $page_url,
     'address'     => $cd['address'] ?? '',
     'total_seats' => $cd['total_seats'] ?? null,
@@ -119,12 +124,14 @@ if (!empty($cd['courses'])) {
 }
 include 'include/components/college-schema.php';
 unset($college);
+$name       = $cd['name']       ?? '';
+$short_name = $cd['short_name'] ?? $name;
 ?>
 </head>
 <body>
 <?php include_once("include/base-nav.php"); ?>
 
-<!-- Hero -->
+<?php if ($layout !== 'v2'): ?><!-- Hero -->
 <?php
 $hero_title = htmlspecialchars($short_name . ' Admission 2026 – Courses, Cutoff &amp; Placements');
 $hero_breadcrumbs = [
@@ -282,7 +289,7 @@ unset($hero_title, $hero_breadcrumbs, $hero_compact);
 <!-- CTA Strip -->
 <?php
 $cta_heading = 'Need Help with ' . $short_name . ' Admission?';
-$cta_subtext  = 'Get free expert counselling on cutoffs, choice filling and management quota';
+$cta_subtext  = 'Call now for free expert guidance on cutoffs, choice filling and management quota';
 include 'include/components/cta-strip.php';
 unset($cta_heading, $cta_subtext);
 ?>
@@ -294,7 +301,7 @@ include 'include/components/faq-section.php';
 unset($faqs);
 ?>
 
-<!-- B.Tech Cutoff Rounds Table (renders only if cutoff_institute matches dataset) -->
+<?php else: include 'include/templates/college-page-v2.php'; endif; ?><!-- B.Tech Cutoff Rounds Table (renders only if cutoff_institute matches dataset) -->
 <?php
 if (!empty($cd['cutoff_institute'])) {
   $cutoff_institute = $cd['cutoff_institute'];

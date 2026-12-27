@@ -30,6 +30,10 @@ if (empty($colleges)) return;
             <?php include_once __DIR__ . '/../image-helper.php'; ?>
             <?php webp_img($college['img'], $college['name'] . ' College', 'img-fluid', true); ?>
           </div>
+          <?php else: /* no genuine campus photo: text panel keeps the card height in line with its siblings */ ?>
+          <div aria-hidden="true" style="height:180px;display:flex;align-items:center;justify-content:center;background:linear-gradient(135deg,#0d1b6e 0%,#1a3a9c 100%)">
+            <span style="font-size:40px;font-weight:800;letter-spacing:2px;color:#fff"><?= htmlspecialchars($college['name']) ?></span>
+          </div>
           <?php endif; ?>
           <div style="padding:20px">
             <h3 style="font-size:18px;color:#0d1b6e;margin-bottom:4px"><?= htmlspecialchars($college['name']) ?></h3>

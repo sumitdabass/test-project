@@ -14,16 +14,18 @@
 <?php include_once("include/base-nav.php"); ?>
 
 <?php
-$hero_title = "Trinity Institute Law Admission 2026 &ndash; BA LLB &amp; BBA LLB";
+$hero_h1 = "Trinity Institute Law Admission 2026 &ndash; BA LLB &amp; BBA LLB";
 $hero_breadcrumbs = [['Home', '/'], ['Colleges', '/ipu-colleges-list.php'], ['Trinity Law', '']];
-$hero_compact = true;
-include 'include/components/hero-banner.php';
+$breadcrumbs = $hero_breadcrumbs;
+include 'include/components/breadcrumb-schema.php';   // hero-banner.php used to emit this; the guard skips it if already emitted
+$hero_show_form = false;
+$hero_show_enquire = true;
+include __DIR__ . '/include/components/page-hero.php';
 ?>
 
-<section style="padding:50px 0">
-<div class="container"><div class="row">
-<div class="col-lg-8">
+<div class="ipu-body">
 
+  <div class="ipu-body__intro">
 <!-- AI Summary -->
 <section id="ai-summary" style="display:none">
 <p>Trinity Institute of Professional Studies is an IPU-affiliated law college located in Sector-9, Dwarka, New Delhi. The institute offers BA LLB and BBA LLB integrated law programmes under Guru Gobind Singh Indraprastha University. Known for its dedicated law faculty and moot court facilities, Trinity provides a focused environment for legal education. For free admission counselling, call 9899991342.</p>
@@ -38,7 +40,14 @@ include 'include/components/hero-banner.php';
 <p>The Dwarka location is a significant advantage for students residing in South-West Delhi and the surrounding areas of Gurgaon and Palam. With growing demand for law professionals in India, Trinity offers a structured pathway to entering the legal profession through the IPU system. Call 9899991342 for free admission guidance.</p>
 
 <hr>
+  </div>
 
+  <div class="ipu-body__aside">
+    <?php include __DIR__ . '/include/components/sidebar-enquiry.php'; ?>
+  </div>
+
+  <div class="ipu-body__rest">
+<?php $cta_card = true; include 'include/components/cta-strip.php'; ?>
 <h2>Trinity Institute Location &amp; Campus</h2>
 
 <p>Trinity Institute is situated in Sector-9, Dwarka, New Delhi-110075, one of the most well-planned sub-cities in Delhi. The Dwarka Sector 9 Metro Station on the Blue Line is within close proximity, making the campus easily accessible from all parts of Delhi and NCR. The Dwarka area provides a clean, safe, and student-friendly environment.</p>
@@ -102,13 +111,9 @@ include 'include/components/hero-banner.php';
 <li>Regular court visits and legal aid clinic participation</li>
 <li>Tie-ups with law firms for internship placements</li>
 </ul>
+  </div>
 
 </div>
-<div class="col-lg-4">
-<?php include __DIR__ . '/include/components/sidebar-enquiry.php'; ?>
-</div>
-</div></div>
-</section>
 
 <?php $cta_heading = "Need Help with Trinity Law Admission?"; include 'include/components/cta-strip.php'; ?>
 

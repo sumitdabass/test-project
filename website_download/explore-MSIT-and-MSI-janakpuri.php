@@ -131,24 +131,24 @@ include_once("include/form-handler.php");
 <?php
 $hero_h1 = 'Explore MSIT &amp; MSI Janakpuri: Premier Institutions for Engineering, Management, Law, and More';
 $hero_show_form = false;
+$hero_show_enquire = true;
 include __DIR__ . '/include/components/page-hero.php';
 ?>
     <!--====== BANNER PART ENDS ======-->
 
 
     <!--====== Blog PART STARt ======-->
-    <section class="blog-wrapper pt-130 pb-130">
-        <div class="container">
-            <div class="row">
-                <div class="col-lg-8">
-                    <div class="blog-details">
+    <div class="ipu-body">
+
+  <div class="ipu-body__intro">
+                    
                         <img fetchpriority="high" decoding="async" width="1000" height="600" src="assets/images/explore-MSIT-and-MSI-janakpuri.jpg" class="main-img" alt="Exploring MAIT & MAIMS Rohini">
 
                         <h2 class="title">Explore MSIT & MSI Janakpuri: Premier Institutions for Engineering, Management, Law, and More
                         </h2>
                         <p>Located in Janakpuri, New Delhi, *Maharaja Surajmal Institute of Technology (MSIT)* and *Maharaja Surajmal Institute (MSI)* are two of the most reputed colleges affiliated with *Guru Gobind Singh Indraprastha University (GGSIPU)*. These institutes are known for their academic excellence, accredited programs, strong industry linkages, and impressive placement records. Whether you aspire to be an engineer, business leader, lawyer, or media professional, MSIT and MSI offer a comprehensive educational foundation./p>
 
-                        <p><strong>About MSIT – Maharaja Surajmal Institute of Technology </strong></p>
+                        </p><p><strong>About MSIT – Maharaja Surajmal Institute of Technology </strong></p>
 
                         <p>MSIT* is one of Delhi's top engineering institutions, approved by *AICTE, accredited by **NAAC (Grade A), and certified by **ISO 9001:2015. Several of its engineering programs are **NBA-accredited*, further establishing the quality of education. </p>
                         
@@ -271,7 +271,7 @@ include __DIR__ . '/include/components/page-hero.php';
                         <section class="cta-counselling-section" style="background: linear-gradient(135deg, #0b2c5d 0%, #1a4d8a 100%); color: white; padding: 40px 20px; margin: 40px 0; border-radius: 10px;">
                           <div style="text-align: center;">
                             <h3 style="font-size: 24px; margin-bottom: 15px;">Get Expert Counselling for MSIT & MSI Admission</h3>
-                            <p style="font-size: 15px; margin-bottom: 20px;">Call our expert counsellors now for:</p>
+                            <p style="font-size: 15px; margin-bottom: 20px;">Call our experts now for:</p>
                             <ul style="list-style: none; padding: 0; text-align: center;">
                               <li style="margin: 8px 0;">✓ B.Tech admission process & cutoff analysis</li>
                               <li style="margin: 8px 0;">✓ Management quota guidance</li>
@@ -325,17 +325,22 @@ include __DIR__ . '/include/components/page-hero.php';
                           </div>
                         </section>
 
-                    </div>
+                    
 
 
 
-                </div>
-                <div class="col-lg-4">
-                    <?php include __DIR__ . '/include/components/sidebar-enquiry.php'; ?>
-                </div>
-            </div>
-        </div>
-    </section>
+                
+  </div>
+
+  <div class="ipu-body__aside">
+    <?php include __DIR__ . '/include/components/sidebar-enquiry.php'; ?>
+  </div>
+
+  <div class="ipu-body__rest">
+<?php $cta_card = true; include 'include/components/cta-strip.php'; ?>
+  </div>
+
+</div>
     <!--====== Blog PART END ======-->
 
 

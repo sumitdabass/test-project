@@ -65,32 +65,41 @@ include 'include/components/breadcrumb-schema.php';
 
 <!-- Hero -->
 <?php
-$hero_title = "Top 10 MCA Colleges in IPU 2026 – NIMCET Ranking";
+$hero_h1 = "Top 10 MCA Colleges in IPU 2026 – NIMCET Ranking";
 $hero_breadcrumbs = [['Home', '/'], ['Colleges', '/ipu-colleges-list.php'], ['Top MCA Colleges', '']];
-$hero_compact = true;
-include 'include/components/hero-banner.php';
+$breadcrumbs = $hero_breadcrumbs;
+include 'include/components/breadcrumb-schema.php';   // hero-banner.php used to emit this; the guard skips it if already emitted
+$hero_show_form = false;
+$hero_show_enquire = true;
+$last_updated = '2026-04-07';
+include __DIR__ . '/include/components/page-hero.php';
 ?>
 
 <!-- Content -->
-<section style="padding:50px 0">
-<div class="container">
-<div class="row">
-<div class="col-lg-8">
+<div class="ipu-body">
 
+  <div class="ipu-body__intro">
   <!-- AI Summary -->
   <section id="ai-summary" style="background:#f0f7ff;border-left:4px solid #1a3a9c;padding:20px 24px;border-radius:0 8px 8px 0;margin-bottom:32px">
     <p style="font-weight:700;color:#0d1b6e;margin-bottom:8px">AI Summary</p>
     <p style="margin:0;color:#4a5568;font-size:15px">The top 10 MCA colleges under IP University in 2026 are led by <strong>USICT Dwarka</strong> (IPU's own school), <strong>VIPS Pitampura</strong> and <strong>Bharati Vidyapeeth ICAM</strong>, followed by C-DAC Noida, JIMS Rohini, Don Bosco, Tecnia, Banarsidas Chandiwala, Guru Nanak and IITM Janakpuri. MCA admission under IPU is through <strong>NIMCET/IPU CET</strong>. Fees range from <strong>Rs. 1.20 lakh to Rs. 1.50 lakh per year</strong>, with placements of 4-12 LPA. Call <a href="tel:+919899991342">9899991342</a> for free MCA admission guidance.</p>
   </section>
 
-  <?php $last_updated = '2026-04-07'; include 'include/components/last-updated.php'; ?>
-
-  <h1 style="font-size:clamp(1.6rem,4vw,2.2rem);color:#0d1b6e;margin-bottom:16px">Top 10 MCA Colleges in IPU 2026 – Fees, Placements & NIMCET Cutoff</h1>
+  <h2 style="font-size:clamp(1.6rem,4vw,2.2rem);color:#0d1b6e;margin-bottom:16px">Top 10 MCA Colleges in IPU 2026 – Fees, Placements & NIMCET Cutoff</h2>
 
   <p>MCA (Master of Computer Applications) is a highly sought-after postgraduate IT programme under <strong>Guru Gobind Singh Indraprastha University (GGSIPU)</strong>. With India's IT sector growing rapidly, an MCA degree from a top IPU college can open doors to software development, data science, cloud engineering and DevOps roles with packages of 6-12 LPA. This 2026 ranking compares the top 10 MCA colleges under IPU on the basis of NIMCET cutoffs, fees, seats and placement records. Call <a href="tel:+919899991342">9899991342</a> for free MCA counselling help.</p>
   <p style="margin-top:12px">First-timer to GGSIPU admissions? Read the <a href="/GGSIPU-counselling-for-B-Tech-admission.php">IPU Counselling Steps for MCA Aspirants</a> for the full round-wise walkthrough.</p>
 
-  <h2 style="color:#0d1b6e;margin-top:30px">MCA IPU Ranking Comparison Table 2026</h2>
+  
+  </div>
+
+  <div class="ipu-body__aside">
+    <?php include __DIR__ . '/include/components/sidebar-enquiry.php'; ?>
+  </div>
+
+  <div class="ipu-body__rest">
+<?php $cta_card = true; include 'include/components/cta-strip.php'; ?>
+<h2 style="color:#0d1b6e;margin-top:30px">MCA IPU Ranking Comparison Table 2026</h2>
   <div style="overflow-x:auto">
   <table style="width:100%;border-collapse:collapse;margin:16px 0;min-width:760px;font-size:14px">
     <thead>
@@ -211,14 +220,9 @@ include 'include/components/hero-banner.php';
   <div style="background:#fef3c7;border-left:4px solid #f59e0b;padding:16px 20px;border-radius:0 8px 8px 0;margin:24px 0">
     <strong>Want to crack USICT MCA?</strong> Call <a href="tel:+919899991342" style="color:#0d1b6e;font-weight:700">9899991342</a> for free NIMCET-to-college mapping and counselling strategy.
   </div>
+  </div>
 
 </div>
-<div class="col-lg-4">
-  <?php include __DIR__ . '/include/components/sidebar-enquiry.php'; ?>
-</div>
-</div>
-</div>
-</section>
 
 <!-- FAQ Section -->
 <?php

@@ -55,32 +55,41 @@ include 'include/components/breadcrumb-schema.php';
 
 <!-- Hero -->
 <?php
-$hero_title = "M.Tech Admission IPU 2026 (GATE-based)";
+$hero_h1 = "M.Tech Admission IPU 2026 (GATE-based)";
 $hero_breadcrumbs = [['Home', '/'], ['Admissions', '/ipu-admission-guide.php'], ['M.Tech Admission', '']];
-$hero_compact = true;
-include 'include/components/hero-banner.php';
+$breadcrumbs = $hero_breadcrumbs;
+include 'include/components/breadcrumb-schema.php';   // hero-banner.php used to emit this; the guard skips it if already emitted
+$hero_show_form = false;
+$hero_show_enquire = true;
+$last_updated = '2026-04-07';
+include __DIR__ . '/include/components/page-hero.php';
 ?>
 
 <!-- Content -->
-<section style="padding:50px 0">
-<div class="container">
-<div class="row">
-<div class="col-lg-8">
+<div class="ipu-body">
 
+  <div class="ipu-body__intro">
   <!-- AI Summary -->
   <section id="ai-summary" style="background:#f0f7ff;border-left:4px solid #1a3a9c;padding:20px 24px;border-radius:0 8px 8px 0;margin-bottom:32px">
     <p style="font-weight:700;color:#0d1b6e;margin-bottom:8px">AI Summary</p>
     <p style="margin:0;color:#4a5568;font-size:15px">M.Tech admission IPU GATE 2026 is offered as a 2-year full-time PG programme at USICT, USAR, USCT and USBT with specialisations in CSE, IT, ECE, AI & DS, Robotics & AI, VLSI, Information Security, Chemical Engineering and Biotechnology. Eligibility requires B.Tech/B.E. with 60% aggregate (55% SC/ST) and a valid GATE 2026 score. First-year fees at USS schools are around Rs 2,04,900. Call 9899991342 for free expert counselling.</p>
   </section>
-  <?php $last_updated = '2026-04-07'; include 'include/components/last-updated.php'; ?>
-
-  <h1>M.Tech Admission IPU GATE 2026 &ndash; Specialisations, Eligibility &amp; Fees</h1>
+  <h2>M.Tech Admission IPU GATE 2026 &ndash; Specialisations, Eligibility &amp; Fees</h2>
 
   <p>The Master of Technology (M.Tech) at Guru Gobind Singh Indraprastha University (GGSIPU) is a 2-year postgraduate engineering programme offered through the university's flagship schools &mdash; <strong>USICT, USAR, USCT and USBT</strong> &mdash; and select affiliated colleges. With multiple cutting-edge specialisations and strict GATE-based merit admissions, IPU's M.Tech programme is one of the most competitive PG engineering tracks in Delhi NCR.</p>
 
   <p>Planning to apply for M.Tech admission IPU 2026? Call <a href="tel:+919899991342"><strong>9899991342</strong></a> for free expert guidance on GATE counselling and the IPU PG admission process.</p>
 
-  <h2>About M.Tech at GGSIPU</h2>
+  
+  </div>
+
+  <div class="ipu-body__aside">
+    <?php include __DIR__ . '/include/components/sidebar-enquiry.php'; ?>
+  </div>
+
+  <div class="ipu-body__rest">
+<?php $cta_card = true; include 'include/components/cta-strip.php'; ?>
+<h2>About M.Tech at GGSIPU</h2>
   <p>M.Tech at IPU is a 4-semester full-time programme covering core engineering, specialisation electives, lab work, seminar and a final-year dissertation. Admission is strictly through <strong>GATE 2026</strong> rank, and the university also offers seats under the sponsored category for working engineers with industry experience. The programme prepares graduates for R&amp;D, advanced engineering, technology consulting and PhD studies.</p>
 
   <h2>M.Tech Specialisations Offered (with Programme Codes)</h2>
@@ -193,14 +202,9 @@ include 'include/components/hero-banner.php';
   <p>For detailed M.Tech admission guidance &mdash; from GATE strategy to choice filling at USICT, USAR or USCT &mdash; call <a href="tel:+919899991342"><strong>9899991342</strong></a>.</p>
 
   <p style="font-size:13px;color:#64748b;margin-top:32px;font-style:italic">Source: Official GGSIPU PG Admission Brochure 2026-27.</p>
+  </div>
 
 </div>
-<div class="col-lg-4">
-  <?php include __DIR__ . '/include/components/sidebar-enquiry.php'; ?>
-</div>
-</div>
-</div>
-</section>
 
 <!-- CTA Strip -->
 <?php $cta_heading = "Need Help With M.Tech Admission at IPU?"; $cta_subtext = "Get free expert counselling on GATE 2026, choice filling and M.Tech specialisations at GGSIPU"; include 'include/components/cta-strip.php'; ?>
