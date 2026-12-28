@@ -26,7 +26,7 @@ def inr(n):
     return re.sub(r'(?<=\d)(?=(\d\d)+$)', ',', head) + ',' + tail
 
 GUIDES = [
-    ('IPU admission guide', '/ipu-admission-guide.php'), ('IPU counselling', '/ipu-counselling.php'),
+    ('IPU admission guide', '/ipu-admission-guide.php'), ('IPU courses, with exam, cutoff and college links', '/ipu-courses.php'), ('IPU counselling', '/ipu-counselling.php'),
     ('Management quota', '/IP-University-management-quota-admission-eligibility-criteria.php'),
 ]
 CUTS = [

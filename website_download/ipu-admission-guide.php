@@ -68,7 +68,7 @@ Guru Gobind Singh Indraprastha University (GGSIPU) is among the top universities
   <div class="ipu-body__rest">
 <h2>IP University Courses & Admission Guides</h2>
 
-<p>Explore detailed course-wise admission guides:</p>
+<p>Explore detailed course-wise admission guides, or compare <a href="/ipu-courses.php">all IPU courses</a> by exam, cutoff and colleges:</p>
 
 <ul>
 <li><a href="mba-admission-ip-university.php">MBA Admission in IP University (CAT / CMAT / CET Guide)</a></li>
