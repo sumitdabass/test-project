@@ -49,23 +49,24 @@
 $breadcrumbs = [['Home', '/'], ['Admissions', '/ipu-admission-guide.php'], ['USAR Admission', '']];
 include 'include/components/breadcrumb-schema.php';
 ?>
+<?php include 'include/components/article-frame-css.php'; ?>
 </head>
 <body>
 <?php include_once("include/base-nav.php"); ?>
 
-<!-- Hero -->
 <?php
-$hero_title = "USAR IPU Admission 2026 – Courses, Cutoff & Placements";
+$hero_h1 = "USAR IPU Admission 2026 – Courses, Cutoff & Placements";
 $hero_breadcrumbs = [['Home', '/'], ['Admissions', '/ipu-admission-guide.php'], ['USAR Admission', '']];
-$hero_compact = true;
-include 'include/components/hero-banner.php';
+$hero_call_label = 'Call about USAR admission';
+$hero_show_form = false;
+$hero_show_enquire = true;
+$show_trust_bar = false;
+include __DIR__ . '/include/components/page-hero.php';
 ?>
 
-<!-- Content -->
-<section style="padding:50px 0">
-<div class="container">
-<div class="row">
-<div class="col-lg-8">
+<div class="ipu-body">
+
+  <div class="ipu-body__intro">
 
   <!-- AI Summary -->
   <section id="ai-summary" style="background:#f0f7ff;border-left:4px solid #1a3a9c;padding:20px 24px;border-radius:0 8px 8px 0;margin-bottom:32px">
@@ -74,6 +75,13 @@ include 'include/components/hero-banner.php';
   </section>
   <?php $last_updated = '2026-12-27'; include 'include/components/last-updated.php'; ?>
 
+  </div>
+
+  <div class="ipu-body__aside">
+    <?php include __DIR__ . '/include/components/sidebar-enquiry.php'; ?>
+  </div>
+
+  <div class="ipu-body__rest">
   <h2>USAR IPU Admission 2026 – Complete Guide</h2>
 
   <p>The University School of Automation & Design (USAR) is one of the specialised constituent schools of Guru Gobind Singh Indraprastha University, listed at Sr. No. 14 in UG Brochure 2026-27 Ch 13. Located on the GGSIPU East Delhi campus (Surajmal Vihar), USAR focuses on emerging fields like AI, machine learning, IoT, robotics and automation through 5-year B.Tech/M.Tech Dual-Degree programmes — disciplines in high demand across technology, manufacturing and defence sectors. For personalised admission advice, call <a href="tel:+919899991342">9899991342</a> for free guidance.</p>
@@ -83,7 +91,8 @@ include 'include/components/hero-banner.php';
   <p>The school is equipped with dedicated robotics labs, PLC/SCADA training setups, industrial automation labs, and IoT research facilities. Faculty members are actively involved in research funded by DST, AICTE, and other government bodies.</p>
 
   <h2>Courses Offered at USAR</h2>
-  <table style="width:100%;border-collapse:collapse;margin:16px 0">
+  <div class="ipu-tablewrap" style="margin-bottom:24px">
+  <table style="width:100%;border-collapse:collapse">
     <thead>
       <tr style="background:#0d1b6e;color:#fff">
         <th style="padding:10px 14px;text-align:left">Programme</th>
@@ -99,6 +108,7 @@ include 'include/components/hero-banner.php';
       <tr style="border-bottom:1px solid #e2e8f0"><td style="padding:10px 14px">PG Diploma in Cyber Security, Cyber Disaster &amp; Block-Chain Technology</td><td style="padding:10px 14px">1 Year</td><td style="padding:10px 14px">60</td></tr>
     </tbody>
   </table>
+  </div>
 
   <h2>USAR Admission Process 2026</h2>
   <p>The four B.Tech/M.Tech Dual-Degree programmes at USAR follow the standard GGSIPU counselling process based on <strong>JEE Main Paper-I scores</strong> per UG Brochure 2026-27 Table 1.1 (Programme Code 131). CUET (UG) is the second-priority pathway for vacant seats per Important Instruction #37. Step-by-step:</p>
@@ -148,16 +158,8 @@ include 'include/components/hero-banner.php';
 
   <p>USAR is an excellent choice for students passionate about robotics and automation. For admission guidance, call <a href="tel:+919899991342">9899991342</a> today.</p>
 
-</div>
-<div class="col-lg-4">
-  <?php include __DIR__ . '/include/components/sidebar-enquiry.php'; ?>
-</div>
-</div>
-</div>
-</section>
-
 <!-- CTA Strip -->
-<?php $cta_heading = "Need Help with USAR Admission?"; $cta_subtext = "Get free expert counselling on JEE Main cutoffs and USAR courses"; include 'include/components/cta-strip.php'; ?>
+<?php $cta_card = true; $cta_heading = "Need Help with USAR Admission?"; $cta_subtext = "Get free expert counselling on JEE Main cutoffs and USAR courses"; include 'include/components/cta-strip.php'; ?>
 
 <!-- FAQ Section -->
 <?php
@@ -168,8 +170,15 @@ $faqs = [
   ['question' => 'How are placements at USAR IPU?', 'answer' => 'The university report for 2025-26 lists 252 USAR students placed with 30 companies, with packages from Rs. 3.6 lakh to Rs. 11 lakh a year. Infosys took 105 students and Accenture took 50. The report gives no overall average. The Dual-Degree (5-yr B.Tech + M.Tech) format gives students an automatic master\'s qualification valued highly in research roles.'],
   ['question' => 'Is USAR located on the main IPU campus?', 'answer' => 'USAR is a constituent school located on the GGSIPU East Delhi campus (Surajmal Vihar), separate from the main Dwarka Sec 16C campus where USICT is.']
 ];
-include 'include/components/faq-section.php';
+include 'include/components/faq-details.php';
+
+// B.Tech round-wise cutoff table (2025-26 GGSIPU counselling)
+$cutoff_institute = 'University School of Automation & Design';
+include 'include/components/btech-cutoff-rounds-table.php';
 ?>
+  </div>
+
+</div>
 
 <!-- Related Pages -->
 <?php
@@ -178,12 +187,6 @@ $related_pages = [
   ['title' => 'IPU B.Tech Admission 2026', 'url' => '/IPU-B-Tech-admission-2026.php', 'desc' => 'Complete B.Tech admission guide with eligibility and counselling dates'],
   ['title' => 'Top B.Tech Colleges in Delhi', 'url' => '/top-btech-colleges-delhi.php', 'desc' => 'Compare top engineering colleges under IPU in Delhi']
 ];
-// B.Tech round-wise cutoff table (2025-26 GGSIPU counselling)
-
-$cutoff_institute = 'University School of Automation & Design';
-
-include 'include/components/btech-cutoff-rounds-table.php';
-
 include 'include/components/related-pages.php';
 ?>
 

@@ -83,7 +83,7 @@ include __DIR__ . '/include/components/page-hero.php';
 
   <p>For free expert help on registration, choice filling strategy and seat predictions, call our IPU admission helpline at <a href="tel:+919899991342"><strong>9899991342</strong></a>.</p>
 
-  <div style="background:#fff8e6;border:1px solid #f7b731;border-left:5px solid #f7b731;border-radius:8px;padding:16px 18px;margin:18px 0;">
+  <div style="background:#fff8e6;border:1px solid #f59e0b;border-left:5px solid #f59e0b;border-radius:8px;padding:16px 18px;margin:18px 0;">
     <p style="margin:0 0 6px;font-weight:700;color:#0d1b6e;font-size:1.02rem;">Counselling 2027 update: dates are not out yet</p>
     <p style="margin:0;line-height:1.7;font-size:0.96rem;">IPU counselling for 2026-27 is over. The next one is for 2027-28 admission, and GGSIPU has not announced its dates. Last season, enrolment opened on <strong>10 June 2026</strong> and the Round 1 results came on <strong>30 June and 2 July 2026</strong>, depending on the course, so use that as a guide only. For now, get ready for your entrance test and collect your documents. Check dates on <a href="https://ipu.admissions.nic.in" target="_blank" rel="noopener">ipu.admissions.nic.in</a> or call <a href="tel:+919899991342"><strong>9899991342</strong></a>.</p>
   </div>

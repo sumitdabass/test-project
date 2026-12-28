@@ -8,6 +8,10 @@ FRAMED = [
     "b-tech-colleges-under-IP-university.php", "ipu-btech-via-cuet.php", "ipu-btech-via-jee-main.php",
     "mait-cutoff.php", "msit-cutoff.php", "ipu-bba-cutoff.php", "ipu-ba-llb-cutoff.php",
     "ipu-admission-guide.php", "top-law-colleges-ipu.php",
+    # converted 28 Dec 2026
+    "usar-admission.php", "adgitm-admission.php",
+    "ipu-helpline-contact-number.php", "top-ipu-colleges.php",
+    "GGSIPU-counselling-for-B-Tech-admission.php", "ipu-counselling.php",
 ]
 OLD_COLOURS = ["#1a3a6b", "#1a3d6b", "#e87722", "#f7b731", "#f5a623", "#16213e", "#0f3460", "#25d366", "#fed7aa"]
 

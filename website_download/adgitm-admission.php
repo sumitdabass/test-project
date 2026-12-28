@@ -13,20 +13,24 @@
 $breadcrumbs = [['Home', '/'], ['Admissions', '/ipu-admission-guide.php'], ['ADGITM Admission', '']];
 include 'include/components/breadcrumb-schema.php';
 ?>
+<?php include 'include/components/article-frame-css.php'; ?>
 </head>
 <body>
 <?php include_once("include/base-nav.php"); ?>
 
 <?php
-$hero_title = "ADGITM Admission 2026 &ndash; Courses, Fees &amp; Placements";
+$hero_h1 = "ADGITM Admission 2026 &ndash; Courses, Fees &amp; Placements";
 $hero_breadcrumbs = [['Home', '/'], ['Colleges', '/ipu-colleges-list.php'], ['ADGITM', '']];
-$hero_compact = true;
-include 'include/components/hero-banner.php';
+$hero_call_label = 'Call about ADGIPS admission';
+$hero_show_form = false;
+$hero_show_enquire = true;
+$show_trust_bar = false;
+include __DIR__ . '/include/components/page-hero.php';
 ?>
 
-<section style="padding:50px 0">
-<div class="container"><div class="row">
-<div class="col-lg-8">
+<div class="ipu-body">
+
+  <div class="ipu-body__intro">
 
 <!-- AI Summary -->
 <section id="ai-summary" style="display:none">
@@ -42,22 +46,25 @@ include 'include/components/hero-banner.php';
 
 <p>The college also maintains active ties with industry partners, ensuring students gain exposure to real-world challenges through internships, workshops, and guest lectures from professionals. If you are exploring B.Tech, MBA, or MCA options under IP University, ADGITM deserves serious consideration. Call 9899991342 for free admission guidance and counselling support.</p>
 
-<hr>
+  </div>
 
+  <div class="ipu-body__aside">
+    <?php include __DIR__ . '/include/components/sidebar-enquiry.php'; ?>
+  </div>
+
+  <div class="ipu-body__rest">
 <h2>ADGITM Location &amp; Campus Details</h2>
 
 <p>ADGITM is situated at FC-26, Shastri Park, New Delhi-110053, which is well-connected by road and metro. The Shastri Park Metro Station on the Red Line is within walking distance, making daily commute convenient for students. The campus features modern classrooms, computer labs with high-speed internet, a well-stocked library, seminar halls, and dedicated spaces for co-curricular activities.</p>
 
 <p>Sports facilities, a cafeteria, and a medical room are also available on campus. The location in North-East Delhi provides easy access to major commercial hubs and residential areas.</p>
 
-<hr>
-
 <h2>Courses Offered at ADGITM (IPU Affiliated)</h2>
 
 <h3>B.Tech Programmes</h3>
 
-<table class="table table-bordered table-striped">
-<thead><tr><th>Programme</th><th>Duration</th><th>Eligibility</th></tr></thead>
+<div class="ipu-tablewrap" style="margin-bottom:16px"><table class="table table-bordered table-striped" style="margin:0">
+<thead><tr><th style="background:#0d1b6e;color:#fff">Programme</th><th style="background:#0d1b6e;color:#fff">Duration</th><th style="background:#0d1b6e;color:#fff">Eligibility</th></tr></thead>
 <tbody>
 <tr><td>B.Tech Computer Science &amp; Engineering (CSE)</td><td>4 Years</td><td>JEE Main / IPU CET</td></tr>
 <tr><td>B.Tech Information Technology (IT)</td><td>4 Years</td><td>JEE Main / IPU CET</td></tr>
@@ -66,19 +73,17 @@ include 'include/components/hero-banner.php';
 <tr><td>B.Tech Mechanical Engineering (ME)</td><td>4 Years</td><td>JEE Main / IPU CET</td></tr>
 <tr><td>B.Tech Civil Engineering (CE)</td><td>4 Years</td><td>JEE Main / IPU CET</td></tr>
 </tbody>
-</table>
+</table></div>
 
 <h3>Postgraduate Programmes</h3>
 
-<table class="table table-bordered table-striped">
-<thead><tr><th>Programme</th><th>Duration</th><th>Eligibility</th></tr></thead>
+<div class="ipu-tablewrap" style="margin-bottom:16px"><table class="table table-bordered table-striped" style="margin:0">
+<thead><tr><th style="background:#0d1b6e;color:#fff">Programme</th><th style="background:#0d1b6e;color:#fff">Duration</th><th style="background:#0d1b6e;color:#fff">Eligibility</th></tr></thead>
 <tbody>
 <tr><td>MBA</td><td>2 Years</td><td>CAT / MAT / IPU CET</td></tr>
 <tr><td>MCA</td><td>2 Years</td><td>IPU CET / NIMCET</td></tr>
 </tbody>
-</table>
-
-<hr>
+</table></div>
 
 <h2>ADGITM Admission Process 2026</h2>
 
@@ -86,15 +91,11 @@ include 'include/components/hero-banner.php';
 
 <p>For MBA admission, candidates need valid scores in CAT, MAT, or IPU CET. MCA admission follows the IPU CET or NIMCET pathway. Management quota seats may also be available for eligible candidates. To understand the complete admission procedure and get step-by-step support, call 9899991342 today.</p>
 
-<hr>
-
 <h2>ADGITM Placements Overview</h2>
 
 <p>ADGITM has a dedicated Training and Placement Cell that works year-round to connect students with reputed employers. The placement cell organises campus drives, pre-placement training sessions, aptitude workshops, and mock interview rounds to prepare students for the hiring process.</p>
 
 <p>Top recruiting companies visiting ADGITM include names from the IT, consulting, and manufacturing sectors. CSE and IT branches typically see the highest placement rates, with students being offered roles in software development, data analytics, and system administration. Average placement packages have shown steady improvement over recent years.</p>
-
-<hr>
 
 <h2>Campus Facilities at ADGITM</h2>
 
@@ -134,14 +135,8 @@ include 'include/components/hero-banner.php';
   <p style="font-size:12px;color:#94a3b8;margin:12px 0 0">Source: GGSIPU Official Notification. Additional charges: University fee Rs. 20,000/yr + Exam fee Rs. 3,000/yr + Innovation fee Rs. 500/yr. Alumni contribution Rs. 2,000 (one-time). Total B.Tech seats at ADGITM: ~690.</p>
 </div>
 
-</div>
-<div class="col-lg-4">
-<?php include __DIR__ . '/include/components/sidebar-enquiry.php'; ?>
-</div>
-</div></div>
-</section>
 
-<?php $cta_heading = "Need Help with ADGITM Admission?"; include 'include/components/cta-strip.php'; ?>
+<?php $cta_card = true; $cta_heading = "Need Help with ADGITM Admission?"; include 'include/components/cta-strip.php'; ?>
 
 <?php
 $faqs = [
@@ -152,8 +147,15 @@ $faqs = [
   ['question' => 'Where is ADGITM located?', 'answer' => 'ADGITM is located at FC-26, Shastri Park, New Delhi-110053, close to Shastri Park Metro Station on the Red Line.'],
 ];
 $facts_key = 'adgitm'; include 'include/components/college-facts-faq.php';
-include 'include/components/faq-section.php';
+include 'include/components/faq-details.php';
+
+// B.Tech round-wise cutoff table (2025-26 GGSIPU counselling)
+$cutoff_institute = 'Dr. Akhilesh Das Gupta Institute of Professional Studies';
+include 'include/components/btech-cutoff-rounds-table.php';
 ?>
+  </div>
+
+</div>
 
 <?php
 $related_pages = [
@@ -161,12 +163,6 @@ $related_pages = [
   ['title' => 'Best B.Tech Colleges in IPU', 'url' => '/best-btech-colleges-ipu.php', 'desc' => 'Compare top engineering colleges under GGSIPU'],
   ['title' => 'BPIT College Profile', 'url' => '/BPIT.php', 'desc' => 'Explore Bhagwan Parshuram Institute of Technology'],
 ];
-// B.Tech round-wise cutoff table (2025-26 GGSIPU counselling)
-
-$cutoff_institute = 'Dr. Akhilesh Das Gupta Institute of Professional Studies';
-
-include 'include/components/btech-cutoff-rounds-table.php';
-
 include 'include/components/related-pages.php';
 ?>
 

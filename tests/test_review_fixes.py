@@ -110,7 +110,7 @@ def test_adgips_tier_c_title_test_applied_exactly_as_approved():
     assert "MCA" not in meta                      # MCA is not offered per adgips.ac.in
     # everything else in the head stays as it was: canonical, hero heading
     assert 'rel="canonical" href="https://ipu.co.in/adgitm-admission.php"' in t
-    assert '$hero_title = "ADGITM Admission 2026 &ndash; Courses, Fees &amp; Placements";' in t
+    assert '$hero_h1 = "ADGITM Admission 2026 &ndash; Courses, Fees &amp; Placements";' in t
 
 
 def test_pdf_pass_rows_are_sourced_to_the_pdfs():

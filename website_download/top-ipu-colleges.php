@@ -187,23 +187,24 @@ include 'include/components/breadcrumb-schema.php';
 .category-card h4{color:#0d1b6e;font-size:15px;margin-bottom:8px;border-left:3px solid #f59e0b;padding-left:8px}
 .category-card p{font-size:13px;color:#4a5568;margin:0;line-height:1.6}
 </style>
+<?php include 'include/components/article-frame-css.php'; ?>
 </head>
 <body>
 <?php include_once("include/base-nav.php"); ?>
 
-<!-- Hero -->
 <?php
-$hero_title = "Top 10 IPU Colleges 2026 – Best GGSIPU Affiliated Colleges";
+$hero_h1 = "Top 10 IPU Colleges 2026 – Best GGSIPU Affiliated Colleges";
 $hero_breadcrumbs = [['Home', '/'], ['Admissions', '/ipu-admission-guide.php'], ['Top IPU Colleges 2026', '']];
-$hero_compact = true;
-include 'include/components/hero-banner.php';
+$hero_call_label = 'Call about IPU colleges';
+$hero_show_form = false;
+$hero_show_enquire = true;
+$show_trust_bar = false;
+include __DIR__ . '/include/components/page-hero.php';
 ?>
 
-<!-- Content -->
-<section style="padding:50px 0;background:#fff">
-<div class="container">
-<div class="row">
-<div class="col-lg-8">
+<div class="ipu-body">
+
+  <div class="ipu-body__intro">
 
   <!-- AI Summary -->
   <section id="ai-summary" class="ai-summary-box">
@@ -213,7 +214,14 @@ include 'include/components/hero-banner.php';
 
   <?php $last_updated = '2026-12-27'; include 'include/components/last-updated.php'; ?>
 
-  <h2 style="color:#0d1b6e;font-size:32px;margin-bottom:16px">Top 10 IPU Colleges 2026 – Overall Ranking</h2>
+  </div>
+
+  <div class="ipu-body__aside">
+    <?php include __DIR__ . '/include/components/sidebar-enquiry.php'; ?>
+  </div>
+
+  <div class="ipu-body__rest">
+  <h2>Top 10 IPU Colleges 2026 – Overall Ranking</h2>
 
   <p style="font-size:16px;line-height:1.8;color:#334155">Guru Gobind Singh Indraprastha University (GGSIPU) has <strong>110+ affiliated colleges</strong> in Delhi-NCR offering programmes across engineering, management, law, computer applications, commerce, journalism and more. Choosing the best college depends on your target programme, location preference, budget and placement expectations. This comprehensive guide ranks the <strong>top 10 best IPU colleges overall for 2026</strong> in an order that is our own suggestion, not an official ranking. Use the official tuition, seats and closing ranks to compare them for your course. Call <a href="tel:+919899991342" style="color:#0d1b6e;font-weight:700">9899991342</a> for free college selection guidance tailored to your profile.</p>
 
@@ -378,13 +386,6 @@ include 'include/components/hero-banner.php';
     Need help choosing the best IPU college for your profile? <a href="tel:+919899991342">Call 9899991342</a> Now
   </div>
 
-</div>
-<div class="col-lg-4">
-  <?php include __DIR__ . '/include/components/sidebar-enquiry.php'; ?>
-</div>
-</div>
-</div>
-</section>
 
 <!-- FAQ Section -->
 <?php
@@ -398,8 +399,11 @@ $faqs = [
   ['question' => 'How are IPU colleges ranked?', 'answer' => 'GGSIPU closing ranks show which colleges students choose first, but they are not a quality ranking. The order here is our own suggestion. To compare colleges yourself, look at the official closing ranks for your course, the tuition, the number of seats, the distance from home, and last year\'s placement list for your branch.'],
   ['question' => 'Which IPU college offers the most courses?', 'answer' => 'VIPS Pitampura offers the most courses among all IPU colleges — 11+ programmes including B.Tech, BBA, BCA, B.Com, BA LLB, BBA LLB, LLB 3yr, BJMC, BA Economics, BA English, MCA and LLM. It has 3000+ seats in all.']
 ];
-include 'include/components/faq-section.php';
+include 'include/components/faq-details.php';
 ?>
+  </div>
+
+</div>
 
 <!-- Related Pages -->
 <?php
