@@ -77,3 +77,12 @@ def test_list_uses_shared_frame_and_full_phone_number(index):
 def test_popular_links_skip_redirects(articles, index):
     for h in (index, next(iter(articles.values()))):
         assert "/IPU-Law-Admission-2026.php" not in h.split('id="enquiry-form"')[1]
+
+
+def test_article_form_shows_the_error_after_a_rejected_submit(built):
+    code = f"$_GET['form_error']='phone'; $_SERVER['REQUEST_URI']='/news/x.php'; include '{next(p for p in built.glob('*.php') if p.name != 'index.php')}';"
+    h = subprocess.run(["php", "-r", code], capture_output=True, text=True).stdout
+    form = h.split('id="enquiry-form"')[1]
+    assert "Please enter a valid 10-digit mobile number." in form
+    assert 'name="page_url" value="/news/x.php"' in form
+    assert "/IP-University-management-quota-admission-eligibility-criteria.php" in form

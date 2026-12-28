@@ -6,4 +6,5 @@ $enquiry_popular = [
     ['IPU Law Admission 2026 Guide',                  '/IPU-Law-Admission.php'],
     ['Top BBA Colleges under IP University',          '/comprehensive-guide-to-bba-colleges-under-ip-university-top-10-institutions.php'],
     ['Guide to BJMC Colleges under IPU',              '/guide-to-bjmc-colleges-under-ip-university.php'],
+    ['IPU Management Quota Admission',                '/IP-University-management-quota-admission-eligibility-criteria.php'],
 ];
