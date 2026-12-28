@@ -40,7 +40,7 @@
           "name": "What are the top colleges for B.Tech via CUET under IP University?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "Top colleges for B.Tech via CUET under IP University include Maharaja Agrasen Institute of Technology (MAIT), Bhagwan Parshuram Institute of Technology (BPIT), Northern India Engineering College (NIEC), HMR Institute of Technology, and Guru Tegh Bahadur Institute of Technology (GTBIT)."
+            "text": "Top colleges for B.Tech via CUET under IP University include Maharaja Agrasen Institute of Technology (MAIT), Bhagwan Parshuram Institute of Technology (BPIT), Dr. Akhilesh Das Gupta Institute of Professional Studies (ADGIPS), HMR Institute of Technology, and Guru Tegh Bahadur Institute of Technology (GTBIT)."
           }
         }
       ]
@@ -146,11 +146,10 @@ include __DIR__ . '/include/components/page-hero.php';
         <tbody>
           <tr><td>1</td><td>Maharaja Agrasen Institute of Technology (MAIT)</td><td>Rohini, Delhi</td><td>CSE, ECE, IT</td></tr>
           <tr><td>2</td><td>Bhagwan Parshuram Institute of Technology (BPIT)</td><td>Rohini, Delhi</td><td>CSE, ECE, ME</td></tr>
-          <tr><td>3</td><td>Northern India Engineering College (NIEC)</td><td>Shastri Park, Delhi</td><td>CSE, CE, ME</td></tr>
+          <tr><td>3</td><td><a href="/adgitm-admission.php">Dr. Akhilesh Das Gupta Institute of Professional Studies (ADGIPS, formerly NIEC)</a></td><td>Shastri Park, Delhi</td><td>CSE, CE, ME</td></tr>
           <tr><td>4</td><td>HMR Institute of Technology &amp; Management</td><td>Hamidpur, Delhi</td><td>CSE, ECE, ME</td></tr>
           <tr><td>5</td><td>Guru Tegh Bahadur Institute of Technology (GTBIT)</td><td>Rajouri Garden, Delhi</td><td>CSE, IT, ECE</td></tr>
-          <tr><td>6</td><td>Ambedkar Institute of Advanced Communication Technologies</td><td>Geeta Colony, Delhi</td><td>ECE, IT</td></tr>
-          <tr><td>7</td><td>Maharaja Surajmal Institute of Technology (MSIT)</td><td>Janakpuri, Delhi</td><td>CSE, ECE, IT</td></tr>
+          <tr><td>6</td><td>Maharaja Surajmal Institute of Technology (MSIT)</td><td>Janakpuri, Delhi</td><td>CSE, ECE, IT</td></tr>
         </tbody>
       </table></div>
 
@@ -187,7 +186,7 @@ include __DIR__ . '/include/components/page-hero.php';
 
       <div style="border:1px solid #e0e0e0;border-radius:8px;padding:20px;margin-bottom:15px;">
         <h3>What are the top colleges for B.Tech via CUET under IP University?</h3>
-        <p>Top colleges include MAIT (Maharaja Agrasen Institute of Technology), BPIT (Bhagwan Parshuram Institute of Technology), NIEC (Northern India Engineering College), HMR Institute of Technology, and GTBIT (Guru Tegh Bahadur Institute of Technology).</p>
+        <p>Top colleges include MAIT (Maharaja Agrasen Institute of Technology), BPIT (Bhagwan Parshuram Institute of Technology), ADGIPS (Dr. Akhilesh Das Gupta Institute of Professional Studies), HMR Institute of Technology, and GTBIT (Guru Tegh Bahadur Institute of Technology).</p>
       </div>
 
       <div style="border:1px solid #e0e0e0;border-radius:8px;padding:20px;margin-bottom:15px;">

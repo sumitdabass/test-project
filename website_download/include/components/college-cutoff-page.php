@@ -10,9 +10,16 @@ if (!$cp) { http_response_code(500); exit('college-cutoff-page: $cp not set'); }
 
 $load = function ($file) { return is_file($file) ? include $file : []; };
 $data25 = $load(__DIR__ . '/../data/btech-cutoffs-2025.php');
-$data26 = $load(__DIR__ . '/../data/btech-cutoffs-2026.php');
 $rows25 = $data25[$cp['institute']] ?? [];
-$rows26 = $data26[$cp['institute']] ?? [];
+// 2026 ranks come from the official lists in include/data/cutoffs-2026.php, the same data the other pages use.
+require_once __DIR__ . '/official-tables.php';
+$key26 = ['Maharaja Agrasen Institute of Technology' => 'mait', 'Maharaja Surajmal Institute Technology' => 'msit'][$cp['institute']] ?? null;
+$rows26 = [];
+foreach ($key26 ? (off_cut()['btech'][$key26] ?? []) : [] as $branch => $e) {
+    foreach (['delhi' => 'd', 'outside' => 'o'] as $quota => $q) {
+        foreach ($e[$q] as $i => $pair) if ($pair) $rows26[$branch]['round_' . ($i + 1)][$quota] = ['min' => $pair[0], 'max' => $pair[1]];
+    }
+}
 if (!$rows25 && !$rows26) {
     error_log('college-cutoff-page: no cutoff data for ' . $cp['institute']);
     http_response_code(500);
@@ -21,7 +28,8 @@ if (!$rows25 && !$rows26) {
 $rows = $rows26 ?: $rows25;              // newest available year drives the summary
 $data_year = $rows26 ? '2026' : '2025';
 
-$fmt = fn($n) => number_format((int) $n);
+$fmt = fn($n) => off_inr((int) $n);
+$src = $rows26 ? ' (' . off_cut_src('btech') . ')' : '';
 // Overall closing-rank span for a branch across rounds 1-3: best (lowest) min to worst (highest) max.
 $span = function (array $b, string $quota) {
     $mins = $maxs = [];
@@ -32,36 +40,30 @@ $span = function (array $b, string $quota) {
 };
 
 $url = 'https://ipu.co.in/' . $cp['slug'];
-// CSE may be split into shifts ("Computer Science & Engineering (Shift I)"): combine every CSE branch.
-$cse_spans = function (string $quota) use ($rows, $span) {
-    $all = [];
-    foreach ($rows as $branch => $rounds) {
-        if (strpos($branch, 'Computer Science & Engineering') === 0 && ($s = $span($rounds, $quota))) { $all[] = $s; }
-    }
-    return $all ? [min(array_column($all, 0)), max(array_column($all, 1))] : null;
-};
-
 // Closing rank (Max Rank) of the last Delhi-quota seat in a round, for one branch.
 $close = function (array $b, string $round) { return $b[$round]['delhi']['max'] ?? null; };
-$cse_close = function (string $round) use ($rows, $close) {
-    $vals = [];
-    foreach ($rows as $branch => $rounds) {
-        if (strpos($branch, 'Computer Science & Engineering') === 0 && ($v = $close($rounds, $round)) !== null) { $vals[] = $v; }
+// CSE has a first and, at some colleges, a second shift. Each shift closes at its own rank, so they are listed separately.
+$cse = array_values(array_filter($rows, fn($b) => strpos($b, 'Computer Science & Engineering') === 0, ARRAY_FILTER_USE_KEY));
+$cse_line = function (string $quota) use ($cse, $fmt): string {
+    $out = [];
+    foreach ($cse as $i => $b) {
+        if (!isset($b['round_1'][$quota]['max'], $b['round_3'][$quota]['max'])) continue;
+        $out[] = ($i ? 'the second shift closed at ' : 'CSE closed at JEE Main rank ') . $fmt($b['round_1'][$quota]['max']) . ' in round 1 and ' . $fmt($b['round_3'][$quota]['max']) . ' in round 3';
     }
-    return $vals ? max($vals) : null;
+    return implode('; ', $out);
 };
 $faqs = [];
-if ($s = $cse_spans('delhi')) {
+if ($line = $cse_line('delhi')) {
     $faqs[] = ['question' => "What is the {$cp['short']} cutoff for CSE?",
-        'answer' => "In the {$data_year} GGSIPU counselling, CSE at {$cp['short']} closed between JEE Main rank " . $fmt($s[0]) . " and " . $fmt($s[1]) . " for Delhi-quota General candidates across rounds 1 to 3. The lower number is the tightest seat in any round; the higher number is where the last seat closed."];
+        'answer' => "In the {$data_year} GGSIPU counselling, for Delhi-quota General candidates, $line. The closing rank is the last rank that got a seat."];
 }
-if ($s = $cse_spans('outside')) {
+if ($line = $cse_line('outside')) {
     $faqs[] = ['question' => "What is the {$cp['short']} cutoff for students from outside Delhi?",
-        'answer' => "For outside-Delhi candidates, CSE at {$cp['short']} closed between rank " . $fmt($s[0]) . " and " . $fmt($s[1]) . " in the {$data_year} counselling. Outside-Delhi ranks are much tighter because far fewer seats are reserved for them."];
+        'answer' => "In the {$data_year} counselling, for outside-Delhi General candidates, $line. Outside-Delhi ranks are much tighter because far fewer seats are reserved for them."];
 }
-if (($c1 = $cse_close('round_1')) !== null && ($c2 = $cse_close('round_2')) !== null && ($c3 = $cse_close('round_3')) !== null) {
+if ($cse && ($c1 = $close($cse[0], 'round_1')) !== null && ($c2 = $close($cse[0], 'round_2')) !== null && ($c3 = $close($cse[0], 'round_3')) !== null) {
     $faqs[] = ['question' => "Do closing ranks change between rounds at {$cp['short']}?",
-        'answer' => "Yes. For CSE, the last Delhi-quota seat at {$cp['short']} closed at rank " . $fmt($c1) . " in Round 1, " . $fmt($c2) . " in Round 2 and " . $fmt($c3) . " in Round 3, a movement of " . $fmt(abs($c3 - $c1)) . " ranks from Round 1 to Round 3. Seats released by candidates who freeze or leave push the cutoff later in each round."];
+        'answer' => "Yes. For CSE, the last Delhi-quota seat at {$cp['short']} closed at rank " . $fmt($c1) . " in Round 1, " . $fmt($c2) . " in Round 2 and " . $fmt($c3) . " in Round 3 of {$data_year}, a movement of " . $fmt(abs($c3 - $c1)) . " ranks from Round 1 to Round 3. Seats released by candidates who freeze or leave push the cutoff later in each round."];
 }
 $faqs[] = ['question' => "How do I read Min Rank and Max Rank in the {$cp['short']} cutoff table?",
     'answer' => "Min Rank is the best (lowest) JEE Main rank that received a seat in that round; Max Rank is the last rank that received one. If your rank is below the Max Rank for your branch and quota in an earlier round, you had a realistic chance."];
@@ -77,7 +79,7 @@ $ld_article = json_encode([
     'description' => $cp['meta'],
     'author' => ['@type' => 'Organization', 'name' => 'IPU Admission Guide'],
     'publisher' => ['@type' => 'Organization', 'name' => 'IPU Admission Guide', 'url' => 'https://ipu.co.in'],
-    'datePublished' => $cp['published'], 'dateModified' => $cp['published'],
+    'datePublished' => $cp['published'], 'dateModified' => $cp['modified'] ?? $cp['published'],
 ], JSON_UNESCAPED_SLASHES | JSON_UNESCAPED_UNICODE);
 
 include_once __DIR__ . '/../base-head.php';
@@ -137,7 +139,7 @@ include __DIR__ . '/page-hero.php';
       </tbody>
     </table>
   </div>
-  <p style="font-size:13px;color:#64748b;margin-top:8px">Source: GGSIPU <?= $data_year ?> B.Tech counselling, rounds 1, 2 and 3. Read the ranks as Min – Max JEE Main rank.</p>
+  <p style="font-size:13px;color:#64748b;margin-top:8px">Source: GGSIPU <?= $data_year ?> B.Tech counselling, rounds 1, 2 and 3<?= $src ?>. Read the ranks as Min – Max JEE Main rank.</p>
 
 
   <h2 style="margin-top:32px">How closing ranks move from Round 1 to Round 3</h2>
@@ -156,7 +158,7 @@ include __DIR__ . '/page-hero.php';
       </tbody>
     </table>
   </div>
-  <p style="font-size:13px;color:#64748b;margin-top:8px">Source: GGSIPU <?= $data_year ?> B.Tech counselling. Compare Round 1 to Round 3 before deciding how many rounds to wait.</p>
+  <p style="font-size:13px;color:#64748b;margin-top:8px">Source: GGSIPU <?= $data_year ?> B.Tech counselling<?= $src ?>. Compare Round 1 to Round 3 before deciding how many rounds to wait.</p>
 
   <p>Planning your choice list? Call <a href="tel:+919899991342"><strong>9899991342</strong></a> for free rank guidance.</p>
 
