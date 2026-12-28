@@ -1,3 +1,4 @@
+from pathlib import Path
 """Courses page (Dec 2026) and the top menu that links to it."""
 import re
 
@@ -53,3 +54,15 @@ def test_menu(server, page, active):  # noqa: F811
     assert [t for a, _, t in links if "active" in a] == ([active] if active else [])
     for left_menu in ("/ipu-helpline-contact-number.php", 'href="/"'):   # still in the footer
         assert left_menu in html.split("<footer", 1)[1]
+
+
+def test_courses_page_lists_only_the_courses_we_target():
+    t = (Path(__file__).resolve().parents[1] / "website_download/ipu-courses.php").read_text()
+    for x in ("BCA", "MCA", "LLM", "B.Arch", "M.Tech", "M.Ed", "3-year LLB", "bca-", "mca-", "barch-"):
+        assert x not in t, x
+
+
+def test_adgips_page_lists_official_target_courses_only():
+    t = (Path(__file__).resolve().parents[1] / "website_download/adgitm-admission.php").read_text()
+    assert "MCA" not in t and "EEE" not in t and "six branches" not in t
+    assert "off_seats('adgips')" in t and "Rs. 1,74,000" in t

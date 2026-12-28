@@ -83,17 +83,8 @@ $pf = [
   'sections' => [
     ['main-courses', 'Main courses', 'Main IPU courses and their entrance exams', $cards],
     ['strip', 'Not sure which course fits you?', 'Tell us your marks and exam scores. The first call is free.', 'Call Now'],
-    ['other-courses', 'Other courses', 'Other courses in IP University', '<ul>
-<li><a href="/bca-admission-ipu.php">BCA admission</a></li>
-<li><a href="/mca-admission-ipu.php">MCA admission</a></li>
-<li><a href="/law-3-year-admission-ipu.php">3-year LLB admission</a></li>
-<li><a href="/llm-admission-ipu.php">LLM admission</a></li>
-<li><a href="/barch-admission-ipu.php">B.Arch admission</a></li>
-<li><a href="/mtech-admission-ipu.php">M.Tech admission</a></li>
-<li><a href="/med-admission-ipu.php">M.Ed admission</a></li>
-</ul>'],
-    ['next-steps', 'Cutoffs and counselling', 'Cutoffs, fees and counselling for all courses', '<ul>
-<li><a href="/ipu-cutoff-analysis.php">IPU cutoff for every course</a></li>
+    ['next-steps', 'Cutoffs and counselling', 'Cutoffs, fees and counselling', '<ul>
+<li><a href="/ipu-cutoff-analysis.php">IPU cutoffs</a></li>
 <li><a href="/ipu-fees-structure.php">IPU fee structure</a></li>
 <li><a href="/ipu-counselling.php">IPU counselling process</a></li>
 <li><a href="' . $quota . '">IPU management quota admission</a></li>

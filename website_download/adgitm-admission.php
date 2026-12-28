@@ -3,17 +3,27 @@
 <title>ADGIPS Delhi (formerly ADGITM) Admission 2026 – Fees, Cutoff & Courses</title>
 <meta name="description" content="ADGIPS Delhi (formerly ADGITM) under IPU: B.Tech, BBA, MBA, BA LLB and BBA LLB courses, fees and cutoff. Free admission guidance at 9899991342.">
 <link rel="canonical" href="https://ipu.co.in/adgitm-admission.php">
-<meta property="og:title" content="ADGITM Admission 2026 | IPU B.Tech, MBA, MCA Courses">
-<meta property="og:description" content="ADGITM admission 2026 under IPU. B.Tech, MBA, MCA courses, placements & fees. Call 9899991342 for free guidance.">
+<meta property="og:title" content="ADGITM Admission 2026 | IPU B.Tech, BBA, MBA, Law Courses">
+<meta property="og:description" content="ADGITM admission 2026 under IPU. B.Tech, BBA, MBA and law courses, placements & fees. Call 9899991342 for free guidance.">
 <meta property="og:url" content="https://ipu.co.in/adgitm-admission.php">
 <meta property="og:type" content="article">
 <meta name="twitter:card" content="summary_large_image">
-<meta name="twitter:title" content="ADGITM Admission 2026 | IPU B.Tech, MBA, MCA Courses">
+<meta name="twitter:title" content="ADGITM Admission 2026 | IPU B.Tech, BBA, MBA, Law Courses">
 <?php
 $breadcrumbs = [['Home', '/'], ['Admissions', '/ipu-admission-guide.php'], ['ADGITM Admission', '']];
 include 'include/components/breadcrumb-schema.php';
 ?>
 <?php include 'include/components/article-frame-css.php'; ?>
+<style>
+.ipu-body .ipu-tablewrap{margin:0 0 16px}
+.ipu-body .ipu-tablewrap table{width:100%;border-collapse:collapse;font-size:15px}
+.ipu-body .ipu-tablewrap th{background:#0d1b6e;color:#fff;text-align:left}
+.ipu-body .ipu-tablewrap th,.ipu-body .ipu-tablewrap td{padding:10px 14px}
+.ipu-body .ipu-tablewrap tbody tr{border-bottom:1px solid var(--ipu-rule)}
+.ipu-body .ipu-src{font-size:13px;color:#4a5568;margin:0 0 20px}
+.ipu-body .ipu-src a{display:inline}
+.ipu-body__rest h2:not(:first-child){margin-top:32px}
+</style>
 </head>
 <body>
 <?php include_once("include/base-nav.php"); ?>
@@ -26,6 +36,7 @@ $hero_show_form = false;
 $hero_show_enquire = true;
 $show_trust_bar = false;
 include __DIR__ . '/include/components/page-hero.php';
+require_once __DIR__ . '/include/components/official-tables.php';
 ?>
 
 <div class="ipu-body">
@@ -34,7 +45,7 @@ include __DIR__ . '/include/components/page-hero.php';
 
 <!-- AI Summary -->
 <section id="ai-summary" style="display:none">
-<p>Dr. Akhilesh Das Gupta Institute of Technology &amp; Management (ADGITM) is a well-known engineering and management college in Shastri Park, New Delhi, affiliated to GGSIPU and approved by AICTE. The institute offers B.Tech in six branches, MBA, and MCA. ADGITM is recognized for its modern infrastructure and strong placement record. For free admission guidance, call 9899991342.</p>
+<p>Dr. Akhilesh Das Gupta Institute of Technology &amp; Management (ADGITM) is a well-known engineering and management college in Shastri Park, New Delhi, affiliated to GGSIPU and approved by AICTE. The institute offers B.Tech in nine branches, BBA, MBA, BA LLB and BBA LLB. ADGITM is recognized for its modern infrastructure and strong placement record. For free admission guidance, call 9899991342.</p>
 </section>
 <?php $last_updated = '2026-04-06'; include 'include/components/last-updated.php'; ?>
 
@@ -44,7 +55,7 @@ include __DIR__ . '/include/components/page-hero.php';
 
 <p>ADGITM has established itself as one of the reliable IPU-affiliated colleges offering a range of undergraduate and postgraduate programmes. The institute focuses on delivering quality education with a blend of theoretical knowledge and practical training. Over the years, it has earned recognition for its well-equipped laboratories, experienced faculty, and a campus designed to support holistic student development.</p>
 
-<p>The college also maintains active ties with industry partners, ensuring students gain exposure to real-world challenges through internships, workshops, and guest lectures from professionals. If you are exploring B.Tech, MBA, or MCA options under IP University, ADGITM deserves serious consideration. Call 9899991342 for free admission guidance and counselling support.</p>
+<p>The college also maintains active ties with industry partners, ensuring students gain exposure to real-world challenges through internships, workshops, and guest lectures from professionals. If you are exploring B.Tech, BBA, MBA or law options under IP University, ADGITM deserves serious consideration. Call 9899991342 for free admission guidance and counselling support.</p>
 
   </div>
 
@@ -61,35 +72,15 @@ include __DIR__ . '/include/components/page-hero.php';
 
 <h2>Courses Offered at ADGITM (IPU Affiliated)</h2>
 
-<h3>B.Tech Programmes</h3>
+<p>The college is now called Dr. Akhilesh Das Gupta Institute of Professional Studies (ADGIPS). It runs the courses below, and also the two-year MBA.</p>
 
-<div class="ipu-tablewrap" style="margin-bottom:16px"><table class="table table-bordered table-striped" style="margin:0">
-<thead><tr><th style="background:#0d1b6e;color:#fff">Programme</th><th style="background:#0d1b6e;color:#fff">Duration</th><th style="background:#0d1b6e;color:#fff">Eligibility</th></tr></thead>
-<tbody>
-<tr><td>B.Tech Computer Science &amp; Engineering (CSE)</td><td>4 Years</td><td>JEE Main / IPU CET</td></tr>
-<tr><td>B.Tech Information Technology (IT)</td><td>4 Years</td><td>JEE Main / IPU CET</td></tr>
-<tr><td>B.Tech Electronics &amp; Communication Engineering (ECE)</td><td>4 Years</td><td>JEE Main / IPU CET</td></tr>
-<tr><td>B.Tech Electrical &amp; Electronics Engineering (EEE)</td><td>4 Years</td><td>JEE Main / IPU CET</td></tr>
-<tr><td>B.Tech Mechanical Engineering (ME)</td><td>4 Years</td><td>JEE Main / IPU CET</td></tr>
-<tr><td>B.Tech Civil Engineering (CE)</td><td>4 Years</td><td>JEE Main / IPU CET</td></tr>
-</tbody>
-</table></div>
-
-<h3>Postgraduate Programmes</h3>
-
-<div class="ipu-tablewrap" style="margin-bottom:16px"><table class="table table-bordered table-striped" style="margin:0">
-<thead><tr><th style="background:#0d1b6e;color:#fff">Programme</th><th style="background:#0d1b6e;color:#fff">Duration</th><th style="background:#0d1b6e;color:#fff">Eligibility</th></tr></thead>
-<tbody>
-<tr><td>MBA</td><td>2 Years</td><td>CAT / MAT / IPU CET</td></tr>
-<tr><td>MCA</td><td>2 Years</td><td>IPU CET / NIMCET</td></tr>
-</tbody>
-</table></div>
+<?php off_seats('adgips'); ?>
 
 <h2>ADGITM Admission Process 2026</h2>
 
 <p>Admission to B.Tech programmes at ADGITM is conducted through the centralised IPU counselling process. Candidates must appear for JEE Main and register for GGSIPU counselling. Seats are allotted based on JEE Main rank, category, and preference order during the counselling rounds.</p>
 
-<p>For MBA admission, candidates need valid scores in CAT, MAT, or IPU CET. MCA admission follows the IPU CET or NIMCET pathway. Management quota seats may also be available for eligible candidates. To understand the complete admission procedure and get step-by-step support, call 9899991342 today.</p>
+<p>MBA admission uses CAT first, then CMAT, GGSIPU CET and CUET PG. BBA uses the GGSIPU CET, and BA LLB and BBA LLB use CLAT. CUET fills the seats left vacant in the undergraduate courses. Management quota seats may also be available for eligible candidates. To understand the complete admission procedure and get step-by-step support, call 9899991342 today.</p>
 
 <h2>ADGITM Placements Overview</h2>
 
@@ -109,40 +100,25 @@ include __DIR__ . '/include/components/page-hero.php';
 <li>Active student clubs for technical and cultural events</li>
 </ul>
 
-<!-- Fee & Seat Intake -->
-<div style="margin:30px 0;padding:24px;background:#f8faff;border-radius:12px;border:1px solid #e2e8f0">
-  <h3 style="color:#0d1b6e;margin-bottom:16px">Fee Structure & Seat Intake (2025-26)</h3>
-  <p style="font-size:13px;color:#64748b;margin-bottom:12px">As per 6th SFRC, Delhi Gazette Notification dated 14.07.2025</p>
-  <table style="width:100%;border-collapse:collapse;font-size:14px">
-    <thead>
-      <tr style="background:#0d1b6e;color:#fff">
-        <th style="padding:10px;text-align:left;border-radius:6px 0 0 0">Course</th>
-        <th style="padding:10px;text-align:center">Annual Fee</th>
-        <th style="padding:10px;text-align:center;border-radius:0 6px 0 0">Seats</th>
-      </tr>
-    </thead>
-    <tbody>
-      <tr style="border-bottom:1px solid #e2e8f0"><td style="padding:10px">B.Tech CSE</td><td style="padding:10px;text-align:center">Rs. 1,60,100 (year 1)</td><td style="padding:10px;text-align:center">240</td></tr>
-      <tr style="border-bottom:1px solid #e2e8f0;background:#f0f4ff"><td style="padding:10px">B.Tech CSE (2nd Shift)</td><td style="padding:10px;text-align:center">Rs. 1,60,100 (year 1)</td><td style="padding:10px;text-align:center">60</td></tr>
-      <tr style="border-bottom:1px solid #e2e8f0"><td style="padding:10px">B.Tech IT</td><td style="padding:10px;text-align:center">Rs. 1,60,100 (year 1)</td><td style="padding:10px;text-align:center">60</td></tr>
-      <tr style="border-bottom:1px solid #e2e8f0;background:#f0f4ff"><td style="padding:10px">B.Tech ECE</td><td style="padding:10px;text-align:center">Rs. 1,60,100 (year 1)</td><td style="padding:10px;text-align:center">60</td></tr>
-      <tr style="border-bottom:1px solid #e2e8f0"><td style="padding:10px">B.Tech EEE</td><td style="padding:10px;text-align:center">Rs. 1,60,100 (year 1)</td><td style="padding:10px;text-align:center">60</td></tr>
-      <tr style="border-bottom:1px solid #e2e8f0;background:#f0f4ff"><td style="padding:10px">B.Tech ME</td><td style="padding:10px;text-align:center">Rs. 1,60,100 (year 1)</td><td style="padding:10px;text-align:center">30</td></tr>
-      <tr style="border-bottom:1px solid #e2e8f0"><td style="padding:10px">B.Tech AI & Machine Learning</td><td style="padding:10px;text-align:center">Rs. 1,60,100 (year 1)</td><td style="padding:10px;text-align:center">120</td></tr>
-      <tr style="border-bottom:1px solid #e2e8f0;background:#f0f4ff"><td style="padding:10px">B.Tech AIML (2nd Shift)</td><td style="padding:10px;text-align:center">Rs. 1,60,100 (year 1)</td><td style="padding:10px;text-align:center">60</td></tr>
-    </tbody>
-  </table>
-  <p style="font-size:12px;color:#94a3b8;margin:12px 0 0">Source: GGSIPU Official Notification. Additional charges: University fee Rs. 20,000/yr + Exam fee Rs. 3,000/yr + Innovation fee Rs. 500/yr. Alumni contribution Rs. 2,000 (one-time). Total B.Tech seats at ADGITM: ~690.</p>
-</div>
+<h2>ADGIPS Fees 2026-27</h2>
 
+<div class="ipu-tablewrap"><table aria-label="First-year fees at ADGIPS, 2026-27">
+<thead><tr><th scope="col">Course</th><th scope="col">First-year fee, 2026-27</th></tr></thead>
+<tbody>
+<tr><td>B.Tech, all branches</td><td>Rs. 1,60,100 (year 1)</td></tr>
+<tr><td>BBA</td><td>Rs. 1,24,900 (year 1)</td></tr>
+<tr><td>MBA</td><td>Rs. 1,74,000 (year 1)</td></tr>
+<tr><td>BA LLB and BBA LLB</td><td>Rs. 1,28,500 (year 1)</td></tr>
+</tbody></table></div>
+<p class="ipu-src">Source: <a href="https://adgips.ac.in/" target="_blank" rel="noopener">ADGIPS website</a>, as of 30 September 2026. Ask the college for its 2027-28 fee before you pay.</p>
 
 <?php $cta_card = true; $cta_heading = "Need Help with ADGITM Admission?"; include 'include/components/cta-strip.php'; ?>
 
 <?php
 $faqs = [
   ['question' => 'Is ADGITM a good college under IPU?', 'answer' => 'Yes, ADGITM is an AICTE-approved college affiliated to GGSIPU with good infrastructure, experienced faculty, and a consistent placement record, especially for CSE and IT branches.'],
-  ['question' => 'What courses does ADGITM offer?', 'answer' => 'ADGITM offers B.Tech in six branches (CSE, IT, ECE, EEE, ME, CE), along with MBA and MCA postgraduate programmes under IP University.'],
-  ['question' => 'How can I get admission in ADGITM 2026?', 'answer' => 'B.Tech admission requires JEE Main score and registration in IPU counselling. MBA needs CAT/MAT/IPU CET, and MCA requires IPU CET or NIMCET. Call 9899991342 for detailed guidance.'],
+  ['question' => 'What courses does ADGITM offer?', 'answer' => 'ADGIPS (formerly ADGITM) offers B.Tech in nine branches (CSE, AI and Machine Learning, AI and Data Science, IT, Computer Science, Computer Science and Technology, ECE, Civil and Mechanical), BBA, MBA, BA LLB and BBA LLB under IP University.'],
+  ['question' => 'How can I get admission in ADGITM 2026?', 'answer' => 'B.Tech admission requires JEE Main score and registration in IPU counselling. MBA uses CAT first, then CMAT, GGSIPU CET and CUET PG. BBA uses the GGSIPU CET, and BA LLB and BBA LLB use CLAT. Call 9899991342 for detailed guidance.'],
   ['question' => 'What is the placement record at ADGITM?', 'answer' => 'ADGITM has a dedicated placement cell that invites companies from IT, consulting, and manufacturing sectors. CSE and IT students generally receive the best placement offers.'],
   ['question' => 'Where is ADGITM located?', 'answer' => 'ADGITM is located at FC-26, Shastri Park, New Delhi-110053, close to Shastri Park Metro Station on the Red Line.'],
 ];
