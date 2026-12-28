@@ -35,7 +35,7 @@ require_once 'include/templates/college-sections.php';
 $pf = [
   'enquiry' => 'BBA',
   'answer'  => 'IITM (Institute of Information Technology and Management), Janakpuri, is a private college under GGSIPU. It has 360 BBA seats, 240 BCA seats, 180 BJMC seats and 120 B.Com (Hons) seats, plus MBA and MCA. Undergraduate admission is by GGSIPU CET rank. Tuition is Rs. 1,07,800 to Rs. 1,13,200 a year in the 2025-26 fee order.',
-  'intro'   => '<p>Two colleges in Janakpuri have nearly the same name. IITM is at D-29, Institutional Area. IINTM (Institute of Innovation in Technology and Management) is a separate college next to it. Check the full name on the portal when you fill your choices.</p>',
+  'intro'   => '<p>Two colleges in Janakpuri have nearly the same name. IITM is at D-29, Institutional Area. <a href="/iintm-admission.php">IINTM (Institute of Innovation in Technology and Management)</a> is a separate college next to it. Check the full name on the portal when you fill your choices.</p>',
   'sections' => college_sections([
     'key' => 'iitm', 'name' => 'IITM', 'exam' => 'cet',
     'process' => '<h3>BBA, BCA, B.Com and BJMC</h3>

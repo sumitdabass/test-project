@@ -390,6 +390,11 @@ include __DIR__ . '/include/components/page-hero.php';
     </thead>
     <tbody>
       <tr style="border-bottom:1px solid #e2e8f0">
+        <td style="padding:10px 14px"><a href="/usmc-admission.php">USMC (University School of Mass Communication)</a></td>
+        <td style="padding:10px 14px">East Delhi campus, Surajmal Vihar</td>
+        <td style="padding:10px 14px">BJMC, MA Mass Communication</td>
+      </tr>
+      <tr style="border-bottom:1px solid #e2e8f0">
         <td style="padding:10px 14px"><a href="/vips-admission.php">VIPS (Vivekananda Institute of Professional Studies)</a></td>
         <td style="padding:10px 14px">Pitampura</td>
         <td style="padding:10px 14px">BJMC, MJMC</td>
@@ -438,9 +443,19 @@ include __DIR__ . '/include/components/page-hero.php';
     </thead>
     <tbody>
       <tr style="border-bottom:1px solid #e2e8f0">
+        <td style="padding:10px 14px"><a href="/ushss-admission.php">USHSS (University School of Humanities and Social Sciences)</a></td>
+        <td style="padding:10px 14px">Dwarka</td>
+        <td style="padding:10px 14px">BA Economics, BA English</td>
+      </tr>
+      <tr style="border-bottom:1px solid #e2e8f0">
+        <td style="padding:10px 14px"><a href="/iintm-admission.php">IINTM (Institute of Innovation in Technology and Management)</a></td>
+        <td style="padding:10px 14px">Janakpuri</td>
+        <td style="padding:10px 14px">B.Com, BBA, BCA</td>
+      </tr>
+      <tr style="border-bottom:1px solid #e2e8f0">
         <td style="padding:10px 14px"><a href="/msi-admission.php">MSI (Maharaja Surajmal Institute)</a></td>
         <td style="padding:10px 14px">Janakpuri</td>
-        <td style="padding:10px 14px">B.Com, BA Economics, BA English</td>
+        <td style="padding:10px 14px">B.Com, BBA, BCA</td>
       </tr>
       <tr style="border-bottom:1px solid #e2e8f0;background:#f8faff">
         <td style="padding:10px 14px"><a href="/vips-admission.php">VIPS (Vivekananda Institute of Professional Studies)</a></td>

@@ -91,7 +91,7 @@ $pf = [
     ['question' => 'Which is the best BJMC college under IPU?', 'answer' => 'In round 1 of 2026, USMC and VIPS-TC closed at the best CET ranks: 229 and 251 for Delhi general students. After them came MAIMS (373) and JIMS Vasant Kunj (604). Then compare studio time, internships and travel.'],
     ['question' => 'What is the BJMC fee at IPU?', 'answer' => 'Affiliated colleges charge Rs. 82,900 to Rs. 1,15,300 a year in tuition under the 2025-26 fee order, plus Rs. 24,500 a year in university charges. USMC charges Rs. 1,21,000 tuition, or Rs. 1,56,500 in all for the first year (2026-27).'],
     ['question' => 'How many BJMC seats does IPU offer in total?', 'answer' => 'About 1,560 seats at 12 colleges in 2026-27, counting both shifts. VIPS-TC has 300 and BVICAM 240. USMC has 60.'],
-    ['question' => 'Does IPU also offer a master\'s in mass communication?', 'answer' => 'Yes. USMC on the Dwarka campus and VIPS-TC offer a two-year MA in Mass Communication. Seats are in the GGSIPU PG brochure for the year.'],
+    ['question' => 'Does IPU also offer a master\'s in mass communication?', 'answer' => 'Yes. USMC on the East Delhi campus and VIPS-TC offer a two-year MA in Mass Communication. Seats are in the GGSIPU PG brochure for the year.'],
   ],
   'end' => ['Need help with BJMC admission?', 'College choice, CET preparation plan and choice filling', 'Call about BJMC'],
   'related' => [

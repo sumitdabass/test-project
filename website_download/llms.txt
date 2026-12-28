@@ -154,6 +154,18 @@ Location: Dwarka campus
 Courses and seats: MBA (120), BBA (60), B.Com (Hons) (60), MBA (Financial Analysis) (60), MBA (Analytics) (60)
 Tuition per year (GGSIPU, 2026-27 batch): BBA Rs. 1,21,000, B.Com (Hons) Rs. 1,21,000, MBA Rs. 1,93,600
 
+### University School of Mass Communication (USMC)
+URL: https://ipu.co.in/usmc-admission.php
+Location: East Delhi campus
+Courses and seats: BA (JMC) (60)
+Tuition per year (GGSIPU, 2026-27 batch): BA (JMC) Rs. 1,21,000
+
+### University School of Humanities and Social Sciences (USHSS)
+URL: https://ipu.co.in/ushss-admission.php
+Location: Dwarka campus
+Courses and seats: BA (Hons) Economics (60), BA (Hons) English (120)
+Tuition per year (GGSIPU, 2026-27 batch): BA (Hons) Economics Rs. 1,21,000, BA (Hons) English Rs. 78,650
+
 ### Maharaja Agrasen Institute of Technology (MAIT)
 URL: https://ipu.co.in/mait-admission.php
 Location: Rohini, Delhi
@@ -212,6 +224,12 @@ URL: https://ipu.co.in/jims-admission.php
 Location: Rohini, Delhi
 Courses and seats: MCA (180), BBA (120), BCA (120), BA (Hons) Economics (120)
 Tuition per year (Delhi government fee order, 2025-26): MCA Rs. 1,85,200, BCA Rs. 1,11,100, BBA Rs. 1,13,200, BA (Hons) Economics Rs. 1,07,800
+
+### Institute of Innovation in Technology and Management (IINTM)
+URL: https://ipu.co.in/iintm-admission.php
+Location: Janakpuri, Delhi
+Courses and seats: BBA (360), B.Com (Hons) (120), BCA (240)
+Tuition per year (Delhi government fee order, 2025-26): BBA Rs. 1,15,300, B.Com (Hons) Rs. 1,09,800, BCA Rs. 1,13,200
 
 ### Institute of Information Technology & Management (IITM)
 URL: https://ipu.co.in/iitm-admission.php

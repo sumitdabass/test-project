@@ -102,7 +102,7 @@ Combining all three (English + Mass Media + General Aptitude) gives the stronges
 <ul>
 <li>BA(JMC) &mdash; Journalism &amp; Mass Communication (general)</li>
 <li>Specialisations vary by college: Print Media, Electronic Media, Advertising &amp; PR, Digital Media</li>
-<li>USMC (University School of Mass Communication), Dwarka &mdash; the University's flagship BJMC school</li>
+<li><a href="/usmc-admission.php">USMC (University School of Mass Communication)</a>, East Delhi campus, Surajmal Vihar &mdash; the University's flagship BJMC school</li>
 </ul>
 
 <hr>
@@ -110,7 +110,7 @@ Combining all three (English + Mass Media + General Aptitude) gives the stronges
 <h2>Top IPU BJMC Colleges That Accept CUET (Vacant Seat Round)</h2>
 
 <ul>
-<li><strong>USMC (University School of Mass Communication)</strong> &mdash; Dwarka campus (USS; no management quota — USS is excluded)</li>
+<li><strong>USMC (University School of Mass Communication)</strong> &mdash; East Delhi campus, Surajmal Vihar (USS; no management quota — USS is excluded)</li>
 <li><a href="vips-admission.php"><strong>VIPS-TC Pitampura</strong></a> &mdash; BA(JMC)</li>
 <li>JIMS Rohini &mdash; BA(JMC)</li>
 <li>JIMS Kalkaji &mdash; BA(JMC)</li>

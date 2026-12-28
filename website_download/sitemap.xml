@@ -58,7 +58,7 @@
 
 <url>
 <loc>https://ipu.co.in/guide-to-bjmc-colleges-under-ip-university.php</loc>
-<lastmod>2026-12-27</lastmod>
+<lastmod>2026-12-28</lastmod>
 <priority>0.90</priority>
 </url>
 
@@ -215,6 +215,24 @@
 </url>
 
 <url>
+<loc>https://ipu.co.in/iintm-admission.php</loc>
+<lastmod>2026-12-28</lastmod>
+<priority>0.80</priority>
+</url>
+
+<url>
+<loc>https://ipu.co.in/ushss-admission.php</loc>
+<lastmod>2026-12-28</lastmod>
+<priority>0.80</priority>
+</url>
+
+<url>
+<loc>https://ipu.co.in/usmc-admission.php</loc>
+<lastmod>2026-12-28</lastmod>
+<priority>0.80</priority>
+</url>
+
+<url>
 <loc>https://ipu.co.in/usms-admission.php</loc>
 <lastmod>2026-12-27</lastmod>
 <priority>0.88</priority>
@@ -252,7 +270,7 @@
 
 <url>
 <loc>https://ipu.co.in/ipu-colleges-list.php</loc>
-<lastmod>2026-12-27</lastmod>
+<lastmod>2026-12-28</lastmod>
 <priority>0.93</priority>
 </url>
 
@@ -352,7 +370,7 @@
 
 <url>
 <loc>https://ipu.co.in/iitm-admission.php</loc>
-<lastmod>2026-12-27</lastmod>
+<lastmod>2026-12-28</lastmod>
 <priority>0.83</priority>
 </url>
 
@@ -539,7 +557,7 @@
   </url>
   <url>
     <loc>https://ipu.co.in/ipu-colleges-in-dwarka.php</loc>
-    <lastmod>2026-12-27</lastmod>
+    <lastmod>2026-12-28</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
@@ -1218,7 +1236,7 @@
   </url>
   <url>
     <loc>https://ipu.co.in/cuet-bjmc-admission-ipu.php</loc>
-    <lastmod>2026-12-27</lastmod>
+    <lastmod>2026-12-28</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>

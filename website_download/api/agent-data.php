@@ -104,6 +104,22 @@ $knowledge_base = [
             'courses' => ['MBA'],
             'page' => '/usms-admission.php'
         ],
+        [
+            'code' => 'USMC',
+            'name' => 'University School of Mass Communication (USMC)',
+            'short_name' => 'USMC',
+            'location' => 'East Delhi campus',
+            'courses' => ['BA (JMC)'],
+            'page' => '/usmc-admission.php'
+        ],
+        [
+            'code' => 'USHSS',
+            'name' => 'University School of Humanities and Social Sciences (USHSS)',
+            'short_name' => 'USHSS',
+            'location' => 'Dwarka campus',
+            'courses' => ['BA (Hons) Economics', 'BA (Hons) English'],
+            'page' => '/ushss-admission.php'
+        ],
         // === Top Engineering Colleges ===
         [
             'code' => 'MAIT',
@@ -185,6 +201,14 @@ $knowledge_base = [
             'location' => 'Rohini, New Delhi',
             'courses' => ['BBA', 'BCA', 'PGDM (AICTE-approved, not an IPU degree)'],
             'page' => '/jims-admission.php'
+        ],
+        [
+            'code' => 'IINTM',
+            'name' => 'Institute of Innovation in Technology and Management (IINTM)',
+            'short_name' => 'IINTM',
+            'location' => 'Janakpuri, Delhi',
+            'courses' => ['BBA', 'BCA', 'B.Com (Hons)'],
+            'page' => '/iintm-admission.php'
         ],
         [
             'code' => 'IITM',
@@ -517,6 +541,9 @@ $pages = [
     ['url' => 'https://ipu.co.in/usict-admission.php', 'title' => 'USICT Admission', 'type' => 'college-profile', 'keywords' => ['usict']],
     ['url' => 'https://ipu.co.in/usar-admission.php', 'title' => 'USAR Admission', 'type' => 'college-profile', 'keywords' => ['usar']],
     ['url' => 'https://ipu.co.in/usls-admission.php', 'title' => 'USLS Admission', 'type' => 'college-profile', 'keywords' => ['usls']],
+    ['url' => 'https://ipu.co.in/usmc-admission.php', 'title' => 'USMC Admission', 'type' => 'college-profile', 'keywords' => ['usmc', 'bjmc']],
+    ['url' => 'https://ipu.co.in/ushss-admission.php', 'title' => 'USHSS Admission', 'type' => 'college-profile', 'keywords' => ['ushss', 'ba economics', 'ba english']],
+    ['url' => 'https://ipu.co.in/iintm-admission.php', 'title' => 'IINTM Admission', 'type' => 'college-profile', 'keywords' => ['iintm', 'janakpuri']],
     ['url' => 'https://ipu.co.in/usms-admission.php', 'title' => 'USMS MBA Admission', 'type' => 'college-profile', 'keywords' => ['usms']],
     ['url' => 'https://ipu.co.in/college-admission-delhi.php', 'title' => 'College Admission in Delhi', 'type' => 'location-guide', 'keywords' => ['college admission in delhi']],
     ['url' => 'https://ipu.co.in/top-btech-colleges-delhi.php', 'title' => 'Top B.Tech Colleges Delhi', 'type' => 'comparison', 'keywords' => ['top btech college in delhi', 'btech college in delhi']],
