@@ -6,13 +6,13 @@ require_once __DIR__ . '/../include/form-handler.php';
 require_once __DIR__ . '/../include/helpers/lp-course.php';
 
 $variants = [
-    'jmc' => ['BJMC', 'BA (JMC)', '/guide-to-bjmc-colleges-under-ip-university.php', 'At least 50% in aggregate and a pass in English, under the 2026-27 brochure.', 'Start your media career at a NAAC A++ university.'],
-    'eco' => ['BA Economics', 'BA Economics', '/ba-economics-admission-ipu.php', 'At least 50% in aggregate with English as a compulsory subject, under the 2026-27 brochure.', 'Study economics at a NAAC A++ university in Delhi.'],
-    'eng' => ['BA English', 'BA English', '/ba-english-admission-ipu.php', 'At least 50% in aggregate, under the 2026-27 brochure.', 'Study English literature at a NAAC A++ university in Delhi.'],
+    'jmc' => ['BJMC', 'BA (JMC)', '/guide-to-bjmc-colleges-under-ip-university.php', 'At least 50% in aggregate and a pass in English, under the 2026-27 brochure.'],
+    'eco' => ['BA Economics', 'BA Economics', '/ba-economics-admission-ipu.php', 'At least 50% in aggregate with English as a compulsory subject, under the 2026-27 brochure.'],
+    'eng' => ['BA English', 'BA English', '/ba-english-admission-ipu.php', 'At least 50% in aggregate, under the 2026-27 brochure.'],
 ];
 $code = $_GET['course'] ?? '';
 $code = (is_string($code) && isset($variants[$code])) ? $code : 'jmc';      // whitelisted, never printed
-[$name, $label, $organic, $marks, $pitch] = $variants[$code];
+[$name, $label, $organic, $marks] = $variants[$code];
 [$n, $seats] = off_count($code);
 
 $lp = [
@@ -21,9 +21,7 @@ $lp = [
     'description' => 'IPU ' . $name . ' admission 2027 through the GGSIPU CET: colleges by 2026 closing rank, tuition and seats from official lists. Free first call.',
     'h1'          => $name . ' Admission in IP University 2027',
     'h1_accent'   => 'IP University 2027',
-    'badges'      => ['Through GGSIPU CET', 'Official GGSIPU data', 'Free help and guidance'],
-    'support'     => $pitch . ' Get your college shortlist and CET plan on a free call.',
-    'notice'      => 'Start early for CET 2027. Last year the form closed on 11 April and tests were scheduled from 25 April to 23 May.',
+    'support'     => 'Admission through the GGSIPU CET. Last year the form closed on 11 April.',
     'course'      => $name,
     'stats'       => [['value' => (string) $n, 'label' => 'IPU colleges with ' . $name], ['value' => off_inr($seats), 'label' => $name . ' seats in 2026-27'], ['value' => '50%', 'label' => 'Minimum marks in Class 12']],
     'college_tables' => [lp_rank_table($code, $code, $label, $name, 'GGSIPU CET rank')],

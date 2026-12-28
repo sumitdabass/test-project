@@ -16,9 +16,7 @@ $lp = [
     'description' => 'IPU ' . $name . ' admission 2027 through CLAT: colleges by 2026 closing rank, tuition and seats from official GGSIPU lists. Free first call.',
     'h1'          => $name . ' Admission in IP University 2027',
     'h1_accent'   => 'IP University 2027',
-    'badges'      => ['Through CLAT 2027', 'Official GGSIPU data', 'Free help and guidance'],
-    'support'     => 'Start your law career at a NAAC A++ university. Share your CLAT rank and see the IPU law colleges that fit, on a free call.',
-    'notice'      => 'Took CLAT on 6 December 2026? That is the score for 2027-28 admission. Plan your colleges now.',
+    'support'     => 'Admission through CLAT. Your December 2026 CLAT score counts for 2027-28.',
     'course'      => $name,
     'stats'       => [['value' => (string) $n, 'label' => 'IPU colleges with ' . $name], ['value' => off_inr($seats), 'label' => $name . ' seats in 2026-27'], ['value' => off_inr(lp_quota_seats($code)), 'label' => 'Management quota seats']],
     'college_tables' => [

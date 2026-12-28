@@ -8,17 +8,12 @@ ob_start(); require_once __DIR__ . '/../components/official-tables.php'; ob_end_
 const LP_GGSIPU = 'https://cdnbbsr.s3waas.gov.in/s3ea119a40c1592979f51819b0bd38d39d/uploads/2026/';
 const LP_UG     = 'https://www.ipu.ac.in/adm2026/adm2026br/br280126ugprg/';
 
-/** "JIMS Rohini" + "Rohini, Delhi" -> "JIMS Rohini, Delhi": do not say the area twice. */
-function lp_college_name(string $short, string $area): string
-{
-    [$place, $city] = array_pad(explode(', ', $area, 2), 2, '');
-    return $short . ', ' . ($city !== '' && str_ends_with($short, $place) ? $city : $area);
-}
-
 /** Table cell for a college: linked to its own page on this site when it has one. Same tab, so the ad click stays tracked. */
 function lp_college_cell(array $c): array
 {
-    return ['text' => lp_college_name($c['short'], $c['area']), 'url' => $c['page'] ?? ''];
+    [$place, $city] = array_pad(explode(', ', $c['area'], 2), 2, '');
+    $area = $city !== '' && str_ends_with($c['short'], $place) ? $city : $c['area'];     // "JIMS Rohini", "Delhi": the area is not said twice
+    return ['text' => $c['short'], 'sub' => $area, 'url' => $c['page'] ?? ''];
 }
 
 /** Ranked rows -> table. Each row: [college, Delhi rank, outside Delhi rank, yearly tuition]. */
@@ -27,11 +22,11 @@ function lp_top_table(string $heading, string $unit, array $rows, string $source
     $dash = in_array('–', array_column($rows, 2), true);
     $t = [
         'heading' => $heading,
-        'intro'   => 'Listed top to bottom by the highest ' . $unit . ' that got a general seat in round 3 last year (2026). Tap a college name to see its details.',
-        'columns' => ['College', 'Delhi rank', 'Outside Delhi rank', 'Tuition a year'],
+        'intro'   => 'By the highest ' . $unit . ' that got a general seat in round 3, 2026. Tap a college for details.',
+        'columns' => ['College', 'Delhi rank', 'Outside Delhi', 'Tuition a year'],
         'rows'    => $rows,
-        'note'    => $extra . 'First shift, general category. ' . ($dash ? 'A dash means the list shows no general rank there. ' : '')
-            . 'Tuition is from the 2025-26 fee order (University Schools: 2026-27); other charges are extra. 2027 ranks and fees will be set by GGSIPU.',
+        'note'    => $extra . 'General category, first shift. ' . ($dash ? 'A dash means no general rank is listed. ' : '')
+            . 'Tuition: 2025-26 fee order (University Schools: 2026-27), other charges extra.',
         'source'  => $source,
         'source_label' => 'GGSIPU round 3 cutoff list, 2026-27 (PDF)',
     ];
@@ -69,7 +64,7 @@ function lp_mba_table(int $collapse = 0): array
         $rows[] = [lp_college_cell($r['c']), $cell($key, 'd'), $cell($key, 'o'), lp_tuition($r['fee'])];
     }
     return lp_top_table('Top MBA colleges in IP University', 'GGSIPU CET rank', $rows, $cut['sources']['mbacet'][2], $collapse,
-        'USMS is listed first and filled its MBA seats on CAT rank. Ranks marked CAT are from the round 3 CAT list; the rest are GGSIPU CET ranks. ');
+        'CAT marks a CAT rank; the others are GGSIPU CET ranks. USMS filled its MBA seats on CAT. ');
 }
 
 /** Same list for the management quota page: only colleges that have management quota seats in the official list. */
@@ -78,7 +73,7 @@ function lp_quota_table(string $key, int $collapse = 0): array
     $has = [];
     foreach (off_data()['colleges'] as $c) {
         $q = array_sum(array_map(fn($s) => (int) ($s[2] ?? 0), $c['seats'] ?? [])) + array_sum(array_map(fn($b) => (int) ($b[3] ?? 0), $c['btech'] ?? []));
-        if ($q > 0 && empty($c['uss'])) $has[lp_college_name($c['short'], $c['area'])] = true;
+        if ($q > 0 && empty($c['uss'])) $has[$c['short']] = true;
     }
     $t = [
         'mba'   => fn() => lp_mba_table(),
@@ -89,8 +84,8 @@ function lp_quota_table(string $key, int $collapse = 0): array
     $t['rows'] = array_slice(array_values(array_filter($t['rows'], fn($r) => isset($has[$r[0]['text']]))), 0, 10);
     $t['heading'] = str_replace('Top ', 'Top private ', $t['heading']);
     $t['note'] = 'These are counselling ranks, to show which colleges are in demand. Management quota seats go by each college\'s own merit list. '
-        . str_replace('USMS is listed first and filled its MBA seats on CAT rank. ', '', $t['note']);
-    if (!in_array('–', array_merge(...$t['rows']), true)) $t['note'] = str_replace('A dash means the list shows no general rank there. ', '', $t['note']);
+        . str_replace('USMS filled its MBA seats on CAT. ', '', $t['note']);
+    if (!in_array('–', array_merge(...$t['rows']), true)) $t['note'] = str_replace('A dash means no general rank is listed. ', '', $t['note']);
     if ($collapse) $t['collapse_after'] = $collapse;
     return $t;
 }

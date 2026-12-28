@@ -50,14 +50,10 @@ $lp = [
     'description' => 'PGDM colleges in Delhi with accepted entrance scores, and IPU MBA colleges by official 2026 round 3 rank. Free first call.',
     'h1'          => $is_mba ? 'MBA Admission 2027 in Delhi' : 'PGDM Admission 2027 in Delhi',
     'h1_accent'   => '2027 in Delhi',
-    'badges'      => $is_mba ? ['IPU MBA and PGDM', 'Official GGSIPU data', 'Free help and guidance'] : ['AICTE-approved institutes', count($pgdm_table['rows']) . ' colleges compared', 'Free help and guidance'],
-    'notice'      => $is_mba ? 'In 2026, IPU MBA counselling ran from July to September. PGDM applications usually run from about September to March.' : 'PGDM applications usually run from about September to March, with interviews from December to April.',
     'stats'       => $is_mba
         ? [['value' => (string) $mba_colleges, 'label' => 'IPU colleges with MBA'], ['value' => off_inr($mba_seats), 'label' => 'IPU MBA seats in 2026-27'], ['value' => (string) count($pgdm_table['rows']), 'label' => 'PGDM colleges compared']]
         : [['value' => (string) count($pgdm_table['rows']), 'label' => 'PGDM colleges compared'], ['value' => (string) count($pgdm_exams), 'label' => 'Entrance exams accepted'], ['value' => 'Sep–Mar', 'label' => 'Usual application months']],
-    'support'     => $is_mba
-        ? 'One free call, two strong options: IPU MBA and PGDM. Get a college shortlist that fits your score and budget.'
-        : 'Turn your CAT, XAT, CMAT or MAT score into a PGDM college shortlist on a free call.',
+    'support'     => $is_mba ? 'IPU MBA and PGDM colleges for your score and budget.' : 'CAT, XAT, CMAT, MAT, ATMA and GMAT scores accepted.',
     'course'      => $is_mba ? 'MBA' : 'PGDM',
     'facts'       => $is_mba ? array_merge($fact_mba, $fact_pgdm) : array_merge($fact_pgdm, $fact_mba),
     'college_tables' => $is_mba ? [$mba_table, $pgdm_table] : [$pgdm_table, $mba_table],

@@ -116,9 +116,10 @@ def test_every_lander_has_the_same_structure(slug, course):
         marks.insert(7, "One of Delhi&#039;s top universities" if "Delhi&#039;s top" in h else "One of Delhi's top universities")
     at = [h.index(m) for m in marks]
     assert at == sorted(at)
-    assert 'class="lp-notice"' in h
+    hero = h[h.index("<h1"):h.index('data-cta-src="lp-hero"')]
+    assert hero.count("<p") == 2 and "<ul" not in hero       # heading, guidance line, one short line, then the call button
     assert h.count("Planning for IPU Admission 2027?") == 1
-    for line in ("Free help and guidance", "Get free help and guidance", "Need help choosing a college?", "Get help with your admission today"):
+    for line in ("Get free help and guidance", "Need help choosing a college?", "Get help with your admission today"):
         assert line in h
 
 

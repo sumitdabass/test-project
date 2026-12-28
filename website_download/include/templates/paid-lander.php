@@ -11,8 +11,6 @@
  *     'h1'             => '<= 40 chars',
  *     'support'        => 'one support line',
  *     'h1_accent'      => 'tail of h1 shown in amber on its own line',   // optional, must be the end of h1
- *     'badges'         => ['short text', ..],                            // optional pills under the h1
- *     'notice'         => 'one line, amber edge',                        // optional
  *     'stats'          => [['value' => .., 'label' => ..], ..],          // optional strip under the hero
  *     A college_tables entry may also set 'cards' => true (columns: short name, full name, location, exams array,
  *     exam note; adds an exam filter) or 'collapse_after' => n (rows after n sit behind a "Show all" button).
@@ -116,7 +114,6 @@ $lp_course    = (string) ($lp['course'] ?? 'Other');
 $lp_facts     = is_array($lp['facts'] ?? null) ? $lp['facts'] : [];
 $lp_colleges  = is_array($lp['colleges'] ?? null) ? $lp['colleges'] : null;
 $lp_tables    = is_array($lp['college_tables'] ?? null) ? $lp['college_tables'] : ($lp_colleges ? [$lp_colleges] : []);   // one or more college tables
-$lp_badges    = is_array($lp['badges'] ?? null) ? $lp['badges'] : [];
 $lp_stats     = is_array($lp['stats'] ?? null) ? $lp['stats'] : [];
 $lp_accent    = (string) ($lp['h1_accent'] ?? '');
 $lp_faqs      = is_array($lp['faqs'] ?? null) ? $lp['faqs'] : [];
@@ -144,11 +141,8 @@ include __DIR__ . '/../base-head.php';
   .lp-hero__grid{display:grid;gap:24px}
   .lp-hero h1{color:#fff;font-size:clamp(1.9rem,4.4vw,3rem);line-height:1.15;margin:0 0 14px;font-weight:800;letter-spacing:-.015em}
   .lp-hero h1 span{display:block;color:var(--ipu-amber)}
-  .lp-badges{display:flex;flex-wrap:wrap;gap:8px;list-style:none;padding:0;margin:0 0 14px}
-  .lp-badges li{background:rgba(255,255,255,.12);padding:5px 13px;border-radius:999px;font-size:13px;line-height:1.5;color:#fff}
-  .lp-hero__lead{color:#fff;font-size:18px;font-weight:700;line-height:1.45;margin:0 0 8px;max-width:560px}
-  .lp-hero__support{color:rgba(255,255,255,.9);font-size:16px;line-height:1.6;margin:0 0 14px;max-width:560px}
-  .lp-notice{background:rgba(245,158,11,.16);border-left:3px solid var(--ipu-amber);border-radius:6px;padding:10px 14px;margin:0 0 18px;max-width:560px;font-size:14px;line-height:1.5;font-weight:500;color:#fff}
+  .lp-hero__lead{color:#fff;font-size:clamp(1.13rem,1.7vw,1.3rem);font-weight:600;line-height:1.45;margin:0 0 10px;max-width:34em;text-wrap:pretty}
+  .lp-hero__support{color:rgba(255,255,255,.82);font-size:15px;line-height:1.55;margin:0 0 20px;max-width:560px}
   a.lp-call{display:inline-flex;align-items:center;justify-content:center;gap:10px;min-height:54px;padding:13px 28px;border-radius:999px;
     background:var(--action);color:var(--action-label);font-weight:800;font-size:17px;line-height:1.3;text-decoration:none;box-shadow:var(--ipu-cta-shadow)}
   a.lp-call:hover{background:#ff8a35;color:var(--action-label)}
@@ -158,7 +152,7 @@ include __DIR__ . '/../base-head.php';
   .lp-hours strong{color:var(--ipu-amber)}
   .lp-form{background:#fff;border-radius:16px;padding:22px;box-shadow:var(--ipu-shadow-lg);color:var(--ipu-ink)}
   .lp-form__heading{font-size:19px;font-weight:800;color:var(--ipu-ink);margin:0 0 2px;text-align:center;line-height:1.35}
-  .lp-form__sub{font-size:14px;color:#56617a;margin:0 0 14px;text-align:center;line-height:1.5}
+  .lp-form__sub{text-wrap:balance;font-size:14px;color:#56617a;margin:0 0 14px;text-align:center;line-height:1.5}
   .lp-input{min-height:50px}
   .lp-submit{width:100%;min-height:52px}
   .lp-form__fine{font-size:12px;color:#64748b;margin:10px 0 0;text-align:center}
@@ -172,7 +166,7 @@ include __DIR__ . '/../base-head.php';
   .lp-section h2,.lp-band h2{font-size:clamp(1.55rem,3vw,2.2rem);line-height:1.22;font-weight:800;color:var(--ipu-ink);letter-spacing:-.01em;margin:0 0 10px}
   .lp-section h2{text-align:center;text-wrap:balance}
   .lp-section p{margin:0 0 12px}
-  .lp-section .lp-intro{text-align:center;max-width:660px;margin:0 auto 22px;color:#475067;line-height:1.6}
+  .lp-section .lp-intro{text-align:center;text-wrap:balance;max-width:660px;margin:0 auto 22px;color:#475067;line-height:1.6}
   .lp-alt{background:var(--ipu-bg)}
   /* exam filter + college cards */
   .lp-exams{border:0;padding:0;margin:0 0 18px;text-align:center}
@@ -205,7 +199,8 @@ include __DIR__ . '/../base-head.php';
   .lp-table th{background:#0d1b6e;color:#fff;text-align:left;padding:12px 14px;line-height:1.35;vertical-align:bottom}
   .lp-table td{padding:12px 14px;border-bottom:1px solid var(--ipu-rule)}
   .lp-table tr:last-child td{border-bottom:0}
-  a.lp-college{color:#1d4ed8;font-weight:600;text-decoration:underline;text-underline-offset:3px}a.lp-college:hover{color:#0d1b6e}.lp-table td a.lp-college{display:inline-block;padding:4px 0}
+  a.lp-college{color:#1d4ed8;font-weight:600;text-decoration:underline;text-underline-offset:3px}a.lp-college:hover{color:#0d1b6e}.lp-table td a.lp-college{display:inline-block;padding:4px 0 2px}.lp-table td strong{font-weight:600}
+  .lp-area{display:block;font-size:12.5px;line-height:1.4;color:#56617a}
   .lp-table td.is-muted{color:#64748b}
   .lp-js .lp-table tr.lp-more{display:none}.lp-js .lp-showall .lp-table tr.lp-more{display:table-row}
   .lp-js .lp-showbtn{display:flex;align-items:center;justify-content:center;margin:14px auto 0;min-height:46px;padding:10px 24px;border-radius:999px;border:1.5px solid var(--ipu-ink);background:#fff;color:var(--ipu-ink);font:inherit;font-weight:700;cursor:pointer}
@@ -226,7 +221,8 @@ include __DIR__ . '/../base-head.php';
   .lp-steps li{counter-increment:lpstep;position:relative;padding-left:54px;color:#334;line-height:1.6}
   .lp-steps li::before{content:counter(lpstep);position:absolute;left:0;top:0;width:40px;height:40px;border-radius:50%;background:var(--ipu-ink);color:#fff;font-weight:800;display:flex;align-items:center;justify-content:center}
   .lp-steps strong{display:block;color:var(--ipu-ink);font-size:17px;line-height:1.4}
-  .lp-stuck{text-align:center;margin-top:28px}.lp-stuck p{color:var(--ipu-ink);max-width:60ch;margin:0 auto 16px}
+  .lp-stuck{text-align:center;margin-top:28px}.lp-stuck p{text-wrap:balance;color:var(--ipu-ink);max-width:60ch;margin:0 auto 16px}
+  .lp-about{padding-bottom:0}
   .lp-about .lp-wrap>p{max-width:70ch;margin:0 auto;text-align:center}
   .lp-faq .lp-wrap{max-width:840px}
   .lp-faq details{border:1px solid var(--ipu-rule);border-radius:12px;margin-bottom:10px;background:#fff}
@@ -245,6 +241,8 @@ include __DIR__ . '/../base-head.php';
   @media(max-width:599px){
     .lp-hero a.lp-call,.lp-band a.lp-call,a.lp-ghost{width:100%}
     .lp-band .lp-wrap,.lp-end__links{justify-items:stretch;width:100%}
+    .lp-facts{gap:0;overflow:hidden;background:#fff;border:1px solid var(--ipu-rule);border-radius:12px}
+    .lp-fact{border:0;border-radius:0;border-top:1px solid var(--ipu-rule);padding:14px 16px}.lp-fact:first-child{border-top:0}.lp-section .lp-fact__value{margin-bottom:4px}
     .lp-table{font-size:14px}.lp-table th,.lp-table td{padding:11px 10px}
     /* 4-column ranked table: rank, college, closing rank, seats must fit 360px without sideways scroll */
     .lp-table--ranked th,.lp-table--ranked td{padding:11px 7px}.lp-table--ranked{font-size:13.5px}
@@ -252,7 +250,7 @@ include __DIR__ . '/../base-head.php';
   @media(min-width:600px){.lp-cards{grid-template-columns:repeat(2,1fr);gap:16px}.lp-stats dt{font-size:14px}.lp-stats{padding:32px 0}}
   @media(min-width:900px){
     .lp-hero{padding:56px 0}.lp-hero__grid{grid-template-columns:minmax(0,1fr) 410px;gap:56px;align-items:center}
-    .lp-form{padding:28px}.lp-section{padding:60px 0}.lp-band{padding:42px 0}
+    .lp-form{padding:28px}.lp-section{padding:60px 0}.lp-section.lp-about{padding-bottom:0}.lp-band{padding:42px 0}
     .lp-band .lp-wrap{grid-template-columns:1fr auto;align-items:center}
     .lp-cards{grid-template-columns:repeat(3,1fr);gap:20px}
     .lp-card__top{padding:20px 20px 0}.lp-card__body{padding:4px 20px 20px}
@@ -280,14 +278,8 @@ include __DIR__ . '/../base-head.php';
 <?php else: ?>
       <h1><?= lp_e($lp_h1) ?></h1>
 <?php endif; ?>
-<?php if ($lp_badges): ?>
-      <ul class="lp-badges"><?php foreach ($lp_badges as $b): ?><li><?= lp_e($b) ?></li><?php endforeach; ?></ul>
-<?php endif; ?>
-<?php $lp_lead = 'Planning for IPU Admission 2027? Call for free guidance on courses, colleges and dates.'; if (!empty($lp['notice'])): ?>
-      <p class="lp-hero__lead"><?= lp_e($lp_lead) ?></p>
-<?php endif; ?>
+      <p class="lp-hero__lead">Planning for IPU Admission 2027? Call for free guidance on courses, colleges and dates.</p>
       <p class="lp-hero__support"><?= lp_e($lp['support'] ?? '') ?></p>
-      <p class="lp-notice"><?= lp_e(!empty($lp['notice']) ? $lp['notice'] : $lp_lead) ?></p>
       <a class="lp-call lp-primary" href="tel:<?= IPU_LP_PHONE_TEL ?>" data-cta-src="lp-hero"><?= lp_phone_svg(20) ?> Call Now: <?= IPU_LP_PHONE_SHOW ?></a>
 <?php if ($lp_hours['open']): ?>
       <p class="lp-hours">Lines are open now. Mon&ndash;Sat, 9 AM&ndash;7 PM</p>
@@ -370,7 +362,7 @@ include __DIR__ . '/../base-head.php';
           <thead><tr><?php foreach ($lp_colleges['columns'] ?? [] as $c): ?><th scope="col"><?= lp_e($c) ?></th><?php endforeach; ?></tr></thead>
           <tbody>
 <?php foreach (array_values($lp_colleges['rows']) as $k => $row): ?>
-            <tr<?= $hidden && $k >= $keep ? ' class="lp-more"' : '' ?>><?php foreach ($row as $cell): ?><td<?= $cell === 'Not published' ? ' class="is-muted"' : '' ?>><?php if (is_array($cell)): ?><?php if (!empty($cell['url'])): ?><a class="lp-college" href="<?= lp_e($cell['url']) ?>"><?= lp_e($cell['text']) ?></a><?php else: ?><?= lp_e($cell['text']) ?><?php endif; ?><?php else: ?><?= lp_e($cell) ?><?php endif; ?></td><?php endforeach; ?></tr>
+            <tr<?= $hidden && $k >= $keep ? ' class="lp-more"' : '' ?>><?php foreach ($row as $cell): ?><td<?= $cell === 'Not published' ? ' class="is-muted"' : '' ?>><?php if (is_array($cell)): ?><?php if (!empty($cell['url'])): ?><a class="lp-college" href="<?= lp_e($cell['url']) ?>"><?= lp_e($cell['text']) ?></a><?php else: ?><strong><?= lp_e($cell['text']) ?></strong><?php endif; ?><span class="lp-area"><?= lp_e($cell['sub']) ?></span><?php else: ?><?= lp_e($cell) ?><?php endif; ?></td><?php endforeach; ?></tr>
 <?php endforeach; ?>
           </tbody>
         </table>

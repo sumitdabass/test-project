@@ -24,8 +24,7 @@ $lp = [
     'description' => 'IPU MBA admission 2027-28: CAT, CMAT, IPU CET and CUET PG routes, fees and seats from official GGSIPU notices. Free first call.',
     'h1'          => 'MBA Admission in IP University 2027',
     'h1_accent'   => 'IP University 2027',
-    'badges'      => ['CAT, CMAT and CET accepted', 'Official GGSIPU data', 'Free help and guidance'],
-    'support'     => 'Start your MBA at a NAAC A++ university. Share your CAT, CMAT or CET score and get your college shortlist on a free call.',
+    'support'     => 'CAT, CMAT and CET scores accepted. NAAC A++ university.',
     'course'      => 'MBA',
     'facts'       => [
         ['label' => 'Entrance routes', 'value' => 'CAT, CMAT and IPU CET; CUET PG for the remaining seats (2026-27 cycle)', 'source' => $mba_u['final_offline_2026'], 'source_label' => 'GGSIPU notice, 12.09.2026'],
