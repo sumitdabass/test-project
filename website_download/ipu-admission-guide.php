@@ -32,6 +32,7 @@ include_once("include/form-handler.php");
 }
 </script>
 
+<?php include 'include/components/article-frame-css.php'; ?>
 </head>
 
 <body>
@@ -42,24 +43,15 @@ include_once("include/form-handler.php");
 <?php
 $hero_h1 = 'IP University Admission Guide 2027–28';
 $hero_intro = 'Courses • Colleges • Counselling • Management Quota • Expert Guidance';
+$hero_breadcrumbs = [['Home', '/'], ['IP University Admission Guide', '']];
 $hero_show_form = false;
+$hero_show_enquire = true;
 include __DIR__ . '/include/components/page-hero.php';
 ?>
 
-<section class="blog-wrapper pt-100 pb-100">
-<div class="container">
+<div class="ipu-body">
 
-<!-- BREADCRUMB -->
-<nav aria-label="breadcrumb" class="mb-4">
-<ol class="breadcrumb">
-<li class="breadcrumb-item"><a href="https://ipu.co.in/">Home</a></li>
-<li class="breadcrumb-item active">IP University Admission Guide</li>
-</ol>
-</nav>
-
-<div class="row justify-content-center">
-
-<div class="col-lg-8">
+  <div class="ipu-body__intro">
 
 <h2>Complete Guide to IP University (GGSIPU) Admission</h2>
 
@@ -67,8 +59,13 @@ include __DIR__ . '/include/components/page-hero.php';
 Guru Gobind Singh Indraprastha University (GGSIPU) is among the top universities in Delhi NCR offering professional programs including B.Tech, MBA, Law, BBA, BJMC and Economics. This master page connects all admission guides, counselling resources and college reviews to help students make informed decisions.
 </p>
 
-<hr>
+  </div>
 
+  <div class="ipu-body__aside">
+    <?php include __DIR__ . '/include/components/sidebar-enquiry.php'; ?>
+  </div>
+
+  <div class="ipu-body__rest">
 <h2>IP University Courses & Admission Guides</h2>
 
 <p>Explore detailed course-wise admission guides:</p>
@@ -137,21 +134,15 @@ $faqs = [
 include 'include/components/faq-details.php';
 ?>
 
-<div class="cta-box text-center mt-5">
-<h4>Need Expert Admission Guidance?</h4>
-<p>Get help with college selection and counselling strategy.</p>
-<a href="tel:+919899991342" class="cta-btn">Call Now: +91 98999 91342</a>
-</div>
+<?php
+$cta_card = true;
+$cta_heading = 'Need Expert Admission Guidance?';
+$cta_subtext = 'Get help with college selection and counselling strategy.';
+include 'include/components/cta-strip.php';
+?>
+  </div>
 
 </div>
-
-<div class="col-lg-4">
-<?php include __DIR__ . '/include/components/sidebar-enquiry.php'; ?>
-</div>
-
-</div>
-</div>
-</section>
 
 <?php
 $related_pages = [

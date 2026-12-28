@@ -77,52 +77,26 @@ include_once("include/base-head.php");
 }
 </script>
 
+<?php include 'include/components/article-frame-css.php'; ?>
 </head>
 <body>
 <?php include_once("include/base-nav.php"); ?>
 
-<section class="ipu-page-hero">
-<div class="container">
-<nav aria-label="Breadcrumb" style="padding:12px 0 0">
-<ol style="list-style:none;padding:0;margin:0;display:flex;flex-wrap:wrap;gap:6px;font-size:13px;color:rgba(255,255,255,.7)">
-<li><a href="/" style="color:rgba(255,255,255,.85);text-decoration:none">Home</a></li>
-<li aria-hidden="true">›</li>
-<li><a href="/IPU-Law-Admission.php" style="color:rgba(255,255,255,.85);text-decoration:none">Law Admission</a></li>
-<li aria-hidden="true">›</li>
-<li aria-current="page" style="color:#f59e0b">BA-LLB / BBA-LLB Cutoff</li>
-</ol>
-</nav>
+<?php
+$hero_kicker = 'Round-wise CLAT Rank Cutoffs · 2026 and 2025 Sessions · Guide for 2027 Admission';
+$hero_h1 = 'IPU <span style="color:#f59e0b">BA-LLB / BBA-LLB</span> Cutoff
+<span style="display:block;font-size:.55em;font-weight:500;color:rgba(255,255,255,.85);margin-top:6px">Round 1, 2 &amp; 3 · 14 Colleges · Delhi &amp; Outside-Delhi</span>';
+$hero_intro = 'Official closing CLAT ranks for the integrated 5-year law colleges under GGSIPU in the <strong>2026-27 admission session</strong>, for BA-LLB and BBA-LLB, Delhi and Outside-Delhi. The 2025-26 ranks are below for comparison. Use both to plan for 2027.';
+$hero_breadcrumbs = [['Home', '/'], ['Law Admission', '/IPU-Law-Admission.php'], ['BA-LLB / BBA-LLB Cutoff', '']];
+$hero_call_label = 'Free CLAT Rank Counselling';
+$hero_show_form = false;
+$hero_show_enquire = true;
+include __DIR__ . '/include/components/page-hero.php';
+?>
 
-<div class="row align-items-center" style="padding:30px 0">
-<div class="col-lg-12 mb-4 mb-lg-0">
+<div class="ipu-body">
 
-<p style="font-size:12px;letter-spacing:1px;text-transform:uppercase;color:rgba(255,255,255,.6);margin:0 0 8px">Round-wise CLAT Rank Cutoffs · 2026 and 2025 Sessions · Guide for 2027 Admission</p>
-
-<h1 style="font-size:clamp(1.6rem,4vw,2.5rem);line-height:1.18;margin:0 0 16px;color:#fff">
-IPU <span style="color:#f59e0b">BA-LLB / BBA-LLB</span> Cutoff
-<span style="display:block;font-size:.55em;font-weight:500;color:rgba(255,255,255,.85);margin-top:6px">Round 1, 2 &amp; 3 · 14 Colleges · Delhi &amp; Outside-Delhi</span>
-</h1>
-
-<?php $last_updated = '2026-12-27'; $last_updated_theme = 'dark'; include 'include/components/last-updated.php'; ?>
-
-<p style="font-size:16px;color:rgba(255,255,255,.88);line-height:1.65;margin:8px 0 18px;max-width:560px">
-Official closing CLAT ranks for the integrated 5-year law colleges under GGSIPU in the <strong>2026-27 admission session</strong>, for BA-LLB and BBA-LLB, Delhi and Outside-Delhi. The 2025-26 ranks are below for comparison. Use both to plan for 2027.
-</p>
-
-<a href="tel:+919899991342" class="ipu-btn-primary" style="background:#f59e0b;color:#0d1b6e">
-<svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor"><path d="M6.62 10.79a15.05 15.05 0 006.59 6.59l2.2-2.2a1 1 0 011.01-.24 11.36 11.36 0 003.58.57 1 1 0 011 1V20a1 1 0 01-1 1A17 17 0 013 4a1 1 0 011-1h3.5a1 1 0 011 1 11.36 11.36 0 00.57 3.58 1 1 0 01-.25 1.01l-2.2 2.2z"/></svg>
-Free CLAT Rank Counselling: 9899991342
-</a>
-
-</div>
-</div>
-</div>
-</section>
-
-<section style="padding:40px 0;background:#fff">
-<div class="container">
-<div class="row">
-<div class="col-lg-8">
+  <div class="ipu-body__intro">
 
 <!-- AI summary -->
 <section id="ai-summary" style="background:#f0f7ff;border-left:4px solid #1a3a9c;padding:18px 22px;border-radius:0 8px 8px 0;margin-bottom:28px">
@@ -130,13 +104,20 @@ Free CLAT Rank Counselling: 9899991342
 <p style="margin:0;color:#334155;font-size:15px;line-height:1.65">In round 3 of 2026-27, <strong>USLS (IPU campus)</strong> closed at CLAT rank <strong>4,267 for BA-LLB</strong> and <strong>5,091 for BBA-LLB</strong> for Delhi general category candidates. Next for BA-LLB were <strong>VIPS Pitampura</strong> (17,957), <strong>MSI Janakpuri</strong> (31,327), <strong>MAIMS Rohini</strong> (33,240) and <strong>Trinity (TIPS) Dwarka</strong> (52,251). The other colleges closed between about 66,500 and 72,100. Ranks for candidates from outside Delhi are much tighter: 2,194 at USLS and 4,346 at VIPS. For a college plan based on your CLAT rank, call <a href="tel:+919899991342" style="color:#0d1b6e;font-weight:700">9899991342</a>.</p>
 </section>
 
+  </div>
+
+  <div class="ipu-body__aside">
+    <?php include __DIR__ . '/include/components/sidebar-enquiry.php'; ?>
+  </div>
+
+  <div class="ipu-body__rest">
 <!-- 2026-27 closing ranks, from include/data/cutoffs-2026.php -->
 <?php
 require_once __DIR__ . '/include/components/official-tables.php';
 $llb = off_cut()['llb'];
 uasort($llb, fn($a, $b) => $a['BA LLB']['d'][2][1] <=> $b['BA LLB']['d'][2][1]);
 foreach (['BA LLB' => 'BA-LLB', 'BBA LLB' => 'BBA-LLB'] as $course => $label): ?>
-<h2 style="font-size:22px;color:#0d1b6e;margin:28px 0 6px">IPU <?= $label ?> Cutoff 2026: Closing CLAT Ranks</h2>
+<h2 style="margin:28px 0 6px">IPU <?= $label ?> Cutoff 2026: Closing CLAT Ranks</h2>
 <p style="color:#64748b;font-size:14px;margin:0 0 6px">General category. Sorted by the Delhi closing rank in round 3. A lower number is a tougher seat.</p>
 <div style="overflow-x:auto;margin:6px 0 20px">
 <table class="llb-2026" aria-label="IPU <?= $label ?> closing CLAT ranks, 2026-27" style="width:100%;border-collapse:collapse;font-size:14px">
@@ -153,7 +134,7 @@ foreach ($rows as $k => $c): $e = $c[$course]; $col = off_data()['colleges'][$k]
 <p style="color:#475569;font-size:14px;line-height:1.7;margin:0 0 28px">The closing rank is the last rank that got a seat in that round. Ideal joined from round 2, so it has no round 1 rank. For BBA-LLB, KCC, JEMTEC and DME show a lower closing rank in round 3 than in round 1; that is how GGSIPU's lists print it. OBC, SC, ST, EWS and defence seats close at different ranks, given in the same lists. These ranks do not promise a seat in 2027. Source: GGSIPU cutoff lists 2026-27, <?= off_cut_src('llb') ?>.</p>
 
 <!-- Round 1 -->
-<h2 style="font-size:22px;color:#0d1b6e;margin:32px 0 8px">Round 1 Cutoffs — 2025 Session — Complete List (14 Colleges)</h2>
+<h2 style="margin:32px 0 8px">Round 1 Cutoffs — 2025 Session — Complete List (14 Colleges)</h2>
 <p style="color:#64748b;font-size:14px;margin:0 0 6px">Last year's ranks, for comparison. The second number in each pair is the closing rank.</p>
 <div style="overflow-x:auto;margin:20px 0">
 <table style="width:100%;border-collapse:collapse;min-width:640px;font-size:14px">
@@ -668,7 +649,7 @@ foreach ($rows as $k => $c): $e = $c[$course]; $col = off_data()['colleges'][$k]
 </details>
 
 <!-- How to read these cutoffs -->
-<h2 style="font-size:22px;color:#0d1b6e;margin:36px 0 12px">How to Read These Cutoffs</h2>
+<h2 style="margin:36px 0 12px">How to Read These Cutoffs</h2>
 <ul style="line-height:1.8;color:#334155;font-size:15px">
 <li><strong>Min Rank</strong> is the topper who joined that college. <strong>Max Rank</strong> is the closing rank — the last candidate who got a seat in that round.</li>
 <li><strong>Delhi Region</strong> = 85% reservation for candidates with Class 12 from a Delhi school. <strong>Outside Delhi</strong> = 15% reservation for the rest of India.</li>
@@ -678,23 +659,22 @@ foreach ($rows as $k => $c): $e = $c[$course]; $col = off_data()['colleges'][$k]
 </ul>
 
 <!-- Eligibility recap -->
-<h2 style="font-size:22px;color:#0d1b6e;margin:36px 0 12px">BA-LLB / BBA-LLB Eligibility — Quick Recap</h2>
+<h2 style="margin:36px 0 12px">BA-LLB / BBA-LLB Eligibility — Quick Recap</h2>
 <p style="color:#334155;font-size:15px;line-height:1.7">
 For 2026 admission, GGSIPU integrated Law (BA-LLB / BBA-LLB) requires: <strong>Class 12 with 50% aggregate</strong> (best of 4 subjects including English; SC, ST, defence and PwD: 45%) plus a valid <strong>CLAT (UG) 2026 score</strong>. The 2026-27 brochure gives no age limit in its eligibility rule for this course. GGSIPU will print the rules for 2027 in its new brochure. For full eligibility + application process, see the <a href="/ultimate-guide-to-ballb-admission-in-ip-university.php" style="color:#1a3a9c;font-weight:600">BA-LLB admission guide</a> and <a href="/comprehensive-guide-to-bballb-admission-in-ip-university.php" style="color:#1a3a9c;font-weight:600">BBA-LLB admission guide</a>.
 </p>
 
 <!-- Management Quota CTA -->
-<section style="margin:36px 0;padding:22px 24px;border-radius:10px;background:linear-gradient(135deg,#fff7ed 0%,#fed7aa 100%);border-left:4px solid #f59e0b">
-<h3 style="margin:0 0 8px;color:#9a3412;font-size:18px">Missed the Round 3 closing rank?</h3>
-<p style="margin:0 0 10px;color:#7c2d12;font-size:15px;line-height:1.6">You may still qualify for the <strong>10% management-quota seat</strong> at unaided IPU-affiliated law colleges. Eligibility, fees, and current vacancies vary by college and change weekly during the counselling cycle.</p>
-<p style="margin:0">
-<a href="/ballb-management-quota-ipu.php" style="display:inline-block;padding:10px 18px;background:#f59e0b;color:#fff;text-decoration:none;border-radius:6px;font-weight:700;font-size:14px;margin-right:8px">Law Management Quota Guide</a>
-<a href="tel:+919899991342" style="display:inline-block;padding:10px 18px;background:#0d1b6e;color:#fff;text-decoration:none;border-radius:6px;font-weight:700;font-size:14px">Call 9899991342</a>
-</p>
-</section>
+<?php
+$cta_card = true;
+$cta_heading = 'Missed the Round 3 closing rank?';
+$cta_subtext = 'You may still qualify for the 10% management-quota seat at unaided IPU-affiliated law colleges. Eligibility, fees, and current vacancies vary by college and change weekly during the counselling cycle.';
+include __DIR__ . '/include/components/cta-strip.php';
+?>
+<p><a href="/ballb-management-quota-ipu.php">Law Management Quota Guide</a></p>
 
 <!-- FAQ -->
-<h2 style="font-size:22px;color:#0d1b6e;margin:36px 0 12px">Frequently Asked Questions</h2>
+<h2 style="margin:36px 0 12px">Frequently Asked Questions</h2>
 
 <details style="margin:0 0 10px;border:1px solid #e2e8f0;border-radius:8px;padding:14px 18px;background:#fff">
 <summary style="font-weight:700;color:#0d1b6e;cursor:pointer;font-size:16px">What is the IPU BA-LLB cutoff?</summary>
@@ -722,7 +702,7 @@ For 2026 admission, GGSIPU integrated Law (BA-LLB / BBA-LLB) requires: <strong>C
 </details>
 
 <!-- Related links -->
-<h2 style="font-size:22px;color:#0d1b6e;margin:36px 0 12px">Related Pages</h2>
+<h2 style="margin:36px 0 12px">Related Pages</h2>
 <ul style="line-height:2;color:#334155;font-size:15px">
 <li><a href="/ultimate-guide-to-ballb-admission-in-ip-university.php" style="color:#1a3a9c;font-weight:600">BA-LLB Admission at IP University</a> — full eligibility, fees, college guide</li>
 <li><a href="/comprehensive-guide-to-bballb-admission-in-ip-university.php" style="color:#1a3a9c;font-weight:600">BBA-LLB Admission at IP University</a> — programme structure, top colleges</li>
@@ -732,15 +712,9 @@ For 2026 admission, GGSIPU integrated Law (BA-LLB / BBA-LLB) requires: <strong>C
 <li><a href="/ipu-bba-cutoff.php" style="color:#1a3a9c;font-weight:600">IPU BBA Cutoff</a> — closing ranks for BBA</li>
 </ul>
 
-</div><!-- /.col-lg-8 -->
+  </div>
 
-<div class="col-lg-4">
-<?php include 'include/components/sidebar-enquiry.php'; ?>
 </div>
-
-</div><!-- /.row -->
-</div><!-- /.container -->
-</section>
 
 <?php include_once("include/base-footer.php"); ?>
 

@@ -87,23 +87,25 @@ include 'include/components/breadcrumb-schema.php';
 .programme-card h4{color:#0d1b6e;font-size:15px;margin-bottom:6px}
 .programme-card p{font-size:13px;color:#4a5568;margin:0}
 </style>
+<?php include 'include/components/article-frame-css.php'; ?>
 </head>
 <body>
 <?php include_once("include/base-nav.php"); ?>
 
 <!-- Hero -->
 <?php
-$hero_title = "Top 10 Law Colleges in IPU 2027 – Ranking &amp; Fees";
+$hero_h1 = 'Top 10 Law Colleges in IPU 2027 – Ranking &amp; Fees';
 $hero_breadcrumbs = [['Home', '/'], ['Admissions', '/ipu-admission-guide.php'], ['Top Law Colleges IPU', '']];
-$hero_compact = true;
-include 'include/components/hero-banner.php';
+$hero_call_label = 'Call about law admission';
+$hero_show_form = false;
+$hero_show_enquire = true;
+include __DIR__ . '/include/components/page-hero.php';
 ?>
 
 <!-- Content -->
-<section style="padding:50px 0;background:#fff">
-<div class="container">
-<div class="row">
-<div class="col-lg-8">
+<div class="ipu-body">
+
+  <div class="ipu-body__intro">
 
 <?php require_once __DIR__ . '/include/components/official-tables.php'; off_session_note('clat'); ?>
   <!-- AI Summary -->
@@ -115,7 +117,14 @@ include 'include/components/hero-banner.php';
 
   <?php $last_updated = '2026-12-27'; include 'include/components/last-updated.php'; ?>
 
-  <h2 style="color:#0d1b6e;font-size:32px;margin-bottom:16px">Top 10 Law Colleges in IPU 2026</h2>
+  </div>
+
+  <div class="ipu-body__aside">
+    <?php include __DIR__ . '/include/components/sidebar-enquiry.php'; ?>
+  </div>
+
+  <div class="ipu-body__rest">
+  <h2>Top 10 Law Colleges in IPU 2026</h2>
 
   <p style="font-size:16px;line-height:1.8;color:#334155">Guru Gobind Singh Indraprastha University (GGSIPU) has the largest concentration of affordable, reputed law colleges in Delhi-NCR. From USLLS — the university's flagship law school on the Dwarka campus — to VIPS Pitampura, the largest law school under IPU, students have excellent choices across 5-year integrated BA LLB, BBA LLB, 3-year LLB and LLM programmes. This guide ranks the <strong>top 10 law colleges under IP University</strong> for 2026 admissions based on faculty, moot court performance, placements and fees. Call <a href="tel:+919899991342" style="color:#0d1b6e;font-weight:700">9899991342</a> for free expert law admission counselling.</p>
 
@@ -274,13 +283,6 @@ include 'include/components/hero-banner.php';
     Need help shortlisting the right IPU law college? <a href="tel:+919899991342">Call 9899991342</a> Now
   </div>
 
-</div>
-<div class="col-lg-4">
-  <?php include __DIR__ . '/include/components/sidebar-enquiry.php'; ?>
-</div>
-</div>
-</div>
-</section>
 
 <!-- FAQ Section -->
 <?php
@@ -297,8 +299,11 @@ $faqs = [
 $faqs = array_merge($faqs ?? [], [
   ['question' => 'What are IPU law college fees?', 'answer' => 'At USLLS (the university school), BA LLB / BBA LLB (5-year) tuition is Rs. 1,45,200 - 2,12,587 per year, about Rs. 8.9 lakh in total, and the 3-year LLB is Rs. 1,45,200 in year 1, rising to Rs. 1,75,692 in year 3 (PG Brochure 2026-27, Section 14.1(F)). Affiliated law colleges charge Rs. 92,000 to Rs. 1,17,200 a year for BA LLB and BBA LLB in the 2025-26 fee order. See the <a href="/ipu-fees-structure.php#ballb-fees">IPU fee structure</a>.']
 ]);
-include 'include/components/faq-section.php';
+include 'include/components/faq-details.php';
 ?>
+  </div>
+
+</div>
 
 <!-- Related Pages -->
 <?php

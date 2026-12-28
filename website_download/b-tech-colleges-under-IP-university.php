@@ -43,70 +43,20 @@ include_once("include/form-handler.php");
   "mainEntityOfPage": {"@type":"WebPage","@id":"https://ipu.co.in/b-tech-colleges-under-IP-university.php"}
 }
 </script>
-<style>
-.breadcrumb-nav{background:#f8f9fa;padding:10px 0;border-bottom:1px solid #e9ecef;font-size:14px;}
-.breadcrumb-nav ol{margin:0;padding:0;list-style:none;display:flex;flex-wrap:wrap;gap:5px;}
-.breadcrumb-nav li+li::before{content:"›";margin-right:5px;color:#999;}
-.breadcrumb-nav a{color:#e87722;text-decoration:none;}
-.breadcrumb-nav a:hover{text-decoration:underline;}
-.college-card{background:#fff;border:1px solid #e0e0e0;border-radius:10px;padding:20px;margin-bottom:22px;box-shadow:0 2px 8px rgba(0,0,0,0.07);transition:box-shadow 0.2s;}
-.college-card:hover{box-shadow:0 4px 16px rgba(0,0,0,0.13);}
-.college-card h3{color:#1a1a2e;font-size:18px;margin-bottom:10px;border-left:4px solid #e87722;padding-left:10px;}
-.college-card .stats{display:flex;flex-wrap:wrap;gap:10px;margin:10px 0;}
-.college-card .stat-badge{background:#f0f4ff;border:1px solid #c8d8ff;border-radius:6px;padding:5px 12px;font-size:13px;color:#333;}
-.college-card .stat-badge strong{color:#e87722;}
-.college-card .learn-more{display:inline-block;margin-top:10px;background:#e87722;color:#fff;padding:7px 18px;border-radius:5px;text-decoration:none;font-size:14px;font-weight:600;}
-.college-card .learn-more:hover{background:#c0601a;color:#fff;}
-.call-strip{background:linear-gradient(90deg,#e87722,#ff6b00);color:#fff;text-align:center;padding:18px 20px;border-radius:10px;margin:28px 0;font-size:18px;font-weight:700;}
-.call-strip a{color:#fff;text-decoration:none;border-bottom:2px solid rgba(255,255,255,0.5);}
-.call-strip a:hover{border-bottom-color:#fff;}
-.whatsapp-btn{display:inline-block;background:#25d366;color:#fff;padding:10px 22px;border-radius:25px;text-decoration:none;font-weight:700;font-size:15px;margin:8px 4px;}
-.whatsapp-btn:hover{background:#1da851;color:#fff;}
-.faq-section{margin-top:30px;}
-.faq-section h2{color:#1a1a2e;border-bottom:3px solid #e87722;padding-bottom:8px;}
-.faq-item{border:1px solid #e0e0e0;border-radius:8px;margin-bottom:12px;overflow:hidden;}
-.faq-item .faq-q{background:#f8f9fa;padding:14px 18px;font-weight:700;font-size:15px;cursor:pointer;color:#1a1a2e;}
-.faq-item .faq-a{padding:14px 18px;font-size:14px;color:#444;border-top:1px solid #e9ecef;line-height:1.7;}
-.sidebar-expert-badge{background:linear-gradient(135deg,#e87722,#ff6b00);color:#fff;text-align:center;padding:14px;border-radius:8px 8px 0 0;font-weight:700;font-size:15px;}
-.sidebar-expert-badge span{display:block;font-size:12px;font-weight:400;opacity:0.9;margin-top:3px;}
-.sidebar-call-btn{display:block;background:#e87722;color:#fff;text-align:center;padding:13px;border-radius:6px;text-decoration:none;font-weight:700;font-size:16px;margin:10px 0;position:relative;overflow:hidden;}
-.sidebar-call-btn::before{content:'';position:absolute;top:0;left:-100%;width:100%;height:100%;background:rgba(255,255,255,0.15);animation:shine 2s infinite;}
-@keyframes shine{100%{left:100%;}}
-.sidebar-call-btn:hover{background:#c0601a;color:#fff;}
-.sidebar-wa-btn{display:block;background:#25d366;color:#fff;text-align:center;padding:13px;border-radius:6px;text-decoration:none;font-weight:700;font-size:15px;margin:10px 0;}
-.sidebar-wa-btn:hover{background:#1da851;color:#fff;}
-.wa-float{position:fixed;bottom:24px;right:24px;z-index:9999;background:#25d366;color:#fff;border-radius:50px;padding:12px 20px;font-weight:700;font-size:15px;text-decoration:none;box-shadow:0 4px 15px rgba(37,211,102,0.4);}
-.wa-float:hover{background:#1da851;color:#fff;}
-table.fees-table,table.cutoff-table{width:100%;border-collapse:collapse;margin:15px 0;font-size:14px;}
-table.fees-table th,table.cutoff-table th{background:#1a1a2e;color:#fff;padding:10px 12px;text-align:left;}
-table.fees-table td,table.cutoff-table td{padding:9px 12px;border-bottom:1px solid #e9ecef;}
-table.fees-table tr:nth-child(even),table.cutoff-table tr:nth-child(even){background:#f8f9fa;}
-table.fees-table tr:hover,table.cutoff-table tr:hover{background:#fff3e6;}
-</style>
 <?php include 'include/components/article-frame-css.php'; ?>
 </head>
 <body>
 <?php include_once("include/base-nav.php"); ?>
 
-<!-- Breadcrumb Navigation -->
-<nav class="breadcrumb-nav" aria-label="Breadcrumb">
-<div class="container">
-<ol>
-<li><a href="/">Home</a></li>
-<li><a href="/IPU-B-Tech-admission-2026.php">B.Tech Admission</a></li>
-<li>B.Tech Colleges under IP University</li>
-</ol>
-</div>
-</nav>
-
-<!-- Banner Section -->
-<section style="background:linear-gradient(135deg,#1a1a2e 0%,#16213e 50%,#0f3460 100%);color:#fff;padding:48px 0 36px;text-align:center;">
-<div class="container">
-<h1 style="font-size:2rem;font-weight:800;margin-bottom:12px;color:#fff;">Best B.Tech Colleges under IP University (GGSIPU)</h1>
-<p style="color:#fff;font-size:1.1rem;opacity:0.9;max-width:680px;margin:0 auto 20px;">Seats, fees and the official 2026 cutoff, for 2027 admission</p>
-<a href="tel:+919899991342" style="background:#f59e0b;color:#0d1b6e;padding:14px 30px;border-radius:6px;text-decoration:none;font-weight:700;font-size:16px;display:inline-block;">Call about B.Tech: 9899991342</a>
-</div>
-</section>
+<?php
+$hero_h1 = 'Best B.Tech Colleges under IP University (GGSIPU)';
+$hero_intro = 'Seats, fees and the official 2026 cutoff, for 2027 admission';
+$hero_breadcrumbs = [['Home', '/'], ['B.Tech Admission', '/IPU-B-Tech-admission-2026.php'], ['B.Tech Colleges under IP University', '']];
+$hero_call_label = 'Call about B.Tech';
+$hero_show_form = false;
+$hero_show_enquire = true;
+include __DIR__ . '/include/components/page-hero.php';
+?>
 
 <?php
 require_once 'include/components/official-tables.php';

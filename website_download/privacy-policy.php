@@ -9,10 +9,14 @@
 <?php include_once("include/base-nav.php"); ?>
 
 <?php
-$hero_title = "Privacy Policy & Terms";
+$hero_h1 = 'Privacy Policy & Terms';
 $hero_breadcrumbs = [['Home', '/'], ['Privacy Policy & Terms', '']];
-$hero_compact = true;
-include 'include/components/hero-banner.php';
+$breadcrumbs = $hero_breadcrumbs;
+include 'include/components/breadcrumb-schema.php';
+$hero_show_form = false;
+$hero_show_enquire = false;
+$show_trust_bar = false;
+include __DIR__ . '/include/components/page-hero.php';
 ?>
 
 <section style="padding:50px 0">
@@ -23,7 +27,7 @@ include 'include/components/hero-banner.php';
 <div style="background:#fff;padding:32px;border-radius:12px;border:1px solid #e2e8f0">
 
 <!-- Privacy Policy -->
-<h1 style="font-size:1.8rem;margin-bottom:24px">Privacy Policy</h1>
+<h2 style="font-size:1.8rem;margin-bottom:24px">Privacy Policy</h2>
 <p style="color:#64748b;font-size:13px;margin-bottom:24px">Last updated: 7 April 2026</p>
 
 <h2 style="font-size:1.2rem;margin-bottom:12px">1. Who We Are</h2>
@@ -82,7 +86,7 @@ include 'include/components/hero-banner.php';
 <hr style="margin:40px 0;border-color:#e2e8f0">
 
 <!-- Terms & Conditions -->
-<h1 style="font-size:1.8rem;margin-bottom:24px">Terms & Conditions</h1>
+<h2 style="font-size:1.8rem;margin-bottom:24px">Terms & Conditions</h2>
 
 <h2 style="font-size:1.2rem;margin-bottom:12px">1. Nature of Service</h2>
 <p>IPU Admission Guide (ipu.co.in) is a <strong>free student guidance platform</strong>. We provide information, counselling support, and admission guidance for GGSIPU-affiliated colleges. We are an independent consultancy and are <strong>not an official representative</strong> of GGSIPU, any college, or any government body.</p>

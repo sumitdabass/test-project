@@ -48,38 +48,15 @@ include_once("include/base-head.php");
 <body>
 <?php include_once("include/base-nav.php"); ?>
 
-<section class="ipu-page-hero">
-<div class="container">
-<nav aria-label="Breadcrumb" style="padding:12px 0 0">
-<ol style="list-style:none;padding:0;margin:0;display:flex;flex-wrap:wrap;gap:6px;font-size:13px;color:rgba(255,255,255,.7)">
-<li><a href="/" style="color:rgba(255,255,255,.85);text-decoration:none">Home</a></li>
-<li aria-hidden="true">›</li>
-<li><a href="/comprehensive-guide-to-bba-colleges-under-ip-university-top-10-institutions.php" style="color:rgba(255,255,255,.85);text-decoration:none">BBA Admission</a></li>
-<li aria-hidden="true">›</li>
-<li aria-current="page" style="color:#f59e0b">IPU BBA Cutoff 2026</li>
-</ol>
-</nav>
-
-<div class="row align-items-center" style="padding:30px 0">
-<div class="col-lg-12 mb-4 mb-lg-0">
-
-<p style="font-size:12px;letter-spacing:1px;text-transform:uppercase;color:rgba(255,255,255,.6);margin:0 0 8px">Round-wise CET ranks, 2026 lists with 2025 for comparison</p>
-
-<h1 style="font-size:clamp(1.7rem,4vw,2.6rem);line-height:1.18;margin:0 0 16px;color:#fff">
-IPU BBA Cutoff <span style="color:#f59e0b">2026</span> &ndash; CET Ranks for 2027 Admission
-</h1>
-
-<?php $last_updated = '2026-12-27'; $last_updated_theme = 'dark'; include 'include/components/last-updated.php'; ?>
-
-<a href="tel:+919899991342" class="ipu-btn-primary" style="background:#f59e0b;color:#0d1b6e">
-<svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor"><path d="M6.62 10.79a15.05 15.05 0 006.59 6.59l2.2-2.2a1 1 0 011.01-.24 11.36 11.36 0 003.58.57 1 1 0 011 1V20a1 1 0 01-1 1A17 17 0 013 4a1 1 0 011-1h3.5a1 1 0 011 1 11.36 11.36 0 00.57 3.58 1 1 0 01-.25 1.01l-2.2 2.2z"/></svg>
-Call about BBA cutoff: 9899991342
-</a>
-
-</div>
-</div>
-</div>
-</section>
+<?php
+$hero_kicker = 'Round-wise CET ranks, 2026 lists with 2025 for comparison';
+$hero_h1 = 'IPU BBA Cutoff <span style="color:#f59e0b">2026</span> &ndash; CET Ranks for 2027 Admission';
+$hero_breadcrumbs = [['Home', '/'], ['BBA Admission', '/comprehensive-guide-to-bba-colleges-under-ip-university-top-10-institutions.php'], ['IPU BBA Cutoff 2026', '']];
+$hero_call_label = 'Call about BBA cutoff';
+$hero_show_form = false;
+$hero_show_enquire = true;
+include __DIR__ . '/include/components/page-hero.php';
+?>
 
 <?php
 require_once 'include/components/official-tables.php';

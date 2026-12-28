@@ -124,7 +124,7 @@ include_once("include/form-handler.php");
 
 .info-box {
   background: #fff8e1;
-  border-left: 4px solid #f5a623;
+  border-left: 4px solid #f59e0b;
   border-radius: 6px;
   padding: 14px 18px;
   margin-bottom: 1rem;

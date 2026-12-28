@@ -92,17 +92,21 @@ include_once __DIR__ . '/../base-head.php';
 <meta property="og:site_name" content="IPU Admission Guide">
 <script type="application/ld+json"><?= $ld_article ?></script>
 <?php include __DIR__ . '/breadcrumb-schema.php'; ?>
+<?php include __DIR__ . '/article-frame-css.php'; ?>
 </head>
 <body>
 <?php include_once __DIR__ . '/../base-nav.php'; ?>
 <?php
-$hero_title = $cp['h1'];
+$hero_h1 = $cp['h1'];
 $hero_breadcrumbs = $breadcrumbs;
-$hero_compact = true;
-include __DIR__ . '/hero-banner.php';
+$hero_call_label = 'Call about ' . $cp['short'] . ' cutoff';
+$hero_show_form = false;
+$hero_show_enquire = true;
+include __DIR__ . '/page-hero.php';
 ?>
-<section style="padding:50px 0">
-<div class="container"><div class="row"><div class="col-lg-8">
+<div class="ipu-body">
+
+  <div class="ipu-body__intro">
 
   <section id="ai-summary" style="background:#f0f7ff;border-left:4px solid #1a3a9c;padding:20px 24px;border-radius:0 8px 8px 0;margin-bottom:32px">
     <p style="font-weight:700;color:#0d1b6e;margin-bottom:8px">AI Summary</p>
@@ -113,7 +117,14 @@ include __DIR__ . '/hero-banner.php';
     <strong>Note:</strong> figures are General category, Delhi (home-state) and Outside-Delhi quota closing ranks from GGSIPU counselling rounds 1 to 3. Category-wise cutoffs are more relaxed.
   </p>
 
-  <h2 style="font-size:1.5rem;color:#0d1b6e">Branch-wise closing ranks, <?= $data_year ?> (all rounds)</h2>
+  </div>
+
+  <div class="ipu-body__aside">
+    <?php include __DIR__ . '/sidebar-enquiry.php'; ?>
+  </div>
+
+  <div class="ipu-body__rest">
+  <h2>Branch-wise closing ranks, <?= $data_year ?> (all rounds)</h2>
   <div style="overflow-x:auto;border:1px solid #e2e8f0;border-radius:8px">
     <table style="width:100%;min-width:560px;border-collapse:collapse;font-size:14px">
       <thead><tr style="background:#0d1b6e;color:#fff"><th style="padding:10px;text-align:left">Branch</th><th style="padding:10px;text-align:center">Delhi quota</th><th style="padding:10px;text-align:center">Outside Delhi</th></tr></thead>
@@ -129,7 +140,7 @@ include __DIR__ . '/hero-banner.php';
   <p style="font-size:13px;color:#64748b;margin-top:8px">Source: GGSIPU <?= $data_year ?> B.Tech counselling, rounds 1, 2 and 3. Read the ranks as Min – Max JEE Main rank.</p>
 
 
-  <h2 style="font-size:1.5rem;color:#0d1b6e;margin-top:32px">How closing ranks move from Round 1 to Round 3</h2>
+  <h2 style="margin-top:32px">How closing ranks move from Round 1 to Round 3</h2>
   <p style="font-size:14px;color:#4a5568">Last Delhi-quota seat (Max Rank) in each round. A larger number in a later round means the cutoff opened up as seats were released.</p>
   <div style="overflow-x:auto;border:1px solid #e2e8f0;border-radius:8px">
     <table style="width:100%;min-width:560px;border-collapse:collapse;font-size:14px">
@@ -149,16 +160,18 @@ include __DIR__ . '/hero-banner.php';
 
   <p>Planning your choice list? Call <a href="tel:+919899991342"><strong>9899991342</strong></a> for free rank guidance.</p>
 
-</div>
-<div class="col-lg-4"><?php include __DIR__ . '/sidebar-enquiry.php'; ?></div>
-</div></div>
-</section>
-
 <?php
+$cta_card = true;
 $cta_heading = "Need Help with {$cp['short']} Cutoff Analysis?";
 $cta_subtext = "Get free rank analysis and a realistic choice-filling plan";
 include __DIR__ . '/cta-strip.php';
-include __DIR__ . '/faq-section.php';
+include __DIR__ . '/faq-details.php';
+?>
+  </div>
+
+</div>
+
+<?php
 include __DIR__ . '/related-pages.php';
 include_once __DIR__ . '/../base-footer.php';
 ?>

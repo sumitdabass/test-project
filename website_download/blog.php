@@ -89,47 +89,6 @@ $categories = ["All","B.Tech","MBA","MCA","Law","BBA","BJMC","CET","CUET","Econo
 </script>
 <style>
 /* ============ BLOG PAGE ENHANCEMENTS ============ */
-.blog-hero {
-  position: relative;
-  padding: 120px 0 60px;
-  text-align: center;
-  color: #fff;
-  overflow: hidden;
-  -webkit-clip-path: polygon(0 0, 100% 0, 100% 90%, 0 101%);
-  clip-path: polygon(0 0, 100% 0, 100% 90%, 0 101%);
-}
-.blog-hero::before {
-  content: '';
-  position: absolute;
-  inset: 0;
-  background-color: #0b2c5d;
-  opacity: 0.85;
-  z-index: 0;
-}
-.blog-hero::after {
-  content: '';
-  position: absolute;
-  inset: 0;
-  background-image: url(assets/images/banner-bg-2.jpg);
-  background-size: cover;
-  background-position: center;
-  z-index: -1;
-}
-.blog-hero .container { position: relative; z-index: 1; }
-.blog-hero h1 { font-size: 2.2rem; font-weight: 800; margin-bottom: 10px; color: #fff; }
-.blog-hero p { font-size: 1.05rem; opacity: .88; color: #fff; }
-@media (max-width: 767px) {
-  .blog-hero { padding: 90px 0 50px; -webkit-clip-path: none; clip-path: none; }
-}
-.breadcrumb-wrap {
-  background: #f0f4ff;
-  padding: 10px 0;
-  font-size: .85rem;
-  border-bottom: 1px solid #dce6ff;
-}
-.breadcrumb-wrap a { color: #1a4a9f; text-decoration: none; }
-.breadcrumb-wrap a:hover { text-decoration: underline; }
-.breadcrumb-wrap span { color: #666; }
 /* Category Filter */
 .cat-filter { padding: 22px 0 10px; }
 .cat-filter .btn-cat {
@@ -294,17 +253,6 @@ $categories = ["All","B.Tech","MBA","MCA","Law","BBA","BJMC","CET","CUET","Econo
   0%,100% { box-shadow: 0 0 0 0 rgba(255,102,0,.5); }
   50% { box-shadow: 0 0 0 8px rgba(255,102,0,0); }
 }
-.sidebar-whatsapp-btn {
-  display: block;
-  background: #25d366;
-  color: #fff !important;
-  text-decoration: none !important;
-  padding: 9px 16px;
-  border-radius: 8px;
-  font-weight: 700;
-  font-size: .88rem;
-}
-.sidebar-whatsapp-btn:hover { background: #1db954; }
 .sidebar-form { padding: 18px 20px 20px; }
 .sidebar-form label { font-size: .82rem; font-weight: 600; color: #333; margin-bottom: 3px; display: block; }
 .sidebar-form .form-control {
@@ -358,20 +306,15 @@ $categories = ["All","B.Tech","MBA","MCA","Law","BBA","BJMC","CET","CUET","Econo
 
 <?php include_once("include/base-nav.php"); ?>
 
-<!-- Hero Section -->
-<section class="blog-hero">
-  <div class="container">
-    <h1>IP University (GGSIPU) Blogs 2026</h1>
-    <p>Complete Admission & Expert Guidance Knowledge Hub</p>
-  </div>
-</section>
-
-<!-- Breadcrumb -->
-<nav class="breadcrumb-wrap" aria-label="breadcrumb">
-  <div class="container">
-    <a href="/">Home</a> &rsaquo; <span>Blog</span>
-  </div>
-</nav>
+<?php
+$hero_h1 = 'IP University (GGSIPU) Blogs 2026';
+$hero_intro = 'Complete Admission & Expert Guidance Knowledge Hub';
+$hero_breadcrumbs = [['Home', '/'], ['Blog', '']];
+$hero_show_form = false;
+$hero_show_enquire = true;
+$show_trust_bar = false;
+include __DIR__ . '/include/components/page-hero.php';
+?>
 
 <!-- Main Content -->
 <section class="py-4">
