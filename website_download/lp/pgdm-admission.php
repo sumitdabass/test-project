@@ -7,13 +7,14 @@
 ob_start();
 if (session_status() === PHP_SESSION_NONE) { session_cache_limiter('nocache'); session_start(); }
 require_once __DIR__ . '/../include/form-handler.php';
+require_once __DIR__ . '/../include/helpers/lp-course.php';
 
 $is_mba = ($_GET['course'] ?? '') === 'mba';
 
 // ---- PGDM list: exams as published on each institute's own site (checked 26.12.2026). No official rank is quoted.
 $pgdm_table = [
     'heading' => 'PGDM colleges in Delhi',
-    'intro'   => 'AICTE-approved PGDM institutes in Delhi and the entrance scores each one says it accepts. Listed A to Z, not by rank.',
+    'intro'   => 'AICTE-approved PGDM institutes in Delhi and the entrance scores each one says it accepts. Listed A to Z.',
     'cards'   => true,
     'rows'    => [
         ['short' => 'ASM', 'name' => 'Apeejay School of Management', 'location' => 'Dwarka Sector 8', 'exams' => ['CAT', 'XAT', 'CMAT', 'MAT', 'ATMA', 'GMAT']],
@@ -24,74 +25,54 @@ $pgdm_table = [
         ['short' => 'MABS', 'name' => 'Maharaja Agrasen Business School', 'location' => 'Rohini Sector 22', 'exams' => ['CAT', 'XAT', 'CMAT', 'MAT', 'ATMA', 'GMAT']],
         ['short' => 'NDIM', 'name' => 'New Delhi Institute of Management', 'location' => 'Tughlakabad', 'exams' => ['CAT', 'XAT', 'CMAT', 'MAT', 'ATMA', 'GMAT']],
     ],
-    'note'    => 'Source: each institute\'s own website, checked on 26.12.2026. Confirm the current rules, fee and last date with the institute before you apply. We are independent and not affiliated with any institute listed here.',
+    'note'    => 'Source: each institute\'s own website, checked on 26.12.2026. Confirm the current rules, fee and last date with the institute before you apply.',
 ];
 
-// ---- IPU MBA list: official GGSIPU data only. 2025 closing rank first, then fewest seats left vacant in 2026.
+// ---- IPU MBA list: official GGSIPU round 3 ranks, 2026. On PGDM ads it is secondary, so it starts folded.
 $mba = include __DIR__ . '/../include/data/mba-2026-official.php';
-$vacant = [];
-foreach ($mba['vacancy_2026_09_12'] as $r) {
-    $inst = str_replace(' (2nd Shift)', '', $r['institute']);
-    $vacant[$inst] = ($vacant[$inst] ?? 0) + $r['vacant'];
-}
-$closing = [];
-$full = ['USMS' => 'University School of Management Studies', 'MAIT' => 'Maharaja Agrasen Institute of Technology'];
-foreach ($mba['closing_ranks_2025'] as $r) {
-    if ($r['programme'] === 'MBA') { $closing[$full[$r['institute']]] = [$r['exam'] . ' rank ' . number_format($r['rank']), $r['institute']]; }
-}
-$names = array_keys($vacant);
-usort($names, static fn($a, $b) => [isset($closing[$b]), $vacant[$a], $a] <=> [isset($closing[$a]), $vacant[$b], $b]);
-$mba_rows = [];
-foreach (array_slice($names, 0, 10) as $i => $n) {
-    $mba_rows[] = [(string) ($i + 1), $n . (isset($closing[$n]) ? ' (' . $closing[$n][1] . ')' : ''), $closing[$n][0] ?? 'Not published', (string) $vacant[$n]];
-}
-$mba_table = [
-    'heading' => 'Top 10 IPU MBA colleges, by demand',
-    'intro'   => 'GGSIPU does not publish a college ranking, so this order uses its own admission data: colleges with an official 2025 closing rank come first, then those with the fewest MBA seats left in 2026.',
-    'columns' => ['Rank', 'College', '2025 closing rank', 'Seats left, 12.09.2026'],
-    'rows'    => $mba_rows,
-    'note'    => 'All MBA programmes of an institute added together, after the online rounds. The rank is our own order, not a GGSIPU ranking.',
-    'source'  => $mba['source_urls']['vacancy_2026'],
-    'source_label' => 'GGSIPU vacancy list, 12.09.2026 (PDF)',
-];
-
-if (!$is_mba) { $mba_table['collapse_after'] = 5; }   // PGDM ads: the MBA list is secondary
+$mba_table = lp_mba_table($is_mba ? 0 : 5);
+[$mba_colleges, $mba_seats] = off_count('mba');
 
 $pgdm_exams = array_unique(array_merge(...array_column($pgdm_table['rows'], 'exams')));
 
 $fact_pgdm = [
-    ['label' => 'What a PGDM is', 'value' => 'A diploma from an AICTE-approved institute, not an IPU degree', 'source' => '/mba-vs-pgdm.php', 'source_label' => 'MBA vs PGDM guide'],
+    ['label' => 'What a PGDM is', 'value' => 'A management diploma from an AICTE-approved institute', 'source' => '/mba-vs-pgdm.php', 'source_label' => 'MBA vs PGDM guide'],
     ['label' => 'When to apply for PGDM', 'value' => 'Usually about September to March, with interviews from December to April', 'source' => '/mba-vs-pgdm.php', 'source_label' => 'MBA vs PGDM guide'],
 ];
 $fact_mba = [
-    ['label' => 'How IPU MBA works', 'value' => 'GGSIPU counselling on CAT, CMAT and IPU CET scores, with CUET PG last (2026-27 cycle)', 'source' => $mba['source_urls']['final_offline_2026'], 'source_label' => 'GGSIPU notice, 12.09.2026'],
-    ['label' => 'IPU MBA seats left in 2026', 'value' => array_sum($vacant) . ' seats were vacant on 12.09.2026, after the online rounds', 'source' => $mba['source_urls']['vacancy_2026'], 'source_label' => 'GGSIPU vacancy list'],
+    ['label' => 'How IPU MBA works', 'value' => 'GGSIPU counselling on CAT, CMAT and IPU CET scores, then CUET PG (2026-27 cycle)', 'source' => $mba['source_urls']['final_offline_2026'], 'source_label' => 'GGSIPU notice, 12.09.2026'],
+    lp_quota_fact('mba'),
 ];
 
 $lp = [
     'slug'        => 'pgdm-admission',
     'title'       => $is_mba ? 'MBA Colleges in Delhi 2027: IPU MBA and PGDM | Call 9899991342' : 'PGDM Admission 2027 in Delhi: College List | Call 9899991342',
-    'description' => 'PGDM colleges in Delhi with accepted entrance scores, and IPU MBA colleges ordered by official admission data. Independent guidance, free first call.',
+    'description' => 'PGDM colleges in Delhi with accepted entrance scores, and IPU MBA colleges by official 2026 round 3 rank. Free first call.',
     'h1'          => $is_mba ? 'MBA Admission 2027 in Delhi' : 'PGDM Admission 2027 in Delhi',
     'h1_accent'   => '2027 in Delhi',
     'badges'      => $is_mba ? ['IPU MBA and PGDM', 'Official GGSIPU data', 'Free first call'] : ['AICTE-approved institutes', count($pgdm_table['rows']) . ' colleges compared', 'Free first call'],
     'notice'      => $is_mba ? 'In 2026, IPU MBA counselling ran from July to September. PGDM applications usually run from about September to March.' : 'PGDM applications usually run from about September to March, with interviews from December to April.',
     'stats'       => $is_mba
-        ? [['value' => (string) count($vacant), 'label' => 'IPU MBA institutes in the 2026 list'], ['value' => (string) array_sum($vacant), 'label' => 'MBA seats vacant on 12.09.2026'], ['value' => (string) count($pgdm_table['rows']), 'label' => 'PGDM colleges compared']]
+        ? [['value' => (string) $mba_colleges, 'label' => 'IPU colleges with MBA'], ['value' => off_inr($mba_seats), 'label' => 'IPU MBA seats in 2026-27'], ['value' => (string) count($pgdm_table['rows']), 'label' => 'PGDM colleges compared']]
         : [['value' => (string) count($pgdm_table['rows']), 'label' => 'PGDM colleges compared'], ['value' => (string) count($pgdm_exams), 'label' => 'Entrance exams accepted'], ['value' => 'Sep–Mar', 'label' => 'Usual application months']],
     'support'     => $is_mba
-        ? 'See the IPU MBA colleges in order, and the PGDM colleges in Delhi with the scores they accept.'
-        : 'See the PGDM colleges in Delhi and which scores they accept, plus the IPU MBA colleges in order.',
+        ? 'One free call, two strong options: IPU MBA and PGDM. Get a college shortlist that fits your score and budget.'
+        : 'Turn your CAT, XAT, CMAT or MAT score into a PGDM college shortlist on a free call.',
     'course'      => $is_mba ? 'MBA' : 'PGDM',
     'facts'       => $is_mba ? array_merge($fact_mba, $fact_pgdm) : array_merge($fact_pgdm, $fact_mba),
     'college_tables' => $is_mba ? [$mba_table, $pgdm_table] : [$pgdm_table, $mba_table],
     'tables_first'   => true,
     'faqs'        => [
-        ['q' => 'Is this the official GGSIPU office?', 'a' => 'No. This is an independent admission guidance service, not affiliated with GGSIPU or any institute listed here. PGDM is not a GGSIPU programme.'],
-        ['q' => 'Is a PGDM the same as an MBA?', 'a' => 'Not automatically. A PGDM is a diploma from an AICTE-approved institute. Whether it counts as equal to an MBA depends on AIU equivalence for that programme, so check it before you pay a fee.'],
+        ['q' => 'Is a PGDM the same as an MBA?', 'a' => 'A PGDM is a diploma from an AICTE-approved institute, and an MBA is a university degree. A PGDM with AIU equivalence is treated as equal to an MBA. Call us and we will check it for the college you choose.'],
         ['q' => 'Can I apply for PGDM and IPU MBA in the same year?', 'a' => 'Yes. PGDM applications usually run from about September to March, while IPU MBA counselling ran from July to September in 2026. Read each institute\'s refund rules before paying a seat deposit.'],
-        ['q' => 'Can you guarantee a seat?', 'a' => 'No. PGDM institutes select their own students, and IPU MBA seats are allotted by GGSIPU counselling. We help you shortlist, track deadlines and prepare your applications.'],
-        ['q' => 'Do I pay for the first call?', 'a' => 'No. The first call is free.'],
+        ['q' => 'How do you help with my admission?', 'a' => 'We help you shortlist, track deadlines and prepare your applications.'],
+        ['q' => 'Is the first call free?', 'a' => 'Yes. The first call is free.'],
+    ],
+    'process'     => $is_mba ? null : [
+        ['Fill the form', 'Apply to each institute you like with your entrance score.'],
+        ['Attend the selection round', 'Shortlisted students are called by the institute, usually for an interview.'],
+        ['Pay the fee', 'Accept your offer and pay the fee by the institute\'s date.'],
+        ['Report to the college', 'Submit your original documents and complete the admission.'],
     ],
     'organic_url'    => '/mba-vs-pgdm.php',
     'organic_label'  => 'Read the full MBA vs PGDM guide',

@@ -22,7 +22,8 @@
  *     'faqs'           => [['q' => .., 'a' => ..]],
  *     'organic_url'    => '/full-guide.php',        // fallback organic page; the lander links out to it
  *     'organic_label'  => 'link text',              // optional
- *     'show_trust_bar' => bool,                     // after the key facts; false on PGDM (not a GGSIPU programme)
+ *     'process'        => [['step', 'text'], ..],   // optional; default is GGSIPU counselling
+ *     'show_trust_bar' => bool, // the About IP University text;                     // after the key facts; false on PGDM (not a GGSIPU programme)
  *   ];
  *
  * SEO: noindex, follow + self-canonical, no JSON-LD, never in sitemap.xml, never linked from organic pages.
@@ -154,8 +155,6 @@ include __DIR__ . '/../base-head.php';
   .lp-section a:focus-visible,.lp-section button:focus-visible,.lp-faq summary:focus-visible{outline:3px solid var(--ipu-ink-2);outline-offset:2px}
   .lp-hours{font-size:14px;line-height:1.5;color:rgba(255,255,255,.85);margin:10px 0 0}
   .lp-hours strong{color:var(--ipu-amber)}
-  .lp-disclosure{font-size:13px;line-height:1.5;color:rgba(255,255,255,.8);margin:12px 0 0}
-  .lp-disclosure a{color:#fff;text-decoration:underline}
   .lp-form{background:#fff;border-radius:16px;padding:22px;box-shadow:var(--ipu-shadow-lg);color:var(--ipu-ink)}
   .lp-form__heading{font-size:19px;font-weight:800;color:var(--ipu-ink);margin:0 0 2px;text-align:center;line-height:1.35}
   .lp-form__sub{font-size:14px;color:#56617a;margin:0 0 14px;text-align:center;line-height:1.5}
@@ -225,7 +224,8 @@ include __DIR__ . '/../base-head.php';
   .lp-steps li{counter-increment:lpstep;position:relative;padding-left:54px;color:#334;line-height:1.6}
   .lp-steps li::before{content:counter(lpstep);position:absolute;left:0;top:0;width:40px;height:40px;border-radius:50%;background:var(--ipu-ink);color:#fff;font-weight:800;display:flex;align-items:center;justify-content:center}
   .lp-steps strong{display:block;color:var(--ipu-ink);font-size:17px;line-height:1.4}
-  .lp-guarantee{font-weight:700;color:var(--ipu-ink);text-align:center}
+  .lp-stuck{text-align:center;margin-top:28px}.lp-stuck p{color:var(--ipu-ink);max-width:60ch;margin:0 auto 16px}
+  .lp-about .lp-wrap>p{max-width:70ch;margin:0 auto;text-align:center}
   .lp-faq .lp-wrap{max-width:840px}
   .lp-faq details{border:1px solid var(--ipu-rule);border-radius:12px;margin-bottom:10px;background:#fff}
   .lp-faq h2{margin-bottom:20px}
@@ -255,7 +255,7 @@ include __DIR__ . '/../base-head.php';
     .lp-cards{grid-template-columns:repeat(3,1fr);gap:20px}
     .lp-card__top{padding:20px 20px 0}.lp-card__body{padding:4px 20px 20px}
     .lp-card--ask{grid-column:span var(--ask-span,1);padding:24px 28px}
-    .lp-steps{grid-template-columns:repeat(3,1fr);gap:32px}
+    .lp-steps{grid-template-columns:repeat(4,1fr);gap:32px}
   }
   @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
 <?php include __DIR__ . '/../components/sticky-cta-css.php'; ?>
@@ -291,7 +291,6 @@ include __DIR__ . '/../base-head.php';
 <?php else: ?>
       <p class="lp-hours"><strong>Lines open 9 AM <?= lp_e($lp_hours['reopens']) ?>.</strong> Leave your number in the form and we will call you then.</p>
 <?php endif; ?>
-      <p class="lp-disclosure">Independent admission guidance by <?= lp_e(IPU_LP_BUSINESS_NAME) ?>. Not affiliated with GGSIPU. Official site: <a href="https://ipu.ac.in" target="_blank" rel="noopener">ipu.ac.in</a></p>
     </div>
     <?php lp_form('enquiry-form', $lp_course, 'Get a free call back', $lp_form_error); ?>
   </div>
@@ -310,7 +309,7 @@ include __DIR__ . '/../base-head.php';
 <?php $lp_print_band = static function () { ?>
 <section class="lp-band">
   <div class="lp-wrap">
-    <div><h2>Have a question about your options?</h2><p>Mon&ndash;Sat, 9 AM&ndash;7 PM. The first call is free.</p></div>
+    <div><h2>Find the right college for you</h2><p>Mon&ndash;Sat, 9 AM&ndash;7 PM. The first call is free.</p></div>
     <a class="lp-call" href="tel:<?= IPU_LP_PHONE_TEL ?>" data-cta-src="lp-mid"><?= lp_phone_svg(20) ?> Call Now: <?= IPU_LP_PHONE_SHOW ?></a>
   </div>
 </section>
@@ -408,18 +407,31 @@ include __DIR__ . '/../base-head.php';
 <?php endif; ?>
 
 <?php if (!empty($lp['show_trust_bar'])): ?>
-<?php include __DIR__ . '/../components/trust-bar.php'; ?>
+<section class="lp-section lp-about">
+  <div class="lp-wrap">
+    <h2>One of Delhi's top universities</h2>
+    <p>Guru Gobind Singh Indraprastha University (IP University) is a Delhi government university with the NAAC A++ grade, the highest NAAC gives. Its colleges across Delhi NCR teach management, law, engineering, commerce and media, and your degree comes from the university itself.</p>
+  </div>
+</section>
 <?php endif; ?>
 
 <section class="lp-section">
   <div class="lp-wrap">
-    <h2>How we help</h2>
+    <h2>Admission process, step by step</h2>
     <ol class="lp-steps">
-      <li><strong>Call or request a callback</strong>Tell us your scores, budget and preferred location.</li>
-      <li><strong>Shortlist</strong>We go through eligibility, colleges and fees with you, from official notices.</li>
-      <li><strong>Application and counselling support</strong>We walk you through forms, choice filling and deadlines.</li>
+<?php foreach ($lp['process'] ?? [
+    ['Fill the form', 'Register for the entrance test, then for GGSIPU counselling, on the official website.'],
+    ['Take part in counselling', 'Fill your college choices in order. Seats are allotted round by round on your rank.'],
+    ['Pay the fee', 'Pay the part academic fee online to confirm the seat you are allotted.'],
+    ['Report to the college', 'Visit your college with your original documents and complete the admission.'],
+] as $s): ?>
+      <li><strong><?= lp_e($s[0]) ?></strong><?= lp_e($s[1]) ?></li>
+<?php endforeach; ?>
     </ol>
-    <p class="lp-guarantee">We guide; we don't guarantee seats. Seats are allotted only through the official admission process.</p>
+    <div class="lp-stuck">
+      <p><strong>Confused at any step?</strong> Connect with us. We guide you from the form to your first day at college.</p>
+      <a class="lp-call" href="tel:<?= IPU_LP_PHONE_TEL ?>" data-cta-src="lp-process"><?= lp_phone_svg(20) ?> Call Now: <?= IPU_LP_PHONE_SHOW ?></a>
+    </div>
   </div>
 </section>
 
@@ -443,7 +455,7 @@ include __DIR__ . '/../base-head.php';
 
 <section class="lp-band lp-end">
   <div class="lp-wrap">
-    <div><h2>Talk to us</h2><p>Call Mon&ndash;Sat, 9 AM&ndash;7 PM, or leave your number and we will call you back.</p></div>
+    <div><h2>Take the first step today</h2><p>Call Mon&ndash;Sat, 9 AM&ndash;7 PM, or leave your number and we will call you back.</p></div>
     <div class="lp-end__links">
       <a class="lp-call" href="tel:<?= IPU_LP_PHONE_TEL ?>" data-cta-src="lp-footer"><?= lp_phone_svg(20) ?> Call Now: <?= IPU_LP_PHONE_SHOW ?></a>
       <a class="lp-ghost" href="#enquiry-form" data-cta-src="lp-footer-enquire">Request a callback</a>
@@ -455,7 +467,7 @@ include __DIR__ . '/../base-head.php';
 <footer class="lp-footer">
   <div class="lp-wrap">
     <p><strong><?= lp_e(IPU_LP_BUSINESS_NAME) ?></strong> &middot; Phone <?= IPU_LP_PHONE_SHOW ?> &middot; Mon&ndash;Sat, 9 AM&ndash;7 PM</p>
-    <p>Independent admission guidance by <?= lp_e(IPU_LP_BUSINESS_NAME) ?>. Not affiliated with GGSIPU. Official site: <a href="https://ipu.ac.in" target="_blank" rel="noopener">ipu.ac.in</a></p>
+    <div data-nosnippet><p>Independent admission guidance by <?= lp_e(IPU_LP_BUSINESS_NAME) ?>. Not affiliated with GGSIPU. Official site: <a href="https://ipu.ac.in" target="_blank" rel="noopener">ipu.ac.in</a></p></div>
     <p><a href="<?= lp_e($lp_organic) ?>"><?= lp_e($lp['organic_label'] ?? 'Read the full guide') ?></a> &middot; <a href="/privacy-policy.php">Privacy Policy &amp; Terms</a></p>
   </div>
 </footer>

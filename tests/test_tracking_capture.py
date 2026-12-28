@@ -78,6 +78,11 @@ def _assert_tracking_inputs(form, where):
     ("lp/mba-admission.php", 1),                      # one form per page (redesign 2026-12-27)
     ("lp/pgdm-admission.php", 1),
     ("lp/management-quota.php", 1),
+    ("lp/law-admission.php", 1),
+    ("lp/btech-admission.php", 1),
+    ("lp/bba-admission.php", 1),
+    ("lp/bcom-admission.php", 1),
+    ("lp/bjmc-ba-admission.php", 1),
 ])
 def test_rendered_forms_carry_tracking_inputs(srv, path, count):
     if path.startswith("lp/") and not (WEB / path).exists():
