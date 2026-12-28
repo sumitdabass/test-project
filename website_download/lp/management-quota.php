@@ -46,7 +46,7 @@ $lp = [
     'description' => 'Management quota admission in GGSIPU-affiliated colleges: seat share, institute-run merit process and the Rs. 2,500 fee cap, from official notices. Free first call.',
     'h1'          => $v['h1'],
     'h1_accent'   => $key === 'generic' ? 'Admission' : 'in IPU',
-    'badges'      => ['Rules from official notices', 'Fee capped at Rs. 2,500', 'Free first call'],
+    'badges'      => ['Rules from official notices', 'Fee capped at Rs. 2,500', 'Free help and guidance'],
     'support'     => 'Another way into a private IPU college. Get the college list, fees and steps for ' . $v['what'] . ' on a free call.',
     'course'      => $v['course'],
     'facts'       => $facts,

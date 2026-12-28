@@ -84,7 +84,7 @@ if (!function_exists('lp_e')) {
         ?>
 <div class="lp-form" id="<?= lp_e($id) ?>">
   <p class="lp-form__heading"><?= lp_e($heading) ?></p>
-  <p class="lp-form__sub">Leave your name and number.</p>
+  <p class="lp-form__sub">Leave your name and number. We will call you.</p>
   <form class="enquiry-form" method="POST" action="/sendemail.php" novalidate>
     <div style="position:absolute;left:-9999px" aria-hidden="true">
       <input type="text" name="website" tabindex="-1" autocomplete="off">
@@ -146,6 +146,7 @@ include __DIR__ . '/../base-head.php';
   .lp-hero h1 span{display:block;color:var(--ipu-amber)}
   .lp-badges{display:flex;flex-wrap:wrap;gap:8px;list-style:none;padding:0;margin:0 0 14px}
   .lp-badges li{background:rgba(255,255,255,.12);padding:5px 13px;border-radius:999px;font-size:13px;line-height:1.5;color:#fff}
+  .lp-hero__lead{color:#fff;font-size:18px;font-weight:700;line-height:1.45;margin:0 0 8px;max-width:560px}
   .lp-hero__support{color:rgba(255,255,255,.9);font-size:16px;line-height:1.6;margin:0 0 14px;max-width:560px}
   .lp-notice{background:rgba(245,158,11,.16);border-left:3px solid var(--ipu-amber);border-radius:6px;padding:10px 14px;margin:0 0 18px;max-width:560px;font-size:14px;line-height:1.5;font-weight:500;color:#fff}
   a.lp-call{display:inline-flex;align-items:center;justify-content:center;gap:10px;min-height:54px;padding:13px 28px;border-radius:999px;
@@ -281,6 +282,7 @@ include __DIR__ . '/../base-head.php';
 <?php if ($lp_badges): ?>
       <ul class="lp-badges"><?php foreach ($lp_badges as $b): ?><li><?= lp_e($b) ?></li><?php endforeach; ?></ul>
 <?php endif; ?>
+      <p class="lp-hero__lead">Planning for IPU Admission 2027? Call for free guidance on courses, colleges and dates.</p>
       <p class="lp-hero__support"><?= lp_e($lp['support'] ?? '') ?></p>
 <?php if (!empty($lp['notice'])): ?>
       <p class="lp-notice"><?= lp_e($lp['notice']) ?></p>
@@ -292,7 +294,7 @@ include __DIR__ . '/../base-head.php';
       <p class="lp-hours"><strong>Lines open 9 AM <?= lp_e($lp_hours['reopens']) ?>.</strong> Leave your number in the form and we will call you then.</p>
 <?php endif; ?>
     </div>
-    <?php lp_form('enquiry-form', $lp_course, 'Get a free call back', $lp_form_error); ?>
+    <?php lp_form('enquiry-form', $lp_course, 'Get free help and guidance', $lp_form_error); ?>
   </div>
 </section>
 
@@ -309,7 +311,7 @@ include __DIR__ . '/../base-head.php';
 <?php $lp_print_band = static function () { ?>
 <section class="lp-band">
   <div class="lp-wrap">
-    <div><h2>Find the right college for you</h2><p>Mon&ndash;Sat, 9 AM&ndash;7 PM. The first call is free.</p></div>
+    <div><h2>Need help choosing a college?</h2><p>Get free guidance on courses, colleges and fees. Mon&ndash;Sat, 9 AM&ndash;7 PM.</p></div>
     <a class="lp-call" href="tel:<?= IPU_LP_PHONE_TEL ?>" data-cta-src="lp-mid"><?= lp_phone_svg(20) ?> Call Now: <?= IPU_LP_PHONE_SHOW ?></a>
   </div>
 </section>
@@ -429,7 +431,7 @@ include __DIR__ . '/../base-head.php';
 <?php endforeach; ?>
     </ol>
     <div class="lp-stuck">
-      <p><strong>Confused at any step?</strong> Connect with us. We guide you from the form to your first day at college.</p>
+      <p><strong>Confused at any step?</strong> Connect with us for help. We guide you from the form to your first day at college.</p>
       <a class="lp-call" href="tel:<?= IPU_LP_PHONE_TEL ?>" data-cta-src="lp-process"><?= lp_phone_svg(20) ?> Call Now: <?= IPU_LP_PHONE_SHOW ?></a>
     </div>
   </div>
@@ -455,7 +457,7 @@ include __DIR__ . '/../base-head.php';
 
 <section class="lp-band lp-end">
   <div class="lp-wrap">
-    <div><h2>Take the first step today</h2><p>Call Mon&ndash;Sat, 9 AM&ndash;7 PM, or leave your number and we will call you back.</p></div>
+    <div><h2>Get help with your admission today</h2><p>Call for free guidance, Mon&ndash;Sat, 9 AM&ndash;7 PM, or leave your number and we will call you back.</p></div>
     <div class="lp-end__links">
       <a class="lp-call" href="tel:<?= IPU_LP_PHONE_TEL ?>" data-cta-src="lp-footer"><?= lp_phone_svg(20) ?> Call Now: <?= IPU_LP_PHONE_SHOW ?></a>
       <a class="lp-ghost" href="#enquiry-form" data-cta-src="lp-footer-enquire">Request a callback</a>

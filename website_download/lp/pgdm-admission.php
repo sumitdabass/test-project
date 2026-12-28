@@ -50,7 +50,7 @@ $lp = [
     'description' => 'PGDM colleges in Delhi with accepted entrance scores, and IPU MBA colleges by official 2026 round 3 rank. Free first call.',
     'h1'          => $is_mba ? 'MBA Admission 2027 in Delhi' : 'PGDM Admission 2027 in Delhi',
     'h1_accent'   => '2027 in Delhi',
-    'badges'      => $is_mba ? ['IPU MBA and PGDM', 'Official GGSIPU data', 'Free first call'] : ['AICTE-approved institutes', count($pgdm_table['rows']) . ' colleges compared', 'Free first call'],
+    'badges'      => $is_mba ? ['IPU MBA and PGDM', 'Official GGSIPU data', 'Free help and guidance'] : ['AICTE-approved institutes', count($pgdm_table['rows']) . ' colleges compared', 'Free help and guidance'],
     'notice'      => $is_mba ? 'In 2026, IPU MBA counselling ran from July to September. PGDM applications usually run from about September to March.' : 'PGDM applications usually run from about September to March, with interviews from December to April.',
     'stats'       => $is_mba
         ? [['value' => (string) $mba_colleges, 'label' => 'IPU colleges with MBA'], ['value' => off_inr($mba_seats), 'label' => 'IPU MBA seats in 2026-27'], ['value' => (string) count($pgdm_table['rows']), 'label' => 'PGDM colleges compared']]
