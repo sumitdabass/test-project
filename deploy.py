@@ -12,11 +12,23 @@ Usage:
 Local paths under website_download/ map to REMOTE_ROOT preserving the sub-path.
 """
 from __future__ import annotations
-import argparse, ftplib, os, sys
+import argparse, ftplib, os, ssl, sys
 from pathlib import Path
 
 HERE = Path(__file__).resolve().parent
 WEB = HERE / "website_download"
+
+TLS_NAMES = {"ftp.ipu.co.in": "s3738.bom1.stableserver.net"}  # same server, name on its certificate
+
+def connect(host: str, user: str, password: str) -> ftplib.FTP_TLS:
+    """Encrypted FTP. The certificate must match FTP_TLS_NAME (the server's own name, because
+    ftp.ipu.co.in is not on the certificate). Never falls back to plain FTP."""
+    ftp = ftplib.FTP_TLS(os.environ.get("FTP_TLS_NAME") or TLS_NAMES.get(host, host),
+                         timeout=60, context=ssl.create_default_context())
+    ftp.login(user, password)
+    ftp.prot_p()
+    ftp.set_pasv(True)
+    return ftp
 
 def remote_for(local: Path, remote_root: str) -> str:
     rel = local.resolve().relative_to(WEB.resolve())
@@ -87,8 +99,7 @@ def main() -> int:
         if not os.environ.get(var):
             print(f"{var} not set in environment", file=sys.stderr); return 2
 
-    ftp = ftplib.FTP(os.environ["FTP_HOST"], timeout=60)
-    ftp.login(os.environ["FTP_USER"], os.environ["FTP_PASS"]); ftp.set_pasv(True)
+    ftp = connect(os.environ["FTP_HOST"], os.environ["FTP_USER"], os.environ["FTP_PASS"])
     print(f"connected to {os.environ['FTP_HOST']} as {os.environ['FTP_USER']}")
     try:
         for p, r in uploads:

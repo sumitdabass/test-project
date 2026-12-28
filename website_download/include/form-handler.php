@@ -60,20 +60,27 @@ if ($_SERVER['REQUEST_METHOD'] === 'POST') {
         exit();
     }
 
+    // ── Layer 3b: per-IP rate limit — max 5 submissions / 10 min (shared with sendemail.php) ──
+    if (ipu_ip_rate_limited(__DIR__ . '/.private', (string)($_SERVER['REMOTE_ADDR'] ?? ''), time())) {
+        ipu_hold_lead(ipu_gated_lead($_POST, $_SERVER), 'rate-limit', __DIR__ . '/.private');
+        header("Location: /thank-you.php");
+        exit();
+    }
+
     // Sanitize inputs
-    $name   = htmlspecialchars(trim($_POST['name'] ?? ''), ENT_QUOTES, 'UTF-8');
-    $email  = htmlspecialchars(trim($_POST['email'] ?? ''), ENT_QUOTES, 'UTF-8');
+    $name   = htmlspecialchars(ipu_post_text($_POST, 'name', 100), ENT_QUOTES, 'UTF-8');
+    $email  = htmlspecialchars(ipu_post_text($_POST, 'email', 150), ENT_QUOTES, 'UTF-8');
     // Normalise +91 / 91 / 0-prefixed and spaced numbers to 10 digits before
     // validation + dedup hashing; if it cannot be normalised the raw value is kept so
     // it fails the 10-digit check below (existing invalid-phone path).
-    $phone_raw = trim((string)($_POST['phone'] ?? ''));
+    $phone_raw = ipu_post_text($_POST, 'phone', 40);
     $phone  = htmlspecialchars(ipu_normalize_phone($phone_raw) ?? $phone_raw, ENT_QUOTES, 'UTF-8');
-    $course = htmlspecialchars(trim($_POST['course'] ?? ''), ENT_QUOTES, 'UTF-8');
+    $course = htmlspecialchars(ipu_post_text($_POST, 'course', 100), ENT_QUOTES, 'UTF-8');
 
     // Validate required fields (phone is primary, email is optional)
     if (!$name || !$phone || !$course) {
         $form_error = ipu_form_error_message('fields');
-    } elseif (!preg_match('/^[6-9]\d{9}$/', $phone)) {
+    } elseif (ipu_normalize_phone($phone) === null) {   // also refuses obvious fakes such as 9999999999
         $form_error = ipu_form_error_message('phone');
     } elseif ($email && !filter_var($email, FILTER_VALIDATE_EMAIL)) {
         $form_error = ipu_form_error_message('email');
@@ -89,12 +96,20 @@ if ($_SERVER['REQUEST_METHOD'] === 'POST') {
         }
         $is_repeat = $repeat_state === 'repeat';
 
+        // ── Layer 7: site-wide ceiling — a bot using many addresses is held, not delivered ──
+        if (ipu_site_flooded(__DIR__ . '/.private', time())) {
+            ipu_hold_lead(ipu_gated_lead($_POST, $_SERVER), 'site-limit', __DIR__ . '/.private');
+            header("Location: /thank-you.php");
+            exit();
+        }
+
+        $posted_page  = ipu_post_text($_POST, 'page_url', 2000);
         // gclid + utm_* (filled by app.js; falls back to this request's / the referring page's
         // query). Control chars stripped, <= 200 chars, HTML-escaped.
-        $page_url     = htmlspecialchars(ipu_strip_form_error((string)($_POST['page_url'] ?? $_SERVER['HTTP_REFERER'] ?? '')), ENT_QUOTES, 'UTF-8');
+        $page_url     = htmlspecialchars(ipu_strip_form_error($posted_page !== '' ? $posted_page : substr((string)($_SERVER['HTTP_REFERER'] ?? ''), 0, 2000)), ENT_QUOTES, 'UTF-8');
         $tracking     = ipu_tracking_fields($_POST, (string)($_SERVER['REQUEST_URI'] ?? ''));
         if ($tracking['gclid'] === '' && $tracking['utm_source'] === '') {
-            $tracking = ipu_tracking_fields($_POST, (string)($_POST['page_url'] ?? $_SERVER['HTTP_REFERER'] ?? ''));
+            $tracking = ipu_tracking_fields($_POST, $posted_page !== '' ? $posted_page : (string)($_SERVER['HTTP_REFERER'] ?? ''));
         }
         $utm_source   = $tracking['utm_source'];
         $utm_medium   = $tracking['utm_medium'];

@@ -9,6 +9,13 @@ if (!function_exists('lead_fallback_save')) {
         $dir = __DIR__ . '/../.private';
         if (!is_dir($dir)) { @mkdir($dir, 0700, true); }
         $file = $dir . '/leads-fallback.jsonl';
+        // Bots must not fill the disk: past 5 MB (about 15,000 leads) held leads stop being stored.
+        // A delivery failure is a normal lead, so it is always stored.
+        clearstatcache(true, $file);
+        if ($reason !== 'delivery_failure' && (int)@filesize($file) > 5 * 1048576) {
+            @error_log("lead_fallback_save: $file is over 5 MB, held lead not stored");
+            return;
+        }
         $lead['_reason'] = $reason;
         $lead['_at']     = date('c');
         $line = json_encode($lead, JSON_UNESCAPED_UNICODE | JSON_UNESCAPED_SLASHES) . PHP_EOL;

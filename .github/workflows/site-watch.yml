@@ -1,0 +1,28 @@
+name: Site watch
+
+# Read-only. When a check fails, the job fails and GitHub mails the owner.
+on:
+  schedule:
+    - cron: '17,47 * * * *'   # is the site up, are private files still blocked
+    - cron: '5 22 * * *'      # 03:35 IST: also look for files nobody here put on the server
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  watch:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+      - name: Site up, private files blocked
+        if: github.event.schedule == '17,47 * * * *'
+        run: python3 scripts/site_watch.py
+      - name: Site and server files
+        if: github.event.schedule != '17,47 * * * *'
+        env:
+          FTP_HOST: ${{ secrets.FTP_HOST }}
+          FTP_USER: ${{ secrets.FTP_USER }}
+          FTP_PASS: ${{ secrets.FTP_PASS }}
+        run: python3 scripts/site_watch.py --files

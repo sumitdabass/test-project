@@ -20,6 +20,41 @@ if (!function_exists('ipu_gated_lead')) {
     }
 }
 
+if (!function_exists('ipu_window_hit')) {
+    /**
+     * Sliding-window counter kept in one small file, read and written under a single lock so
+     * parallel requests cannot slip past it. Returns true and records the hit while fewer than
+     * $max hits fall inside the last $window seconds; otherwise false (nothing recorded).
+     * If the file cannot be opened it returns $on_error.
+     */
+    function ipu_window_hit(string $file, int $now, int $window, int $max, bool $on_error = true): bool {
+        $dir = dirname($file);
+        if (!is_dir($dir)) { @mkdir($dir, 0700, true); }
+        $fh = @fopen($file, 'c+');
+        if ($fh === false) { return $on_error; }
+        $ok = $on_error;
+        if (flock($fh, LOCK_EX)) {
+            $hits = array_filter(array_map('intval', explode(',', (string)stream_get_contents($fh))), fn($t) => $t > $now - $window);
+            $ok = count($hits) < $max;
+            if ($ok) {
+                $hits[] = $now;
+                ftruncate($fh, 0); rewind($fh); fwrite($fh, implode(',', $hits)); fflush($fh);
+            }
+            flock($fh, LOCK_UN);
+        }
+        fclose($fh);
+        return $ok;
+    }
+}
+
+if (!function_exists('ipu_ip_key')) {
+    /** One visitor = one IPv4 address, or one IPv6 /64 (a single IPv6 line owns the whole /64). */
+    function ipu_ip_key(string $ip): string {
+        $bin = @inet_pton($ip);
+        return ($bin !== false && strlen($bin) === 16) ? bin2hex(substr($bin, 0, 8)) . '::/64' : $ip;
+    }
+}
+
 if (!function_exists('ipu_ip_rate_limited')) {
     /**
      * Per-IP limiter shared by the form handlers: max 5 hits per 10 minutes.
@@ -28,34 +63,56 @@ if (!function_exists('ipu_ip_rate_limited')) {
      */
     function ipu_ip_rate_limited(string $dir, string $ip, int $now): bool {
         if ($ip === '') { return false; }
-        if (!is_dir($dir)) { @mkdir($dir, 0700, true); }
-        $file = $dir . '/rate-' . hash('sha256', $ip) . '.txt';
-        $hits = is_file($file) ? array_filter(array_map('intval', explode(',', (string)@file_get_contents($file))), fn($t) => $t > $now - 600) : [];
-        if (count($hits) >= 5) { return true; }
-        $hits[] = $now;
-        @file_put_contents($file, implode(',', $hits), LOCK_EX);
-        return false;
+        // Old counters are useless after 10 minutes: clear them now and then.
+        if (mt_rand(1, 50) === 1) {
+            foreach (glob($dir . '/rate-*.txt') ?: [] as $f) {
+                if ((int)@filemtime($f) < time() - 86400) { @unlink($f); }
+            }
+        }
+        return !ipu_window_hit($dir . '/rate-' . hash('sha256', ipu_ip_key($ip)) . '.txt', $now, 600, 5);
+    }
+}
+
+if (!function_exists('ipu_site_flooded')) {
+    /**
+     * Ceiling on enquiries delivered from the whole site: 40 an hour and 200 a day. Real volume
+     * is a few a day, so only a bot using many addresses reaches it. True = hold this lead.
+     */
+    function ipu_site_flooded(string $dir, int $now): bool {
+        return !ipu_window_hit($dir . '/site-hour.txt', $now, 3600, 40)
+            || !ipu_window_hit($dir . '/site-day.txt', $now, 86400, 200);
+    }
+}
+
+if (!function_exists('ipu_hold_lead')) {
+    /**
+     * A lead over a limit is held, never dropped: saved to the fallback file, and the owner is
+     * mailed a "[CHECK: <tag>]" copy (at most 5 an hour, so a flood cannot fill the inbox).
+     * Leads without a valid mobile are not kept: nobody could call them back.
+     */
+    function ipu_hold_lead(array $lead, string $tag, string $private_dir, ?int $now = null): void {
+        $now = $now ?? time();
+        if (ipu_normalize_phone((string)($lead['phone'] ?? '')) === null) { return; }
+        lead_fallback_save($lead, str_replace('-', '_', $tag));
+        if (ipu_window_hit($private_dir . '/held-mails.txt', $now, 3600, 5, false)) {
+            ipu_send_check_mail($lead, $tag, $now);
+        }
+    }
+}
+
+if (!function_exists('ipu_post_text')) {
+    /** One posted field as trimmed text of at most $max characters; arrays and broken UTF-8 become ''. */
+    function ipu_post_text(array $post, string $key, int $max = 200): string {
+        $v = $post[$key] ?? '';
+        if (!is_string($v) || preg_match('//u', $v) !== 1) { return ''; }
+        return trim(mb_substr(trim($v), 0, $max, 'UTF-8'));
     }
 }
 
 if (!function_exists('ipu_check_mail_allowed')) {
     /** Site-wide cap on "[CHECK: ...]" mails: at most $cap per rolling hour. Records the send when allowed. */
     function ipu_check_mail_allowed(string $dir, int $now, int $cap = 20): bool {
-        if (!is_dir($dir)) { @mkdir($dir, 0700, true); }
-        $fh = @fopen($dir . '/check-mails.txt', 'c+');
-        if ($fh === false) { return false; }
-        $ok = false;
-        if (flock($fh, LOCK_EX)) {
-            $raw = stream_get_contents($fh);
-            $hits = array_filter(array_map('intval', explode(',', (string)$raw)), fn($t) => $t > $now - 3600);
-            if (count($hits) < $cap) {
-                $hits[] = $now; $ok = true;
-                ftruncate($fh, 0); rewind($fh); fwrite($fh, implode(',', $hits)); fflush($fh);
-            }
-            flock($fh, LOCK_UN);
-        }
-        fclose($fh);
-        return $ok;
+        return ipu_window_hit($dir . '/check-mails.txt', $now, 3600, $cap, false);
     }
 }
 
@@ -74,6 +131,14 @@ if (!function_exists('ipu_mail_gated_lead')) {
         $phone = function_exists('ipu_normalize_phone') ? ipu_normalize_phone((string)($lead['phone'] ?? '')) : null;
         if ($phone === null) { return false; }
         if (!ipu_check_mail_allowed($private_dir, $now)) { return false; }
+        return ipu_send_check_mail($lead, $tag, $now);
+    }
+}
+
+if (!function_exists('ipu_send_check_mail')) {
+    /** The "[CHECK: <tag>]" mail itself. Callers apply their own cap first. */
+    function ipu_send_check_mail(array $lead, string $tag, int $now): bool {
+        $phone = ipu_normalize_phone((string)($lead['phone'] ?? ''));
         $c = static fn($v) => str_replace(["\r", "\n"], ' ', (string)$v);
         $body = "Held by the spam gate '" . $c($tag) . "'. Check before calling; this lead is NOT in the Sheet.\r\n\r\n"
               . "Name: " . $c($lead['name'] ?? '') . "\r\n"
