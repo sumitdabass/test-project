@@ -22,6 +22,21 @@ function college_placement_facts(string $facts_key, string $name): string
     return $li ? '<p>These are the figures ' . htmlspecialchars($name) . ' publishes itself:</p><ul>' . $li . '</ul><p>The highest package is one student\'s offer. The average, and the number of students placed in your branch, tell you more.</p>' : '';
 }
 
+/** One line under the college's cutoff table that links to the cutoff page of each course it has ranks for. */
+function college_cutoff_links(string $key, ?array $courses = null): string
+{
+    $pages = [
+        'mbacat' => ['/ipu-mba-cutoff-2025.php', 'MBA'], 'mbacmat' => ['/ipu-mba-cutoff-2025.php', 'MBA'], 'mbacet' => ['/ipu-mba-cutoff-2025.php', 'MBA'],
+        'bba' => ['/ipu-bba-cutoff.php', 'BBA'], 'bcom' => ['/ipu-bcom-cutoff-2025.php', 'B.Com'], 'jmc' => ['/ipu-bjmc-cutoff-2025.php', 'BJMC'],
+        'llb' => ['/ipu-ba-llb-cutoff.php', 'BA LLB and BBA LLB'], 'btech' => ['/ipu-btech-cutoff-2025.php', 'B.Tech'], 'eco' => ['/ipu-ba-economics-cutoff-2025.php', 'BA Economics'],
+    ];
+    $links = [];
+    foreach ($pages as $course => [$url, $label]) {
+        if (($courses === null || in_array($course, $courses, true)) && !empty(off_cut()[$course][$key])) $links[$url] = "<a href=\"$url\">IPU $label cutoff</a>";
+    }
+    return $links ? '<p class="ipu-compare">Compare with other colleges: ' . implode(', ', $links) . ".</p>\n" : '';
+}
+
 function college_sections(array $c): array
 {
     $n = $c['name']; $k = $c['key'];
@@ -30,7 +45,7 @@ function college_sections(array $c): array
     $s[] = ['process', 'Admission', "$n admission process", $c['process']];
     $s[] = ['fees', 'Fees', "$n fees", function () use ($c, $k) { echo $c['fees_note'] ?? ''; off_fees($k); }];
     $s[] = ['strip', "Questions about $n fees?", 'Ask us what the full course will cost, year by year', "Call about $n fees"];
-    $s[] = ['cutoff', 'Cutoff', "$n cutoff 2026", function () use ($c, $k) { off_cutoff_college($k, $c['cutoffs'] ?? null); echo $c['cutoff_note'] ?? ''; }];
+    $s[] = ['cutoff', 'Cutoff', "$n cutoff 2026", function () use ($c, $k) { off_cutoff_college($k, $c['cutoffs'] ?? null); echo $c['cutoff_note'] ?? '', college_cutoff_links($k, $c['cutoffs'] ?? null); }];
     $s[] = ['strip', "Can you get $n with your rank?", 'Tell us your rank and category, and we will check it against these lists', "Call about $n admission"];
     $s[] = ['placements', 'Placements', "Placements at $n", ($c['facts'] ?? null ? college_placement_facts($c['facts'], $n) : '') . ($c['placements'] ?? '')];
     $s[] = ['management-quota', 'Management quota', "Management quota at $n", fn() => off_quota($k, ...$c['quota'])];
