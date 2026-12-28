@@ -203,9 +203,9 @@ $knowledge_base = [
             'page' => '/jims-admission.php'
         ],
         [
-            'code' => 'IINTM',
-            'name' => 'Institute of Innovation in Technology and Management (IINTM)',
-            'short_name' => 'IINTM',
+            'code' => 'IITM-INNOVATION',
+            'name' => 'Institute of Innovation in Technology and Management (IITM)',
+            'short_name' => 'IITM',
             'location' => 'Janakpuri, Delhi',
             'courses' => ['BBA', 'BCA', 'B.Com (Hons)'],
             'page' => '/iintm-admission.php'
@@ -543,7 +543,7 @@ $pages = [
     ['url' => 'https://ipu.co.in/usls-admission.php', 'title' => 'USLS Admission', 'type' => 'college-profile', 'keywords' => ['usls']],
     ['url' => 'https://ipu.co.in/usmc-admission.php', 'title' => 'USMC Admission', 'type' => 'college-profile', 'keywords' => ['usmc', 'bjmc']],
     ['url' => 'https://ipu.co.in/ushss-admission.php', 'title' => 'USHSS Admission', 'type' => 'college-profile', 'keywords' => ['ushss', 'ba economics', 'ba english']],
-    ['url' => 'https://ipu.co.in/iintm-admission.php', 'title' => 'IINTM Admission', 'type' => 'college-profile', 'keywords' => ['iintm', 'janakpuri']],
+    ['url' => 'https://ipu.co.in/iintm-admission.php', 'title' => 'Institute of Innovation in Technology and Management (IITM) Admission', 'type' => 'college-profile', 'keywords' => ['iitm', 'innovation in technology', 'janakpuri']],
     ['url' => 'https://ipu.co.in/usms-admission.php', 'title' => 'USMS MBA Admission', 'type' => 'college-profile', 'keywords' => ['usms']],
     ['url' => 'https://ipu.co.in/college-admission-delhi.php', 'title' => 'College Admission in Delhi', 'type' => 'location-guide', 'keywords' => ['college admission in delhi']],
     ['url' => 'https://ipu.co.in/top-btech-colleges-delhi.php', 'title' => 'Top B.Tech Colleges Delhi', 'type' => 'comparison', 'keywords' => ['top btech college in delhi', 'btech college in delhi']],

@@ -448,7 +448,7 @@ include __DIR__ . '/include/components/page-hero.php';
         <td style="padding:10px 14px">BA Economics, BA English</td>
       </tr>
       <tr style="border-bottom:1px solid #e2e8f0">
-        <td style="padding:10px 14px"><a href="/iintm-admission.php">IINTM (Institute of Innovation in Technology and Management)</a></td>
+        <td style="padding:10px 14px"><a href="/iintm-admission.php">Institute of Innovation in Technology and Management (IITM)</a></td>
         <td style="padding:10px 14px">Janakpuri</td>
         <td style="padding:10px 14px">B.Com, BBA, BCA</td>
       </tr>

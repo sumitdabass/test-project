@@ -87,10 +87,10 @@ $pf = [
 </ol>
 <p>Each step is explained in the <a href="/ipu-counselling.php">IPU counselling guide</a>.</p>'],
     ['fees', 'Fees', 'BBA fees at IPU colleges', function () { ?>
-<p>The government fixes the tuition of each college, so two IPU colleges can charge very different fees for the same degree. The lowest BBA tuition is Rs. 69,400 a year (DIST and Kamal Institute). Most well-known colleges charge Rs. 1,13,200, and VIPS-TC, IINTM and MAIT charge Rs. 1,15,300. MSI Janakpuri charges Rs. 88,400. The table in the college list below gives every college.</p>
+<p>The government fixes the tuition of each college, so two IPU colleges can charge very different fees for the same degree. The lowest BBA tuition is Rs. 69,400 a year (DIST and Kamal Institute). Most well-known colleges charge Rs. 1,13,200, and VIPS-TC, Institute of Innovation in Technology and Management (IITM) and MAIT charge Rs. 1,15,300. MSI Janakpuri charges Rs. 88,400. The table in the college list below gives every college.</p>
 <?php off_table(['BBA at', 'Tuition a year', 'With yearly university charges'], [
     ['USMS, university campus (2026-27)', 'Rs. 1,21,000', 'Rs. 1,56,500 in year 1'],
-    ['VIPS-TC, IINTM, MAIT', 'Rs. 1,15,300', 'Rs. 1,39,800'],
+    ['VIPS-TC, Institute of Innovation in Technology and Management (IITM), MAIT', 'Rs. 1,15,300', 'Rs. 1,39,800'],
     ['MAIMS, IITM, RDIAS, GIBS, JIMS, BPIT', 'Rs. 1,13,200', 'Rs. 1,37,700'],
     ['MSI, DIAS, DSPSR, Tecnia, MERI, ADGIPS', 'Rs. 88,400', 'Rs. 1,12,900'],
     ['DIST, Kamal Institute', 'Rs. 69,400', 'Rs. 93,900'],
@@ -102,7 +102,7 @@ $pf = [
 <p>Older rounds and how to read them: <a href="/ipu-bba-cutoff.php">IPU BBA cutoff</a>.</p>
 <?php }],
     ['colleges', 'Colleges', 'BBA colleges under IP University', function () { ?>
-<p>The largest BBA intake is at MAIMS Rohini (420 seats). VIPS-TC, MSI, IITM, IINTM, RDIAS and GIBS follow with 360 each.</p>
+<p>The largest BBA intake is at MAIMS Rohini (420 seats). VIPS-TC, MSI, IITM, Institute of Innovation in Technology and Management (IITM), RDIAS and GIBS follow with 360 each.</p>
 <?php off_colleges('bba'); ?>
 <p>MSI also has 120 seats in BBA (Banking &amp; Insurance), and GIBS and MAIT run a five-year BBA-MBA. For a ranked comparison, see <a href="/top-bba-colleges-ipu.php">top BBA colleges in IPU</a>.</p>
 <?php }],

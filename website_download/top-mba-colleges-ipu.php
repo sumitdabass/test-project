@@ -218,7 +218,7 @@ include __DIR__ . '/include/components/page-hero.php';
     <h3><span class="rank-badge">8</span>IITM – Institute of Information Technology and Management</h3>
     <p><strong>Location:</strong> D-29, Institutional Area, Janakpuri, Delhi &nbsp;|&nbsp; <strong>Seats:</strong> MBA 60, of which 6 are management quota (2026-27)</p>
     <p><strong>Fees:</strong> Rs 1,85,200 a year tuition, 2025-26 fee order</p>
-    <p>IITM is a private college under GGSIPU that runs an MBA alongside MCA, BBA, BCA, B.Com and BJMC. IINTM, next to it, is a separate college with a similar name, so check the full name when you fill your choices. See <a href="/iitm-admission.php">IITM admission</a> for seats, fees and the process.</p>
+    <p>IITM is a private college under GGSIPU that runs an MBA alongside MCA, BBA, BCA, B.Com and BJMC. The Institute of Innovation in Technology and Management, next to it, is a separate college with a similar name, so check the full name when you fill your choices. See <a href="/iitm-admission.php">IITM admission</a> for seats, fees and the process.</p>
   </div>
 
   <div class="college-block" id="dias">

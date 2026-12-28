@@ -46,7 +46,7 @@
     {"@type": "ListItem", "position": 4, "name": "MAIMS", "url": "https://ipu.co.in/maims-admission.php"},
     {"@type": "ListItem", "position": 5, "name": "GIBS", "url": "https://ipu.co.in/gibs-admission.php"},
     {"@type": "ListItem", "position": 6, "name": "JIMS Rohini", "url": "https://ipu.co.in/jims-admission.php"},
-    {"@type": "ListItem", "position": 7, "name": "IINTM"},
+    {"@type": "ListItem", "position": 7, "name": "Institute of Innovation in Technology and Management (IITM)"},
     {"@type": "ListItem", "position": 8, "name": "SGTBIMIT", "url": "https://ipu.co.in/sgtbimit-admission.php"},
     {"@type": "ListItem", "position": 9, "name": "TIPS (Trinity)", "url": "https://ipu.co.in/tips-admission.php"},
     {"@type": "ListItem", "position": 10, "name": "Don Bosco Institute of Technology", "url": "https://ipu.co.in/don-bosco-admission.php"}
@@ -81,7 +81,7 @@ include __DIR__ . '/include/components/page-hero.php';
 require_once 'include/components/official-tables.php';
 $pf = [
   'enquiry' => 'BCA',
-  'answer'  => 'The BCA colleges in IP University (GGSIPU) that students ask for most are VIPS-TC, IITM, MSI, MAIMS, GIBS, JIMS Rohini, IINTM, SGTBIMIT, TIPS and Don Bosco. In 2026, MSI closed first at CET rank 336, then VIPS-TC at 546 and MAIMS at 899 (Delhi general, round 3). MSI also has the lowest tuition in this list, Rs. 86,400 a year.',
+  'answer'  => 'The BCA colleges in IP University (GGSIPU) that students ask for most are VIPS-TC, IITM, MSI, MAIMS, GIBS, JIMS Rohini, Institute of Innovation in Technology and Management (IITM), SGTBIMIT, TIPS and Don Bosco. In 2026, MSI closed first at CET rank 336, then VIPS-TC at 546 and MAIMS at 899 (Delhi general, round 3). MSI also has the lowest tuition in this list, Rs. 86,400 a year.',
   'intro'   => '<p>BCA is a four-year course. For eligibility, fees and dates, see <a href="/bca-admission-ipu.php">BCA admission in IP University</a>.</p>',
   'sections' => [
     ['list', 'Top 10', 'Top 10 BCA colleges: seats, fees and cutoff', function () { ?>
@@ -90,9 +90,9 @@ $pf = [
     ['strip', 'Which of these can you get?', 'Tell us your rank and category, and we will check it against the 2026 list', 'Call about BCA colleges'],
     ['choose', 'How to choose', 'How to choose from this list', '<ul>
 <li><strong>Lowest tuition here:</strong> MSI, at Rs. 86,400 a year.</li>
-<li><strong>Most seats:</strong> VIPS-TC (300), then IITM, MSI, IINTM and SGTBIMIT (240 each).</li>
+<li><strong>Most seats:</strong> VIPS-TC (300), then IITM, MSI, Institute of Innovation in Technology and Management (IITM) and SGTBIMIT (240 each).</li>
 <li><strong>MCA on the same campus:</strong> VIPS-TC, IITM, JIMS Rohini and Don Bosco.</li>
-<li><strong>IITM and IINTM are two different colleges</strong> in Janakpuri: D-29 and D-27/28. Check the code before you fill the choice.</li>
+<li><strong>Two colleges in Janakpuri are called IITM:</strong> the Institute of Information Technology and Management (D-29) and the Institute of Innovation in Technology and Management (D-27/28). Check the code before you fill the choice.</li>
 </ul>'],
     ['process', 'Admission', 'BCA admission process for 2027', '<ol>
 <li>Check that you have 50% in Class 12 with a pass in English. You also need Maths or a computer subject.</li>

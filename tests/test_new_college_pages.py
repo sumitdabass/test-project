@@ -36,3 +36,10 @@ def test_new_pages_are_linked_and_usmc_campus_is_right():
     assert DATA["usmc"]["area"] == "East Delhi campus"
     for f in ("cuet-bjmc-admission-ipu.php", "guide-to-bjmc-colleges-under-ip-university.php"):
         assert not re.search(r"USMC[^.<]{0,80}Dwarka", (WEB / f).read_text()), f
+
+
+def test_innovation_college_uses_its_full_name():
+    # Owner, 2026-12-28: Institute of Innovation in Technology and Management, short name IITM, never "IINTM"
+    for p in list(WEB.rglob("*.php")) + [WEB / "llms.txt"]:
+        assert "IINTM" not in p.read_text(errors="replace"), p
+    assert DATA["iintm"]["short"] == "Institute of Innovation in Technology and Management (IITM)"

@@ -35,7 +35,7 @@ require_once 'include/templates/college-sections.php';
 $pf = [
   'enquiry' => 'BBA',
   'answer'  => 'IITM (Institute of Information Technology and Management), Janakpuri, is a private college under GGSIPU. It has 360 BBA seats, 240 BCA seats, 180 BJMC seats and 120 B.Com (Hons) seats, plus MBA and MCA. Undergraduate admission is by GGSIPU CET rank. Tuition is Rs. 1,07,800 to Rs. 1,13,200 a year in the 2025-26 fee order.',
-  'intro'   => '<p>Two colleges in Janakpuri have nearly the same name. IITM is at D-29, Institutional Area. <a href="/iintm-admission.php">IINTM (Institute of Innovation in Technology and Management)</a> is a separate college next to it. Check the full name on the portal when you fill your choices.</p>',
+  'intro'   => '<p>Two colleges in Janakpuri have nearly the same name. This page is about the Institute of Information Technology and Management, at D-29, Institutional Area. The <a href="/iintm-admission.php">Institute of Innovation in Technology and Management</a>, also called IITM, is a separate college next to it. Check the full name on the portal when you fill your choices.</p>',
   'sections' => college_sections([
     'key' => 'iitm', 'name' => 'IITM', 'exam' => 'cet',
     'process' => '<h3>BBA, BCA, B.Com and BJMC</h3>
@@ -65,7 +65,7 @@ $pf = [
     ['question' => 'What is the BBA cutoff at IITM?', 'answer' => 'In 2026, IITM BBA (first shift) closed at GGSIPU CET rank 2,510 in round 1 and 5,273 in round 3 for Delhi general students. For students from outside Delhi it closed at 1,445 and 3,396.'],
     ['question' => 'What is the fee at IITM Janakpuri?', 'answer' => 'In the 2025-26 fee order, yearly tuition is Rs. 1,13,200 for BBA and BJMC, Rs. 1,11,100 for BCA, Rs. 1,07,800 for B.Com, and Rs. 1,85,200 for MBA and MCA. University charges add Rs. 24,500 a year.'],
     ['question' => 'How do I get admission in IITM?', 'answer' => 'Take the GGSIPU CET for your course, register for GGSIPU counselling and add IITM to your choices. Seats are allotted by rank. A few seats are filled through the management quota on a merit list.'],
-    ['question' => 'Is IITM the same as IINTM?', 'answer' => 'No. IITM is the Institute of Information Technology and Management (D-29, Janakpuri). IINTM is the Institute of Innovation in Technology and Management, a separate college with its own seats and cutoff.'],
+    ['question' => 'Are there two IITM colleges in Janakpuri?', 'answer' => 'Yes. The Institute of Information Technology and Management is at D-29, and the Institute of Innovation in Technology and Management is at D-27/28. Both are called IITM. They are separate colleges with their own seats and cutoffs.'],
     ['question' => 'When does IITM admission 2027 start?', 'answer' => 'GGSIPU has not announced the 2027-28 dates or the CET 2027 dates. Last year the brochure came out on 28 January.'],
   ],
   'end' => ['Need help with IITM admission?', 'Course choice, cutoff check, choice filling and management quota', 'Call about IITM'],

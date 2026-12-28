@@ -81,7 +81,7 @@ $pf = [
 <?php }],
     ['fees', 'Fees', 'IPU B.Com fees', function () { off_table(['B.Com (Hons) at', 'Tuition a year', 'With yearly university charges'], [
     ['USMS, university campus (2026-27)', 'Rs. 1,21,000', 'Rs. 1,56,500 in year 1'],
-    ['VIPS-TC, IINTM', 'Rs. 1,09,800', 'Rs. 1,34,300'],
+    ['VIPS-TC, Institute of Innovation in Technology and Management (IITM)', 'Rs. 1,09,800', 'Rs. 1,34,300'],
     ['MAIMS, IITM, RDIAS, TIPS, JIMS Kalkaji', 'Rs. 1,07,800', 'Rs. 1,32,300'],
     ['MSI, DIAS, DSPSR, MERI', 'Rs. 80,500', 'Rs. 1,05,000'],
     ['Kamal Institute', 'Rs. 60,600', 'Rs. 85,100'],
@@ -98,7 +98,7 @@ $pf = [
 <p>For a ranked comparison, see <a href="/top-bcom-colleges-ipu.php">top B.Com colleges in IPU</a>.</p>
 <?php }],
     ['strip', 'Which B.Com college can you get?', 'Tell us your CET rank or Class 12 marks, and we will suggest colleges', 'Call about B.Com'],
-    ['management-quota', 'Management quota', 'B.Com management quota in IPU', '<p>Private colleges under IP University may fill up to 10% of their B.Com seats through the management quota, on a merit list made from Class 12 marks. For 2026-27, VIPS-TC and MAIMS have 24 such seats each, and IITM, IINTM, MSI and RDIAS have 12 each. USMS and minority colleges have none, and JIMS Kalkaji has none this session.</p>
+    ['management-quota', 'Management quota', 'B.Com management quota in IPU', '<p>Private colleges under IP University may fill up to 10% of their B.Com seats through the management quota, on a merit list made from Class 12 marks. For 2026-27, VIPS-TC and MAIMS have 24 such seats each, and IITM, Institute of Innovation in Technology and Management (IITM), MSI and RDIAS have 12 each. USMS and minority colleges have none, and JIMS Kalkaji has none this session.</p>
 <p>Steps and dates: <a href="/IP-University-management-quota-admission-eligibility-criteria.php">management quota admission in IP University</a>.</p>'],
     ['after', null, 'What you can do after B.Com', '<ul>
 <li><strong>CA, CS or CMA.</strong> Many students start the foundation level while in college.</li>
@@ -112,7 +112,7 @@ $pf = [
     ['question' => 'What is the eligibility for B.Com at IPU?', 'answer' => 'You need 50% in Class 12 with a pass in five subjects, including English. Any stream is allowed. Marks are not rounded off, so 49.99% does not count as 50%.'],
     ['question' => 'What is the B.Com fee at IPU?', 'answer' => 'Affiliated colleges charge Rs. 60,600 to Rs. 1,09,800 a year in tuition under the 2025-26 fee order, plus Rs. 24,500 a year in university charges. USMS charges Rs. 1,21,000 tuition, or Rs. 1,56,500 in all for the first year (2026-27).'],
     ['question' => 'How many B.Com seats does IPU offer in total?', 'answer' => 'About 2,100 seats at 27 colleges in 2026-27, counting both shifts. VIPS-TC and MAIMS have 240 each. USMS has 60.'],
-    ['question' => 'Which colleges offer B.Com (Hons) under IPU?', 'answer' => 'USMS on the university campus, and private colleges such as VIPS-TC, MAIMS, MSI, IITM, IINTM, RDIAS, JIMS Kalkaji, DIAS and TIPS. The full list with seats and fees is on this page.'],
+    ['question' => 'Which colleges offer B.Com (Hons) under IPU?', 'answer' => 'USMS on the university campus, and private colleges such as VIPS-TC, MAIMS, MSI, IITM, Institute of Innovation in Technology and Management (IITM), RDIAS, JIMS Kalkaji, DIAS and TIPS. The full list with seats and fees is on this page.'],
     ['question' => 'What was the B.Com cutoff in 2026?', 'answer' => 'For Delhi general students in round 3, USMS closed at CET rank 202, VIPS-TC at 538, MSI at 576 and MAIMS at 982 (first shift). These are from the official GGSIPU list.'],
     ['question' => 'Is IPU B.Com a three-year or four-year course?', 'answer' => 'It is a four-year honours course under the National Education Policy.'],
   ],
