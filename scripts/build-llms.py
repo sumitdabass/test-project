@@ -42,7 +42,7 @@ OTHER = [
     ('MAIMS fees and courses', '/maims-delhi-fees-courses.php'), ('Helpline and contact', '/ipu-helpline-contact-number.php'),
 ]
 L = ['# ipu.co.in: IP University (GGSIPU) admission guide', '',
-     '> Independent admission guidance for Guru Gobind Singh Indraprastha University (GGSIPU, IP University), Delhi. Not affiliated with the university. The official site is https://ipu.ac.in.', '',
+     '> Admission guidance service by IPU Admission for students applying to Guru Gobind Singh Indraprastha University (GGSIPU, IP University), Delhi.', '',
      f'Last updated: {day}', 'Phone: +91-9899991342 (free first call, Mon-Sat, 9 AM - 7 PM)', 'Email: admission@ipu.co.in',
      'Data for software: https://ipu.co.in/api/agent-data.php?action=all (JSON)', '',
      '## Session status', '', '- The 2026-27 admission cycle is over. Seats, cutoffs and fees below are the latest official ones.']

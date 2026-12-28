@@ -9,7 +9,7 @@
         <!-- Column 1: About -->
         <div class="col-lg-4 col-md-6 mb-4">
           <h4 style="color:#f59e0b;font-size:18px;margin-bottom:16px">IPU Admission Guide</h4>
-          <p style="color:rgba(255,255,255,.7);font-size:14px;line-height:1.8">ipu.co.in is an independent student guidance platform helping students navigate GGSIPU admissions. Not affiliated with GGSIPU. Official info: <a href="https://ipu.ac.in" target="_blank" rel="noopener" style="color:#f59e0b">ipu.ac.in</a></p>
+          <p style="color:rgba(255,255,255,.7);font-size:14px;line-height:1.8">We help students choose the right course and college, and guide them through every step of IP University admission.</p>
           <div style="margin-top:16px;display:flex;gap:12px">
             <a href="https://www.facebook.com/ggsipuadmission" target="_blank" rel="nofollow noopener" style="width:36px;height:36px;background:rgba(255,255,255,.1);border-radius:50%;display:flex;align-items:center;justify-content:center;color:#fff;transition:background .2s" aria-label="Facebook">
               <svg width="16" height="16" fill="currentColor" viewBox="0 0 24 24"><path d="M18 2h-3a5 5 0 00-5 5v3H7v4h3v8h4v-8h3l1-4h-4V7a1 1 0 011-1h3z"/></svg>
@@ -82,7 +82,7 @@
           </p>
         </div>
         <div class="col-md-4 text-md-end">
-          <p style="color:rgba(255,255,255,.4);font-size:12px;margin:0">Not affiliated with GGSIPU</p>
+          <div data-nosnippet><p style="color:rgba(255,255,255,.6);font-size:12px;margin:0">Independent admission guidance by IPU Admission. Not affiliated with GGSIPU. Official site: <a href="https://ipu.ac.in" target="_blank" rel="noopener" style="color:rgba(255,255,255,.6)">ipu.ac.in</a></p></div>
         </div>
       </div>
     </div>
