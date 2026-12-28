@@ -52,14 +52,19 @@ def form(request, tmp_path, sheet_capture):  # noqa: F811
     class F:
         path = request.param
 
-        def post(self, phone="9876500000", ip="198.51.100.1", **extra):
+        def post(self, phone="9876500000", ip="198.51.100.1", _jar=None, **extra):
             data = {"name": "Asha Rao", "phone": phone, "course": "MBA", "page_url": "/x.php", **extra}
             req = urllib.request.Request(f"http://127.0.0.1:{port}{self.path}", headers={"X-Test-IP": ip},
                                          data=urllib.parse.urlencode(data).encode())
+            if _jar:
+                req.add_header("Cookie", "PHPSESSID=" + _jar["id"])
             try:
                 with opener.open(req, timeout=20) as r:
                     return r.status, "", r.read().decode()
             except urllib.error.HTTPError as e:
+                sid = [c.split("=")[1].split(";")[0] for c in e.headers.get_all("Set-Cookie") or [] if c.startswith("PHPSESSID=")]
+                if _jar is not None and sid:
+                    _jar["id"] = sid[-1]
                 return e.code, e.headers.get("Location", ""), e.read().decode()
 
         mails = staticmethod(lambda: mail.read_text() if mail.exists() else "")
@@ -69,25 +74,53 @@ def form(request, tmp_path, sheet_capture):  # noqa: F811
     os.killpg(proc.pid, 15); proc.wait()
 
 
-def test_one_bot_address_gets_five_through_and_the_rest_are_held(form):
-    out = [form.post(f"98765{n:05d}") for n in range(1, 21)]
-    assert sum("src=submit" in loc for _, loc, _ in out) == 5
-    assert len(form.rows) == 5 and form.mails().count("Subject: New Enquiry") == 5
-    assert len(form.held()) == 15 and {h["_reason"] for h in form.held()} == {"rate_limit"}      # nothing lost
-    assert form.mails().count("Subject: [CHECK: rate-limit]") == 5                               # and the inbox is not flooded
+def _seed(form, name, count, age=60):
+    f = form.box / "include/.private" / name
+    f.write_text(",".join([str(int(time.time()) - age)] * count))
+
+
+def test_one_bot_address_gets_twenty_through_and_the_rest_are_held(form):
+    out = [form.post(f"98765{n:05d}") for n in range(1, 46)]
+    assert sum("src=submit" in loc for _, loc, _ in out) == 20
+    assert len(form.rows) == 20 and form.mails().count("Subject: New Enquiry") == 20
+    assert len(form.held()) == 25 and {h["_reason"] for h in form.held()} == {"rate_limit"}      # nothing lost
+    assert form.mails().count("Subject: [CHECK: rate-limit]") == 20                              # and the inbox is not flooded
 
 
 def test_parallel_requests_cannot_slip_past_the_limit(form):
     with ThreadPoolExecutor(12) as ex:
-        list(ex.map(lambda n: form.post(f"98764{n:05d}"), range(1, 25)))
-    assert len(form.rows) == 5
+        list(ex.map(lambda n: form.post(f"98764{n:05d}"), range(1, 41)))
+    assert len(form.rows) == 20
 
 
-def test_a_bot_with_many_addresses_stops_at_the_site_ceiling(form):
-    out = [form.post(f"98763{n:05d}", ip=f"203.0.113.{n}") for n in range(1, 61)]
-    assert sum("src=submit" in loc for _, loc, _ in out) == 40 and len(form.rows) == 40
-    assert len(form.held()) == 20 and form.held()[0]["phone"] == "9876300041"
+def test_one_address_is_capped_for_the_day(form):
+    import hashlib
+    _seed(form, f"rate-{hashlib.sha256(b'198.51.100.1').hexdigest()}-day.txt", 149, 7200)
+    form.post("9876100001"); form.post("9876100002")
+    assert len(form.rows) == 1 and [h["phone"] for h in form.held()] == ["9876100002"]
+
+
+def test_a_busy_peak_hour_is_fully_delivered(form):
+    """Owner 2026-12-28: about 1,000 enquiries a day in peak months. 150 land in one burst, ten students per address."""
+    _seed(form, "site-day.txt", 1500, 7200); _seed(form, "site-hour.txt", 200)
+    with ThreadPoolExecutor(6) as ex:
+        out = list(ex.map(lambda n: form.post(f"98768{n:05d}", ip=f"203.0.113.{n // 10}"), range(150)))
+    assert all("src=submit" in loc for _, loc, _ in out) and len(form.rows) == 150 and form.held() == []
+
+
+@pytest.mark.parametrize("name,limit,age", [("site-hour.txt", 400, 60), ("site-day.txt", 3000, 7200)])
+def test_a_bot_with_many_addresses_stops_at_the_site_ceiling(form, name, limit, age):
+    _seed(form, name, limit - 5, age)
+    for n in range(1, 11):
+        form.post(f"98763{n:05d}", ip=f"203.0.113.{n}")
+    assert len(form.rows) == 5 and len(form.held()) == 5 and form.held()[0]["phone"] == "9876300006"
     assert form.mails().count("Subject: [CHECK: site-limit]") == 5
+
+
+def test_a_second_student_on_the_same_phone_or_computer_is_kept(form):
+    jar = {}
+    form.post("9876500201", _jar=jar); form.post("9876500201", _jar=jar); form.post("9876500202", _jar=jar)
+    assert len(form.rows) == 1 and [h["phone"] for h in form.held()] == ["9876500202"]       # the double click is ignored
 
 
 @pytest.mark.parametrize("phone", ["9876500101", "+91 98765 00101", "09876500101", "9999999998"])
@@ -113,9 +146,9 @@ def test_odd_or_huge_input_neither_crashes_nor_leaks_a_path(form):
 
 
 def test_ipv6_line_counts_as_one_visitor(form):
-    for n in range(1, 9):
+    for n in range(1, 25):
         form.post(f"98762{n:05d}", ip=f"2001:db8:1:2::{n:x}")
-    assert len(form.rows) == 5
+    assert len(form.rows) == 20
 
 
 def test_held_leads_cannot_fill_the_disk_but_failed_deliveries_are_always_kept(tmp_path):

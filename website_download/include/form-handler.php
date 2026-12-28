@@ -56,11 +56,16 @@ if ($_SERVER['REQUEST_METHOD'] === 'POST') {
     // ── Layer 3: 5-minute cooldown — block any resubmission within 5 min ─────
     $last_submit = $_SESSION['last_submit_time'] ?? 0;
     if ($last_submit > 0 && (time() - $last_submit) < 300) {
+        $cooldown_lead = ipu_gated_lead($_POST, $_SERVER);
+        // A different number is a friend or a corrected number on the same device: hold it, do not lose it.
+        if (!phone_recently_seen(ipu_normalize_phone($cooldown_lead['phone']) ?? '', 300)) {
+            ipu_hold_lead($cooldown_lead, 'same-device', __DIR__ . '/.private');
+        }
         header("Location: /thank-you.php");
         exit();
     }
 
-    // ── Layer 3b: per-IP rate limit — max 5 submissions / 10 min (shared with sendemail.php) ──
+    // ── Layer 3b: per-IP rate limit — max 20 submissions / 10 min, 150 a day (shared with sendemail.php) ──
     if (ipu_ip_rate_limited(__DIR__ . '/.private', (string)($_SERVER['REMOTE_ADDR'] ?? ''), time())) {
         ipu_hold_lead(ipu_gated_lead($_POST, $_SERVER), 'rate-limit', __DIR__ . '/.private');
         header("Location: /thank-you.php");

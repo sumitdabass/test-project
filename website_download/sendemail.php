@@ -49,11 +49,15 @@ if ($_SERVER["REQUEST_METHOD"] == "POST") {
     // ── Layer 3: 5-minute cooldown — block any resubmission within 5 min ─────
     $last_submit = $_SESSION['last_submit_time'] ?? 0;
     if ($last_submit > 0 && (time() - $last_submit) < 300) {
+        // A different number is a friend or a corrected number on the same device: hold it, do not lose it.
+        if (!phone_recently_seen(ipu_normalize_phone($gated_lead['phone']) ?? '', 300)) {
+            ipu_hold_lead($gated_lead, 'same-device', __DIR__ . '/include/.private');
+        }
         header("Location: /thank-you.php");
         exit();
     }
 
-    // ── Layer 3b: per-IP rate limit — max 5 submissions / 10 min ─────────────
+    // ── Layer 3b: per-IP rate limit — max 20 submissions / 10 min, 150 a day ─────────────
     // Mobile carriers share IPs, so a limited submit that carries a phone is
     // saved to the fallback file and mailed as [CHECK] instead of being dropped.
     if (ipu_ip_rate_limited(__DIR__ . '/include/.private', (string)($_SERVER['REMOTE_ADDR'] ?? ''), time())) {

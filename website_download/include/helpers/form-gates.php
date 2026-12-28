@@ -57,44 +57,47 @@ if (!function_exists('ipu_ip_key')) {
 
 if (!function_exists('ipu_ip_rate_limited')) {
     /**
-     * Per-IP limiter shared by the form handlers: max 5 hits per 10 minutes.
+     * Per-IP limiter shared by the form handlers: max 20 hits per 10 minutes and 150 a day.
+     * Set for sharing: the site is IPv4 only, so a college Wi-Fi or a mobile network can put many
+     * students behind one address. Peak season is about 1,000 enquiries a day (owner, 2026-12-28).
      * Returns true when the IP is already over the limit (nothing recorded);
      * otherwise records this hit and returns false. An empty IP is never limited.
      */
     function ipu_ip_rate_limited(string $dir, string $ip, int $now): bool {
         if ($ip === '') { return false; }
-        // Old counters are useless after 10 minutes: clear them now and then.
+        // Old counters are useless after a day: clear them now and then.
         if (mt_rand(1, 50) === 1) {
             foreach (glob($dir . '/rate-*.txt') ?: [] as $f) {
-                if ((int)@filemtime($f) < time() - 1200) { @unlink($f); }
+                if ((int)@filemtime($f) < time() - 90000) { @unlink($f); }
             }
         }
-        return !ipu_window_hit($dir . '/rate-' . hash('sha256', ipu_ip_key($ip)) . '.txt', $now, 600, 5);
+        $file = $dir . '/rate-' . hash('sha256', ipu_ip_key($ip));
+        return !ipu_window_hit($file . '.txt', $now, 600, 20) || !ipu_window_hit($file . '-day.txt', $now, 86400, 150);
     }
 }
 
 if (!function_exists('ipu_site_flooded')) {
     /**
-     * Ceiling on enquiries delivered from the whole site: 40 an hour and 200 a day. Real volume
-     * is a few a day, so only a bot using many addresses reaches it. True = hold this lead.
+     * Ceiling on enquiries delivered from the whole site: 400 an hour and 3,000 a day. Peak season is
+     * about 1,000 a day (owner, 2026-12-28), so only a bot using many addresses reaches it. True = hold this lead.
      */
     function ipu_site_flooded(string $dir, int $now): bool {
-        return !ipu_window_hit($dir . '/site-hour.txt', $now, 3600, 40)
-            || !ipu_window_hit($dir . '/site-day.txt', $now, 86400, 200);
+        return !ipu_window_hit($dir . '/site-hour.txt', $now, 3600, 400)
+            || !ipu_window_hit($dir . '/site-day.txt', $now, 86400, 3000);
     }
 }
 
 if (!function_exists('ipu_hold_lead')) {
     /**
      * A lead over a limit is held, never dropped: saved to the fallback file, and the owner is
-     * mailed a "[CHECK: <tag>]" copy (at most 5 an hour, so a flood cannot fill the inbox).
+     * mailed a "[CHECK: <tag>]" copy (at most 20 an hour, so a flood cannot fill the inbox).
      * Leads without a valid mobile are not kept: nobody could call them back.
      */
     function ipu_hold_lead(array $lead, string $tag, string $private_dir, ?int $now = null): void {
         $now = $now ?? time();
         if (ipu_normalize_phone((string)($lead['phone'] ?? '')) === null) { return; }
         lead_fallback_save($lead, str_replace('-', '_', $tag));
-        if (ipu_window_hit($private_dir . '/held-mails.txt', $now, 3600, 5, false)) {
+        if (ipu_window_hit($private_dir . '/held-mails.txt', $now, 3600, 20, false)) {
             ipu_send_check_mail($lead, $tag, $now);
         }
     }
@@ -121,7 +124,7 @@ if (!function_exists('ipu_mail_gated_lead')) {
     /**
      * Mail a lead that a spam gate held back, with a "[CHECK: <tag>]" subject, so a
      * false positive is seen the same day. No Sheet row, no conversion flag.
-     * Every call records a hit on the per-IP limiter (5 / 10 min). Mail goes out only
+     * Every call records a hit on the per-IP limiter. Mail goes out only
      * when that limit is not exceeded, the phone normalises to a valid mobile, and the
      * site-wide cap (20 / hour) allows it. Returns whether mail() was called and succeeded.
      */
