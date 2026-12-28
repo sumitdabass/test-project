@@ -145,9 +145,9 @@ include __DIR__ . '/include/components/page-hero.php';
         </thead>
         <tbody>
           <tr><td>1</td><td>Maharaja Agrasen Institute of Technology (MAIT)</td><td>Rohini, Delhi</td><td>CSE, ECE, IT</td></tr>
-          <tr><td>2</td><td>Bhagwan Parshuram Institute of Technology (BPIT)</td><td>Rohini, Delhi</td><td>CSE, ECE, ME</td></tr>
+          <tr><td>2</td><td>Bhagwan Parshuram Institute of Technology (BPIT)</td><td>Rohini, Delhi</td><td>CSE, ECE, IT</td></tr>
           <tr><td>3</td><td><a href="/adgitm-admission.php">Dr. Akhilesh Das Gupta Institute of Professional Studies (ADGIPS, formerly NIEC)</a></td><td>Shastri Park, Delhi</td><td>CSE, CE, ME</td></tr>
-          <tr><td>4</td><td>HMR Institute of Technology &amp; Management</td><td>Hamidpur, Delhi</td><td>CSE, ECE, ME</td></tr>
+          <tr><td>4</td><td>HMR Institute of Technology &amp; Management</td><td>Hamidpur, Delhi</td><td>CSE, IT, ME</td></tr>
           <tr><td>5</td><td>Guru Tegh Bahadur Institute of Technology (GTBIT)</td><td>Rajouri Garden, Delhi</td><td>CSE, IT, ECE</td></tr>
           <tr><td>6</td><td>Maharaja Surajmal Institute of Technology (MSIT)</td><td>Janakpuri, Delhi</td><td>CSE, ECE, IT</td></tr>
         </tbody>

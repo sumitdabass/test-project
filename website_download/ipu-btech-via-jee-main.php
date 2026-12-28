@@ -66,10 +66,10 @@ include __DIR__ . '/include/components/page-hero.php';
 <thead><tr><th style="background:#0d1b6e;color:#fff">College</th><th style="background:#0d1b6e;color:#fff">Location</th><th style="background:#0d1b6e;color:#fff">Popular Branches</th></tr></thead>
 <tbody>
 <tr><td><a href="exploring-MAIT-and-MAIMS.php">MAIT (Maharaja Agrasen Institute of Technology)</a></td><td>Rohini, Delhi</td><td>CSE, ECE, IT</td></tr>
-<tr><td><a href="explore-MSIT-and-MSI-janakpuri.php">MSIT (Maharaja Surajmal Institute of Technology)</a></td><td>Janakpuri, Delhi</td><td>CSE, ECE, ME</td></tr>
+<tr><td><a href="explore-MSIT-and-MSI-janakpuri.php">MSIT (Maharaja Surajmal Institute of Technology)</a></td><td>Janakpuri, Delhi</td><td>CSE, ECE, IT</td></tr>
 <tr><td><a href="BPIT.php">BPIT (Bhagwan Parshuram Institute of Technology)</a></td><td>Rohini, Delhi</td><td>CSE, IT, ECE</td></tr>
-<tr><td><a href="BVP.php">Bharati Vidyapeeth College of Engineering</a></td><td>Paschim Vihar, Delhi</td><td>CSE, ME, CE</td></tr>
-<tr><td><a href="vips-admission.php">VIPS (Vivekananda Institute of Professional Studies)</a></td><td>Pitampura, Delhi</td><td>CSE, ECE</td></tr>
+<tr><td><a href="BVP.php">Bharati Vidyapeeth College of Engineering</a></td><td>Paschim Vihar, Delhi</td><td>CSE, ECE, IT</td></tr>
+<tr><td><a href="vips-admission.php">VIPS (Vivekananda Institute of Professional Studies)</a></td><td>Pitampura, Delhi</td><td>CSE, AI &amp; ML, VLSI Design</td></tr>
 </tbody>
 </table></div>
 

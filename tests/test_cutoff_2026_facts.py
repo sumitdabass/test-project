@@ -28,3 +28,17 @@ def test_cuet_page_lists_current_colleges(server):  # noqa: F811
     assert "Ambedkar Institute" not in html
     assert "Dr. Akhilesh Das Gupta Institute of Professional Studies" in html
     assert not re.search(r"Northern India Engineering College \(NIEC\)", html)
+
+
+@pytest.mark.parametrize("page,college,branches", [
+    # Branches as named in the GGSIPU B.Tech cutoff lists 2026
+    ("ipu-btech-via-cuet.php", "(BPIT)", "CSE, ECE, IT"),
+    ("ipu-btech-via-cuet.php", "HMR Institute", "CSE, IT, ME"),
+    ("ipu-btech-via-jee-main.php", "Maharaja Surajmal", "CSE, ECE, IT"),
+    ("ipu-btech-via-jee-main.php", "Bharati Vidyapeeth", "CSE, ECE, IT"),
+    ("ipu-btech-via-jee-main.php", "(Vivekananda", "CSE, AI &amp; ML, VLSI Design"),
+])
+def test_college_branches_match_2026_lists(server, page, college, branches):  # noqa: F811
+    _, html = _get(f"{server}/{page}")
+    row = next(r for r in re.findall(r"<tr>.*?</tr>", html, re.S) if college in r)
+    assert f"<td>{branches}</td>" in row
