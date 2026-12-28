@@ -66,7 +66,7 @@ if (!function_exists('ipu_ip_rate_limited')) {
         // Old counters are useless after 10 minutes: clear them now and then.
         if (mt_rand(1, 50) === 1) {
             foreach (glob($dir . '/rate-*.txt') ?: [] as $f) {
-                if ((int)@filemtime($f) < time() - 86400) { @unlink($f); }
+                if ((int)@filemtime($f) < time() - 1200) { @unlink($f); }
             }
         }
         return !ipu_window_hit($dir . '/rate-' . hash('sha256', ipu_ip_key($ip)) . '.txt', $now, 600, 5);
@@ -105,7 +105,8 @@ if (!function_exists('ipu_post_text')) {
     function ipu_post_text(array $post, string $key, int $max = 200): string {
         $v = $post[$key] ?? '';
         if (!is_string($v) || preg_match('//u', $v) !== 1) { return ''; }
-        return trim(mb_substr(trim($v), 0, $max, 'UTF-8'));
+        $v = trim($v);
+        return trim(function_exists('mb_substr') ? mb_substr($v, 0, $max, 'UTF-8') : substr($v, 0, $max));
     }
 }
 

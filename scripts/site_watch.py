@@ -98,7 +98,10 @@ def main() -> int:
     problems = check_site()
     if a.files:
         posts = {f"news/{p.stem}.php" for p in (ROOT / "content/news").glob("*.md")}
-        extra, changed = unexpected(live_files(), repo_files(), posts)
+        live = live_files()
+        if live.get("include/.private/leads-fallback.jsonl", 0) > 2000:
+            problems.append("held enquiries are waiting in the server's fallback file: read them, then empty it")
+        extra, changed = unexpected(live, repo_files(), posts)
         if extra:
             problems.append(f"{len(extra)} code file(s) on the server that are not in this project")
         if changed:

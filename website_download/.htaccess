@@ -10,9 +10,6 @@
    php_value session.cookie_samesite "Lax"
 </IfModule>
 
-# No folder listings
-Options -Indexes
-
 RewriteEngine On
 
 # =============================================

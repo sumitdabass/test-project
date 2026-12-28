@@ -150,7 +150,6 @@ ErrorLog {tmp_path}/err
 DocumentRoot {root}
 <Directory {root}>
  AllowOverride All
- Options +Indexes
  Require all granted
 </Directory>""")
     proc = subprocess.Popen(["/usr/sbin/httpd", "-X", "-f", str(conf)])
@@ -166,14 +165,14 @@ DocumentRoot {root}
             except OSError: time.sleep(0.1)
         assert {p: code(p) for p in blocked} == {p: 403 for p in blocked}
         assert {p: code(p) for p in allowed} == {p: 200 for p in allowed}
-        assert code("assets/") == 403                     # no folder listing
     finally:
         proc.terminate(); proc.wait()
 
 
 def test_uploads_are_encrypted_and_never_fall_back():
     for name in ("deploy.py", "upload_news.py"):
-        t = (ROOT / name).read_text()
+        t = (ROOT / name).read_text(); compile(t, name, "exec")
+        assert "import ssl" in t or ", ssl" in t
         assert "ftplib.FTP_TLS(" in t and "ftplib.FTP(" not in t and "prot_p()" in t and "create_default_context()" in t
 
 

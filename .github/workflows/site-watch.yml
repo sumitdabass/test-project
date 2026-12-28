@@ -25,4 +25,5 @@ jobs:
           FTP_HOST: ${{ secrets.FTP_HOST }}
           FTP_USER: ${{ secrets.FTP_USER }}
           FTP_PASS: ${{ secrets.FTP_PASS }}
+          FTP_TLS_NAME: s3738.bom1.stableserver.net   # the name on the server certificate
         run: python3 scripts/site_watch.py --files
