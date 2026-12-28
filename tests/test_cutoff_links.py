@@ -29,3 +29,8 @@ def test_college_cutoff_section_links(server, page, expected, absent):  # noqa: 
         assert f'href="{url}"' in m.group(1)
     for url in absent:
         assert url not in m.group(1)
+
+
+def test_trinity_law_links_law_cutoff(server):  # noqa: F811
+    _, html = _get(f"{server}/trinity-law-admission.php")
+    assert "/ipu-ba-llb-cutoff.php" in _body(html)

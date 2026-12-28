@@ -131,6 +131,7 @@ include 'include/components/faq-section.php';
 
 <?php
 $related_pages = [
+    ['title' => 'IPU BA LLB Cutoff', 'url' => '/ipu-ba-llb-cutoff.php', 'desc' => 'Closing CLAT ranks for BA LLB and BBA LLB, college by college'],
   ['title' => 'IPU Law Admission 2027', 'url' => '/IPU-Law-Admission.php', 'desc' => 'Complete guide to BA LLB and BBA LLB admission at GGSIPU'],
   ['title' => 'BA LLB Management Quota', 'url' => '/ballb-management-quota-ipu.php', 'desc' => 'Management quota options for law admission in IPU'],
   ['title' => 'MAIMS College Profile', 'url' => '/maims-admission.php', 'desc' => 'BA LLB and other courses at MAIMS Rohini'],
