@@ -66,6 +66,29 @@ function lp_mba_table(int $collapse = 0): array
         'USMS is listed first and filled its MBA seats on CAT rank. Ranks marked CAT are from the round 3 CAT list; the rest are GGSIPU CET ranks. ');
 }
 
+/** Same list for the management quota page: only colleges that have management quota seats in the official list. */
+function lp_quota_table(string $key, int $collapse = 0): array
+{
+    $has = [];
+    foreach (off_data()['colleges'] as $c) {
+        $q = array_sum(array_map(fn($s) => (int) ($s[2] ?? 0), $c['seats'] ?? [])) + array_sum(array_map(fn($b) => (int) ($b[3] ?? 0), $c['btech'] ?? []));
+        if ($q > 0 && empty($c['uss'])) $has[lp_college_name($c['short'], $c['area'])] = true;
+    }
+    $t = [
+        'mba'   => fn() => lp_mba_table(),
+        'btech' => fn() => lp_rank_table('btech', 'btech', 'Computer Science & Engineering (CSE)', 'B.Tech CSE', 'JEE Main rank', 0, 99),
+        'bba'   => fn() => lp_rank_table('bba', 'bba', 'BBA', 'BBA', 'GGSIPU CET rank', 0, 99),
+        'law'   => fn() => lp_rank_table('ballb', 'llb', 'BA LLB', 'BA LLB', 'CLAT rank', 0, 99),
+    ][$key]();
+    $t['rows'] = array_slice(array_values(array_filter($t['rows'], fn($r) => isset($has[$r[0]]))), 0, 10);
+    $t['heading'] = str_replace('Top ', 'Top private ', $t['heading']);
+    $t['note'] = 'These are counselling ranks, to show which colleges are in demand. Management quota seats go by each college\'s own merit list. '
+        . str_replace('USMS is listed first and filled its MBA seats on CAT rank. ', '', $t['note']);
+    if (!in_array('–', array_merge(...$t['rows']), true)) $t['note'] = str_replace('A dash means the list shows no general rank there. ', '', $t['note']);
+    if ($collapse) $t['collapse_after'] = $collapse;
+    return $t;
+}
+
 function lp_fact(string $label, string $value, string $source, string $source_label): array
 {
     return ['label' => $label, 'value' => $value, 'source' => $source, 'source_label' => $source_label];

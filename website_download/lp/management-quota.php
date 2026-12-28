@@ -50,7 +50,10 @@ $lp = [
     'support'     => 'Another way into a private IPU college. Get the college list, fees and steps for ' . $v['what'] . ' on a free call.',
     'course'      => $v['course'],
     'facts'       => $facts,
-    'colleges'    => null,
+    'notice'      => 'Start early for 2027. Last year GGSIPU published the seat list on 14 July.',
+    'stats'       => [['value' => '10%', 'label' => 'Seats at private colleges'], ['value' => 'Rs. 2,500', 'label' => 'Maximum registration fee'], ['value' => '18 days', 'label' => 'Minimum time to apply']],
+    'college_tables' => $key === 'generic' ? array_map(fn($k) => lp_quota_table($k, 5), ['mba', 'bba', 'btech', 'law']) : [lp_quota_table($key)],
+    'tables_first' => true,
     'faqs'        => [
         ['q' => 'How do you help with management quota admission?', 'a' => 'We help you find which institutes have seats, apply on time and follow the official process.'],
         ['q' => 'How much is the management quota registration fee?', 'a' => 'GGSIPU caps it at Rs. 2,500, whatever the number of courses you apply for. Ask for a receipt.'],

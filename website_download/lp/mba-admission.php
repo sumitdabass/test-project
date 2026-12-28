@@ -26,6 +26,7 @@ $lp = [
     'h1_accent'   => 'IP University 2027',
     'badges'      => ['CAT, CMAT and CET accepted', 'Official GGSIPU data', 'Free first call'],
     'support'     => 'Start your MBA at a NAAC A++ university. Share your CAT, CMAT or CET score and get your college shortlist on a free call.',
+    'notice'      => 'Start early for 2027. Last year the first MBA counselling result came on 10 July.',
     'course'      => 'MBA',
     'facts'       => [
         ['label' => 'Entrance routes', 'value' => 'CAT, CMAT and IPU CET; CUET PG for the remaining seats (2026-27 cycle)', 'source' => $mba_u['final_offline_2026'], 'source_label' => 'GGSIPU notice, 12.09.2026'],

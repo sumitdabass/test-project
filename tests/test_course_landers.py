@@ -99,3 +99,25 @@ def test_not_in_sitemap_or_linked_from_site():
     for p in pages:
         t = p.read_text(errors="replace")
         assert not any(f"/lp/{s}" in t for s in slugs), p
+
+
+@pytest.mark.parametrize("slug,course", [(c[0], c[1]) for c in CASES] + [("mba-admission", ""), ("pgdm-admission", ""), ("pgdm-admission", "mba")]
+                         + [("management-quota", c) for c in ("", "mba", "btech", "bba", "law")])
+def test_every_lander_has_the_same_structure(slug, course):
+    """Owner, 2026-12-28: one architecture for all ad pages."""
+    h = render(slug, course)
+    marks = ['data-cta-src="lp-hero"', 'action="/sendemail.php"', 'class="lp-stats"', "<h2>Top ", 'data-cta-src="lp-mid"', "<h2>Key facts</h2>",
+             "<h2>Admission process, step by step</h2>", "<h2>Questions</h2>", 'data-cta-src="lp-footer"', "data-nosnippet"]
+    if slug == "pgdm-admission" and not course:
+        marks[3] = "<h2>PGDM colleges in Delhi</h2>"
+    else:
+        marks.insert(6, "One of Delhi&#039;s top universities" if "Delhi&#039;s top" in h else "One of Delhi's top universities")
+    at = [h.index(m) for m in marks]
+    assert at == sorted(at)
+    assert 'class="lp-notice"' in h
+
+
+def test_quota_lists_leave_out_university_schools():
+    for course in ("", "mba", "btech", "bba", "law"):
+        body = " ".join(re.findall(r"<tbody>(.*?)</tbody>", render("management-quota", course), re.S))
+        assert body and not re.search(r"USMS|USICT|USLLS|USAR", body)

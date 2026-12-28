@@ -76,6 +76,6 @@ $lp = [
     ],
     'organic_url'    => '/mba-vs-pgdm.php',
     'organic_label'  => 'Read the full MBA vs PGDM guide',
-    'show_trust_bar' => false,
+    'show_trust_bar' => $is_mba,
 ];
 include __DIR__ . '/../include/templates/paid-lander.php';
