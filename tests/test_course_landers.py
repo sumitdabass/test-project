@@ -47,7 +47,7 @@ def test_older_landers_follow_owner_wording(slug, course):
 
 
 def test_mba_table_is_round_three_2026():
-    t = html.unescape(re.search(r"<tbody>(.*?)</tbody>", render("mba-admission"), re.S).group(1)).replace("\u00a0", " ")
+    t = html.unescape(re.sub(r"</?a[^>]*>", "", re.search(r"<tbody>(.*?)</tbody>", render("mba-admission"), re.S).group(1))).replace("\u00a0", " ")
     rows = [re.findall(r"<td[^>]*>(.*?)</td>", r) for r in re.findall(r"<tr.*?</tr>", t, re.S)]
     assert rows[0][0].startswith("USMS") and rows[0][1:3] == ["CAT 304", "CAT 188"]
     assert rows[1][0].startswith("MAIT") and rows[1][1:3] == ["357", "CAT 514"]
@@ -70,9 +70,11 @@ def test_lander_rules(slug, course, name):
     text = html.unescape(re.sub(r"<[^>]+>", " ", re.sub(r"<(script|style).*?</\1>", " ", h, flags=re.S)))
     assert "counsellor" not in text.lower()
     assert_owner_wording(h)
-    # only one link to our own guide, plus privacy: no site navigation
+    # links to our own site: one guide, privacy, and the college names in the lists (owner, 2026-12-28); no site navigation
     own = {u for u in re.findall(r'<a [^>]*href="(/[^"#]*)"', h)}
-    assert len(own - {"/privacy-policy.php"}) == 1
+    colleges = set(re.findall(r'<a class="lp-college" href="([^"]*)"', h))
+    assert colleges and len(own - colleges - {"/privacy-policy.php"}) == 1
+    assert 'class="lp-college" target' not in h     # same tab: sessionStorage keeps the gclid
     assert all((WEB / u.lstrip("/")).exists() for u in own)
     # GGSIPU states two seat fees "as applicable"; never print only one of them
     assert "Rs. 96,000 or Rs. 60,000" in text
@@ -124,3 +126,10 @@ def test_quota_lists_leave_out_university_schools():
     for course in ("", "mba", "btech", "bba", "law"):
         body = " ".join(re.findall(r"<tbody>(.*?)</tbody>", render("management-quota", course), re.S))
         assert body and not re.search(r"USMS|USICT|USLLS|USAR", body)
+
+
+def test_college_names_link_to_the_right_page():
+    h = render("mba-admission")
+    for page, name in (("/usms-admission.php", "USMS"), ("/mait-admission.php", "MAIT"), ("/BPIT.php", "BPIT"), ("/gibs-admission.php", "GIBS")):
+        assert re.search(r'<a class="lp-college" href="%s">%s' % (re.escape(page), name), h), name
+    assert '<a class="lp-college" href="/mabs-admission.php">MABS</a>' in render("pgdm-admission")

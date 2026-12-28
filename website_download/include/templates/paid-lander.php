@@ -205,6 +205,7 @@ include __DIR__ . '/../base-head.php';
   .lp-table th{background:#0d1b6e;color:#fff;text-align:left;padding:12px 14px;line-height:1.35;vertical-align:bottom}
   .lp-table td{padding:12px 14px;border-bottom:1px solid var(--ipu-rule)}
   .lp-table tr:last-child td{border-bottom:0}
+  a.lp-college{color:#1d4ed8;font-weight:600;text-decoration:underline;text-underline-offset:3px}a.lp-college:hover{color:#0d1b6e}.lp-table td a.lp-college{display:inline-block;padding:4px 0}
   .lp-table td.is-muted{color:#64748b}
   .lp-js .lp-table tr.lp-more{display:none}.lp-js .lp-showall .lp-table tr.lp-more{display:table-row}
   .lp-js .lp-showbtn{display:flex;align-items:center;justify-content:center;margin:14px auto 0;min-height:46px;padding:10px 24px;border-radius:999px;border:1.5px solid var(--ipu-ink);background:#fff;color:var(--ipu-ink);font:inherit;font-weight:700;cursor:pointer}
@@ -334,7 +335,7 @@ include __DIR__ . '/../base-head.php';
       <ul class="lp-cards" style="--ask-span:<?= $rest ?: 3 ?>">
 <?php foreach ($list['rows'] as $row): ?>
         <li class="lp-card" data-exams="<?= lp_e(implode(' ', $row['exams'])) ?>">
-          <div class="lp-card__top"><h3><?= lp_e($row['short']) ?></h3><span class="lp-card__loc"><?= lp_e($row['location']) ?></span></div>
+          <div class="lp-card__top"><h3><?php if (!empty($row['url'])): ?><a class="lp-college" href="<?= lp_e($row['url']) ?>"><?= lp_e($row['short']) ?></a><?php else: ?><?= lp_e($row['short']) ?><?php endif; ?></h3><span class="lp-card__loc"><?= lp_e($row['location']) ?></span></div>
           <div class="lp-card__body">
             <p class="lp-card__full"><?= lp_e($row['name']) ?></p>
             <ul class="lp-tags" aria-label="Entrance scores accepted"><?php foreach ($row['exams'] as $x): ?><li data-tag="<?= lp_e($x) ?>"><?= lp_e($x) ?></li><?php endforeach; ?></ul>
@@ -369,7 +370,7 @@ include __DIR__ . '/../base-head.php';
           <thead><tr><?php foreach ($lp_colleges['columns'] ?? [] as $c): ?><th scope="col"><?= lp_e($c) ?></th><?php endforeach; ?></tr></thead>
           <tbody>
 <?php foreach (array_values($lp_colleges['rows']) as $k => $row): ?>
-            <tr<?= $hidden && $k >= $keep ? ' class="lp-more"' : '' ?>><?php foreach ($row as $cell): ?><td<?= $cell === 'Not published' ? ' class="is-muted"' : '' ?>><?= lp_e($cell) ?></td><?php endforeach; ?></tr>
+            <tr<?= $hidden && $k >= $keep ? ' class="lp-more"' : '' ?>><?php foreach ($row as $cell): ?><td<?= $cell === 'Not published' ? ' class="is-muted"' : '' ?>><?php if (is_array($cell)): ?><?php if (!empty($cell['url'])): ?><a class="lp-college" href="<?= lp_e($cell['url']) ?>"><?= lp_e($cell['text']) ?></a><?php else: ?><?= lp_e($cell['text']) ?><?php endif; ?><?php else: ?><?= lp_e($cell) ?><?php endif; ?></td><?php endforeach; ?></tr>
 <?php endforeach; ?>
           </tbody>
         </table>

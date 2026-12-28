@@ -19,11 +19,11 @@ $pgdm_table = [
     'rows'    => [
         ['short' => 'ASM', 'name' => 'Apeejay School of Management', 'location' => 'Dwarka Sector 8', 'exams' => ['CAT', 'XAT', 'CMAT', 'MAT', 'ATMA', 'GMAT']],
         ['short' => 'FIIB', 'name' => 'Fortune Institute of International Business', 'location' => 'Vasant Vihar', 'exams' => ['CAT', 'XAT', 'CMAT', 'MAT', 'ATMA', 'GMAT']],
-        ['short' => 'JIMS Kalkaji', 'name' => 'Jagannath International Management School', 'location' => 'Kalkaji', 'exams' => ['CAT', 'XAT', 'CMAT', 'MAT', 'ATMA']],
-        ['short' => 'JIMS Rohini', 'name' => 'Jagan Institute of Management Studies', 'location' => 'Rohini Sector 5', 'exams' => ['CAT', 'XAT', 'CMAT', 'MAT', 'GMAT'], 'exam_note' => 'MAT is accepted with conditions.'],
+        ['short' => 'JIMS Kalkaji', 'url' => '/jims-kalkaji-admission.php', 'name' => 'Jagannath International Management School', 'location' => 'Kalkaji', 'exams' => ['CAT', 'XAT', 'CMAT', 'MAT', 'ATMA']],
+        ['short' => 'JIMS Rohini', 'url' => '/jims-admission.php', 'name' => 'Jagan Institute of Management Studies', 'location' => 'Rohini Sector 5', 'exams' => ['CAT', 'XAT', 'CMAT', 'MAT', 'GMAT'], 'exam_note' => 'MAT is accepted with conditions.'],
         ['short' => 'LBSIM', 'name' => 'Lal Bahadur Shastri Institute of Management', 'location' => 'Dwarka Sector 11', 'exams' => ['CAT', 'XAT', 'GMAT']],
-        ['short' => 'MABS', 'name' => 'Maharaja Agrasen Business School', 'location' => 'Rohini Sector 22', 'exams' => ['CAT', 'XAT', 'CMAT', 'MAT', 'ATMA', 'GMAT']],
-        ['short' => 'NDIM', 'name' => 'New Delhi Institute of Management', 'location' => 'Tughlakabad', 'exams' => ['CAT', 'XAT', 'CMAT', 'MAT', 'ATMA', 'GMAT']],
+        ['short' => 'MABS', 'url' => '/mabs-admission.php', 'name' => 'Maharaja Agrasen Business School', 'location' => 'Rohini Sector 22', 'exams' => ['CAT', 'XAT', 'CMAT', 'MAT', 'ATMA', 'GMAT']],
+        ['short' => 'NDIM', 'url' => '/ndim-admission.php', 'name' => 'New Delhi Institute of Management', 'location' => 'Tughlakabad', 'exams' => ['CAT', 'XAT', 'CMAT', 'MAT', 'ATMA', 'GMAT']],
     ],
     'note'    => 'Source: each institute\'s own website, checked on 26.12.2026. Confirm the current rules, fee and last date with the institute before you apply.',
 ];

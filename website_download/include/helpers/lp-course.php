@@ -15,13 +15,19 @@ function lp_college_name(string $short, string $area): string
     return $short . ', ' . ($city !== '' && str_ends_with($short, $place) ? $city : $area);
 }
 
+/** Table cell for a college: linked to its own page on this site when it has one. Same tab, so the ad click stays tracked. */
+function lp_college_cell(array $c): array
+{
+    return ['text' => lp_college_name($c['short'], $c['area']), 'url' => $c['page'] ?? ''];
+}
+
 /** Ranked rows -> table. Each row: [college, Delhi rank, outside Delhi rank, yearly tuition]. */
 function lp_top_table(string $heading, string $unit, array $rows, string $source, int $collapse = 0, string $extra = ''): array
 {
     $dash = in_array('–', array_column($rows, 2), true);
     $t = [
         'heading' => $heading,
-        'intro'   => 'Listed top to bottom by the highest ' . $unit . ' that got a general seat in round 3 last year (2026).',
+        'intro'   => 'Listed top to bottom by the highest ' . $unit . ' that got a general seat in round 3 last year (2026). Tap a college name to see its details.',
         'columns' => ['College', 'Delhi rank', 'Outside Delhi rank', 'Tuition a year'],
         'rows'    => $rows,
         'note'    => $extra . 'First shift, general category. ' . ($dash ? 'A dash means the list shows no general rank there. ' : '')
@@ -40,7 +46,7 @@ function lp_rank_table(string $code, string $cutkey, string $label, string $cour
 {
     $rows = [];
     foreach (off_top_rows($code, $cutkey, $label, $n) as $r) {
-        $rows[] = [lp_college_name($r['c']['short'], $r['c']['area']), off_inr($r['rank']), $r['out'] ? off_inr($r['out']) : '–', lp_tuition($r['fee'])];
+        $rows[] = [lp_college_cell($r['c']), off_inr($r['rank']), $r['out'] ? off_inr($r['out']) : '–', lp_tuition($r['fee'])];
     }
     return lp_top_table('Top ' . $course . ' colleges in IP University', $unit, $rows, off_cut()['sources'][$cutkey][2], $collapse);
 }
@@ -57,10 +63,10 @@ function lp_mba_table(int $collapse = 0): array
         return $cet ? off_inr($cet) : ($cat ? "CAT\u{00A0}" . off_inr($cat) : '–');
     };
     $usms = off_data()['colleges']['usms'];
-    $rows[] = [lp_college_name($usms['short'], $usms['area']), $cell('usms', 'd'), $cell('usms', 'o'), lp_tuition($usms['fee']['mba'] ?? null)];
+    $rows[] = [lp_college_cell($usms), $cell('usms', 'd'), $cell('usms', 'o'), lp_tuition($usms['fee']['mba'] ?? null)];
     foreach (off_top_rows('mba', 'mbacet', 'MBA', 20) as $r) {
         $key = array_search($r['c'], off_data()['colleges'], true);
-        $rows[] = [lp_college_name($r['c']['short'], $r['c']['area']), $cell($key, 'd'), $cell($key, 'o'), lp_tuition($r['fee'])];
+        $rows[] = [lp_college_cell($r['c']), $cell($key, 'd'), $cell($key, 'o'), lp_tuition($r['fee'])];
     }
     return lp_top_table('Top MBA colleges in IP University', 'GGSIPU CET rank', $rows, $cut['sources']['mbacet'][2], $collapse,
         'USMS is listed first and filled its MBA seats on CAT rank. Ranks marked CAT are from the round 3 CAT list; the rest are GGSIPU CET ranks. ');
@@ -80,7 +86,7 @@ function lp_quota_table(string $key, int $collapse = 0): array
         'bba'   => fn() => lp_rank_table('bba', 'bba', 'BBA', 'BBA', 'GGSIPU CET rank', 0, 99),
         'law'   => fn() => lp_rank_table('ballb', 'llb', 'BA LLB', 'BA LLB', 'CLAT rank', 0, 99),
     ][$key]();
-    $t['rows'] = array_slice(array_values(array_filter($t['rows'], fn($r) => isset($has[$r[0]]))), 0, 10);
+    $t['rows'] = array_slice(array_values(array_filter($t['rows'], fn($r) => isset($has[$r[0]['text']]))), 0, 10);
     $t['heading'] = str_replace('Top ', 'Top private ', $t['heading']);
     $t['note'] = 'These are counselling ranks, to show which colleges are in demand. Management quota seats go by each college\'s own merit list. '
         . str_replace('USMS is listed first and filled its MBA seats on CAT rank. ', '', $t['note']);
