@@ -15,7 +15,12 @@
     .nav-call-btn:hover{filter:brightness(.92);color:var(--action-label)}
     .nav-call-btn svg{fill:var(--action-label)}
     .header-area .navbar-nav.mx-auto{margin-right:12px !important}
+    .header-nav .navbar .navbar-nav .nav-item a.nav-link{white-space:nowrap}
   }
+  @media(min-width:992px) and (max-width:1399px){.header-nav .navbar .navbar-nav .nav-item{margin-right:4px}}
+  @media(min-width:992px) and (max-width:1199px){.header-nav .navbar .navbar-nav .nav-item{margin-right:0}.header-nav .navbar .navbar-nav .nav-item a.nav-link{padding:8px 7px!important;font-size:13px!important}}
+  /* Phone: header row fills the width, so the menu icon sits at the right edge */
+  @media(max-width:991px){.header-nav nav.navbar{width:100%}}
 
   /* Recolour ONLY call-type primary buttons (hero / cta-strip / hero-banner) — icon is currentColor */
   .ipu-btn-primary[href^="tel:"]{background:var(--action) !important;color:var(--action-label) !important}
@@ -63,39 +68,26 @@
 
         <!-- Navigation Links -->
         <div class="collapse navbar-collapse" id="mainNav">
+          <?php
+          // Home (site name) and Helpline (footer, Call now) are left out so the menu stays on one line.
+          $nav_page = basename($_SERVER['PHP_SELF']);
+          $nav_items = [
+            ['Admissions', '/ipu-admission-guide.php', $nav_page === 'ipu-admission-guide.php'],
+            ['Courses', '/ipu-courses.php', $nav_page === 'ipu-courses.php'],
+            ['Colleges', '/ipu-colleges-list.php', $nav_page === 'ipu-colleges-list.php'],
+            ['Cutoffs', '/ipu-cutoff-analysis.php', strpos($nav_page, 'cutoff') !== false],
+            ['Management Quota', '/IP-University-management-quota-admission-eligibility-criteria.php', $nav_page === 'IP-University-management-quota-admission-eligibility-criteria.php'],
+            ['Counselling', '/GGSIPU-counselling-for-B-Tech-admission.php', $nav_page === 'GGSIPU-counselling-for-B-Tech-admission.php'],
+            ['News', '/news/', strpos($_SERVER['REQUEST_URI'] ?? '', '/news/') === 0],
+            ['Blog', '/blog.php', $nav_page === 'blog.php'],
+          ];
+          ?>
           <ul class="navbar-nav mx-auto">
+            <?php foreach ($nav_items as [$nav_label, $nav_url, $nav_on]): ?>
             <li class="nav-item">
-              <a class="nav-link <?= basename($_SERVER['PHP_SELF']) == 'index.php' ? 'active' : '' ?>"
-                 href="/">Home</a>
+              <a class="nav-link <?= $nav_on ? 'active' : '' ?>" href="<?= $nav_url ?>"><?= $nav_label ?></a>
             </li>
-            <li class="nav-item">
-              <a class="nav-link <?= basename($_SERVER['PHP_SELF']) == 'ipu-admission-guide.php' ? 'active' : '' ?>"
-                 href="/ipu-admission-guide.php">Admissions</a>
-            </li>
-            <li class="nav-item">
-              <a class="nav-link <?= basename($_SERVER['PHP_SELF']) == 'IP-University-management-quota-admission-eligibility-criteria.php' ? 'active' : '' ?>"
-                 href="/IP-University-management-quota-admission-eligibility-criteria.php">Management Quota</a>
-            </li>
-            <li class="nav-item">
-              <a class="nav-link <?= basename($_SERVER['PHP_SELF']) == 'GGSIPU-counselling-for-B-Tech-admission.php' ? 'active' : '' ?>"
-                 href="/GGSIPU-counselling-for-B-Tech-admission.php">Counselling</a>
-            </li>
-            <li class="nav-item">
-              <a class="nav-link <?= basename($_SERVER['PHP_SELF']) == 'ipu-colleges-list.php' ? 'active' : '' ?>"
-                 href="/ipu-colleges-list.php">Colleges</a>
-            </li>
-            <li class="nav-item">
-              <a class="nav-link <?= basename($_SERVER['PHP_SELF']) == 'ipu-helpline-contact-number.php' ? 'active' : '' ?>"
-                 href="/ipu-helpline-contact-number.php">Helpline</a>
-            </li>
-            <li class="nav-item">
-              <a class="nav-link <?= strpos($_SERVER['REQUEST_URI'] ?? '', '/news/') === 0 ? 'active' : '' ?>"
-                 href="/news/">News</a>
-            </li>
-            <li class="nav-item">
-              <a class="nav-link <?= basename($_SERVER['PHP_SELF']) == 'blog.php' ? 'active' : '' ?>"
-                 href="/blog.php">Blog</a>
-            </li>
+            <?php endforeach; ?>
           </ul>
 
         </div>
