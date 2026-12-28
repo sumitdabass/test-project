@@ -8,7 +8,7 @@ $is_urgent = !empty($post['is_urgent']);
   <a href="<?= $post_url ?>">
     <img src="/<?= htmlspecialchars(ltrim($image, '/'), ENT_QUOTES) ?>?v=2"
          alt="<?= htmlspecialchars($post['title'], ENT_QUOTES) ?>"
-         loading="lazy">
+         width="1200" height="630" loading="lazy">
   </a>
   <div class="blog-card-body">
     <span class="blog-cat-tag">

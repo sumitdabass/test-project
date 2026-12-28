@@ -79,19 +79,17 @@ function news_build_index(string $content_dir, string $out_dir): string {
         $category_attr = htmlspecialchars($post['category'] ?? 'General', ENT_QUOTES);
         $title_attr = htmlspecialchars(strtolower($post['title'] ?? ''), ENT_QUOTES);
         $post_export = var_export($post, true);
-        $grid .= "        <div class=\"col-lg-4 col-md-6 mb-4 blog-item\" data-category=\"$category_attr\" data-title=\"$title_attr\">\n";
+        $grid .= "        <div class=\"blog-item\" data-category=\"$category_attr\" data-title=\"$title_attr\">\n";
         $grid .= "          <?php \$post = $post_export; include __DIR__ . '/../include/news-card.php'; ?>\n";
         $grid .= "        </div>\n";
         if ($i === 5) {
             $grid .= <<<'CTA'
-        <div class="col-12 mid-cta-strip-col">
-          <div class="mid-cta-strip">
-            <div class="cta-text">
-              <h3>&#128222; Confused About IPU Admission 2026?</h3>
-              <p>Talk to our expert right now — Free guidance, no charges, instant answers.</p>
-            </div>
-            <a href="tel:9899991342" class="cta-btn">📞 Call Free: 9899991342</a>
-          </div>
+        <div class="news-grid__cta">
+          <?php
+          $cta_card = true; $cta_heading = 'Confused about IPU admission?';
+          $cta_subtext = 'Talk to our expert right now. Free guidance, no charges.'; $cta_label = 'Call now';
+          include __DIR__ . '/../include/components/cta-strip.php';
+          ?>
         </div>
 
 CTA;
@@ -103,7 +101,7 @@ CTA;
     foreach (array_merge(['All'], news_categories()) as $cat) {
         $active = $cat === 'All' ? ' active' : '';
         $cat_esc = htmlspecialchars($cat, ENT_QUOTES);
-        $cat_buttons .= "        <button class=\"btn-cat$active\" data-cat=\"$cat_esc\">$cat_esc</button>\n";
+        $cat_buttons .= "        <button type=\"button\" class=\"btn-cat$active\" data-cat=\"$cat_esc\">$cat_esc</button>\n";
     }
 
     $top = <<<'TOP'
@@ -121,148 +119,129 @@ include_once __DIR__ . '/../include/form-handler.php';
 <meta property="og:description" content="Latest news and announcements from GGSIPU — counselling schedules, CET updates, admission notifications, results.">
 <meta property="og:url" content="https://ipu.co.in/news/">
 <meta property="og:type" content="website">
+<?php include __DIR__ . '/../include/components/article-frame-css.php'; ?>
 <style>
-/* ============ NEWS PAGE — MATCHES BLOG STYLING ============ */
-.news-hero { position: relative; padding: 120px 0 60px; text-align: center; color: #fff; overflow: hidden; -webkit-clip-path: polygon(0 0, 100% 0, 100% 90%, 0 101%); clip-path: polygon(0 0, 100% 0, 100% 90%, 0 101%); }
-.news-hero::before { content: ''; position: absolute; inset: 0; background-color: #0b2c5d; opacity: 0.85; z-index: 0; }
-.news-hero::after { content: ''; position: absolute; inset: 0; background-image: url(/assets/images/banner-bg-2.jpg); background-size: cover; background-position: center; z-index: -1; }
-.news-hero .container { position: relative; z-index: 1; }
-.news-hero h1 { font-size: 2.2rem; font-weight: 800; margin-bottom: 10px; color: #fff; }
-.news-hero p { font-size: 1.05rem; opacity: .88; color: #fff; }
-@media (max-width: 767px) { .news-hero { padding: 90px 0 50px; -webkit-clip-path: none; clip-path: none; } }
-.breadcrumb-wrap { background: #f0f4ff; padding: 10px 0; font-size: .85rem; border-bottom: 1px solid #dce6ff; }
-.breadcrumb-wrap a { color: #1a4a9f; text-decoration: none; }
-.breadcrumb-wrap a:hover { text-decoration: underline; }
-.breadcrumb-wrap span { color: #666; }
-.cat-filter { padding: 22px 0 10px; }
-.cat-filter .btn-cat { display: inline-block; padding: 7px 18px; margin: 4px 4px; border-radius: 25px; border: 2px solid #1a4a9f; color: #1a4a9f; background: #fff; font-size: .82rem; font-weight: 600; cursor: pointer; transition: all .2s; text-transform: uppercase; letter-spacing: .4px; }
-.cat-filter .btn-cat:hover, .cat-filter .btn-cat.active { background: #1a4a9f; color: #fff; }
-.blog-card-wrap { background: #fff; border-radius: 12px; box-shadow: 0 2px 14px rgba(0,0,0,.08); overflow: hidden; transition: transform .2s, box-shadow .2s; height: 100%; display: flex; flex-direction: column; }
-.blog-card-wrap:hover { transform: translateY(-4px); box-shadow: 0 8px 28px rgba(26,74,159,.18); }
-.blog-card-wrap img { width: 100%; height: 185px; object-fit: cover; }
-.blog-card-body { padding: 16px 18px 18px; flex: 1; display: flex; flex-direction: column; }
-.blog-cat-tag { display: inline-block; background: #e8effe; color: #1a4a9f; font-size: .72rem; font-weight: 700; padding: 3px 10px; border-radius: 20px; margin-bottom: 8px; text-transform: uppercase; letter-spacing: .5px; }
-.blog-card-title { font-size: .97rem; font-weight: 700; color: #1a2d6b; line-height: 1.4; margin-bottom: 8px; text-decoration: none; display: block; }
-.blog-card-title:hover { color: #e65c00; }
-.blog-excerpt { font-size: .82rem; color: #555; line-height: 1.5; flex: 1; margin-bottom: 12px; }
-.blog-meta { display: flex; justify-content: space-between; align-items: center; font-size: .78rem; color: #888; border-top: 1px solid #f0f0f0; padding-top: 10px; margin-top: auto; }
-.blog-read-more { color: #1a4a9f; font-weight: 700; font-size: .82rem; text-decoration: none; }
-.blog-read-more:hover { color: #e65c00; }
-.urgent-badge { display: inline-block; background: #dc2626; color: #fff; font-size: .68rem; font-weight: 700; padding: 2px 8px; border-radius: 10px; margin-left: 6px; text-transform: uppercase; letter-spacing: .4px; }
-.mid-cta-strip { background: linear-gradient(90deg, #e65c00 0%, #f5820a 100%); border-radius: 12px; padding: 22px 28px; margin: 10px 0 20px; display: flex; align-items: center; justify-content: space-between; flex-wrap: wrap; gap: 12px; }
-.mid-cta-strip .cta-text { color: #fff; }
-.mid-cta-strip .cta-text h3 { font-size: 1.15rem; font-weight: 800; margin: 0 0 4px; }
-.mid-cta-strip .cta-text p { font-size: .88rem; margin: 0; opacity: .9; }
-.mid-cta-strip .cta-btn { background: #fff; color: #e65c00; font-weight: 800; font-size: 1rem; padding: 11px 24px; border-radius: 30px; text-decoration: none; white-space: nowrap; transition: background .2s; }
-.mid-cta-strip .cta-btn:hover { background: #fff3e8; }
-.blog-search-wrap { position: relative; margin-bottom: 8px; }
-.blog-search-wrap input { width: 100%; padding: 10px 40px 10px 15px; border-radius: 25px; border: 2px solid #dde3f5; font-size: .9rem; }
-.blog-search-wrap input:focus { border-color: #1a4a9f; outline: none; }
-.blog-search-wrap .search-icon { position: absolute; right: 14px; top: 50%; transform: translateY(-50%); color: #999; }
-.blog-item.hidden { display: none !important; }
-.no-results-msg { display: none; text-align: center; color: #888; padding: 30px; font-size: .95rem; width: 100%; }
+.news-tools input{width:100%;min-height:48px;padding:10px 18px;border-radius:999px;border:1.5px solid #c5d0ee;font-size:16px}
+.news-tools input:focus{border-color:#1a3a9c;outline:3px solid rgba(26,58,156,.2)}
+.cat-filter{display:flex;flex-wrap:wrap;gap:8px;margin:14px 0 24px}
+.btn-cat{min-height:44px;padding:0 16px;border-radius:999px;border:1px solid #c5d0ee;color:#1a3a9c;background:#fff;font-size:14px;font-weight:600;cursor:pointer}
+.btn-cat:hover,.btn-cat.active{background:#1a3a9c;border-color:#1a3a9c;color:#fff}
+.btn-cat:focus-visible,.news-more:focus-visible{outline:3px solid #ff7a1a;outline-offset:2px}
+.news-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,270px),1fr));gap:20px}
+.news-grid__cta,.no-results-msg{grid-column:1/-1}
+.blog-card-wrap{background:#fff;border:1px solid var(--ipu-rule);border-radius:12px;overflow:hidden;height:100%;display:flex;flex-direction:column}
+.blog-card-wrap img{display:block;width:100%;height:auto;aspect-ratio:1200/630;object-fit:cover}
+.blog-card-body{padding:16px;flex:1;display:flex;flex-direction:column}
+.blog-cat-tag{font-size:13px;font-weight:700;color:#1a3a9c;margin-bottom:6px}
+.blog-card-title{font-size:16px;font-weight:700;color:var(--ipu-ink);line-height:1.4;margin-bottom:8px;text-decoration:none;display:block}
+.blog-card-title:hover,.blog-read-more:hover{color:#c2410c}
+.ipu-body .blog-excerpt{font-size:14px;color:#4a5568;line-height:1.55;flex:1;margin-bottom:12px}
+.blog-meta{display:flex;justify-content:space-between;align-items:center;font-size:13px;color:#4a5568;border-top:1px solid var(--ipu-rule);padding-top:10px}
+.blog-read-more{color:#1a3a9c;font-weight:700;text-decoration:none}
+.urgent-badge{display:inline-block;background:#dc2626;color:#fff;font-size:12px;font-weight:700;padding:1px 8px;border-radius:999px;margin-left:6px}
+.blog-item.hidden{display:none}
+.no-results-msg{display:none;text-align:center;color:#4a5568;padding:24px}
+.news-more{display:block;width:100%;min-height:48px;margin-top:24px;border:1.5px solid #1a3a9c;border-radius:999px;background:#fff;color:#1a3a9c;font-size:16px;font-weight:700;cursor:pointer}
+.news-more:hover{background:#1a3a9c;color:#fff}
+.news-more[hidden]{display:none}
 </style>
 <body>
 
-<?php include_once __DIR__ . '/../include/base-nav.php'; ?>
+<?php
+include_once __DIR__ . '/../include/base-nav.php';
 
-<section class="news-hero">
-  <div class="container">
-    <h1>IPU News &amp; Announcements</h1>
-    <p>Latest updates on GGSIPU admissions, counselling, CET &amp; results</p>
-  </div>
-</section>
+$hero_h1           = 'IPU News &amp; Announcements';
+$hero_intro        = 'Latest updates on GGSIPU admissions, counselling, CET &amp; results';
+$hero_breadcrumbs  = [['Home', '/'], ['News', '']];
+$hero_show_form    = false;
+$hero_show_enquire = true;
+$show_trust_bar    = false;
+include __DIR__ . '/../include/components/page-hero.php';
+?>
 
-<nav class="breadcrumb-wrap" aria-label="breadcrumb">
-  <div class="container">
-    <a href="/">Home</a> &rsaquo; <span>News</span>
-  </div>
-</nav>
+<div class="ipu-body">
 
-<section class="py-4">
-<div class="container">
-
-  <div class="row mb-2">
-    <div class="col-lg-9 col-md-12">
-      <div class="blog-search-wrap">
-        <input type="text" id="newsSearch" placeholder="Search news… e.g. CET, counselling, results" autocomplete="off">
-        <span class="search-icon">&#128269;</span>
-      </div>
-    </div>
-  </div>
-
-  <div class="cat-filter mb-3">
+  <div class="ipu-body__intro">
+    <div class="news-tools">
+      <input type="search" id="newsSearch" aria-label="Search news" placeholder="Search news… e.g. CET, counselling, results" autocomplete="off">
+      <div class="cat-filter">
 
 TOP;
 
     $grid_open = <<<'MID'
-  </div>
+      </div>
+    </div>
 
-  <div class="row">
-    <div class="col-lg-9 col-md-12 order-2 order-lg-1">
-      <div class="row" id="newsGrid">
+    <div class="news-grid" id="newsGrid">
 
 MID;
 
     $bottom = <<<'BOTTOM'
-        <div class="no-results-msg" id="noResults">No news found. Try a different search or category.</div>
-      </div>
+        <div class="no-results-msg" id="noResults" role="status">No news found. Try a different search or category.</div>
     </div>
+    <button type="button" class="news-more" id="newsMore" hidden>Show more news</button>
+  </div>
 
-    <div class="col-lg-3 col-md-12 order-1 order-lg-2 mb-4">
-      <div style="position:sticky;top:80px">
-        <?php include_once __DIR__ . '/../include/sidebar-cta.php'; ?>
-        <?php include_once __DIR__ . '/../include/news-popular-blogs.php'; ?>
-      </div>
-    </div>
+  <div class="ipu-body__aside">
+    <?php
+    include __DIR__ . '/../include/news-popular-blogs.php';
+    $enquiry_short = true;
+    include __DIR__ . '/../include/components/sidebar-enquiry.php';
+    ?>
   </div>
 
 </div>
-</section>
 
 <?php include_once __DIR__ . '/../include/base-footer.php'; ?>
 
 <script>
-const filterBtns = document.querySelectorAll('.btn-cat');
-const newsItems = document.querySelectorAll('.blog-item');
-const noResults = document.getElementById('noResults');
-const searchInput = document.getElementById('newsSearch');
+// Every article is in the page; this only shortens the list. Search and categories look through all of them.
+(function () {
+  const PAGE = 24;
+  const buttons = document.querySelectorAll('.btn-cat');
+  const items = [...document.querySelectorAll('.blog-item')];
+  const more = document.getElementById('newsMore');
+  const search = document.getElementById('newsSearch');
+  const none = document.getElementById('noResults');
+  const cta = document.querySelector('.news-grid__cta');
+  let category = 'All', query = '', limit = PAGE;
 
-let activeCategory = 'All';
-let searchQuery = '';
+  function apply() {
+    const all = category === 'All' && query === '';
+    let shown = 0;
+    items.forEach((item, i) => {
+      const match = (category === 'All' || item.dataset.category === category) && item.dataset.title.includes(query);
+      const show = match && (!all || i < limit);
+      item.classList.toggle('hidden', !show);
+      if (show) shown++;
+    });
+    none.style.display = shown ? 'none' : 'block';
+    more.hidden = !all || limit >= items.length;
+    if (cta) cta.style.display = all ? '' : 'none';
+  }
+  function pick(name) {
+    category = name;
+    buttons.forEach(b => {
+      b.classList.toggle('active', b.dataset.cat === name);
+      b.setAttribute('aria-pressed', b.dataset.cat === name);
+    });
+    apply();
+  }
 
-function applyFilters() {
-  let visibleCount = 0;
-  newsItems.forEach(item => {
-    const cat = item.dataset.category;
-    const title = item.dataset.title || '';
-    const matchesCat = activeCategory === 'All' || cat === activeCategory;
-    const matchesSearch = searchQuery === '' || title.includes(searchQuery.toLowerCase());
-    if (matchesCat && matchesSearch) {
-      item.classList.remove('hidden');
-      visibleCount++;
-    } else {
-      item.classList.add('hidden');
-    }
+  buttons.forEach(b => b.addEventListener('click', () => pick(b.dataset.cat)));
+  search.addEventListener('input', () => { query = search.value.trim().toLowerCase(); apply(); });
+  more.addEventListener('click', () => {
+    const first = items[limit];
+    limit += PAGE;
+    apply();
+    if (first) first.querySelector('.blog-card-title').focus({ preventScroll: true });
   });
-  noResults.style.display = visibleCount === 0 ? 'block' : 'none';
-  const midCTA = document.querySelector('.mid-cta-strip-col');
-  if (midCTA) midCTA.style.display = (activeCategory === 'All' && searchQuery === '') ? '' : 'none';
-}
 
-filterBtns.forEach(btn => {
-  btn.addEventListener('click', () => {
-    filterBtns.forEach(b => b.classList.remove('active'));
-    btn.classList.add('active');
-    activeCategory = btn.dataset.cat;
-    applyFilters();
-  });
-});
-
-searchInput.addEventListener('input', () => {
-  searchQuery = searchInput.value.trim();
-  applyFilters();
-});
+  // Article breadcrumbs link here as /news/?cat=counselling
+  const wanted = (new URLSearchParams(location.search).get('cat') || '').toLowerCase();
+  const start = [...buttons].find(b => b.dataset.cat.toLowerCase() === wanted);
+  pick(start ? start.dataset.cat : 'All');
+})();
 </script>
 </body>
 </html>
