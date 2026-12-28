@@ -282,11 +282,11 @@ include __DIR__ . '/../base-head.php';
 <?php if ($lp_badges): ?>
       <ul class="lp-badges"><?php foreach ($lp_badges as $b): ?><li><?= lp_e($b) ?></li><?php endforeach; ?></ul>
 <?php endif; ?>
-      <p class="lp-hero__lead">Planning for IPU Admission 2027? Call for free guidance on courses, colleges and dates.</p>
-      <p class="lp-hero__support"><?= lp_e($lp['support'] ?? '') ?></p>
-<?php if (!empty($lp['notice'])): ?>
-      <p class="lp-notice"><?= lp_e($lp['notice']) ?></p>
+<?php $lp_lead = 'Planning for IPU Admission 2027? Call for free guidance on courses, colleges and dates.'; if (!empty($lp['notice'])): ?>
+      <p class="lp-hero__lead"><?= lp_e($lp_lead) ?></p>
 <?php endif; ?>
+      <p class="lp-hero__support"><?= lp_e($lp['support'] ?? '') ?></p>
+      <p class="lp-notice"><?= lp_e(!empty($lp['notice']) ? $lp['notice'] : $lp_lead) ?></p>
       <a class="lp-call lp-primary" href="tel:<?= IPU_LP_PHONE_TEL ?>" data-cta-src="lp-hero"><?= lp_phone_svg(20) ?> Call Now: <?= IPU_LP_PHONE_SHOW ?></a>
 <?php if ($lp_hours['open']): ?>
       <p class="lp-hours">Lines are open now. Mon&ndash;Sat, 9 AM&ndash;7 PM</p>

@@ -115,6 +115,7 @@ def test_every_lander_has_the_same_structure(slug, course):
     at = [h.index(m) for m in marks]
     assert at == sorted(at)
     assert 'class="lp-notice"' in h
+    assert h.count("Planning for IPU Admission 2027?") == 1
     for line in ("Free help and guidance", "Get free help and guidance", "Need help choosing a college?", "Get help with your admission today"):
         assert line in h
 
