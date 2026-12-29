@@ -132,10 +132,10 @@ def test_app_js_reference_bumped():
     for p in WEB.rglob("*.php"):
         if "/.private/" in str(p):
             continue
-        refs += re.findall(r'src="[^"]*assets/js/app\.js[^"]*"', p.read_text(encoding="utf-8", errors="ignore"))
+        refs += re.findall(r'src="[^"]*assets/js/app(?:\.min)?\.js[^"]*"', p.read_text(encoding="utf-8", errors="ignore"))
     has_lander = (WEB / "include/templates/paid-lander.php").exists()
     assert len(refs) == 1 + has_lander, refs   # base-footer.php (+ paid-lander.php)
-    assert all("app.js?v=20261226" in r for r in refs), refs
+    assert all("app.min.js?v=20261229" in r for r in refs), refs
 
 
 def _run_app_js_fill(url, cookie="", stored=None):

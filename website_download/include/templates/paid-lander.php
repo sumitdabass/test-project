@@ -492,6 +492,6 @@ include __DIR__ . '/../base-head.php';
   });
 })();
 </script>
-<script src="/assets/js/app.js?v=20261226" defer></script>
+<script src="/assets/js/app.min.js?v=20261229" defer></script>
 </body>
 </html>
