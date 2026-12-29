@@ -18,7 +18,7 @@ $files = array_merge(glob($root . '*.php'), glob($root . 'lp/*.php'), glob($root
     glob($root . 'include/*/*.php'), glob($root . 'api/*.php'),
     [$root . '.well-known/ai.json', $root . 'AI_AGENT_README.md', $root . 'llms.txt']);
 $uses = $lines = 0;
-$hit = [];
+$hit = $mixed = [];
 foreach ($files as $f) {
     if (!is_file($f) || basename($f) === 'season.php') continue;
     $src = file_get_contents($f);
@@ -33,10 +33,15 @@ foreach ($files as $f) {
         if (preg_match('/(?<!\d)' . $old . '(?!\d)/', $t, $m, PREG_OFFSET_CAPTURE)) {
             $hit[$name][] = '  ' . ($i + 1) . ': ' . trim(preg_replace('/\s+/', ' ', strip_tags(substr($t, max(0, $m[0][1] - 60), 150))));
             $lines++;
+        } elseif (preg_match('/ADM_YEAR\b/', $t) && preg_match('/(?<!\d)20\d\d(?!\d)/', $t, $m, PREG_OFFSET_CAPTURE)) {
+            // the new year next to an older one, e.g. "Cutoff 2026 ... for ADM_YEAR admission"
+            $mixed[$name][] = '  ' . ($i + 1) . ': ' . trim(preg_replace('/\s+/', ' ', substr($t, max(0, $m[0][1] - 60), 150)));
         }
     }
 }
 echo "Admission year is " . ADM_YEAR . '-' . ADM_YEAR_END . ". $uses files take it from season.php.\n";
 echo "$lines lines in " . count($hit) . " files still say $old. Past facts (cutoffs, fees, dates that happened) stay. Anything about the coming admission needs the new official figure.\n\n";
 foreach ($hit as $name => $ls) echo "$name\n" . implode("\n", $ls) . "\n";
+echo "\nThe new year beside an older one, in " . count($mixed) . " files. Check the older figure is still the latest there is.\n\n";
+foreach ($mixed as $name => $ls) echo "$name\n" . implode("\n", $ls) . "\n";
 exit($errors ? 1 : 0);
