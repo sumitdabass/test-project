@@ -46,7 +46,7 @@
     {"@type": "ListItem", "position": 4, "name": "MAIMS", "url": "https://ipu.co.in/maims-admission.php"},
     {"@type": "ListItem", "position": 5, "name": "GIBS", "url": "https://ipu.co.in/gibs-admission.php"},
     {"@type": "ListItem", "position": 6, "name": "JIMS Rohini", "url": "https://ipu.co.in/jims-admission.php"},
-    {"@type": "ListItem", "position": 7, "name": "Institute of Innovation in Technology and Management (IITM)"},
+    {"@type": "ListItem", "position": 7, "name": "Institute of Innovation in Technology and Management (IITM)", "url": "https://ipu.co.in/iintm-admission.php"},
     {"@type": "ListItem", "position": 8, "name": "SGTBIMIT", "url": "https://ipu.co.in/sgtbimit-admission.php"},
     {"@type": "ListItem", "position": 9, "name": "TIPS (Trinity)", "url": "https://ipu.co.in/tips-admission.php"},
     {"@type": "ListItem", "position": 10, "name": "Don Bosco Institute of Technology", "url": "https://ipu.co.in/don-bosco-admission.php"}

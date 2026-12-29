@@ -96,11 +96,11 @@ include_once("include/form-handler.php");
       "@type": "ItemList",
       "name": "IP University Courses <?= ADM_YEAR ?>",
       "itemListElement": [
-        {"@type": "ListItem", "position": 1, "item": {"@type": "Course", "name": "B.Tech Admission IP University", "url": "https://ipu.co.in/IPU-B-Tech-admission-2026.php", "provider": {"@id": "https://ipu.co.in/#organization"}}},
-        {"@type": "ListItem", "position": 2, "item": {"@type": "Course", "name": "MBA Admission IP University", "url": "https://ipu.co.in/mba-admission-ip-university.php", "provider": {"@id": "https://ipu.co.in/#organization"}}},
-        {"@type": "ListItem", "position": 3, "item": {"@type": "Course", "name": "Law Admission IP University", "url": "https://ipu.co.in/ultimate-guide-to-ballb-admission-in-ip-university.php", "provider": {"@id": "https://ipu.co.in/#organization"}}},
-        {"@type": "ListItem", "position": 4, "item": {"@type": "Course", "name": "BBA Admission IP University", "url": "https://ipu.co.in/comprehensive-guide-to-bba-colleges-under-ip-university-top-10-institutions.php", "provider": {"@id": "https://ipu.co.in/#organization"}}},
-        {"@type": "ListItem", "position": 5, "item": {"@type": "Course", "name": "BCA BCom BJMC IP University", "url": "https://ipu.co.in/ipu-admission-guide.php", "provider": {"@id": "https://ipu.co.in/#organization"}}}
+        {"@type": "ListItem", "position": 1, "item": {"@type": "Course", "name": "B.Tech Admission IP University", "description": "B.Tech at GGSIPU colleges in Delhi NCR, with seats filled by JEE Main rank.", "url": "https://ipu.co.in/IPU-B-Tech-admission-2026.php", "provider": {"@id": "https://ipu.co.in/#organization"}}},
+        {"@type": "ListItem", "position": 2, "item": {"@type": "Course", "name": "MBA Admission IP University", "description": "Two-year MBA at GGSIPU's USMS and affiliated colleges, through CAT, CMAT or CET.", "url": "https://ipu.co.in/mba-admission-ip-university.php", "provider": {"@id": "https://ipu.co.in/#organization"}}},
+        {"@type": "ListItem", "position": 3, "item": {"@type": "Course", "name": "Law Admission IP University", "description": "Five-year law degrees after Class 12 at GGSIPU colleges, through CLAT.", "url": "https://ipu.co.in/ultimate-guide-to-ballb-admission-in-ip-university.php", "provider": {"@id": "https://ipu.co.in/#organization"}}},
+        {"@type": "ListItem", "position": 4, "item": {"@type": "Course", "name": "BBA Admission IP University", "description": "Four-year BBA at GGSIPU colleges, with seats filled by GGSIPU CET rank first.", "url": "https://ipu.co.in/comprehensive-guide-to-bba-colleges-under-ip-university-top-10-institutions.php", "provider": {"@id": "https://ipu.co.in/#organization"}}},
+        {"@type": "ListItem", "position": 5, "item": {"@type": "Course", "name": "BCA BCom BJMC IP University", "description": "BCA, B.Com and BJMC degrees at GGSIPU colleges after Class 12.", "url": "https://ipu.co.in/ipu-admission-guide.php", "provider": {"@id": "https://ipu.co.in/#organization"}}}
       ]
     }
   ]

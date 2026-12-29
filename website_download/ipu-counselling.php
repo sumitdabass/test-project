@@ -30,21 +30,6 @@
   "dateModified": "2026-12-27"
 }
 </script>
-<script type="application/ld+json">
-{
-  "@context": "https://schema.org",
-  "@type": "Event",
-  "name": "GGSIPU Centralized Online Counselling 2026-27",
-  "description": "GGSIPU centralized online counselling 2026-27 across all listed programmes (B.Tech, BCA, Law, BBA, B.Com, BA English/Economics, LL.M., B.Ed.). Enrolment opened on 10 June 2026 (Notification 34/2026). Round 1 results were declared on 30 June and 2 July 2026, and the last offline round was on 14 September 2026 (Notification 248/2026). MBA and MCA schedules announced separately.",
-  "startDate": "2026-06-10",
-  "endDate": "2026-09-14",
-  "eventAttendanceMode": "https://schema.org/OnlineEventAttendanceMode",
-  "eventStatus": "https://schema.org/EventScheduled",
-  "location": {"@type":"VirtualLocation","url":"https://ipu.ac.in"},
-  "organizer": {"@type":"Organization","name":"Guru Gobind Singh Indraprastha University","url":"https://ipu.ac.in"},
-  "image": "https://ipu.co.in/assets/images/news/admissions.jpg"
-}
-</script>
 
 <?php
 $breadcrumbs = [['Home', '/'], ['Admissions', '/ipu-admission-guide.php'], [('IPU Counselling ' . ADM_YEAR), '']];
