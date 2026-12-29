@@ -16,14 +16,14 @@ $cl_names = [
     'bpit' => ['BPIT', 'Bhagwan Parshuram Institute of Technology'],
     'bvcoe' => ['BVP / BVCOE', 'Bharati Vidyapeeth\'s College of Engineering'],
     'vips' => ['VIPS-TC', 'Vivekananda Institute of Professional Studies'],
-    'adgips' => ['ADGITM', 'Dr. Akhilesh Das Gupta Institute of Technology'],
+    'adgips' => ['ADGIPS (ADGITM)', 'Dr. Akhilesh Das Gupta Institute of Professional Studies'],
     'gtbit' => ['GTBIT', 'Guru Tegh Bahadur Institute of Technology'],
     'hmr' => ['HMR', 'HMR Institute of Technology and Management'],
     'dtc' => ['DTC', 'Delhi Technical Campus'],
     'jemtec' => ['JEMTEC', 'JIMS Engineering Management Technical Campus'],
     'echelon' => ['Echelon', 'Echelon Institute of Technology'],
     'fairfield' => ['Fairfield', 'Fairfield Institute of Management & Technology'],
-    'gnit' => ['GNIT', 'Guru Nanak Institute of Technology'],
+    'gnit' => ['GNIT', 'Greater Noida Institute of Technology'],
     'gtb4cec' => ['GTB4CEC', 'Guru Tegh Bahadur 4th Centenary Engineering College'],
     'sbit' => ['SBIT', 'Shri Balwant Institute of Technology'],
     'tiips' => ['TIIPS', 'Trinity Institute of Innovations in Professional Studies'],
@@ -45,7 +45,7 @@ $cl_names = [
     'ideal' => ['Ideal', 'Ideal Institute of Management & Technology'],
     'bcips' => ['BCIPS', 'Banarsidas Chandiwala Institute of Professional Studies'],
     'sgtbimit' => ['SGTBIMIT', 'Sri Guru Tegh Bahadur Institute of Management & IT'],
-    'sirifort' => ['Sirifort', 'Sirifort College of Computer Technology & Management'],
+    'sirifort' => ['Sirifort', 'Sirifort Institute of Management Studies'],
     'tecnia' => ['Tecnia', 'Tecnia Institute of Advanced Studies'],
     'dspsr' => ['DSPSR', 'Delhi School of Professional Studies and Research'],
     'usmc' => ['USMC', 'University School of Mass Communication'],
@@ -57,21 +57,57 @@ $cl_names = [
     'iitm' => ['IITM', 'Institute of Information Technology & Management'],
 ];
 $cl_extra = [
-    'tiips' => ['area' => 'Delhi NCR', 'page' => '/tiips-admission.php', 'courses' => 'B.Tech CSE, IT, CSE-AIML'],
-    'tribhuvan' => ['area' => 'Delhi NCR', 'page' => '/tribhuvan-admission.php', 'courses' => 'B.Tech CSE, AI & ML, AI & DS'],
-    'mabs' => ['area' => 'Rohini, Delhi', 'page' => '/maharaja-agrasen-business-school-one-of-the-best-PGDM-colleges-in-delhi.php', 'courses' => 'PGDM'],
+    'tiips' => ['area' => 'Greater Noida', 'page' => '/tiips-admission.php', 'courses' => 'B.Tech CSE, IT, CSE-AIML'],
+    'tribhuvan' => ['area' => 'Neemrana, Rajasthan', 'page' => '/tribhuvan-admission.php', 'courses' => 'B.Tech CSE, AI & ML, AI & DS'],
+    'mabs' => ['area' => 'Rohini, Delhi', 'page' => '/maharaja-agrasen-business-school-one-of-the-best-PGDM-colleges-in-delhi.php', 'courses' => 'PGDM (AICTE diploma, not an IPU degree)'],
 ];
+// Courses run outside GGSIPU, shown after the IPU ones.
+$cl_more = ['ndim' => 'PGDM (AICTE diploma, not an IPU degree)'];
 $cl_dwarka = ['college-ggsipu', 'GGSIPU Dwarka campus, New Delhi', 'GGSIPU Dwarka campus'];
 $cl_east = ['college-usar', 'GGSIPU East Delhi campus, Surajmal Vihar', 'GGSIPU East Delhi campus'];
 $cl_surajmal = ['explore-MSIT-and-MSI-janakpuri', 'Maharaja Surajmal Group of Institutions gate, Janakpuri, Delhi', ''];
 $cl_photos = [ // key => [file, alt, caption]
     'usict' => $cl_dwarka, 'uslls' => $cl_dwarka, 'usms' => $cl_dwarka,
-    'usar' => $cl_east,
+    'usar' => $cl_east, 'usmc' => $cl_east, 'ushss' => $cl_dwarka,
     'msit' => $cl_surajmal, 'msi' => $cl_surajmal,
     'mait' => ['college-mait', 'MAIT administrative block, Rohini, Delhi', ''],
     'bpit' => ['college-bpit', 'Bhagwan Parshuram Institute of Technology, Rohini, Delhi', ''],
     'bvcoe' => ['college-bvp', 'Bharati Vidyapeeth\'s College of Engineering, Paschim Vihar, Delhi', ''],
     'vips' => ['college-vips', 'VIPS-TC campus, Pitampura, Delhi', ''],
+    // Below: from each college's own website, sources in docs/college-photo-sources.md
+    'echelon' => ['college-echelon', 'Echelon Institute of Technology campus, Faridabad', ''],
+    'jemtec' => ['college-jemtec', 'JEMTEC campus, Greater Noida', ''],
+    'tribhuvan' => ['college-tribhuvan', 'Tribhuvan College main gate, Neemrana', ''],
+    'gnit' => ['college-gnit', 'Greater Noida Institute of Technology (GNIT) building', ''],
+    'sbit' => ['college-sbit', 'Shri Balwant Institute of Technology campus, Sonipat', ''],
+    'gibs' => ['college-gibs', 'Gitarattan International Business School building, Rohini, Delhi', ''],
+    'dme' => ['college-dme', 'Delhi Metropolitan Education (DME) building, Noida', ''],
+    'cpj' => ['college-cpj', 'CPJ College of Higher Studies building, Narela, Delhi', ''],
+    'rdias' => ['college-rdias', 'Rukmini Devi Institute of Advanced Studies courtyard, Rohini, Delhi', ''],
+    'jims-vk' => ['college-jims-vk', 'JIMS Vasant Kunj building, Delhi', ''],
+    'jims-kalkaji' => ['college-jims-kalkaji', 'JIMS Kalkaji building, Delhi', ''],
+    'mabs' => ['college-mabs', 'Maharaja Agrasen Business School campus, Rohini, Delhi', ''],
+    'dspsr' => ['college-dspsr', 'DSPSR entrance gate and building, Delhi', ''],
+    'gtb4cec' => ['college-gtb4cec', 'Guru Tegh Bahadur 4th Centenary Engineering College building, Delhi', ''],
+    'dias' => ['college-dias', 'Delhi Institute of Advanced Studies building, Rohini, Delhi', ''],
+    'fairfield' => ['college-fairfield', 'Fairfield Institute of Management & Technology campus, Kapashera, Delhi', ''],
+    'adgips' => ['college-adgips', 'ADGIPS (ADGITM) campus, Shastri Park, Delhi', ''],
+    'gtbit' => ['college-gtbit', 'Guru Tegh Bahadur Institute of Technology building, Rajouri Garden, Delhi', ''],
+    'tips' => ['college-tips', 'Trinity Institute of Professional Studies building, Dwarka, Delhi', ''],
+    'jims' => ['college-jims', 'JIMS Rohini entrance, Delhi', ''],
+    'ideal' => ['college-ideal', 'Ideal Institute of Management & Technology building, Delhi', ''],
+    'kcc' => ['college-kcc', 'Moot courtroom on the KCC campus, Greater Noida', 'KCC campus'],
+    'tecnia' => ['college-tecnia', 'Tecnia Institute of Advanced Studies building, Rohini, Delhi', ''],
+    'dtc' => ['college-dtc', 'Delhi Technical Campus from above, Greater Noida', ''],
+    'hmr' => ['college-hmr', 'HMR Institute of Technology and Management building and buses, Hamidpur, Delhi', ''],
+    'sirifort' => ['college-sirifort', 'Sirifort Institute of Management Studies building, Rohini, Delhi', ''],
+    'iintm' => ['college-iintm', 'Institute of Innovation in Technology and Management building, Janakpuri, Delhi', ''],
+    'ndim' => ['college-ndim', 'New Delhi Institute of Management building, Tughlakabad, Delhi', ''],
+    'tiips' => ['college-tiips', 'Trinity Institute of Innovations in Professional Studies building, Greater Noida', ''],
+    'sgtbimit' => ['college-sgtbimit', 'Students in the SGTBIMIT library, Delhi', ''],
+    'bcips' => ['college-bcips', 'Conference at Banarsidas Chandiwala Institute of Professional Studies, Delhi', ''],
+    'maims' => ['college-maims', 'MAIMS auditorium building, Rohini, Delhi', ''],
+    'bvicam' => ['college-bvicam', 'Computer lab at BVICAM, Paschim Vihar, Delhi', ''],
 ];
 
 function college_list_courses(array $c, string $group): string {
@@ -91,13 +127,14 @@ function college_list_courses(array $c, string $group): string {
 }
 
 function college_list_cards(string $group, array $keys): void {
-    global $cl_data, $cl_names, $cl_extra, $cl_photos;
+    global $cl_data, $cl_names, $cl_extra, $cl_more, $cl_photos;
     $h = fn($s) => htmlspecialchars($s, ENT_QUOTES);
     echo "<div class=\"cl-grid\">\n";
     foreach ($keys as $key) {
         $c = $cl_extra[$key] ?? $cl_data[$key];
         [$name, $full] = $cl_names[$key];
         $courses = $c['courses'] ?? college_list_courses($c, $group);
+        if (isset($cl_more[$key])) $courses .= ', ' . $cl_more[$key];
         $photo = $cl_photos[$key] ?? null;
         echo '<a class="cl-card" href="', $h($c['page']), '" data-find="', $h(strtolower("$name $full {$c['area']} $courses")), '">';
         if ($photo) {
