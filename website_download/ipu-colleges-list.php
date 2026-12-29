@@ -37,7 +37,7 @@
   "@type": "ItemList",
   "name": "GGSIPU Affiliated Colleges 2027",
   "description": "Directory of major colleges affiliated to Guru Gobind Singh Indraprastha University across Delhi NCR",
-  "numberOfItems": 25,
+  "numberOfItems": 24,
   "itemListElement": [
     {"@type":"ListItem","position":1,"name":"USICT","url":"https://ipu.co.in/usict-admission.php"},
     {"@type":"ListItem","position":2,"name":"USAR","url":"https://ipu.co.in/usar-admission.php"},
@@ -56,14 +56,13 @@
     {"@type":"ListItem","position":15,"name":"DIAS","url":"https://ipu.co.in/dias-admission.php"},
     {"@type":"ListItem","position":16,"name":"DSPSR","url":"https://ipu.co.in/dspsr-admission.php"},
     {"@type":"ListItem","position":17,"name":"USLS","url":"https://ipu.co.in/usls-admission.php"},
-    {"@type":"ListItem","position":18,"name":"VIPS Law","url":"https://ipu.co.in/vips-admission.php"},
-    {"@type":"ListItem","position":19,"name":"BVICAM","url":"https://ipu.co.in/bvicam-admission.php"},
-    {"@type":"ListItem","position":20,"name":"Tecnia","url":"https://ipu.co.in/tecnia-admission.php"},
-    {"@type":"ListItem","position":21,"name":"GIBS","url":"https://ipu.co.in/gibs-admission.php"},
-    {"@type":"ListItem","position":22,"name":"NDIM","url":"https://ipu.co.in/ndim-admission.php"},
-    {"@type":"ListItem","position":23,"name":"Ideal","url":"https://ipu.co.in/ideal-admission.php"},
-    {"@type":"ListItem","position":24,"name":"DME Noida","url":"https://ipu.co.in/dme-admission.php"},
-    {"@type":"ListItem","position":25,"name":"BCIPS","url":"https://ipu.co.in/bcips-admission.php"}
+    {"@type":"ListItem","position":18,"name":"BVICAM","url":"https://ipu.co.in/bvicam-admission.php"},
+    {"@type":"ListItem","position":19,"name":"Tecnia","url":"https://ipu.co.in/tecnia-admission.php"},
+    {"@type":"ListItem","position":20,"name":"GIBS","url":"https://ipu.co.in/gibs-admission.php"},
+    {"@type":"ListItem","position":21,"name":"NDIM","url":"https://ipu.co.in/ndim-admission.php"},
+    {"@type":"ListItem","position":22,"name":"Ideal","url":"https://ipu.co.in/ideal-admission.php"},
+    {"@type":"ListItem","position":23,"name":"DME Noida","url":"https://ipu.co.in/dme-admission.php"},
+    {"@type":"ListItem","position":24,"name":"BCIPS","url":"https://ipu.co.in/bcips-admission.php"}
   ]
 }
 </script>

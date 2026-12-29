@@ -330,21 +330,6 @@ include 'include/components/related-pages.php';
   ]
 }
 </script>
-<script type="application/ld+json">
-{
-  "@context": "https://schema.org",
-  "@type": "Event",
-  "name": "GGSIPU B.Tech Centralized Online Counselling 2026-27",
-  "description": "GGSIPU counselling for B.Tech (programme code 131), held from 10 June to 14 September 2026 per University Notifications 34/2026 and 248/2026.",
-  "startDate": "2026-06-10",
-  "endDate": "2026-09-14",
-  "eventAttendanceMode": "https://schema.org/OnlineEventAttendanceMode",
-  "eventStatus": "https://schema.org/EventScheduled",
-  "location": {"@type":"VirtualLocation","url":"https://ipu.ac.in"},
-  "organizer": {"@type":"Organization","name":"Guru Gobind Singh Indraprastha University","url":"https://ipu.ac.in"},
-  "image": "https://ipu.co.in/assets/images/news/admissions.jpg"
-}
-</script>
 <!-- ===== /Schema ===== -->
 </body>
 </html>

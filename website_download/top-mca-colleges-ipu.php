@@ -38,18 +38,15 @@
   "@type": "ItemList",
   "name": "Top 10 MCA Colleges in IPU 2027",
   "itemListOrder": "https://schema.org/ItemListOrderDescending",
-  "numberOfItems": 10,
+  "numberOfItems": 7,
   "itemListElement": [
     {"@type": "ListItem", "position": 1, "name": "USICT", "url": "https://ipu.co.in/usict-admission.php"},
     {"@type": "ListItem", "position": 2, "name": "VIPS-TC", "url": "https://ipu.co.in/vips-admission.php"},
     {"@type": "ListItem", "position": 3, "name": "BVICAM", "url": "https://ipu.co.in/bvicam-admission.php"},
-    {"@type": "ListItem", "position": 4, "name": "C-DAC, Noida"},
-    {"@type": "ListItem", "position": 5, "name": "JIMS Rohini", "url": "https://ipu.co.in/jims-admission.php"},
-    {"@type": "ListItem", "position": 6, "name": "Don Bosco Institute of Technology", "url": "https://ipu.co.in/don-bosco-admission.php"},
-    {"@type": "ListItem", "position": 7, "name": "Tecnia", "url": "https://ipu.co.in/tecnia-admission.php"},
-    {"@type": "ListItem", "position": 8, "name": "Banarsidas Chandiwala Institute of Information Technology"},
-    {"@type": "ListItem", "position": 9, "name": "GNIM"},
-    {"@type": "ListItem", "position": 10, "name": "IITM", "url": "https://ipu.co.in/iitm-admission.php"}
+    {"@type": "ListItem", "position": 4, "name": "JIMS Rohini", "url": "https://ipu.co.in/jims-admission.php"},
+    {"@type": "ListItem", "position": 5, "name": "Don Bosco Institute of Technology", "url": "https://ipu.co.in/don-bosco-admission.php"},
+    {"@type": "ListItem", "position": 6, "name": "Tecnia", "url": "https://ipu.co.in/tecnia-admission.php"},
+    {"@type": "ListItem", "position": 7, "name": "IITM", "url": "https://ipu.co.in/iitm-admission.php"}
   ]
 }
 </script>
