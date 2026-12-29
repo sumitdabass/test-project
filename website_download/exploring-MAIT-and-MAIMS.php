@@ -18,7 +18,7 @@ include_once("include/form-handler.php");
 <meta property="og:description" content="<?php echo htmlspecialchars($page_description); ?>" />
 <meta property="og:url" content="<?php echo $page_canonical; ?>" />
 <meta property="og:type" content="article" />
-<meta property="og:image" content="https://ipu.co.in/assets/images/exploring-MAIT-and-MAIMS.jpg" />
+<meta property="og:image" content="https://ipu.co.in/assets/images/college-mait.jpg" />
 
 <!-- EducationalOrganization Schema -->
 <script type="application/ld+json">

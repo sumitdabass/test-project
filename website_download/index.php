@@ -257,12 +257,12 @@ include_once("include/components/cta-strip.php");
 <!-- ===== TOP COLLEGES ===== -->
 <?php
 $colleges = [
-    ['name' => 'MAIT', 'full_name' => 'Maharaja Agrasen Institute of Technology', 'location' => 'Rohini, Delhi', 'url' => '/exploring-MAIT-and-MAIMS.php', 'img' => 'assets/images/exploring-MAIT-and-MAIMS.jpg'],
-    ['name' => 'MSIT', 'full_name' => 'Maharaja Surajmal Institute of Technology', 'location' => 'Janakpuri, Delhi', 'url' => '/explore-MSIT-and-MSI-janakpuri.php', 'img' => 'assets/images/explore-MSIT-and-MSI-janakpuri.jpg'],
-    ['name' => 'BPIT', 'full_name' => 'Bhagwan Parshuram Institute of Technology', 'location' => 'Rohini, Delhi', 'url' => '/BPIT.php', 'img' => 'assets/images/breadcrumbs.jpg'],
-    ['name' => 'BVP', 'full_name' => 'Bharatiya Vidya Bhavan Engineering College', 'location' => 'Paschim Vihar, Delhi', 'url' => '/BVP.php', 'img' => 'assets/images/blog-1.jpg'],
-    ['name' => 'VIPS', 'full_name' => 'Vivekananda Institute of Professional Studies', 'location' => 'Pitampura, Delhi', 'url' => '/vips-admission.php', 'img' => 'assets/images/vips-pitampura-courses.jpg'],
-    ['name' => 'USICT', 'full_name' => 'University School of ICT', 'location' => 'Dwarka, Delhi', 'url' => '/usict-admission.php', 'img' => 'assets/images/IP-University-b-tech-admission.jpg'],
+    ['name' => 'MAIT', 'full_name' => 'Maharaja Agrasen Institute of Technology', 'location' => 'Rohini, Delhi', 'url' => '/exploring-MAIT-and-MAIMS.php', 'img' => 'assets/images/college-mait.jpg', 'alt' => 'MAIT administrative block, Rohini, Delhi'],
+    ['name' => 'MSIT', 'full_name' => 'Maharaja Surajmal Institute of Technology', 'location' => 'Janakpuri, Delhi', 'url' => '/explore-MSIT-and-MSI-janakpuri.php', 'img' => 'assets/images/explore-MSIT-and-MSI-janakpuri.jpg', 'alt' => 'Maharaja Surajmal Group of Institutions gate, Janakpuri, Delhi'],
+    ['name' => 'BPIT', 'full_name' => 'Bhagwan Parshuram Institute of Technology', 'location' => 'Rohini, Delhi', 'url' => '/BPIT.php'],
+    ['name' => 'BVP', 'full_name' => 'Bharati Vidyapeeth\'s College of Engineering', 'location' => 'Paschim Vihar, Delhi', 'url' => '/BVP.php', 'img' => 'assets/images/college-bvp.jpg', 'alt' => 'Bharati Vidyapeeth\'s College of Engineering, Paschim Vihar, Delhi', 'credit' => ['Sumit Dhawan', 'https://commons.wikimedia.org/wiki/File:Bvcoe_main.JPG', 'CC BY-SA 3.0', 'https://creativecommons.org/licenses/by-sa/3.0']],
+    ['name' => 'VIPS', 'full_name' => 'Vivekananda Institute of Professional Studies', 'location' => 'Pitampura, Delhi', 'url' => '/vips-admission.php', 'img' => 'assets/images/college-vips.jpg', 'alt' => 'VIPS-TC campus, Pitampura, Delhi', 'credit' => ['ThePerfectYellow', 'https://commons.wikimedia.org/wiki/File:VIPS-TC_Campus.jpg', 'CC BY 4.0', 'https://creativecommons.org/licenses/by/4.0']],
+    ['name' => 'USICT', 'full_name' => 'University School of ICT', 'location' => 'Dwarka, Delhi', 'url' => '/usict-admission.php', 'img' => 'assets/images/college-usict.jpg', 'alt' => 'GGSIPU Dwarka campus, Block C', 'caption' => 'GGSIPU Dwarka campus', 'credit' => ['ThePerfectYellow', 'https://commons.wikimedia.org/wiki/File:GGSIPU_Campus_Block_C.jpg', 'CC BY 4.0', 'https://creativecommons.org/licenses/by/4.0']],
 ];
 $college_section_title = "Top IPU Affiliated Colleges in Delhi";
 include_once("include/components/college-card.php");

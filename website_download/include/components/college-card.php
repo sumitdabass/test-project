@@ -8,6 +8,10 @@
  *   ];
  *   $college_section_title = "Top IPU Colleges";
  *   include 'include/components/college-card.php';
+ *
+ * Optional per college: 'alt', 'caption' (shown on the photo), and 'credit' =>
+ * [author, source URL, licence, licence URL], listed under the cards. Leave 'img'
+ * out when there is no genuine photo of that college.
  */
 
 $colleges = $colleges ?? [];
@@ -15,6 +19,12 @@ $college_section_title = $college_section_title ?? 'Top IPU Affiliated Colleges'
 if (empty($colleges)) return;
 ?>
 
+<style>
+.college-photo{position:relative;height:180px;overflow:hidden;background:#f0f4ff}
+.college-photo picture{display:block;height:100%}
+.college-photo img{display:block;width:100%;height:100%;object-fit:cover}
+.college-photo span{position:absolute;left:0;bottom:0;padding:3px 10px;font-size:12px;color:#fff;background:rgba(13,27,110,.85)}
+</style>
 <section style="padding:50px 0;background:#f8faff">
   <div class="container">
     <h2 style="text-align:center;margin-bottom:32px"><?= htmlspecialchars($college_section_title) ?></h2>
@@ -26,9 +36,10 @@ if (empty($colleges)) return;
            onmouseover="this.style.boxShadow='0 8px 30px rgba(0,0,0,.1)';this.style.transform='translateY(-4px)'"
            onmouseout="this.style.boxShadow='0 1px 3px rgba(0,0,0,.06)';this.style.transform='none'">
           <?php if (!empty($college['img'])): ?>
-          <div style="height:180px;overflow:hidden;background:#f0f4ff">
+          <div class="college-photo">
             <?php include_once __DIR__ . '/../image-helper.php'; ?>
-            <?php webp_img($college['img'], $college['name'] . ' College', 'img-fluid', true); ?>
+            <?php webp_img($college['img'], $college['alt'] ?? $college['name'] . ' College', '', true); ?>
+            <?php if (!empty($college['caption'])): ?><span><?= htmlspecialchars($college['caption']) ?></span><?php endif; ?>
           </div>
           <?php else: /* no genuine campus photo: text panel keeps the card height in line with its siblings */ ?>
           <div aria-hidden="true" style="height:180px;display:flex;align-items:center;justify-content:center;background:linear-gradient(135deg,#0d1b6e 0%,#1a3a9c 100%)">
@@ -54,5 +65,11 @@ if (empty($colleges)) return;
       </div>
       <?php endforeach; ?>
     </div>
+    <?php $credited = array_filter($colleges, fn($c) => !empty($c['credit'])); ?>
+    <?php if ($credited): ?>
+    <p style="margin:20px 0 0;font-size:12px;color:#64748b;text-align:center">Photos, cropped:
+      <?php $sep = ''; foreach ($credited as $c): [$by, $src, $lic, $lic_url] = $c['credit']; ?><?= $sep ?><?= htmlspecialchars($c['name']) ?> by <a href="<?= htmlspecialchars($src) ?>" target="_blank" rel="nofollow noopener" style="color:inherit;text-decoration:underline"><?= htmlspecialchars($by) ?></a> (<a href="<?= htmlspecialchars($lic_url) ?>" target="_blank" rel="nofollow noopener" style="color:inherit;text-decoration:underline"><?= htmlspecialchars($lic) ?></a>)<?php $sep = ', '; endforeach; ?>.
+    </p>
+    <?php endif; ?>
   </div>
 </section>
