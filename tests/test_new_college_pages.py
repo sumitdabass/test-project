@@ -32,7 +32,9 @@ def test_page_numbers_match_official_data(key):
 def test_new_pages_are_linked_and_usmc_campus_is_right():
     for key in ("usmc", "ushss", "iintm"):
         for f in ("ipu-colleges-list.php", "api/agent-data.php", "llms.txt", "sitemap.xml"):
-            assert f"{key}-admission.php" in (WEB / f).read_text(), (key, f)
+            # the colleges list builds its cards from the data file, so read the finished page
+            text = subprocess.run(["php", f], cwd=WEB, capture_output=True, text=True).stdout if f == "ipu-colleges-list.php" else (WEB / f).read_text()
+            assert f"{key}-admission.php" in text, (key, f)
     assert DATA["usmc"]["area"] == "East Delhi campus"
     for f in ("cuet-bjmc-admission-ipu.php", "guide-to-bjmc-colleges-under-ip-university.php"):
         assert not re.search(r"USMC[^.<]{0,80}Dwarka", (WEB / f).read_text()), f
