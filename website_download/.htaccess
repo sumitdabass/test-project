@@ -3,7 +3,7 @@
 #AddHandler application/x-httpd-ea-php74 .php .php7 .phtml
 
 # PHP errors go to the log, never to visitors; the visit cookie cannot be read by page scripts
-<IfModule lsapi_module>
+<IfModule LiteSpeed>
    php_flag display_errors Off
    php_flag session.cookie_httponly On
    php_flag session.cookie_secure On
