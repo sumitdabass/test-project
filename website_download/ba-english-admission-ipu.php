@@ -1,27 +1,27 @@
-<?php session_cache_limiter('public'); session_cache_expire(30); session_start(); ob_start(); include_once("include/form-handler.php"); ?>
+<?php require_once __DIR__ . '/include/season.php'; session_cache_limiter('public'); session_cache_expire(30); session_start(); ob_start(); include_once("include/form-handler.php"); ?>
 <?php include_once("include/base-head.php"); ?>
-<title>IPU BA English Admission 2027 – CET, Colleges &amp; Career</title>
-<meta name="description" content="IPU BA English (Hons) admission 2027: GGSIPU CET first, then CUET for vacant seats. Colleges, fees, eligibility and process. Call 9899991342.">
+<title>IPU BA English Admission <?= ADM_YEAR ?> – CET, Colleges &amp; Career</title>
+<meta name="description" content="IPU BA English (Hons) admission <?= ADM_YEAR ?>: GGSIPU CET first, then CUET for vacant seats. Colleges, fees, eligibility and process. Call 9899991342.">
 <link rel="canonical" href="https://ipu.co.in/ba-english-admission-ipu.php">
 
 <!-- Open Graph -->
-<meta property="og:title" content="IPU BA English Admission 2027 – CET, Colleges &amp; Career">
-<meta property="og:description" content="IPU BA English (Hons) admission 2027: GGSIPU CET first, then CUET for vacant seats. Colleges, fees, eligibility and process. Call 9899991342.">
+<meta property="og:title" content="IPU BA English Admission <?= ADM_YEAR ?> – CET, Colleges &amp; Career">
+<meta property="og:description" content="IPU BA English (Hons) admission <?= ADM_YEAR ?>: GGSIPU CET first, then CUET for vacant seats. Colleges, fees, eligibility and process. Call 9899991342.">
 <meta property="og:url" content="https://ipu.co.in/ba-english-admission-ipu.php">
 <meta property="og:type" content="article">
 <meta property="og:site_name" content="IPU Admission Guide">
 
 <!-- Twitter Card -->
 <meta name="twitter:card" content="summary_large_image">
-<meta name="twitter:title" content="IPU BA English Admission 2027 – CET, Colleges &amp; Career">
-<meta name="twitter:description" content="IPU BA English (Hons) admission 2027: GGSIPU CET first, then CUET for vacant seats. Colleges, fees, eligibility and process. Call 9899991342.">
+<meta name="twitter:title" content="IPU BA English Admission <?= ADM_YEAR ?> – CET, Colleges &amp; Career">
+<meta name="twitter:description" content="IPU BA English (Hons) admission <?= ADM_YEAR ?>: GGSIPU CET first, then CUET for vacant seats. Colleges, fees, eligibility and process. Call 9899991342.">
 
 <!-- Article Schema -->
 <script type="application/ld+json">
 {
   "@context": "https://schema.org",
   "@type": "Article",
-  "headline": "IPU BA English Admission 2027 – CET, Colleges & Career",
+  "headline": "IPU BA English Admission <?= ADM_YEAR ?> – CET, Colleges & Career",
   "description": "BA (Hons) English in GGSIPU: eligibility, GGSIPU CET and CUET, fees, 2026 cutoff and colleges.",
   "author": {"@type": "Organization", "name": "IPU Admission Guide"},
   "publisher": {"@type": "Organization", "name": "IPU Admission Guide", "url": "https://ipu.co.in"},
@@ -55,7 +55,7 @@ include 'include/components/breadcrumb-schema.php';
 
 <!-- Hero -->
 <?php
-$hero_h1 = "IPU BA English Admission 2027 – CET, Colleges &amp; Career";
+$hero_h1 = ("IPU BA English Admission " . ADM_YEAR . " – CET, Colleges &amp; Career");
 $hero_breadcrumbs = [['Home', '/'], ['Admissions', '/ipu-admission-guide.php'], ['BA English Admission', '']];
 $breadcrumbs = $hero_breadcrumbs;
 include 'include/components/breadcrumb-schema.php';   // hero-banner.php used to emit this; the guard skips it if already emitted

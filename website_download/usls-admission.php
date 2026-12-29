@@ -1,27 +1,27 @@
-<?php session_cache_limiter('public'); session_cache_expire(30); session_start(); ob_start(); include_once("include/form-handler.php"); ?>
+<?php require_once __DIR__ . '/include/season.php'; session_cache_limiter('public'); session_cache_expire(30); session_start(); ob_start(); include_once("include/form-handler.php"); ?>
 <?php include_once("include/base-head.php"); ?>
-<title>USLS (USLLS) Admission 2027 | IPU Law School – CLAT Cutoff &amp; Fees</title>
-<meta name="description" content="USLS (USLLS) Dwarka admission 2027: BA LLB 120 seats, BBA LLB 60, LLB and LLM at the IPU campus. CLAT closing ranks and fees. Call 9899991342.">
+<title>USLS (USLLS) Admission <?= ADM_YEAR ?> | IPU Law School – CLAT Cutoff &amp; Fees</title>
+<meta name="description" content="USLS (USLLS) Dwarka admission <?= ADM_YEAR ?>: BA LLB 120 seats, BBA LLB 60, LLB and LLM at the IPU campus. CLAT closing ranks and fees. Call 9899991342.">
 <link rel="canonical" href="https://ipu.co.in/usls-admission.php">
 
 <!-- Open Graph -->
-<meta property="og:title" content="USLS (USLLS) Admission 2027 | IPU Law School – CLAT Cutoff &amp; Fees">
-<meta property="og:description" content="USLS (USLLS) Dwarka admission 2027: BA LLB 120 seats, BBA LLB 60, LLB and LLM at the IPU campus. CLAT closing ranks and fees. Call 9899991342.">
+<meta property="og:title" content="USLS (USLLS) Admission <?= ADM_YEAR ?> | IPU Law School – CLAT Cutoff &amp; Fees">
+<meta property="og:description" content="USLS (USLLS) Dwarka admission <?= ADM_YEAR ?>: BA LLB 120 seats, BBA LLB 60, LLB and LLM at the IPU campus. CLAT closing ranks and fees. Call 9899991342.">
 <meta property="og:url" content="https://ipu.co.in/usls-admission.php">
 <meta property="og:type" content="article">
 <meta property="og:site_name" content="IPU Admission Guide">
 
 <!-- Twitter Card -->
 <meta name="twitter:card" content="summary_large_image">
-<meta name="twitter:title" content="USLS (USLLS) Admission 2027 | IPU Law School – CLAT Cutoff &amp; Fees">
-<meta name="twitter:description" content="USLS (USLLS) Dwarka admission 2027: BA LLB 120 seats, BBA LLB 60, LLB and LLM at the IPU campus. CLAT closing ranks and fees. Call 9899991342.">
+<meta name="twitter:title" content="USLS (USLLS) Admission <?= ADM_YEAR ?> | IPU Law School – CLAT Cutoff &amp; Fees">
+<meta name="twitter:description" content="USLS (USLLS) Dwarka admission <?= ADM_YEAR ?>: BA LLB 120 seats, BBA LLB 60, LLB and LLM at the IPU campus. CLAT closing ranks and fees. Call 9899991342.">
 
 <!-- Article Schema -->
 <script type="application/ld+json">
 {
   "@context": "https://schema.org",
   "@type": "Article",
-  "headline": "USLS (USLLS) Admission 2027 | IPU Law School – CLAT Cutoff & Fees",
+  "headline": "USLS (USLLS) Admission <?= ADM_YEAR ?> | IPU Law School – CLAT Cutoff & Fees",
   "description": "USLS (USLLS), Dwarka: BA LLB, BBA LLB, LLB and LLM seats, fees and 2026 CLAT cutoff.",
   "author": {"@type": "Organization", "name": "IPU Admission Guide"},
   "publisher": {"@type": "Organization", "name": "IPU Admission Guide", "url": "https://ipu.co.in"},
@@ -56,7 +56,7 @@ include 'include/components/breadcrumb-schema.php';
 
 <!-- Hero -->
 <?php
-$hero_h1 = "USLS IPU Admission 2027 – Law Courses, Cutoff &amp; Career";
+$hero_h1 = ("USLS IPU Admission " . ADM_YEAR . " – Law Courses, Cutoff &amp; Career");
 $hero_breadcrumbs = [['Home', '/'], ['Admissions', '/ipu-admission-guide.php'], ['USLS Admission', '']];
 $breadcrumbs = $hero_breadcrumbs;
 include 'include/components/breadcrumb-schema.php';   // hero-banner.php used to emit this; the guard skips it if already emitted
@@ -105,7 +105,7 @@ $pf = [
     ['question' => 'Is USLS the same as USLLS?', 'answer' => 'Yes. The full name is University School of Law and Legal Studies, shortened to USLLS by the university and often written as USLS.'],
     ['question' => 'Does USLS offer a three-year LLB?', 'answer' => 'Yes. GGSIPU\'s 2026-27 seat notice lists 60 LLB seats at USLLS. Admission is through the GGSIPU CET, not CLAT.'],
     ['question' => 'Is there a management quota at USLS?', 'answer' => 'No. University Schools have no management quota. Private law colleges such as VIPS-TC, MAIMS and CPJ do.'],
-    ['question' => 'Which CLAT is valid for USLS admission 2027?', 'answer' => 'CLAT 2027, held on 6 December 2026, is the test for the 2027-28 session. GGSIPU will give the counselling dates in its new brochure.'],
+    ['question' => ('Which CLAT is valid for USLS admission ' . ADM_YEAR . '?'), 'answer' => 'CLAT 2027, held on 6 December 2026, is the test for the 2027-28 session. GGSIPU will give the counselling dates in its new brochure.'],
   ],
   'end' => ['Need help with USLS admission?', 'CLAT rank check, college choice and choice filling', 'Call about USLS'],
   'related' => [

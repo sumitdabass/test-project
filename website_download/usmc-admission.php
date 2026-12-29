@@ -1,14 +1,14 @@
-<?php session_cache_limiter('public'); session_cache_expire(30); session_start(); ob_start(); include_once("include/form-handler.php"); ?>
+<?php require_once __DIR__ . '/include/season.php'; session_cache_limiter('public'); session_cache_expire(30); session_start(); ob_start(); include_once("include/form-handler.php"); ?>
 <?php include_once("include/base-head.php"); ?>
-<title>USMC IPU Admission 2027 | BJMC Seats, Cutoff &amp; Fees</title>
-<meta name="description" content="USMC IPU admission 2027: BA (JMC) with 60 seats at IP University's own media school. Fees, 2026 closing ranks and process. Call 9899991342.">
+<title>USMC IPU Admission <?= ADM_YEAR ?> | BJMC Seats, Cutoff &amp; Fees</title>
+<meta name="description" content="USMC IPU admission <?= ADM_YEAR ?>: BA (JMC) with 60 seats at IP University's own media school. Fees, 2026 closing ranks and process. Call 9899991342.">
 <link rel="canonical" href="https://ipu.co.in/usmc-admission.php">
-<meta property="og:title" content="USMC IPU Admission 2027 | BJMC Seats, Cutoff &amp; Fees">
-<meta property="og:description" content="USMC IPU admission 2027: BA (JMC) with 60 seats at IP University's own media school. Fees, 2026 closing ranks and process. Call 9899991342.">
+<meta property="og:title" content="USMC IPU Admission <?= ADM_YEAR ?> | BJMC Seats, Cutoff &amp; Fees">
+<meta property="og:description" content="USMC IPU admission <?= ADM_YEAR ?>: BA (JMC) with 60 seats at IP University's own media school. Fees, 2026 closing ranks and process. Call 9899991342.">
 <meta property="og:url" content="https://ipu.co.in/usmc-admission.php">
 <meta property="og:type" content="article">
 <meta name="twitter:card" content="summary_large_image">
-<meta name="twitter:title" content="USMC IPU Admission 2027 | BJMC Seats, Cutoff &amp; Fees">
+<meta name="twitter:title" content="USMC IPU Admission <?= ADM_YEAR ?> | BJMC Seats, Cutoff &amp; Fees">
 <?php
 $breadcrumbs = [['Home', '/'], ['Admissions', '/ipu-admission-guide.php'], ['USMC Admission', '']];
 include 'include/components/breadcrumb-schema.php';
@@ -19,7 +19,7 @@ include 'include/components/breadcrumb-schema.php';
 <?php include_once("include/base-nav.php"); ?>
 
 <?php
-$hero_h1 = "USMC IPU Admission 2027 – BJMC Course, Cutoff &amp; Fees";
+$hero_h1 = ("USMC IPU Admission " . ADM_YEAR . " – BJMC Course, Cutoff &amp; Fees");
 $hero_breadcrumbs = [['Home', '/'], ['Colleges', '/ipu-colleges-list.php'], ['USMC', '']];
 $breadcrumbs = $hero_breadcrumbs;
 include 'include/components/breadcrumb-schema.php';   // hero-banner.php used to emit this; the guard skips it if already emitted
@@ -68,7 +68,7 @@ $pf = [
     ['question' => 'How do I get admission in USMC?', 'answer' => 'Take the GGSIPU CET for BA (JMC), register for counselling and add USMC to your choices. Seats are allotted by rank, separately for Delhi and outside Delhi students.'],
     ['question' => 'Where is USMC located?', 'answer' => 'On the GGSIPU East Delhi campus in Surajmal Vihar, Delhi 110032.'],
     ['question' => 'Does USMC have a management quota?', 'answer' => 'No. University Schools fill all their seats through counselling. Private BJMC colleges such as VIPS-TC, BVICAM and IITM have management-quota seats.'],
-    ['question' => 'When does USMC admission 2027 start?', 'answer' => 'GGSIPU has not announced the 2027-28 dates or the CET 2027 dates. Last year the brochure came out on 28 January.'],
+    ['question' => ('When does USMC admission ' . ADM_YEAR . ' start?'), 'answer' => 'GGSIPU has not announced the 2027-28 dates or the CET 2027 dates. Last year the brochure came out on 28 January.'],
   ],
   'end' => ['Need help with USMC admission?', 'Course choice, CET rank check and choice filling', 'Call about USMC'],
   'related' => [

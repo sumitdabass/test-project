@@ -1,14 +1,14 @@
-<?php session_cache_limiter('public'); session_cache_expire(30); session_start(); ob_start(); include_once("include/form-handler.php"); ?>
+<?php require_once __DIR__ . '/include/season.php'; session_cache_limiter('public'); session_cache_expire(30); session_start(); ob_start(); include_once("include/form-handler.php"); ?>
 <?php include_once("include/base-head.php"); ?>
-<title>USHSS IPU Admission 2027 | BA Economics &amp; English</title>
-<meta name="description" content="USHSS IPU admission 2027: BA Economics (60 seats) and BA English (120) at the Dwarka campus. Fees, 2026 closing ranks and process. Call 9899991342.">
+<title>USHSS IPU Admission <?= ADM_YEAR ?> | BA Economics &amp; English</title>
+<meta name="description" content="USHSS IPU admission <?= ADM_YEAR ?>: BA Economics (60 seats) and BA English (120) at the Dwarka campus. Fees, 2026 closing ranks and process. Call 9899991342.">
 <link rel="canonical" href="https://ipu.co.in/ushss-admission.php">
-<meta property="og:title" content="USHSS IPU Admission 2027 | BA Economics &amp; English">
-<meta property="og:description" content="USHSS IPU admission 2027: BA Economics (60 seats) and BA English (120) at the Dwarka campus. Fees, 2026 closing ranks and process. Call 9899991342.">
+<meta property="og:title" content="USHSS IPU Admission <?= ADM_YEAR ?> | BA Economics &amp; English">
+<meta property="og:description" content="USHSS IPU admission <?= ADM_YEAR ?>: BA Economics (60 seats) and BA English (120) at the Dwarka campus. Fees, 2026 closing ranks and process. Call 9899991342.">
 <meta property="og:url" content="https://ipu.co.in/ushss-admission.php">
 <meta property="og:type" content="article">
 <meta name="twitter:card" content="summary_large_image">
-<meta name="twitter:title" content="USHSS IPU Admission 2027 | BA Economics &amp; English">
+<meta name="twitter:title" content="USHSS IPU Admission <?= ADM_YEAR ?> | BA Economics &amp; English">
 <?php
 $breadcrumbs = [['Home', '/'], ['Admissions', '/ipu-admission-guide.php'], ['USHSS Admission', '']];
 include 'include/components/breadcrumb-schema.php';
@@ -19,7 +19,7 @@ include 'include/components/breadcrumb-schema.php';
 <?php include_once("include/base-nav.php"); ?>
 
 <?php
-$hero_h1 = "USHSS IPU Admission 2027 – BA Economics &amp; BA English";
+$hero_h1 = ("USHSS IPU Admission " . ADM_YEAR . " – BA Economics &amp; BA English");
 $hero_breadcrumbs = [['Home', '/'], ['Colleges', '/ipu-colleges-list.php'], ['USHSS', '']];
 $breadcrumbs = $hero_breadcrumbs;
 include 'include/components/breadcrumb-schema.php';   // hero-banner.php used to emit this; the guard skips it if already emitted
@@ -67,7 +67,7 @@ $pf = [
     ['question' => 'What is the fee at USHSS?', 'answer' => 'For the 2026-27 batch, tuition is Rs. 1,21,000 for BA Economics and Rs. 78,650 for BA English. The first-year totals with university charges are Rs. 1,56,500 and Rs. 1,14,150.'],
     ['question' => 'How do I get admission in USHSS?', 'answer' => 'Take the GGSIPU CET for your course, register for counselling and add USHSS to your choices. Seats are allotted by rank, separately for Delhi and outside Delhi students.'],
     ['question' => 'Does USHSS have a management quota?', 'answer' => 'No. University Schools fill all their seats through counselling. Private colleges such as VIPS-TC, MAIMS and JIMS Rohini have management-quota seats in BA Economics.'],
-    ['question' => 'When does USHSS admission 2027 start?', 'answer' => 'GGSIPU has not announced the 2027-28 dates or the CET 2027 dates. Last year the brochure came out on 28 January.'],
+    ['question' => ('When does USHSS admission ' . ADM_YEAR . ' start?'), 'answer' => 'GGSIPU has not announced the 2027-28 dates or the CET 2027 dates. Last year the brochure came out on 28 January.'],
   ],
   'end' => ['Need help with USHSS admission?', 'Course choice, CET rank check and choice filling', 'Call about USHSS'],
   'related' => [

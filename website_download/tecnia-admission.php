@@ -1,13 +1,13 @@
-<?php
+<?php require_once __DIR__ . '/include/season.php';
 $college_data = [
     'layout' => 'v2',
     'slug' => 'tecnia-admission',
     'name' => 'Tecnia Institute of Advanced Studies',
     'short_name' => 'Tecnia',
-    'title' => 'Tecnia Institute Rohini Admission 2027 | BBA, MCA, BCA, BJMC – IPU',
-    'meta_desc' => 'Tecnia Institute Rohini admission 2027 under IPU: BBA 240 seats, BCA 240, BJMC, B.Com, MBA and MCA. Fees, closing ranks, process. Call 9899991342.',
-    'og_title' => 'Tecnia Institute Rohini Admission 2027 | BBA, MCA, BCA, BJMC – IPU',
-    'og_desc' => 'Tecnia Institute Rohini admission 2027 under IPU: BBA 240 seats, BCA 240, BJMC, B.Com, MBA and MCA. Fees, closing ranks, process. Call 9899991342.',
+    'title' => ('Tecnia Institute Rohini Admission ' . ADM_YEAR . ' | BBA, MCA, BCA, BJMC – IPU'),
+    'meta_desc' => ('Tecnia Institute Rohini admission ' . ADM_YEAR . ' under IPU: BBA 240 seats, BCA 240, BJMC, B.Com, MBA and MCA. Fees, closing ranks, process. Call 9899991342.'),
+    'og_title' => ('Tecnia Institute Rohini Admission ' . ADM_YEAR . ' | BBA, MCA, BCA, BJMC – IPU'),
+    'og_desc' => ('Tecnia Institute Rohini admission ' . ADM_YEAR . ' under IPU: BBA 240 seats, BCA 240, BJMC, B.Com, MBA and MCA. Fees, closing ranks, process. Call 9899991342.'),
     'address' => 'Madhuban Chowk, Rohini, Delhi-110085',
     'founded' => '',
     'accreditation' => 'AICTE Approved',
@@ -68,8 +68,8 @@ $college_data = [
         ['question' => 'How does Tecnia compare to RDIAS and GIBS in Rohini?', 'answer' => 'All three are Rohini-based IPU colleges. RDIAS focuses on BBA only, GIBS adds law programmes, while Tecnia offers the widest range including BCA, MCA, and BJMC. Call 9899991342 for a personalised comparison.'],
     ],
     'related_pages' => [
-        ['title' => 'RDIAS Admission 2027', 'url' => '/rdias-admission.php', 'desc' => 'Explore Rukmini Devi Institute for BBA in Rohini'],
-        ['title' => 'GIBS Admission 2027', 'url' => '/gibs-admission.php', 'desc' => 'Explore Gitarattan International Business School in Rohini'],
+        ['title' => ('RDIAS Admission ' . ADM_YEAR), 'url' => '/rdias-admission.php', 'desc' => 'Explore Rukmini Devi Institute for BBA in Rohini'],
+        ['title' => ('GIBS Admission ' . ADM_YEAR), 'url' => '/gibs-admission.php', 'desc' => 'Explore Gitarattan International Business School in Rohini'],
         ['title' => 'BJMC Colleges Under IPU', 'url' => '/guide-to-bjmc-colleges-under-ip-university.php', 'desc' => 'Guide to BA(JMC) colleges and admission under GGSIPU'],
     ],
 ];

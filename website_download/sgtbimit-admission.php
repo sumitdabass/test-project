@@ -1,13 +1,13 @@
-<?php
+<?php require_once __DIR__ . '/include/season.php';
 $college_data = [
     'layout' => 'v2',
     'slug' => 'sgtbimit-admission',
     'name' => 'Sri Guru Tegh Bahadur Institute of Management & IT',
     'short_name' => 'SGTBIMIT',
-    'title' => 'SGTBIMIT Admission 2027 | BBA, BCA, B.Com – IPU (Sikh Minority)',
-    'meta_desc' => 'SGTBIMIT Delhi admission 2027 under IPU: BCA 240 seats, BBA 180 and B.Com 30 at this Sikh minority college. Fees, ranks, process. Call 9899991342.',
-    'og_title' => 'SGTBIMIT Admission 2027 | BBA, BCA, B.Com – IPU (Sikh Minority)',
-    'og_desc' => 'SGTBIMIT Delhi admission 2027 under IPU: BCA 240 seats, BBA 180 and B.Com 30 at this Sikh minority college. Fees, ranks, process. Call 9899991342.',
+    'title' => ('SGTBIMIT Admission ' . ADM_YEAR . ' | BBA, BCA, B.Com – IPU (Sikh Minority)'),
+    'meta_desc' => ('SGTBIMIT Delhi admission ' . ADM_YEAR . ' under IPU: BCA 240 seats, BBA 180 and B.Com 30 at this Sikh minority college. Fees, ranks, process. Call 9899991342.'),
+    'og_title' => ('SGTBIMIT Admission ' . ADM_YEAR . ' | BBA, BCA, B.Com – IPU (Sikh Minority)'),
+    'og_desc' => ('SGTBIMIT Delhi admission ' . ADM_YEAR . ' under IPU: BCA 240 seats, BBA 180 and B.Com 30 at this Sikh minority college. Fees, ranks, process. Call 9899991342.'),
     'address' => 'Gurudwara Nanak Piao, GTK Road, Delhi-110033',
     'founded' => '',
     'accreditation' => 'AICTE',
@@ -58,7 +58,7 @@ $college_data = [
         ['question' => 'How many BCA seats does SGTBIMIT have?', 'answer' => 'SGTBIMIT offers 240 BCA seats across two shifts, one of the largest BCA intakes among IPU-affiliated colleges. Call 9899991342 for BCA admission guidance.'],
         ['question' => 'What is the BBA cutoff at SGTBIMIT?', 'answer' => 'In 2026, BBA closed at GGSIPU CET rank 5,338 in round 1 and 11,602 in round 3 for Delhi general students, and at 3,116 and 8,525 for students from outside Delhi. GGSIPU publishes closing ranks, not percentiles. Call 9899991342 to check your rank.'],
         ['question' => 'What is BBA B&I at SGTBIMIT?', 'answer' => 'BBA Banking & Insurance (B&I) is a specialised BBA programme focusing on banking and insurance sectors with 120 seats. Call 9899991342 for programme details.'],
-        ['question' => 'How to get admission in SGTBIMIT 2027?', 'answer' => 'Appear for IPU CET/CUET, register for GGSIPU counselling, and fill SGTBIMIT in preferences. Minority candidates should carry relevant documentation. Call 9899991342 for step-by-step guidance.'],
+        ['question' => ('How to get admission in SGTBIMIT ' . ADM_YEAR . '?'), 'answer' => 'Appear for IPU CET/CUET, register for GGSIPU counselling, and fill SGTBIMIT in preferences. Minority candidates should carry relevant documentation. Call 9899991342 for step-by-step guidance.'],
     ],
     'related_pages' => [
         ['title' => 'Sirifort Institute Profile', 'url' => '/sirifort-admission.php', 'desc' => 'BBA, BCA & B.Com at Sirifort Rohini'],

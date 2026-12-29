@@ -1,4 +1,4 @@
-<?php
+<?php require_once __DIR__ . '/../season.php';
 // include/components/sidebar-enquiry.php
 // Unified enquiry sidebar — visual sibling of the index.php hero form.
 // Form contract MUST match form-handler.php / sendemail.php exactly:
@@ -20,9 +20,9 @@ $enquiry_show_popular = $enquiry_show_popular ?? true;
 $enquiry_short        = $enquiry_short        ?? false;
 $enquiry_course       = $enquiry_course       ?? '';
 $enquiry_popular      = $enquiry_popular      ?? [
-    ['B.Tech Admission 2027', '/IPU-B-Tech-admission-2026.php'],
+    [('B.Tech Admission ' . ADM_YEAR), '/IPU-B-Tech-admission-2026.php'],
     ['MBA Admission Guide',   '/mba-admission-ip-university.php'],
-    ['Law Admission 2027',    '/IPU-Law-Admission.php'],
+    [('Law Admission ' . ADM_YEAR),    '/IPU-Law-Admission.php'],
     ['BBA Admission Guide',   '/comprehensive-guide-to-bba-colleges-under-ip-university-top-10-institutions.php'],
     ['Management Quota',      '/IP-University-management-quota-admission-eligibility-criteria.php'],
 ];

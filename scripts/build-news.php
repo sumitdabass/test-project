@@ -105,17 +105,17 @@ CTA;
     }
 
     $top = <<<'TOP'
-<?php
+<?php require_once __DIR__ . '/../include/season.php';
 ob_start();
 if (session_status() === PHP_SESSION_NONE) session_start();
 include_once __DIR__ . '/../include/base-head.php';
 include_once __DIR__ . '/../include/form-handler.php';
 ?>
-<title>IPU News &amp; Announcements — Latest Updates for 2027-28</title>
+<title>IPU News &amp; Announcements — Latest Updates for <?= ADM_YEAR ?>-<?= ADM_YEAR_END ?></title>
 <meta name="description" content="Latest news and announcements from GGSIPU — counselling schedules, CET updates, admission notifications, results.">
 <link rel="canonical" href="https://ipu.co.in/news/">
 <meta name="robots" content="index, follow">
-<meta property="og:title" content="IPU News &amp; Announcements — Latest Updates for 2027-28">
+<meta property="og:title" content="IPU News &amp; Announcements — Latest Updates for <?= ADM_YEAR ?>-<?= ADM_YEAR_END ?>">
 <meta property="og:description" content="Latest news and announcements from GGSIPU — counselling schedules, CET updates, admission notifications, results.">
 <meta property="og:url" content="https://ipu.co.in/news/">
 <meta property="og:type" content="website">

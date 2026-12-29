@@ -1,13 +1,13 @@
-<?php
+<?php require_once __DIR__ . '/include/season.php';
 $college_data = [
     'layout' => 'v2',
     'slug' => 'don-bosco-admission',
     'name' => 'Don Bosco Institute of Technology',
     'short_name' => 'DBIT',
-    'title' => 'Don Bosco Institute Admission 2027 | BBA, BCA, MCA, B.Com – IPU',
-    'meta_desc' => 'Don Bosco Institute Okhla admission 2027 under IPU: BBA 180 seats, BCA, B.Com, MBA and MCA. Fees, closing ranks and process. Call 9899991342.',
-    'og_title' => 'Don Bosco Institute Admission 2027 | BBA, BCA, MCA, B.Com – IPU',
-    'og_desc' => 'Don Bosco Institute Okhla admission 2027 under IPU: BBA 180 seats, BCA, B.Com, MBA and MCA. Fees, closing ranks and process. Call 9899991342.',
+    'title' => ('Don Bosco Institute Admission ' . ADM_YEAR . ' | BBA, BCA, MCA, B.Com – IPU'),
+    'meta_desc' => ('Don Bosco Institute Okhla admission ' . ADM_YEAR . ' under IPU: BBA 180 seats, BCA, B.Com, MBA and MCA. Fees, closing ranks and process. Call 9899991342.'),
+    'og_title' => ('Don Bosco Institute Admission ' . ADM_YEAR . ' | BBA, BCA, MCA, B.Com – IPU'),
+    'og_desc' => ('Don Bosco Institute Okhla admission ' . ADM_YEAR . ' under IPU: BBA 180 seats, BCA, B.Com, MBA and MCA. Fees, closing ranks and process. Call 9899991342.'),
     'address' => 'Okhla Road, New Delhi-110025',
     'founded' => '',
     'accreditation' => 'AICTE',

@@ -1,4 +1,4 @@
-<?php
+<?php require_once __DIR__ . '/include/season.php';
 ob_start();
 if (session_status() === PHP_SESSION_NONE) { session_cache_limiter('public'); session_cache_expire(30); session_start(); }
 include_once("include/base-head.php");
@@ -203,8 +203,8 @@ include __DIR__ . '/include/components/page-hero.php';
 
 <?php
 $related_pages = [
-    ['title' => 'IPU MBA Admission 2027', 'url' => '/mba-admission-ip-university.php', 'desc' => 'CAT/CMAT requirements, top MBA colleges & placement details'],
-    ['title' => 'All IPU Colleges List 2027', 'url' => '/ipu-colleges-list.php', 'desc' => 'Complete list of 60+ IPU affiliated colleges in Delhi'],
+    ['title' => ('IPU MBA Admission ' . ADM_YEAR), 'url' => '/mba-admission-ip-university.php', 'desc' => 'CAT/CMAT requirements, top MBA colleges & placement details'],
+    ['title' => ('All IPU Colleges List ' . ADM_YEAR), 'url' => '/ipu-colleges-list.php', 'desc' => 'Complete list of 60+ IPU affiliated colleges in Delhi'],
     ['title' => 'IPU Helpline – Call 9899991342', 'url' => '/ipu-helpline-contact-number.php', 'desc' => 'Free admission guidance from our expert team. Mon-Sat 9AM-7PM'],
 ];
 include 'include/components/related-pages.php';

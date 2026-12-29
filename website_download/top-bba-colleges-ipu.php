@@ -1,28 +1,28 @@
-<?php session_cache_limiter('public'); session_cache_expire(30); session_start(); ob_start(); include_once("include/form-handler.php"); ?>
+<?php require_once __DIR__ . '/include/season.php'; session_cache_limiter('public'); session_cache_expire(30); session_start(); ob_start(); include_once("include/form-handler.php"); ?>
 <?php include_once("include/base-head.php"); ?>
-<title>Top 10 BBA Colleges in IPU 2027 | Fees, Cutoff, Seats Compared</title>
-<meta name="description" content="Top 10 BBA colleges in IPU for 2027: VIPS, MAIMS, RDIAS, TIPS, JIMS, GIBS, Tecnia, USMS and MSI. Official fees and closing ranks. Call 9899991342.">
+<title>Top 10 BBA Colleges in IPU <?= ADM_YEAR ?> | Fees, Cutoff, Seats Compared</title>
+<meta name="description" content="Top 10 BBA colleges in IPU for <?= ADM_YEAR ?>: VIPS, MAIMS, RDIAS, TIPS, JIMS, GIBS, Tecnia, USMS and MSI. Official fees and closing ranks. Call 9899991342.">
 <link rel="canonical" href="https://ipu.co.in/top-bba-colleges-ipu.php">
 
 <!-- Open Graph -->
-<meta property="og:title" content="Top 10 BBA Colleges in IPU 2027 | Fees, Cutoff, Seats Compared">
-<meta property="og:description" content="Top 10 BBA colleges in IPU for 2027: VIPS, MAIMS, RDIAS, TIPS, JIMS, GIBS, Tecnia, USMS and MSI. Official fees and closing ranks. Call 9899991342.">
+<meta property="og:title" content="Top 10 BBA Colleges in IPU <?= ADM_YEAR ?> | Fees, Cutoff, Seats Compared">
+<meta property="og:description" content="Top 10 BBA colleges in IPU for <?= ADM_YEAR ?>: VIPS, MAIMS, RDIAS, TIPS, JIMS, GIBS, Tecnia, USMS and MSI. Official fees and closing ranks. Call 9899991342.">
 <meta property="og:url" content="https://ipu.co.in/top-bba-colleges-ipu.php">
 <meta property="og:type" content="article">
 <meta property="og:site_name" content="IPU Admission Guide">
 
 <!-- Twitter Card -->
 <meta name="twitter:card" content="summary_large_image">
-<meta name="twitter:title" content="Top 10 BBA Colleges in IPU 2027 | Fees, Cutoff, Seats Compared">
-<meta name="twitter:description" content="Top 10 BBA colleges in IPU for 2027: VIPS, MAIMS, RDIAS, TIPS, JIMS, GIBS, Tecnia, USMS and MSI. Official fees and closing ranks. Call 9899991342.">
+<meta name="twitter:title" content="Top 10 BBA Colleges in IPU <?= ADM_YEAR ?> | Fees, Cutoff, Seats Compared">
+<meta name="twitter:description" content="Top 10 BBA colleges in IPU for <?= ADM_YEAR ?>: VIPS, MAIMS, RDIAS, TIPS, JIMS, GIBS, Tecnia, USMS and MSI. Official fees and closing ranks. Call 9899991342.">
 
 <!-- Article Schema -->
 <script type="application/ld+json">
 {
   "@context": "https://schema.org",
   "@type": "Article",
-  "headline": "Top 10 BBA Colleges in IPU 2027 | Fees, Cutoff, Seats Compared",
-  "description": "Ranked list of the top 10 BBA colleges under Guru Gobind Singh Indraprastha University (GGSIPU) 2027 including VIPS, MAIMS, RDIAS, Trinity, JIMS, GIBS, Tecnia, USMS, MSI and JIMS Vasant Kunj.",
+  "headline": "Top 10 BBA Colleges in IPU <?= ADM_YEAR ?> | Fees, Cutoff, Seats Compared",
+  "description": "Ranked list of the top 10 BBA colleges under Guru Gobind Singh Indraprastha University (GGSIPU) <?= ADM_YEAR ?> including VIPS, MAIMS, RDIAS, Trinity, JIMS, GIBS, Tecnia, USMS, MSI and JIMS Vasant Kunj.",
   "author": {"@type": "Organization", "name": "IPU Admission Guide"},
   "publisher": {"@type": "Organization", "name": "IPU Admission Guide", "url": "https://ipu.co.in"},
   "datePublished": "2026-04-07",
@@ -36,7 +36,7 @@
 {
   "@context": "https://schema.org",
   "@type": "ItemList",
-  "name": "Top 10 BBA Colleges in IPU 2027",
+  "name": "Top 10 BBA Colleges in IPU <?= ADM_YEAR ?>",
   "itemListOrder": "https://schema.org/ItemListOrderDescending",
   "numberOfItems": 10,
   "itemListElement": [
@@ -66,7 +66,7 @@ include 'include/components/breadcrumb-schema.php';
 
 <!-- Hero -->
 <?php
-$hero_h1 = "Top 10 BBA Colleges in IPU 2027 – Ranking &amp; Fees";
+$hero_h1 = ("Top 10 BBA Colleges in IPU " . ADM_YEAR . " – Ranking &amp; Fees");
 $hero_breadcrumbs = [['Home', '/'], ['Colleges', '/ipu-colleges-list.php'], ['Top BBA Colleges', '']];
 $breadcrumbs = $hero_breadcrumbs;
 include 'include/components/breadcrumb-schema.php';   // hero-banner.php used to emit this; the guard skips it if already emitted
@@ -95,7 +95,7 @@ $pf = [
 <li><strong>Law or MBA on the same campus:</strong> GIBS and VIPS-TC run law courses. GIBS, RDIAS and MSI run an MBA.</li>
 <li><strong>Travel:</strong> four years is long. Visit the campus once by the route you would really take.</li>
 </ul>'],
-    ['process', 'Admission', 'BBA admission process for 2027', '<ol>
+    ['process', 'Admission', ('BBA admission process for ' . ADM_YEAR), '<ol>
 <li>Check that you have 50% in Class 12 with a pass in English.</li>
 <li>Take the GGSIPU CET for BBA. Take CUET UG too, as a second chance for vacant seats.</li>
 <li>Register for GGSIPU counselling when it opens and fill your choices, the college you want most first.</li>

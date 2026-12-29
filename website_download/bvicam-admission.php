@@ -1,14 +1,14 @@
-<?php session_cache_limiter('public'); session_cache_expire(30); session_start(); ob_start(); include_once("include/form-handler.php"); ?>
+<?php require_once __DIR__ . '/include/season.php'; session_cache_limiter('public'); session_cache_expire(30); session_start(); ob_start(); include_once("include/form-handler.php"); ?>
 <?php include_once("include/base-head.php"); ?>
-<title>BVICAM Paschim Vihar Admission 2027 | BJMC, MCA Fees &amp; Seats – IPU</title>
-<meta name="description" content="BVICAM Paschim Vihar admission 2027 under IPU: BA (JMC) 240 seats and MCA 120 seats, with fees, cutoff and admission process. Call 9899991342.">
+<title>BVICAM Paschim Vihar Admission <?= ADM_YEAR ?> | BJMC, MCA Fees &amp; Seats – IPU</title>
+<meta name="description" content="BVICAM Paschim Vihar admission <?= ADM_YEAR ?> under IPU: BA (JMC) 240 seats and MCA 120 seats, with fees, cutoff and admission process. Call 9899991342.">
 <link rel="canonical" href="https://ipu.co.in/bvicam-admission.php">
-<meta property="og:title" content="BVICAM Paschim Vihar Admission 2027 | BJMC, MCA Fees &amp; Seats – IPU">
-<meta property="og:description" content="BVICAM Paschim Vihar admission 2027 under IPU: BA (JMC) 240 seats and MCA 120 seats, with fees, cutoff and admission process. Call 9899991342.">
+<meta property="og:title" content="BVICAM Paschim Vihar Admission <?= ADM_YEAR ?> | BJMC, MCA Fees &amp; Seats – IPU">
+<meta property="og:description" content="BVICAM Paschim Vihar admission <?= ADM_YEAR ?> under IPU: BA (JMC) 240 seats and MCA 120 seats, with fees, cutoff and admission process. Call 9899991342.">
 <meta property="og:url" content="https://ipu.co.in/bvicam-admission.php">
 <meta property="og:type" content="article">
 <meta name="twitter:card" content="summary_large_image">
-<meta name="twitter:title" content="BVICAM Paschim Vihar Admission 2027 | BJMC, MCA Fees &amp; Seats – IPU">
+<meta name="twitter:title" content="BVICAM Paschim Vihar Admission <?= ADM_YEAR ?> | BJMC, MCA Fees &amp; Seats – IPU">
 <?php
 $breadcrumbs = [['Home', '/'], ['Colleges', '/ipu-colleges-list.php'], ['BVICAM Paschim Vihar', '']];
 include 'include/components/breadcrumb-schema.php';
@@ -19,7 +19,7 @@ include 'include/components/breadcrumb-schema.php';
 <?php include_once("include/base-nav.php"); ?>
 
 <?php
-$hero_h1 = "BVICAM Paschim Vihar Admission 2027 – BA(JMC) &amp; MCA at IPU";
+$hero_h1 = ("BVICAM Paschim Vihar Admission " . ADM_YEAR . " – BA(JMC) &amp; MCA at IPU");
 $hero_breadcrumbs = [['Home', '/'], ['Colleges', '/ipu-colleges-list.php'], ['BVICAM', '']];
 $breadcrumbs = $hero_breadcrumbs;
 include 'include/components/breadcrumb-schema.php';   // hero-banner.php used to emit this; the guard skips it if already emitted

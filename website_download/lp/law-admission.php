@@ -1,4 +1,4 @@
-<?php
+<?php require_once __DIR__ . '/../include/season.php';
 // Paid lander (Google Ads, law: BA LLB ads use the plain URL, BBA LLB ads add ?course=bballb). noindex; not linked from organic pages; not in sitemap.xml.
 ob_start();
 if (session_status() === PHP_SESSION_NONE) { session_cache_limiter('nocache'); session_start(); }
@@ -12,10 +12,10 @@ $name = $bba ? 'BBA LLB' : 'BA LLB'; $other_name = $bba ? 'BA LLB' : 'BBA LLB';
 
 $lp = [
     'slug'        => 'law-admission',
-    'title'       => $name . ' Admission in IP University 2027 | Call 9899991342',
-    'description' => 'IPU ' . $name . ' admission 2027 through CLAT: colleges by 2026 closing rank, tuition and seats from official GGSIPU lists. Free first call.',
-    'h1'          => $name . ' Admission in IP University 2027',
-    'h1_accent'   => 'IP University 2027',
+    'title'       => $name . (' Admission in IP University ' . ADM_YEAR . ' | Call 9899991342'),
+    'description' => 'IPU ' . $name . (' admission ' . ADM_YEAR . ' through CLAT: colleges by 2026 closing rank, tuition and seats from official GGSIPU lists. Free first call.'),
+    'h1'          => $name . (' Admission in IP University ' . ADM_YEAR),
+    'h1_accent'   => ('IP University ' . ADM_YEAR),
     'support'     => 'Admission through CLAT. Your December 2026 CLAT score counts for 2027-28.',
     'course'      => $name,
     'stats'       => [['value' => (string) $n, 'label' => 'IPU colleges with ' . $name], ['value' => off_inr($seats), 'label' => $name . ' seats in 2026-27'], ['value' => off_inr(lp_quota_seats($code)), 'label' => 'Management quota seats']],

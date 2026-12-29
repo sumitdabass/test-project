@@ -1,4 +1,4 @@
-<?php
+<?php require_once __DIR__ . '/include/season.php';
 ob_start();
 if (session_status() === PHP_SESSION_NONE) { session_cache_limiter('public'); session_cache_expire(30); session_start(); }
 include_once("include/base-head.php");
@@ -9,14 +9,14 @@ include_once("include/form-handler.php");
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Best B.Tech Colleges under IP University (GGSIPU) 2027 | Admission Guide</title>
-<meta name="description" content="B.Tech colleges under IP University (GGSIPU) for 2027: compare seats, fees and 2026 JEE Main closing ranks, college by college. Call 9899991342.">
-<meta name="keywords" content="B.Tech colleges IP University, GGSIPU B.Tech admission, IPU B.Tech colleges 2027, best engineering colleges Delhi IP University">
+<title>Best B.Tech Colleges under IP University (GGSIPU) <?= ADM_YEAR ?> | Admission Guide</title>
+<meta name="description" content="B.Tech colleges under IP University (GGSIPU) for <?= ADM_YEAR ?>: compare seats, fees and 2026 JEE Main closing ranks, college by college. Call 9899991342.">
+<meta name="keywords" content="B.Tech colleges IP University, GGSIPU B.Tech admission, IPU B.Tech colleges <?= ADM_YEAR ?>, best engineering colleges Delhi IP University">
 <link rel="canonical" href="https://ipu.co.in/b-tech-colleges-under-IP-university.php">
 <meta name="robots" content="index, follow">
 <!-- Open Graph Tags -->
-<meta property="og:title" content="Best B.Tech Colleges under IP University (GGSIPU) 2027 | Admission Guide">
-<meta property="og:description" content="B.Tech colleges under IP University (GGSIPU) for 2027: compare seats, fees and 2026 JEE Main closing ranks, college by college. Call 9899991342.">
+<meta property="og:title" content="Best B.Tech Colleges under IP University (GGSIPU) <?= ADM_YEAR ?> | Admission Guide">
+<meta property="og:description" content="B.Tech colleges under IP University (GGSIPU) for <?= ADM_YEAR ?>: compare seats, fees and 2026 JEE Main closing ranks, college by college. Call 9899991342.">
 <meta property="og:image" content="https://ipu.co.in/assets/images/btech-ipu-colleges.jpg">
 <meta property="og:url" content="https://ipu.co.in/b-tech-colleges-under-IP-university.php">
 <meta property="og:type" content="article">
@@ -37,7 +37,7 @@ include_once("include/form-handler.php");
 {
   "@context": "https://schema.org",
   "@type": "Article",
-  "headline": "Best B.Tech Colleges under IP University (GGSIPU) 2027 | Admission Guide",
+  "headline": "Best B.Tech Colleges under IP University (GGSIPU) <?= ADM_YEAR ?> | Admission Guide",
   "description": "Complete guide to B.Tech colleges under IP University with fees, seats, NAAC grades and cutoffs.",
   "publisher": {"@type":"Organization","name":"IPU Consultancy","url":"https://ipu.co.in/"},
   "mainEntityOfPage": {"@type":"WebPage","@id":"https://ipu.co.in/b-tech-colleges-under-IP-university.php"}
@@ -50,7 +50,7 @@ include_once("include/form-handler.php");
 
 <?php
 $hero_h1 = 'Best B.Tech Colleges under IP University (GGSIPU)';
-$hero_intro = 'Seats, fees and the official 2026 cutoff, for 2027 admission';
+$hero_intro = ('Seats, fees and the official 2026 cutoff, for ' . ADM_YEAR . ' admission');
 $hero_breadcrumbs = [['Home', '/'], ['B.Tech Admission', '/IPU-B-Tech-admission-2026.php'], ['B.Tech Colleges under IP University', '']];
 $hero_call_label = 'Call about B.Tech';
 $hero_show_form = false;

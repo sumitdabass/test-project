@@ -1,4 +1,4 @@
-<?php session_cache_limiter('public'); session_cache_expire(30); session_start(); ob_start(); include_once("include/form-handler.php"); ?>
+<?php require_once __DIR__ . '/include/season.php'; session_cache_limiter('public'); session_cache_expire(30); session_start(); ob_start(); include_once("include/form-handler.php"); ?>
 <?php include_once("include/base-head.php"); ?>
 <title>IPU MBA Cutoff 2025 | CAT & CMAT Score College-wise Analysis</title>
 <meta name="description" content="IPU MBA cutoff 2025: official closing ranks for USMS (CAT) and MAIT (CMAT), plus MBA seats still vacant in 2026, college by college. Call 9899991342.">
@@ -104,7 +104,7 @@ include __DIR__ . '/include/components/page-hero.php';
   </ul>
 
   <!-- ===== How to Use MBA Cutoff Data ===== -->
-  <h2>How to Use MBA Cutoff Data for 2027 Admission</h2>
+  <h2>How to Use MBA Cutoff Data for <?= ADM_YEAR ?> Admission</h2>
   <p>Understanding cutoff patterns helps you make smart choices during IPU MBA counselling:</p>
   <ul>
     <li><strong>Compare like with like:</strong> use the rank GGSIPU gives you for CAT, CMAT or CET, and check it against the table for the same exam.</li>

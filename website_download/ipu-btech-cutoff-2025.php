@@ -1,4 +1,4 @@
-<?php session_cache_limiter('public'); session_cache_expire(30); session_start(); ob_start(); include_once("include/form-handler.php"); ?>
+<?php require_once __DIR__ . '/include/season.php'; session_cache_limiter('public'); session_cache_expire(30); session_start(); ob_start(); include_once("include/form-handler.php"); ?>
 <?php include_once("include/base-head.php"); ?>
 <title>IPU B.Tech Cutoff 2025 | GGSIPU Round 1, 2, 3 JEE Main Rank</title>
 <meta name="description" content="IPU B.Tech cutoff 2025 – Round 1, 2 & 3 JEE Main closing ranks for CSE, IT, ECE at USICT, MAIT, MSIT, BPIT, BVP, GTBIT. General category Delhi quota cutoffs. Call 9899991342.">
@@ -168,8 +168,8 @@ include __DIR__ . '/include/components/page-hero.php';
 
   <div class="ipu-body__rest">
 <?php $cta_card = true; include 'include/components/cta-strip.php'; ?>
-<h2>How to Use Cutoff Data for 2027 Admission</h2>
-  <p>The 2025 lists on this page show how ranks move from round to round. The <a href="/ipu-btech-cutoff-analysis.php">2026 B.Tech cutoff</a> is newer, so use both to plan for 2027:</p>
+<h2>How to Use Cutoff Data for <?= ADM_YEAR ?> Admission</h2>
+  <p>The 2025 lists on this page show how ranks move from round to round. The <a href="/ipu-btech-cutoff-analysis.php">2026 B.Tech cutoff</a> is newer, so use both to plan for <?= ADM_YEAR ?>:</p>
   <ul>
     <li><strong>Identify your range:</strong> Check which colleges had closing ranks near your JEE Main rank. These are your realistic targets.</li>
     <li><strong>Plan choice filling:</strong> List 3–4 aspirational choices (slightly better than your rank), 3–4 realistic choices, and 2–3 safe/backup choices.</li>
@@ -227,7 +227,7 @@ include 'include/components/faq-section.php';
 $related_pages = [
   ['title' => 'MAIT Cutoff – Branch-wise Closing Ranks', 'url' => '/mait-cutoff.php', 'desc' => 'JEE Main closing ranks by branch and round at MAIT'],
   ['title' => 'MSIT Cutoff – Branch-wise Closing Ranks', 'url' => '/msit-cutoff.php', 'desc' => 'JEE Main closing ranks by branch and round at MSIT'],
-  ['title' => 'IPU B.Tech Admission 2027', 'url' => '/IPU-B-Tech-admission-2026.php', 'desc' => 'Complete guide to B.Tech eligibility, JEE Main process & counselling at IPU'],
+  ['title' => ('IPU B.Tech Admission ' . ADM_YEAR), 'url' => '/IPU-B-Tech-admission-2026.php', 'desc' => 'Complete guide to B.Tech eligibility, JEE Main process & counselling at IPU'],
   ['title' => 'IPU Management Quota B.Tech', 'url' => '/btech-management-quota-ipu.php', 'desc' => 'Direct admission to B.Tech without JEE Main cutoff – process & fees'],
   ['title' => 'Best B.Tech Colleges in IPU', 'url' => '/best-btech-colleges-ipu.php', 'desc' => 'Compare top engineering colleges under GGSIPU – placements, fees & ranking'],
   ['title' => 'IPU Cutoff Analysis Hub', 'url' => '/ipu-cutoff-analysis.php', 'desc' => 'Course-wise cutoff analysis for B.Tech, BBA, Law and more'],

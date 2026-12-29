@@ -1,14 +1,14 @@
-<?php session_cache_limiter('public'); session_cache_expire(30); session_start(); ob_start(); include_once("include/form-handler.php"); ?>
+<?php require_once __DIR__ . '/include/season.php'; session_cache_limiter('public'); session_cache_expire(30); session_start(); ob_start(); include_once("include/form-handler.php"); ?>
 <?php include_once("include/base-head.php"); ?>
-<title>DSPSR Rohini Admission 2027 | BBA, BCom (Hons.), BCA Fees &amp; Seats – IPU</title>
-<meta name="description" content="DSPSR Rohini admission 2027 under IPU: BBA 140 seats, BCA 100 and B.Com (Hons) 53, with fees, closing ranks and process. Call 9899991342.">
+<title>DSPSR Rohini Admission <?= ADM_YEAR ?> | BBA, BCom (Hons.), BCA Fees &amp; Seats – IPU</title>
+<meta name="description" content="DSPSR Rohini admission <?= ADM_YEAR ?> under IPU: BBA 140 seats, BCA 100 and B.Com (Hons) 53, with fees, closing ranks and process. Call 9899991342.">
 <link rel="canonical" href="https://ipu.co.in/dspsr-admission.php">
-<meta property="og:title" content="DSPSR Rohini Admission 2027 | BBA, BCom (Hons.), BCA Fees &amp; Seats – IPU">
-<meta property="og:description" content="DSPSR Rohini admission 2027 under IPU: BBA 140 seats, BCA 100 and B.Com (Hons) 53, with fees, closing ranks and process. Call 9899991342.">
+<meta property="og:title" content="DSPSR Rohini Admission <?= ADM_YEAR ?> | BBA, BCom (Hons.), BCA Fees &amp; Seats – IPU">
+<meta property="og:description" content="DSPSR Rohini admission <?= ADM_YEAR ?> under IPU: BBA 140 seats, BCA 100 and B.Com (Hons) 53, with fees, closing ranks and process. Call 9899991342.">
 <meta property="og:url" content="https://ipu.co.in/dspsr-admission.php">
 <meta property="og:type" content="article">
 <meta name="twitter:card" content="summary_large_image">
-<meta name="twitter:title" content="DSPSR Rohini Admission 2027 | BBA, BCom (Hons.), BCA Fees &amp; Seats – IPU">
+<meta name="twitter:title" content="DSPSR Rohini Admission <?= ADM_YEAR ?> | BBA, BCom (Hons.), BCA Fees &amp; Seats – IPU">
 <?php
 $breadcrumbs = [['Home', '/'], ['Colleges', '/ipu-colleges-list.php'], ['DSPSR Rohini', '']];
 include 'include/components/breadcrumb-schema.php';
@@ -19,7 +19,7 @@ include 'include/components/breadcrumb-schema.php';
 <?php include_once("include/base-nav.php"); ?>
 
 <?php
-$hero_h1 = "DSPSR Rohini Admission 2027 – BBA, BCom (Hons.) &amp; BCA at IPU";
+$hero_h1 = ("DSPSR Rohini Admission " . ADM_YEAR . " – BBA, BCom (Hons.) &amp; BCA at IPU");
 $hero_breadcrumbs = [['Home', '/'], ['Colleges', '/ipu-colleges-list.php'], ['DSPSR', '']];
 $breadcrumbs = $hero_breadcrumbs;
 include 'include/components/breadcrumb-schema.php';   // hero-banner.php used to emit this; the guard skips it if already emitted

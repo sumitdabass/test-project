@@ -1,14 +1,14 @@
-<?php session_cache_limiter('public'); session_cache_expire(30); session_start(); ob_start(); include_once("include/form-handler.php"); ?>
+<?php require_once __DIR__ . '/include/season.php'; session_cache_limiter('public'); session_cache_expire(30); session_start(); ob_start(); include_once("include/form-handler.php"); ?>
 <?php include_once("include/base-head.php"); ?>
-<title>JIMS Rohini Admission 2027 | IPU BBA, BCA, PGDM</title>
-<meta name="description" content="JIMS Rohini admission 2027: BBA, BCA, BA Economics and MCA under IPU, plus PGDM. Seats, fees, closing ranks and process. Call 9899991342.">
+<title>JIMS Rohini Admission <?= ADM_YEAR ?> | IPU BBA, BCA, PGDM</title>
+<meta name="description" content="JIMS Rohini admission <?= ADM_YEAR ?>: BBA, BCA, BA Economics and MCA under IPU, plus PGDM. Seats, fees, closing ranks and process. Call 9899991342.">
 <link rel="canonical" href="https://ipu.co.in/jims-admission.php">
-<meta property="og:title" content="JIMS Rohini Admission 2027 | IPU BBA, BCA, PGDM">
-<meta property="og:description" content="JIMS Rohini admission 2027: BBA, BCA, BA Economics and MCA under IPU, plus PGDM. Seats, fees, closing ranks and process. Call 9899991342.">
+<meta property="og:title" content="JIMS Rohini Admission <?= ADM_YEAR ?> | IPU BBA, BCA, PGDM">
+<meta property="og:description" content="JIMS Rohini admission <?= ADM_YEAR ?>: BBA, BCA, BA Economics and MCA under IPU, plus PGDM. Seats, fees, closing ranks and process. Call 9899991342.">
 <meta property="og:url" content="https://ipu.co.in/jims-admission.php">
 <meta property="og:type" content="article">
 <meta name="twitter:card" content="summary_large_image">
-<meta name="twitter:title" content="JIMS Rohini Admission 2027 | IPU BBA, BCA, PGDM">
+<meta name="twitter:title" content="JIMS Rohini Admission <?= ADM_YEAR ?> | IPU BBA, BCA, PGDM">
 <?php
 $breadcrumbs = [['Home', '/'], ['Admissions', '/ipu-admission-guide.php'], ['JIMS Admission', '']];
 include 'include/components/breadcrumb-schema.php';
@@ -19,7 +19,7 @@ include 'include/components/breadcrumb-schema.php';
 <?php include_once("include/base-nav.php"); ?>
 
 <?php
-$hero_h1 = "JIMS Rohini Admission 2027 – BBA, BCA &amp; PGDM";
+$hero_h1 = ("JIMS Rohini Admission " . ADM_YEAR . " – BBA, BCA &amp; PGDM");
 $hero_breadcrumbs = [['Home', '/'], ['Colleges', '/ipu-colleges-list.php'], ['JIMS', '']];
 $breadcrumbs = $hero_breadcrumbs;
 include 'include/components/breadcrumb-schema.php';   // hero-banner.php used to emit this; the guard skips it if already emitted
@@ -64,7 +64,7 @@ $pf = [
     ['question' => 'How do I get admission in JIMS?', 'answer' => 'For BBA, BCA and BA Economics, take the GGSIPU CET and register for GGSIPU counselling. For the PGDM, apply directly to JIMS with a CAT, MAT, XAT or GMAT score.'],
     ['question' => 'Does JIMS have multiple campuses?', 'answer' => 'Yes. JIMS Rohini, JIMS Kalkaji and JIMS Vasant Kunj are listed as separate colleges by GGSIPU, each with its own seats and cutoff. JEMTEC in Greater Noida is also from the JIMS group.'],
     ['question' => 'Is JIMS Rohini a good college under IPU?', 'answer' => 'By 2026 BBA cutoff it closed after VIPS-TC, MSI and MAIMS and ahead of IITM and RDIAS. Compare the fee, the shift and your travel time too.'],
-    ['question' => 'When does JIMS admission 2027 start?', 'answer' => 'GGSIPU has not announced the 2027-28 dates for BBA, BCA and BA Economics. For the PGDM, JIMS sets its own dates.'],
+    ['question' => ('When does JIMS admission ' . ADM_YEAR . ' start?'), 'answer' => 'GGSIPU has not announced the 2027-28 dates for BBA, BCA and BA Economics. For the PGDM, JIMS sets its own dates.'],
   ],
   'end' => ['Need help with JIMS admission?', 'BBA or PGDM, cutoff check, choice filling and management quota', 'Call about JIMS'],
   'related' => [

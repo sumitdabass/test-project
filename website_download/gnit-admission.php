@@ -1,14 +1,14 @@
-<?php
+<?php require_once __DIR__ . '/include/season.php';
 $college_data = [
     'layout' => 'v2',
     'slug' => 'gnit-admission',
     'cutoff_institute' => 'Greater Noida Institute of Technology',
     'name' => 'Greater Noida Institute of Technology',
     'short_name' => 'GNIT',
-    'title' => 'GNIT Greater Noida Admission 2027 | B.Tech CSE, AIML – IPU',
-    'meta_desc' => 'GNIT Greater Noida admission 2027 under IPU: 210 B.Tech seats, fees, JEE Main closing ranks and admission process. Call 9899991342.',
-    'og_title' => 'GNIT Greater Noida Admission 2027 | B.Tech CSE, AIML – IPU',
-    'og_desc' => 'GNIT Greater Noida admission 2027 under IPU: 210 B.Tech seats, fees, JEE Main closing ranks and admission process. Call 9899991342.',
+    'title' => ('GNIT Greater Noida Admission ' . ADM_YEAR . ' | B.Tech CSE, AIML – IPU'),
+    'meta_desc' => ('GNIT Greater Noida admission ' . ADM_YEAR . ' under IPU: 210 B.Tech seats, fees, JEE Main closing ranks and admission process. Call 9899991342.'),
+    'og_title' => ('GNIT Greater Noida Admission ' . ADM_YEAR . ' | B.Tech CSE, AIML – IPU'),
+    'og_desc' => ('GNIT Greater Noida admission ' . ADM_YEAR . ' under IPU: 210 B.Tech seats, fees, JEE Main closing ranks and admission process. Call 9899991342.'),
     'address' => 'Plot No. 6-C, Knowledge Park II, Greater Noida, UP',
     'founded' => '',
     'accreditation' => 'AICTE',
@@ -53,7 +53,7 @@ $college_data = [
         ['question' => 'What is the CSE cutoff at GNIT?', 'answer' => 'In 2026, B.Tech CSE closed at JEE Main rank 4,35,498 in round 1 and 8,14,714 in round 3 for Delhi general students, and at 1,35,258 and 2,10,886 for students from outside Delhi. GGSIPU publishes closing ranks, not percentiles. Call 9899991342 to check your rank.'],
         ['question' => 'Is GNIT located in Greater Noida?', 'answer' => 'Yes, GNIT is in Knowledge Park II, Greater Noida, UP. Despite being outside Delhi, it is fully affiliated to IPU for admission and examinations. Call 9899991342 for details.'],
         ['question' => 'Does GNIT offer hostel facilities?', 'answer' => 'Yes, GNIT provides hostel facilities for outstation students at its Greater Noida campus. Call 9899991342 for hostel and accommodation information.'],
-        ['question' => 'How to get admission in GNIT 2027?', 'answer' => 'Appear for JEE Main or IPU CET B.Tech, register for GGSIPU counselling, and fill GNIT in your preferences. Call 9899991342 for step-by-step guidance.'],
+        ['question' => ('How to get admission in GNIT ' . ADM_YEAR . '?'), 'answer' => 'Appear for JEE Main or IPU CET B.Tech, register for GGSIPU counselling, and fill GNIT in your preferences. Call 9899991342 for step-by-step guidance.'],
     ],
     'related_pages' => [
         ['title' => 'GTB4CEC College Profile', 'url' => '/gtb4cec-admission.php', 'desc' => 'B.Tech CSE, AIML, DS, IT & ECE at GTB4CEC West Delhi'],

@@ -1,14 +1,14 @@
-<?php session_cache_limiter('public'); session_cache_expire(30); session_start(); ob_start(); include_once("include/form-handler.php"); ?>
+<?php require_once __DIR__ . '/include/season.php'; session_cache_limiter('public'); session_cache_expire(30); session_start(); ob_start(); include_once("include/form-handler.php"); ?>
 <?php include_once("include/base-head.php"); ?>
-<title>HMR Institute Admission 2027 | IPU B.Tech Courses</title>
-<meta name="description" content="HMR Institute (HMR ITM) Hamidpur admission 2027 under IPU: 615 B.Tech seats, fees, JEE Main closing ranks and process. Call 9899991342.">
+<title>HMR Institute Admission <?= ADM_YEAR ?> | IPU B.Tech Courses</title>
+<meta name="description" content="HMR Institute (HMR ITM) Hamidpur admission <?= ADM_YEAR ?> under IPU: 615 B.Tech seats, fees, JEE Main closing ranks and process. Call 9899991342.">
 <link rel="canonical" href="https://ipu.co.in/hmr-admission.php">
-<meta property="og:title" content="HMR Institute Admission 2027 | IPU B.Tech Courses">
-<meta property="og:description" content="HMR Institute (HMR ITM) Hamidpur admission 2027 under IPU: 615 B.Tech seats, fees, JEE Main closing ranks and process. Call 9899991342.">
+<meta property="og:title" content="HMR Institute Admission <?= ADM_YEAR ?> | IPU B.Tech Courses">
+<meta property="og:description" content="HMR Institute (HMR ITM) Hamidpur admission <?= ADM_YEAR ?> under IPU: 615 B.Tech seats, fees, JEE Main closing ranks and process. Call 9899991342.">
 <meta property="og:url" content="https://ipu.co.in/hmr-admission.php">
 <meta property="og:type" content="article">
 <meta name="twitter:card" content="summary_large_image">
-<meta name="twitter:title" content="HMR Institute Admission 2027 | IPU B.Tech Courses">
+<meta name="twitter:title" content="HMR Institute Admission <?= ADM_YEAR ?> | IPU B.Tech Courses">
 <?php
 $breadcrumbs = [['Home', '/'], ['Admissions', '/ipu-admission-guide.php'], ['HMR Admission', '']];
 include 'include/components/breadcrumb-schema.php';
@@ -19,7 +19,7 @@ include 'include/components/breadcrumb-schema.php';
 <?php include_once("include/base-nav.php"); ?>
 
 <?php
-$hero_h1 = "HMR Institute Admission 2027 – B.Tech Courses &amp; Placements";
+$hero_h1 = ("HMR Institute Admission " . ADM_YEAR . " – B.Tech Courses &amp; Placements");
 $hero_breadcrumbs = [['Home', '/'], ['Colleges', '/ipu-colleges-list.php'], ['HMR Institute', '']];
 $breadcrumbs = $hero_breadcrumbs;
 include 'include/components/breadcrumb-schema.php';   // hero-banner.php used to emit this; the guard skips it if already emitted

@@ -1,28 +1,28 @@
-<?php session_cache_limiter('public'); session_cache_expire(30); session_start(); ob_start(); include_once("include/form-handler.php"); ?>
+<?php require_once __DIR__ . '/include/season.php'; session_cache_limiter('public'); session_cache_expire(30); session_start(); ob_start(); include_once("include/form-handler.php"); ?>
 <?php include_once("include/base-head.php"); ?>
-<title>Top 10 B.Com (Hons) Colleges in IPU 2027 | Fees, Cutoff, Seats</title>
-<meta name="description" content="Top 10 B.Com (Hons) colleges in IPU for 2027 compared on official seats, fees and 2026 CET closing ranks. Call 9899991342.">
+<title>Top 10 B.Com (Hons) Colleges in IPU <?= ADM_YEAR ?> | Fees, Cutoff, Seats</title>
+<meta name="description" content="Top 10 B.Com (Hons) colleges in IPU for <?= ADM_YEAR ?> compared on official seats, fees and 2026 CET closing ranks. Call 9899991342.">
 <link rel="canonical" href="https://ipu.co.in/top-bcom-colleges-ipu.php">
 
 <!-- Open Graph -->
-<meta property="og:title" content="Top 10 B.Com (Hons) Colleges in IPU 2027 | Fees, Cutoff, Seats">
-<meta property="og:description" content="Top 10 B.Com (Hons) colleges in IPU for 2027 compared on official seats, fees and 2026 CET closing ranks. Call 9899991342.">
+<meta property="og:title" content="Top 10 B.Com (Hons) Colleges in IPU <?= ADM_YEAR ?> | Fees, Cutoff, Seats">
+<meta property="og:description" content="Top 10 B.Com (Hons) colleges in IPU for <?= ADM_YEAR ?> compared on official seats, fees and 2026 CET closing ranks. Call 9899991342.">
 <meta property="og:url" content="https://ipu.co.in/top-bcom-colleges-ipu.php">
 <meta property="og:type" content="article">
 <meta property="og:site_name" content="IPU Admission Guide">
 
 <!-- Twitter Card -->
 <meta name="twitter:card" content="summary_large_image">
-<meta name="twitter:title" content="Top 10 B.Com (Hons) Colleges in IPU 2027 | Fees, Cutoff, Seats">
-<meta name="twitter:description" content="Top 10 B.Com (Hons) colleges in IPU for 2027 compared on official seats, fees and 2026 CET closing ranks. Call 9899991342.">
+<meta name="twitter:title" content="Top 10 B.Com (Hons) Colleges in IPU <?= ADM_YEAR ?> | Fees, Cutoff, Seats">
+<meta name="twitter:description" content="Top 10 B.Com (Hons) colleges in IPU for <?= ADM_YEAR ?> compared on official seats, fees and 2026 CET closing ranks. Call 9899991342.">
 
 <!-- Article Schema -->
 <script type="application/ld+json">
 {
   "@context": "https://schema.org",
   "@type": "Article",
-  "headline": "Top 10 B.Com (Hons) Colleges in IPU 2027 | Fees, Cutoff, Seats",
-  "description": "Ranked list of the top 10 B.Com Hons colleges under GGSIPU 2027 including MAIMS, VIPS, MSI, JIMS Kalkaji, DIAS, Trinity, Tecnia, RDIAS, IITM and MERI.",
+  "headline": "Top 10 B.Com (Hons) Colleges in IPU <?= ADM_YEAR ?> | Fees, Cutoff, Seats",
+  "description": "Ranked list of the top 10 B.Com Hons colleges under GGSIPU <?= ADM_YEAR ?> including MAIMS, VIPS, MSI, JIMS Kalkaji, DIAS, Trinity, Tecnia, RDIAS, IITM and MERI.",
   "author": {"@type": "Organization", "name": "IPU Admission Guide"},
   "publisher": {"@type": "Organization", "name": "IPU Admission Guide", "url": "https://ipu.co.in"},
   "datePublished": "2026-04-07",
@@ -36,7 +36,7 @@
 {
   "@context": "https://schema.org",
   "@type": "ItemList",
-  "name": "Top 10 B.Com (Hons) Colleges in IPU 2027",
+  "name": "Top 10 B.Com (Hons) Colleges in IPU <?= ADM_YEAR ?>",
   "itemListOrder": "https://schema.org/ItemListOrderDescending",
   "numberOfItems": 10,
   "itemListElement": [
@@ -66,7 +66,7 @@ include 'include/components/breadcrumb-schema.php';
 
 <!-- Hero -->
 <?php
-$hero_h1 = "Top 10 B.Com (Hons) Colleges in IPU 2027 – Ranking";
+$hero_h1 = ("Top 10 B.Com (Hons) Colleges in IPU " . ADM_YEAR . " – Ranking");
 $hero_breadcrumbs = [['Home', '/'], ['Colleges', '/ipu-colleges-list.php'], ['Top B.Com Colleges', '']];
 $breadcrumbs = $hero_breadcrumbs;
 include 'include/components/breadcrumb-schema.php';   // hero-banner.php used to emit this; the guard skips it if already emitted
@@ -95,7 +95,7 @@ $pf = [
 <li><strong>University\'s own school:</strong> <a href="/usms-admission.php">USMS</a> is not in this list of affiliated colleges. It has 60 B.Com seats and closed at rank 202.</li>
 <li><strong>CA plans:</strong> ask about class timings, since many colleges run two shifts.</li>
 </ul>'],
-    ['process', 'Admission', 'B.Com admission process for 2027', '<ol>
+    ['process', 'Admission', ('B.Com admission process for ' . ADM_YEAR), '<ol>
 <li>Check that you have 50% in Class 12 with a pass in English.</li>
 <li>Take the GGSIPU CET for B.Com. Take CUET UG too, as a second chance for vacant seats.</li>
 <li>Register for GGSIPU counselling when it opens and fill your choices, the college you want most first.</li>

@@ -1,14 +1,14 @@
-<?php session_cache_limiter('public'); session_cache_expire(30); session_start(); ob_start(); include_once("include/form-handler.php"); ?>
+<?php require_once __DIR__ . '/include/season.php'; session_cache_limiter('public'); session_cache_expire(30); session_start(); ob_start(); include_once("include/form-handler.php"); ?>
 <?php include_once("include/base-head.php"); ?>
-<title>IITM Delhi Admission 2027 | IPU B.Com, BCA, BBA</title>
-<meta name="description" content="IITM Janakpuri, Delhi admission 2027 under IPU: BBA 360 seats, BCA 240, BJMC 180 and B.Com 120. Fees, closing ranks and process. Call 9899991342.">
+<title>IITM Delhi Admission <?= ADM_YEAR ?> | IPU B.Com, BCA, BBA</title>
+<meta name="description" content="IITM Janakpuri, Delhi admission <?= ADM_YEAR ?> under IPU: BBA 360 seats, BCA 240, BJMC 180 and B.Com 120. Fees, closing ranks and process. Call 9899991342.">
 <link rel="canonical" href="https://ipu.co.in/iitm-admission.php">
-<meta property="og:title" content="IITM Delhi Admission 2027 | IPU B.Com, BCA, BBA">
-<meta property="og:description" content="IITM Janakpuri, Delhi admission 2027 under IPU: BBA 360 seats, BCA 240, BJMC 180 and B.Com 120. Fees, closing ranks and process. Call 9899991342.">
+<meta property="og:title" content="IITM Delhi Admission <?= ADM_YEAR ?> | IPU B.Com, BCA, BBA">
+<meta property="og:description" content="IITM Janakpuri, Delhi admission <?= ADM_YEAR ?> under IPU: BBA 360 seats, BCA 240, BJMC 180 and B.Com 120. Fees, closing ranks and process. Call 9899991342.">
 <meta property="og:url" content="https://ipu.co.in/iitm-admission.php">
 <meta property="og:type" content="article">
 <meta name="twitter:card" content="summary_large_image">
-<meta name="twitter:title" content="IITM Delhi Admission 2027 | IPU B.Com, BCA, BBA">
+<meta name="twitter:title" content="IITM Delhi Admission <?= ADM_YEAR ?> | IPU B.Com, BCA, BBA">
 <?php
 $breadcrumbs = [['Home', '/'], ['Admissions', '/ipu-admission-guide.php'], ['IITM Admission', '']];
 include 'include/components/breadcrumb-schema.php';
@@ -19,7 +19,7 @@ include 'include/components/breadcrumb-schema.php';
 <?php include_once("include/base-nav.php"); ?>
 
 <?php
-$hero_h1 = "IITM Delhi Admission 2027 – B.Com, BCA &amp; BBA Courses";
+$hero_h1 = ("IITM Delhi Admission " . ADM_YEAR . " – B.Com, BCA &amp; BBA Courses");
 $hero_breadcrumbs = [['Home', '/'], ['Colleges', '/ipu-colleges-list.php'], ['IITM', '']];
 $breadcrumbs = $hero_breadcrumbs;
 include 'include/components/breadcrumb-schema.php';   // hero-banner.php used to emit this; the guard skips it if already emitted
@@ -66,7 +66,7 @@ $pf = [
     ['question' => 'What is the fee at IITM Janakpuri?', 'answer' => 'In the 2025-26 fee order, yearly tuition is Rs. 1,13,200 for BBA and BJMC, Rs. 1,11,100 for BCA, Rs. 1,07,800 for B.Com, and Rs. 1,85,200 for MBA and MCA. University charges add Rs. 24,500 a year.'],
     ['question' => 'How do I get admission in IITM?', 'answer' => 'Take the GGSIPU CET for your course, register for GGSIPU counselling and add IITM to your choices. Seats are allotted by rank. A few seats are filled through the management quota on a merit list.'],
     ['question' => 'Are there two IITM colleges in Janakpuri?', 'answer' => 'Yes. The Institute of Information Technology and Management is at D-29, and the Institute of Innovation in Technology and Management is at D-27/28. Both are called IITM. They are separate colleges with their own seats and cutoffs.'],
-    ['question' => 'When does IITM admission 2027 start?', 'answer' => 'GGSIPU has not announced the 2027-28 dates or the CET 2027 dates. Last year the brochure came out on 28 January.'],
+    ['question' => ('When does IITM admission ' . ADM_YEAR . ' start?'), 'answer' => 'GGSIPU has not announced the 2027-28 dates or the CET 2027 dates. Last year the brochure came out on 28 January.'],
   ],
   'end' => ['Need help with IITM admission?', 'Course choice, cutoff check, choice filling and management quota', 'Call about IITM'],
   'related' => [

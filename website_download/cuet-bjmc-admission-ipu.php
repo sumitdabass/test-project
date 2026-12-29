@@ -1,4 +1,4 @@
-<?php
+<?php require_once __DIR__ . '/include/season.php';
 ob_start();
 if (session_status() === PHP_SESSION_NONE) { session_cache_limiter('public'); session_cache_expire(30); session_start(); }
 include_once("include/base-head.php");
@@ -38,7 +38,7 @@ include __DIR__ . '/include/components/page-hero.php';
 <p>BA(JMC) / BJMC admission at GGSIPU (Programme Code 126 — BA Journalism &amp; Mass Communication / BA JMC) is granted on the merit of <strong>IPU CET</strong>. Per Important Instruction #37 of the 2026-27 brochure, vacant BJMC seats remaining after IPU CET counselling are filled on the merit of <strong>CUET (UG)</strong>. CUET-qualified candidates also become eligible for the 10% management quota seats at every unaided affiliated BJMC college (Important Instruction #21 + Chapter 12). Eligibility: Class 12 with 50% aggregate (best 4 subjects including English), pass in English. CUET subject papers required: Section IA English (Code 101), Section II Mass Media &amp; Mass Communication (Code 318), Section III General Aptitude Test (Code 501). Top colleges: USMC (USS — no management quota), VIPS-TC, JIMS, MAIMS, Bharati Vidyapeeth. Free admission counselling: 9899991342.</p>
 </section>
 
-<h2>How CUET Works for IPU BJMC: 2027 Admission</h2>
+<h2>How CUET Works for IPU BJMC: <?= ADM_YEAR ?> Admission</h2>
 
 <p>
 Per Section 1.1 ("At a Glance") of the GGSIPU UG Admission Brochure 2026-27, BA(JMC) / BJMC admission at IP University (Programme Code <strong>126</strong> &mdash; BA Journalism &amp; Mass Communication) is structured as a <strong>two-tier merit list</strong>:
@@ -158,8 +158,8 @@ Per Chapter 12 of the brochure, every unaided affiliated BJMC college reserves <
 <h2>Step-by-Step: Get BJMC Admission via CUET</h2>
 
 <ol>
-<li><strong>Register for CUET (UG) 2027</strong> at cuet.nta.nic.in. Choose Section IA English (101), Section II Mass Media &amp; Mass Communication (318), Section III General Aptitude Test (501).</li>
-<li>Appear in CUET (UG) 2027 on the scheduled date.</li>
+<li><strong>Register for CUET (UG) <?= ADM_YEAR ?></strong> at cuet.nta.nic.in. Choose Section IA English (101), Section II Mass Media &amp; Mass Communication (318), Section III General Aptitude Test (501).</li>
+<li>Appear in CUET (UG) <?= ADM_YEAR ?> on the scheduled date.</li>
 <li><strong>Wait for GGSIPU notification</strong> announcing the CUET-based counselling round. This typically opens after IPU CET vacancies are reported.</li>
 <li><strong>Register on ipu.admissions.nic.in</strong> using your CUET roll number, fill college choices in order of preference, lock preferences.</li>
 <li>If allotted, pay the Part Academic Fee, complete online document verification, report to the allotted college.</li>
@@ -188,7 +188,7 @@ We help you check your eligibility, compare the BJMC / BA(JMC) colleges under IP
 $faqs = [
   ['question' => 'Can I get BJMC admission at IPU only with a CUET score?', 'answer' => 'Yes, through two routes. <strong>(1) Vacant-seat round</strong>: per Important Instruction #37, GGSIPU runs IPU CET counselling first; whatever BJMC seats remain unfilled are then offered on CUET merit. <strong>(2) Management Quota</strong>: per Important Instruction #21 + Chapter 12, every unaided affiliated BJMC college (VIPS-TC, JIMS, MAIMS, CPJ etc.) reserves 10% seats as management quota where a valid CUET score is one of the accepted qualifiers. The candidate must still meet the Class 12 50% aggregate eligibility (best 4 including English).'],
   ['question' => 'Which CUET (UG) subject papers should I attempt for IPU BJMC?', 'answer' => 'Per Chapter 2, Programme Code 126 of the 2026-27 brochure, attempt <strong>at least one</strong> of: <strong>Section IA — English (Code 101)</strong>, <strong>Section II — Mass Media &amp; Mass Communication (Code 318)</strong>, <strong>Section III — General Aptitude Test (Code 501)</strong>. The strongest combination is all three. Candidates who did not study Mass Communication in Class 12 can use English + General Aptitude Test.'],
-  ['question' => 'What is the eligibility for BJMC / BA(JMC) admission at IPU 2027?', 'answer' => 'Pass in Class 12 of CBSE or equivalent with a minimum aggregate of <strong>50% marks</strong> (best 4 subjects including English). Must have passed English (core/elective/functional) as a subject. Reserved category candidates get a 5% relaxation per university policy. Marks are not rounded off (Instruction #28). These are the 2026-27 brochure rules; the 2027-28 brochure is not out yet.'],
+  ['question' => ('What is the eligibility for BJMC / BA(JMC) admission at IPU ' . ADM_YEAR . '?'), 'answer' => 'Pass in Class 12 of CBSE or equivalent with a minimum aggregate of <strong>50% marks</strong> (best 4 subjects including English). Must have passed English (core/elective/functional) as a subject. Reserved category candidates get a 5% relaxation per university policy. Marks are not rounded off (Instruction #28). These are the 2026-27 brochure rules; the 2027-28 brochure is not out yet.'],
   ['question' => 'What is the Mass Media subject code in CUET for IPU BJMC?', 'answer' => '<strong>Mass Media &amp; Mass Communication is Code 318</strong> under Section II of CUET (UG). This is the domain-specific subject paper relevant to BA(JMC) / BJMC. Combined with Section IA English (101) and Section III General Aptitude Test (501), this gives the strongest CUET profile for IPU BJMC vacant-seat and management quota counselling.'],
   ['question' => 'Which IPU BJMC colleges are most likely to have CUET vacant seats?', 'answer' => 'Vacant-seat availability changes year to year. USMC (USS) usually fills in IPU CET rounds. Tier-2 affiliated colleges historically have more seats remaining after CET rounds — watch VIPS-TC, JIMS, MAIMS, CPJ College and Bharati Vidyapeeth. Apply to multiple colleges to maximise chances.'],
   ['question' => 'Will GGSIPU notify a separate CUET counselling schedule for BJMC?', 'answer' => 'Yes. Per Section 1.2 of the brochure, CUET-based admissions are carried out after exhausting the IPU CET merit list. GGSIPU will publish a separate notification for CUET vacant-seat counselling. Watch ipu.ac.in and ipu.admissions.nic.in after the IPU CET result.']

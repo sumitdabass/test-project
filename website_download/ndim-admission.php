@@ -1,13 +1,13 @@
-<?php
+<?php require_once __DIR__ . '/include/season.php';
 $college_data = [
     'layout' => 'v2',
     'slug' => 'ndim-admission',
     'name' => 'New Delhi Institute of Management',
     'short_name' => 'NDIM',
-    'title' => 'NDIM Admission 2027 | BBA, BCA Courses, Cutoff & Fees – IPU',
-    'meta_desc' => 'NDIM Delhi admission 2027 under IPU: BBA 300 seats and BCA 60 seats, with fees, closing ranks and admission process. Call 9899991342.',
-    'og_title' => 'NDIM Admission 2027 | BBA, BCA Courses, Cutoff & Fees – IPU',
-    'og_desc' => 'NDIM Delhi admission 2027 under IPU: BBA 300 seats and BCA 60 seats, with fees, closing ranks and admission process. Call 9899991342.',
+    'title' => ('NDIM Admission ' . ADM_YEAR . ' | BBA, BCA Courses, Cutoff & Fees – IPU'),
+    'meta_desc' => ('NDIM Delhi admission ' . ADM_YEAR . ' under IPU: BBA 300 seats and BCA 60 seats, with fees, closing ranks and admission process. Call 9899991342.'),
+    'og_title' => ('NDIM Admission ' . ADM_YEAR . ' | BBA, BCA Courses, Cutoff & Fees – IPU'),
+    'og_desc' => ('NDIM Delhi admission ' . ADM_YEAR . ' under IPU: BBA 300 seats and BCA 60 seats, with fees, closing ranks and admission process. Call 9899991342.'),
     'address' => '60 & 61, Tughlakabad Institutional Area, New Delhi-110062',
     'founded' => '',
     'accreditation' => 'AICTE',
@@ -53,7 +53,7 @@ $college_data = [
         ['question' => 'What is the NDIM BBA cutoff for IPU admission?', 'answer' => 'In 2026, BBA closed at GGSIPU CET rank 7,121 in round 1 and 12,016 in round 3 for Delhi general students, and at 3,121 and 7,312 for students from outside Delhi. GGSIPU publishes closing ranks, not percentiles. Call 9899991342 to check your rank.'],
         ['question' => 'How are placements at NDIM Delhi?', 'answer' => 'We could not verify an average package for the GGSIPU courses at NDIM from a dated college document, so we do not quote one. Ask the placement cell for last year\'s list for your course: students registered, students placed and the median offer. Call 9899991342 for help comparing colleges.'],
         ['question' => 'Where is NDIM located?', 'answer' => 'NDIM is located at 60 & 61, Tughlakabad Institutional Area, New Delhi-110062 in South Delhi. Call 9899991342 for campus visit arrangements.'],
-        ['question' => 'How to get admission in NDIM 2027?', 'answer' => 'Appear for IPU CET or CUET, register for GGSIPU counselling, and fill NDIM in your preferences. Management quota seats may also be available. Call 9899991342 for step-by-step guidance.'],
+        ['question' => ('How to get admission in NDIM ' . ADM_YEAR . '?'), 'answer' => 'Appear for IPU CET or CUET, register for GGSIPU counselling, and fill NDIM in your preferences. Management quota seats may also be available. Call 9899991342 for step-by-step guidance.'],
     ],
     'related_pages' => [
         ['title' => 'MABS College Profile', 'url' => '/mabs-admission.php', 'desc' => 'BBA and management courses at MABS Delhi'],

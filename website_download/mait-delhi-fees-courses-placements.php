@@ -1,12 +1,12 @@
-<?php session_cache_limiter('public'); session_cache_expire(30); session_start(); ob_start(); include_once("include/form-handler.php"); ?>
+<?php require_once __DIR__ . '/include/season.php'; session_cache_limiter('public'); session_cache_expire(30); session_start(); ob_start(); include_once("include/form-handler.php"); ?>
 <?php include_once("include/base-head.php"); ?>
-<title>MAIT Delhi: Full Form, Govt or Private, Fees, Cutoff, Placements 2027</title>
+<title>MAIT Delhi: Full Form, Govt or Private, Fees, Cutoff, Placements <?= ADM_YEAR ?></title>
 <meta name="description" content="MAIT Delhi (Maharaja Agrasen Institute of Technology), Rohini: private, not govt. Full form, B.Tech tuition Rs. 1,53,500 and cutoff. Call 9899991342.">
 <meta name="keywords" content="mait full form, mait delhi private or government, mait btech fees, mait delhi, maharaja agrasen institute of technology, mait ipu, mait rohini, mait campus area, mait nirf ranking, mait address, mait college">
 <link rel="canonical" href="https://ipu.co.in/mait-delhi-fees-courses-placements.php">
 
 <!-- Open Graph -->
-<meta property="og:title" content="MAIT Delhi: Full Form, Govt or Private, Fees, Cutoff, Placements 2027">
+<meta property="og:title" content="MAIT Delhi: Full Form, Govt or Private, Fees, Cutoff, Placements <?= ADM_YEAR ?>">
 <meta property="og:description" content="MAIT Delhi (Maharaja Agrasen Institute of Technology), Rohini: private, not govt. Full form, B.Tech tuition Rs. 1,53,500 and cutoff. Call 9899991342.">
 <meta property="og:url" content="https://ipu.co.in/mait-delhi-fees-courses-placements.php">
 <meta property="og:type" content="article">
@@ -14,7 +14,7 @@
 
 <!-- Twitter Card -->
 <meta name="twitter:card" content="summary_large_image">
-<meta name="twitter:title" content="MAIT Delhi: Full Form, Govt or Private, Fees, Cutoff, Placements 2027">
+<meta name="twitter:title" content="MAIT Delhi: Full Form, Govt or Private, Fees, Cutoff, Placements <?= ADM_YEAR ?>">
 <meta name="twitter:description" content="MAIT Delhi (Maharaja Agrasen Institute of Technology), Rohini: private, not govt. Full form, B.Tech tuition Rs. 1,53,500 and cutoff. Call 9899991342.">
 
 <!-- Article Schema -->
@@ -22,7 +22,7 @@
 {
   "@context": "https://schema.org",
   "@type": "Article",
-  "headline": "MAIT Delhi: Full Form, Govt or Private, Fees, Cutoff, Placements 2027",
+  "headline": "MAIT Delhi: Full Form, Govt or Private, Fees, Cutoff, Placements <?= ADM_YEAR ?>",
   "description": "Complete profile of Maharaja Agrasen Institute of Technology (MAIT) Rohini Delhi – full form, govt/private status, campus area, fees, cutoffs and placements.",
   "author": {"@type": "Organization", "name": "IPU Admission Guide"},
   "publisher": {"@type": "Organization", "name": "IPU Admission Guide", "url": "https://ipu.co.in"},
@@ -42,7 +42,7 @@ include 'include/components/breadcrumb-schema.php';
 
 <!-- Hero -->
 <?php
-$hero_h1 = "MAIT Delhi: Full Form, Govt or Private, Fees &amp; Courses 2027";
+$hero_h1 = ("MAIT Delhi: Full Form, Govt or Private, Fees &amp; Courses " . ADM_YEAR);
 $hero_intro = "Maharaja Agrasen Institute of Technology, Sector-22 Rohini – Complete Guide";
 $hero_breadcrumbs = [['Home', '/'], ['Colleges', '/top-btech-colleges-delhi.php'], ['MAIT Delhi', '']];
 $breadcrumbs = $hero_breadcrumbs;

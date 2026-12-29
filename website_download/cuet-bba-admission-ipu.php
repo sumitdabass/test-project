@@ -1,4 +1,4 @@
-<?php
+<?php require_once __DIR__ . '/include/season.php';
 ob_start();
 if (session_status() === PHP_SESSION_NONE) { session_cache_limiter('public'); session_cache_expire(30); session_start(); }
 include_once("include/base-head.php");
@@ -38,7 +38,7 @@ include __DIR__ . '/include/components/page-hero.php';
 <p>BBA admission at GGSIPU (Programme Code 125 — BBA &amp; Allied Programmes / 5-year BBA-MBA Integrated) is granted on the merit of <strong>IPU CET</strong>. Per Important Instruction #37 of the 2026-27 brochure, vacant BBA seats remaining after the IPU CET counselling are filled on the merit of <strong>CUET (UG)</strong>. CUET-qualified candidates also become eligible for the 10% management quota seats at every unaided affiliated BBA college (Important Instruction #21 + Chapter 12). Eligibility: Class 12 with 50% aggregate (best 4 subjects including English), pass in English. CUET subject papers required: at least one of Business Studies (Code 305) or General Aptitude Test (Code 501); Section IA English (Code 101) recommended. BBA tuition at USMS is Rs. 1,21,000 per year 2026-27; affiliated colleges per the 6th SFRC. Top colleges accepting BBA via CUET include VIPS-TC, MAIMS, JIMS Rohini, BVIMR, FairField, JIMS Vasant Kunj. Free admission counselling: 9899991342.</p>
 </section>
 
-<h2>How CUET Works for IPU BBA: 2027 Admission</h2>
+<h2>How CUET Works for IPU BBA: <?= ADM_YEAR ?> Admission</h2>
 
 <p>
 Per Section 1.1 ("At a Glance") of the GGSIPU UG Admission Brochure 2026-27, BBA admission at IP University (Programme Code <strong>125</strong> &mdash; BBA &amp; Allied Programmes / 5-year BBA-MBA Integrated) is structured as a <strong>two-tier merit list</strong>:
@@ -167,8 +167,8 @@ Per Chapter 12 of the brochure, every unaided affiliated BBA college reserves <s
 <h2>Step-by-Step: Get BBA Admission via CUET</h2>
 
 <ol>
-<li><strong>Register for CUET (UG) 2027</strong> at cuet.nta.nic.in. Choose Section IA English (101), Section II Business Studies (305), Section III General Aptitude Test (501).</li>
-<li>Appear in CUET (UG) 2027 on the scheduled date.</li>
+<li><strong>Register for CUET (UG) <?= ADM_YEAR ?></strong> at cuet.nta.nic.in. Choose Section IA English (101), Section II Business Studies (305), Section III General Aptitude Test (501).</li>
+<li>Appear in CUET (UG) <?= ADM_YEAR ?> on the scheduled date.</li>
 <li><strong>Wait for GGSIPU notification</strong> announcing the CUET-based counselling round. This typically opens after IPU CET vacancies are reported.</li>
 <li><strong>Register on ipu.admissions.nic.in</strong> using your CUET roll number, fill college choices in order of preference, lock preferences.</li>
 <li>If allotted, pay the Part Academic Fee, complete online document verification, report to the allotted college.</li>
@@ -197,7 +197,7 @@ We help you check your eligibility, compare the BBA colleges under IPU, and unde
 $faqs = [
   ['question' => 'Can I get BBA admission at IPU only with a CUET score?', 'answer' => 'Yes, through two routes. <strong>(1) Vacant-seat round</strong>: per Important Instruction #37, GGSIPU runs IPU CET counselling first; whatever BBA seats remain unfilled are then offered on CUET merit. <strong>(2) Management Quota</strong>: per Important Instruction #21 + Chapter 12, every unaided affiliated BBA college (VIPS-TC, MAIMS, JIMS, BCIPS, CPJ etc.) reserves 10% seats as management quota where a valid CUET score is one of the accepted qualifiers. The candidate must still meet the Class 12 50% aggregate eligibility (best 4 including English).'],
   ['question' => 'Which CUET (UG) subject papers should I attempt for IPU BBA?', 'answer' => 'Per Chapter 2, Programme Code 125 of the 2026-27 brochure, attempt <strong>at least one</strong> of: <strong>Section IA — English (Code 101)</strong>, <strong>Section II — Business Studies (Code 305)</strong>, <strong>Section III — General Aptitude Test (Code 501)</strong>. The strongest combination is all three. Candidates without Business Studies in Class 12 can use English + General Aptitude Test.'],
-  ['question' => 'What is the eligibility for BBA admission at IPU 2027?', 'answer' => 'Pass in Class 12 of CBSE or equivalent with a minimum aggregate of <strong>50% marks</strong> (best 4 subjects including English). Must have passed English (core/elective/functional) as a subject. Reserved category candidates get a 5% relaxation per university policy. Marks are not rounded off (Instruction #28). These are the 2026-27 brochure rules; the 2027-28 brochure is not out yet.'],
+  ['question' => ('What is the eligibility for BBA admission at IPU ' . ADM_YEAR . '?'), 'answer' => 'Pass in Class 12 of CBSE or equivalent with a minimum aggregate of <strong>50% marks</strong> (best 4 subjects including English). Must have passed English (core/elective/functional) as a subject. Reserved category candidates get a 5% relaxation per university policy. Marks are not rounded off (Instruction #28). These are the 2026-27 brochure rules; the 2027-28 brochure is not out yet.'],
   ['question' => 'Which IPU BBA colleges are most likely to have CUET vacant seats?', 'answer' => 'Vacant-seat availability changes year to year. Tier-2 colleges historically have more BBA seats remaining after IPU CET rounds — watch for <a href="cpj-admission.php">CPJ College</a>, <a href="dist-admission.php">DIST</a>, <a href="fairfield-admission.php">Fairfield</a>, <a href="ideal-admission.php">Ideal Institute</a>, <a href="dme-admission.php">DME Noida</a>, JIMS Greater Noida and Tier-2 BBA-FIA / BBA-MOM specialisations at <a href="vips-admission.php">VIPS-TC</a>. Top colleges (USMS, MAIMS general BBA) usually fill in IPU CET rounds.'],
   ['question' => 'How is the BBA aggregate calculated for management quota under CUET?', 'answer' => 'Per Chapter 12 of the brochure: <em>"for programmes like BBA, BHMCT, BCA &amp; BA(JMC) for calculating aggregate marks obtained in the qualifying examination, aggregate marks of <strong>best 4 subjects</strong> should be taken which includes English."</em> So for BBA management quota, the merit list is built on best-4 Class 12 marks (including English). The candidate must additionally have a valid IPU CET / JEE Main / CUET score per Instruction #21 — but the rank ordering uses Class 12 marks, not the entrance score.'],
   ['question' => 'Is the BBA fee different for CUET-admitted students?', 'answer' => 'No — the fee is identical regardless of admission route. Per Chapter 14, USMS BBA-MBA Integrated tuition 2026-27 is Rs. 1,21,000 per annum (USS is not open to management quota). Affiliated BBA colleges typically charge Rs. 1,15,000-1,40,000 per year tuition per the 6th SFRC notification dated 14.07.2025, plus university and welfare charges. Management quota seats follow the same regulated fee — capitation fee is illegal under the Delhi Professional Colleges Act, 2007.']

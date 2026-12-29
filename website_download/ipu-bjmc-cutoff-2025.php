@@ -1,28 +1,28 @@
-<?php session_cache_limiter('public'); session_cache_expire(30); session_start(); ob_start(); include_once("include/form-handler.php"); ?>
+<?php require_once __DIR__ . '/include/season.php'; session_cache_limiter('public'); session_cache_expire(30); session_start(); ob_start(); include_once("include/form-handler.php"); ?>
 <?php include_once("include/base-head.php"); ?>
-<title>IPU BJMC Cutoff 2026: CET Ranks for 2027 Admission</title>
-<meta name="description" content="IPU BJMC cutoff 2026: closing CET ranks for VIPS-TC, MAIMS, USMC, JIMS and every other college, to plan 2027 admission. Call 9899991342.">
+<title>IPU BJMC Cutoff 2026: CET Ranks for <?= ADM_YEAR ?> Admission</title>
+<meta name="description" content="IPU BJMC cutoff 2026: closing CET ranks for VIPS-TC, MAIMS, USMC, JIMS and every other college, to plan <?= ADM_YEAR ?> admission. Call 9899991342.">
 <meta name="keywords" content="ipu bjmc cutoff, bjmc cutoff ipu, bjmc colleges in delhi cutoff, ipu bjmc cutoff 2025, ggsipu bjmc closing score">
 <link rel="canonical" href="https://ipu.co.in/ipu-bjmc-cutoff-2025.php">
 
 <!-- Open Graph -->
-<meta property="og:title" content="IPU BJMC Cutoff 2026: CET Ranks for 2027 Admission">
-<meta property="og:description" content="IPU BJMC cutoff 2026: closing CET ranks for VIPS-TC, MAIMS, USMC, JIMS and every other college, to plan 2027 admission. Call 9899991342.">
+<meta property="og:title" content="IPU BJMC Cutoff 2026: CET Ranks for <?= ADM_YEAR ?> Admission">
+<meta property="og:description" content="IPU BJMC cutoff 2026: closing CET ranks for VIPS-TC, MAIMS, USMC, JIMS and every other college, to plan <?= ADM_YEAR ?> admission. Call 9899991342.">
 <meta property="og:url" content="https://ipu.co.in/ipu-bjmc-cutoff-2025.php">
 <meta property="og:type" content="article">
 <meta property="og:site_name" content="IPU Admission Guide">
 
 <!-- Twitter Card -->
 <meta name="twitter:card" content="summary_large_image">
-<meta name="twitter:title" content="IPU BJMC Cutoff 2026: CET Ranks for 2027 Admission">
-<meta name="twitter:description" content="IPU BJMC cutoff 2026: closing CET ranks for VIPS-TC, MAIMS, USMC, JIMS and every other college, to plan 2027 admission. Call 9899991342.">
+<meta name="twitter:title" content="IPU BJMC Cutoff 2026: CET Ranks for <?= ADM_YEAR ?> Admission">
+<meta name="twitter:description" content="IPU BJMC cutoff 2026: closing CET ranks for VIPS-TC, MAIMS, USMC, JIMS and every other college, to plan <?= ADM_YEAR ?> admission. Call 9899991342.">
 
 <!-- Article Schema -->
 <script type="application/ld+json">
 {
   "@context": "https://schema.org",
   "@type": "Article",
-  "headline": "IPU BJMC Cutoff 2026: CET Ranks for 2027 Admission",
+  "headline": "IPU BJMC Cutoff 2026: CET Ranks for <?= ADM_YEAR ?> Admission",
   "description": "College-wise BJMC closing ranks in GGSIPU counselling 2026, based on GGSIPU CET ranks.",
   "author": {"@type": "Organization", "name": "IPU Admission Guide"},
   "publisher": {"@type": "Organization", "name": "IPU Admission Guide", "url": "https://ipu.co.in"},
@@ -50,7 +50,7 @@
 
 <!-- Hero -->
 <?php
-$hero_h1 = "IPU BJMC Cutoff 2026 – CET Ranks for 2027 Admission";
+$hero_h1 = ("IPU BJMC Cutoff 2026 – CET Ranks for " . ADM_YEAR . " Admission");
 $hero_intro = "College-wise GGSIPU CET closing ranks for BJMC colleges under GGSIPU";
 $hero_breadcrumbs = [['Home', '/'], ['Cutoff Analysis', '/ipu-cutoff-analysis.php'], ['BJMC Cutoff 2026', '']];
 $breadcrumbs = $hero_breadcrumbs;
@@ -71,7 +71,7 @@ $pf = [
   'sections' => [
     ['cutoff', 'Cutoff 2026', 'BJMC cutoff 2026 by college', function () { off_cutoff_course('jmc', 'CET rank', null, 25); }],
     ['strip', 'Not sure where your rank fits?', 'Tell us your rank and category, and we will check it against these lists', 'Call about BJMC cutoff'],
-    ['use', 'How to use it', 'How to use these ranks for 2027 admission', '<ol>
+    ['use', 'How to use it', ('How to use these ranks for ' . ADM_YEAR . ' admission'), '<ol>
 <li>Find your GGSIPU CET rank when the 2027 result is out. Use the rank, not the marks or the percentile.</li>
 <li>Pick the right column. Delhi students (Class 12 from a Delhi school) and students from outside Delhi have separate lists.</li>
 <li>Put the colleges you want most at the top, then add some where the round 1 closing rank is later than yours.</li>
@@ -84,7 +84,7 @@ $pf = [
     ['question' => 'What rank is needed for BJMC at VIPS?', 'answer' => 'In 2026, VIPS-TC BJMC (first shift) closed at CET rank 251 in round 1 and 500 in round 3 for Delhi general students. For students from outside Delhi it closed at 92 and 281.'],
     ['question' => 'Is IPU BJMC admission based on CUET or IPU CET?', 'answer' => 'The GGSIPU CET comes first. CUET UG scores are used only for seats left vacant after the CET merit list.'],
     ['question' => 'Does BVP offer BJMC?', 'answer' => 'BVICAM does. It is a separate Bharati Vidyapeeth institute at the same Paschim Vihar address as the BVP engineering college.'],
-    ['question' => 'Where is the 2025 cutoff?', 'answer' => 'GGSIPU keeps the 2025-26 lists on its admission site, ipu.admissions.nic.in. This page shows the newer 2026-27 lists, which are the better guide for 2027.'],
+    ['question' => 'Where is the 2025 cutoff?', 'answer' => ('GGSIPU keeps the 2025-26 lists on its admission site, ipu.admissions.nic.in. This page shows the newer 2026-27 lists, which are the better guide for ' . ADM_YEAR . '.')],
   ],
   'end' => ['Need help reading the BJMC cutoff?', 'Rank check, college choice and choice filling', 'Call about BJMC cutoff'],
   'related' => [

@@ -1,13 +1,13 @@
-<?php
+<?php require_once __DIR__ . '/include/season.php';
 ob_start();
 if (session_status() === PHP_SESSION_NONE) { session_cache_limiter('public'); session_cache_expire(30); session_start(); }
 include_once("include/base-head.php");
 include_once("include/form-handler.php");
 ?>
 
-<title>IPU Choice Filling Strategy 2027 | B.Tech, BBA, Law, MBA, MCA Guide</title>
+<title>IPU Choice Filling Strategy <?= ADM_YEAR ?> | B.Tech, BBA, Law, MBA, MCA Guide</title>
 
-<meta name="description" content="IP University choice filling strategy for 2027 counselling: freeze vs float, branch or college first, for B.Tech, BBA, Law, MBA, MCA. Call 9899991342.">
+<meta name="description" content="IP University choice filling strategy for <?= ADM_YEAR ?> counselling: freeze vs float, branch or college first, for B.Tech, BBA, Law, MBA, MCA. Call 9899991342.">
 
 <meta name="keywords" content="ipu choice filling strategy, ipu counselling strategy, freeze vs float ipu counselling, ggsipu counselling guide">
 
@@ -45,7 +45,7 @@ include __DIR__ . '/include/components/page-hero.php';
 
   <div class="ipu-body__intro">
 <div style="border-left:4px solid #0d1b6e;background:#f5f7ff;padding:14px 16px;border-radius:6px;margin:0 0 22px;">
-<p style="margin:0;line-height:1.7;font-size:0.96rem;"><strong>For 2027 admission:</strong> GGSIPU has not announced the 2027 counselling dates yet. We checked on 27 December 2026. In 2026, Round 1 choice filling closed on 29 June, and the results came on 30 June or 2 July, depending on the course. See the <a href="/ipu-counselling.php">IPU counselling guide</a>, or call <a href="tel:+919899991342"><strong>9899991342</strong></a> for help with your choice list.</p>
+<p style="margin:0;line-height:1.7;font-size:0.96rem;"><strong>For <?= ADM_YEAR ?> admission:</strong> GGSIPU has not announced the 2027 counselling dates yet. We checked on 27 December 2026. In 2026, Round 1 choice filling closed on 29 June, and the results came on 30 June or 2 July, depending on the course. See the <a href="/ipu-counselling.php">IPU counselling guide</a>, or call <a href="tel:+919899991342"><strong>9899991342</strong></a> for help with your choice list.</p>
 </div>
 
 <h2>Why Choice Filling Strategy is Important in IPU Counselling</h2>

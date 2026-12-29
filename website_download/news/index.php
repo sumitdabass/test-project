@@ -1,5 +1,5 @@
-<?php include_once __DIR__ . '/../include/base-head.php'; ?>
-<title>IPU News &amp; Announcements — Latest Updates for 2027-28</title>
+<?php require_once __DIR__ . '/../include/season.php'; include_once __DIR__ . '/../include/base-head.php'; ?>
+<title>IPU News &amp; Announcements — Latest Updates for <?= ADM_YEAR ?>-<?= ADM_YEAR_END ?></title>
 <meta name="description" content="Latest news and announcements from GGSIPU — counselling schedules, CET updates, admission notifications, results.">
 <link rel="canonical" href="https://ipu.co.in/news/">
 <meta name="robots" content="index, follow">

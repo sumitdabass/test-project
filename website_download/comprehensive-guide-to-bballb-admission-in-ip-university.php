@@ -1,4 +1,4 @@
-<?php
+<?php require_once __DIR__ . '/include/season.php';
 ob_start();
 if (session_status() === PHP_SESSION_NONE) { session_cache_limiter('public'); session_cache_expire(30); session_start(); }
 include_once("include/base-head.php");
@@ -12,8 +12,8 @@ include_once("include/form-handler.php");
 ?>
 
 <!--====== Title ======-->
-<title>IPU BBA LLB Admission 2027 – Fees, CLAT Eligibility &amp; Top Colleges</title>
-<meta name="description" content="IPU BBA LLB admission 2027 through CLAT 2027, then CUET: eligibility, seats, fees, 2026 closing ranks, colleges and counselling. Call 9899991342."><meta name="keywords" content="Eligibility criteria for BBALLB admission, Counselling process for BBALLB admission, List of colleges under IP University for BBALLB, Top colleges of IP University for BBALLB, Best colleges in IPU for BBALLB, Top 10 colleges of IP University for BBALLB, Admission in IP University BBALLB, Admission process through CLAT, Difference between BBALLB and BALLB, Future scope for BBALLB and BALLB">	
+<title>IPU BBA LLB Admission <?= ADM_YEAR ?> – Fees, CLAT Eligibility &amp; Top Colleges</title>
+<meta name="description" content="IPU BBA LLB admission <?= ADM_YEAR ?> through CLAT <?= ADM_YEAR ?>, then CUET: eligibility, seats, fees, 2026 closing ranks, colleges and counselling. Call 9899991342."><meta name="keywords" content="Eligibility criteria for BBALLB admission, Counselling process for BBALLB admission, List of colleges under IP University for BBALLB, Top colleges of IP University for BBALLB, Best colleges in IPU for BBALLB, Top 10 colleges of IP University for BBALLB, Admission in IP University BBALLB, Admission process through CLAT, Difference between BBALLB and BALLB, Future scope for BBALLB and BALLB">	
 
 
 <link rel="canonical" href="https://ipu.co.in/comprehensive-guide-to-bballb-admission-in-ip-university.php" />
@@ -89,7 +89,7 @@ $pf = [
   ],
   'faqs' => [
     ['question' => 'Is CLAT required for IPU BBA LLB?', 'answer' => 'CLAT UG is the main test. Seats left vacant after the CLAT list go to CUET UG candidates. The three-year LLB is different: it uses only the GGSIPU CET.'],
-    ['question' => 'Which CLAT is valid for BBA LLB admission 2027?', 'answer' => 'CLAT 2027, held on 6 December 2026, is the test for the 2027-28 session. GGSIPU will give the counselling dates in its new brochure.'],
+    ['question' => ('Which CLAT is valid for BBA LLB admission ' . ADM_YEAR . '?'), 'answer' => 'CLAT 2027, held on 6 December 2026, is the test for the 2027-28 session. GGSIPU will give the counselling dates in its new brochure.'],
     ['question' => 'What CLAT rank is needed for BBA LLB in IPU?', 'answer' => 'In round 3 of 2026, for Delhi general students, USLLS closed at CLAT rank 5,091, VIPS-TC at 22,934, MSI at 36,724 and MAIMS at 39,232.'],
     ['question' => 'What are IPU BBA LLB fees?', 'answer' => 'Affiliated colleges charge Rs. 92,000 to Rs. 1,17,200 a year in tuition under the 2025-26 fee order, plus Rs. 24,500 a year in university charges. USLLS charges Rs. 1,45,200 tuition, or Rs. 1,80,700 in all for the first year (2026-27).'],
     ['question' => 'Which colleges offer BBA LLB in IPU?', 'answer' => 'USLLS, VIPS-TC, MAIMS, GIBS, MSI, DME, CPJ, ADGIPS, Fairfield, JEMTEC and KCC. The list with seats and fees is on this page.'],

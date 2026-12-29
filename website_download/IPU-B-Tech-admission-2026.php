@@ -1,4 +1,4 @@
-<?php
+<?php require_once __DIR__ . '/include/season.php';
 ob_start();
 if (session_status() === PHP_SESSION_NONE) { session_cache_limiter('public'); session_cache_expire(30); session_start(); }
 include_once("include/base-head.php");
@@ -6,9 +6,9 @@ include_once("include/form-handler.php");
 ?>
 
 <!-- SEO META -->
-<title>IPU B.Tech Admission 2027 | JEE Main Cutoff, Fees, Top Colleges List</title>
+<title>IPU B.Tech Admission <?= ADM_YEAR ?> | JEE Main Cutoff, Fees, Top Colleges List</title>
 
-<meta name="description" content="IP University B.Tech admission 2027 via JEE Main: eligibility, tuition Rs. 1,23,600 to 1,53,500, 2026 closing ranks, top colleges. Call 9899991342.">
+<meta name="description" content="IP University B.Tech admission <?= ADM_YEAR ?> via JEE Main: eligibility, tuition Rs. 1,23,600 to 1,53,500, 2026 closing ranks, top colleges. Call 9899991342.">
 
 <meta name="robots" content="index, follow">
 <link rel="canonical" href="https://ipu.co.in/IPU-B-Tech-admission-2026.php" />
@@ -24,7 +24,7 @@ include_once("include/form-handler.php");
 <!-- ================= BANNER ================= -->
 
 <?php
-$hero_h1 = 'IPU B.Tech Admission 2027–28: Complete Guide (Eligibility, JEE Main, CUET &amp; Counselling)';
+$hero_h1 = ('IPU B.Tech Admission ' . ADM_YEAR . '–' . ADM_YEAR_END . ': Complete Guide (Eligibility, JEE Main, CUET &amp; Counselling)');
 $hero_breadcrumbs = [['Home', 'https://ipu.co.in/'], ['IPU Admission Guide', 'ipu-admission-guide.php'], ['B.Tech Admission', '']];
 $hero_show_form = false;
 $hero_show_enquire = true;
@@ -58,13 +58,13 @@ $pf = [
 <li><strong>Report</strong> to the college with your documents after the last online round.</li>
 </ol>
 <p>Each round is explained in <a href="/GGSIPU-counselling-for-B-Tech-admission.php">GGSIPU counselling for B.Tech</a>.</p>'],
-    ['dates', 'Dates', 'Important dates for 2027', function () { off_table(['Step', 'Date'], [
+    ['dates', 'Dates', ('Important dates for ' . ADM_YEAR), function () { off_table(['Step', 'Date'], [
     ['JEE Main 2027 Session 1', '20, 21, 22, 23, 24 and 28 January 2027'],
     ['JEE Main 2027 Session 2', 'April 2027'],
     ['GGSIPU brochure for 2027-28', 'Not out yet. Last year: 28 January'],
     ['Counselling, round 1', 'Not announced. In 2026, round 1 closed on 2 July'],
     ['Counselling, round 3', 'Not announced. In 2026, round 3 closed on 25 July'],
-], 'IPU B.Tech dates 2027'); ?>
+], ('IPU B.Tech dates ' . ADM_YEAR)); ?>
 <p class="ipu-src">Source: NTA public notice of 24 October 2026; GGSIPU cutoff lists for 2026-27.</p>
 <?php }],
     ['fees', 'Fees', 'IPU B.Tech fees', function () { off_table(['B.Tech at', 'Tuition a year', 'With yearly university charges'], [
@@ -91,7 +91,7 @@ $pf = [
 <p>The full steps are in <a href="/btech-management-quota-ipu.php">B.Tech management quota in IPU</a>.</p>'],
   ],
   'faqs' => [
-    ['question' => 'How do I apply for IPU B.Tech admission 2027?', 'answer' => 'Appear for JEE Main 2027, then register for counselling on the GGSIPU admission portal when it opens. The 2027-28 dates are not out yet. In 2026, round 1 closed on 2 July and round 3 on 25 July.'],
+    ['question' => ('How do I apply for IPU B.Tech admission ' . ADM_YEAR . '?'), 'answer' => ('Appear for JEE Main ' . ADM_YEAR . ', then register for counselling on the GGSIPU admission portal when it opens. The 2027-28 dates are not out yet. In 2026, round 1 closed on 2 July and round 3 on 25 July.')],
     ['question' => 'What is the eligibility for IPU B.Tech admission?', 'answer' => 'You need 55% in Physics, Chemistry and Maths in Class 12, with a pass in English, and a JEE Main Paper 1 rank. SC, ST, defence and PwD candidates need 50%.'],
     ['question' => 'What are IPU B.Tech fees?', 'answer' => 'Affiliated colleges charge Rs. 1,23,600 to Rs. 1,53,500 a year in tuition under the 2025-26 fee order, plus Rs. 24,500 a year in university charges. The University Schools charge Rs. 1,69,400 tuition, or Rs. 2,04,900 in all for the first year (2026-27).'],
     ['question' => 'What is the B.Tech cutoff for IPU colleges?', 'answer' => 'For CSE in round 3 of 2026, Delhi general seats closed at JEE Main rank 60,416 at USICT, 97,331 at MAIT, 1,30,100 at MSIT, 1,72,267 at BVCOE and 1,89,382 at BPIT. Outside Delhi seats closed earlier.'],
@@ -147,7 +147,7 @@ $pf = [
 {
 "@context":"https://schema.org",
 "@type":"Article",
-"headline":"IPU B.Tech Admission 2027 | JEE Main Cutoff, Fees, Top Colleges List",
+"headline":"IPU B.Tech Admission <?= ADM_YEAR ?> | JEE Main Cutoff, Fees, Top Colleges List",
 "publisher":{"@type":"Organization","name":"ipu.co.in"},
 "mainEntityOfPage":{"@type":"WebPage","@id":"https://ipu.co.in/IPU-B-Tech-admission-2026.php"}
 }
@@ -161,7 +161,7 @@ $pf = [
 "itemListElement":[
 {"@type":"ListItem","position":1,"name":"Home","item":"https://ipu.co.in/"},
 {"@type":"ListItem","position":2,"name":"IPU Admission Guide","item":"https://ipu.co.in/ipu-admission-guide.php"},
-{"@type":"ListItem","position":3,"name":"B.Tech Admission 2027","item":"https://ipu.co.in/IPU-B-Tech-admission-2026.php"}
+{"@type":"ListItem","position":3,"name":"B.Tech Admission <?= ADM_YEAR ?>","item":"https://ipu.co.in/IPU-B-Tech-admission-2026.php"}
 ]
 }
 </script>

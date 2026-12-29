@@ -1,4 +1,4 @@
-<?php
+<?php require_once __DIR__ . '/include/season.php';
 ob_start();
 if (session_status() === PHP_SESSION_NONE) { session_cache_limiter('public'); session_cache_expire(30); session_start(); }
 include_once("include/base-head.php");
@@ -20,7 +20,7 @@ $faqs = [
     ['question' => 'Does IPU MBA have a group discussion or interview?',
      'answer'   => 'Not in recent cycles. The 2025 and 2026 MBA counselling notices allot seats by merit rank through online choice filling, with no interview step (' . $a($u['notices'], 'GGSIPU notices') . '). Some older articles still mention an interview weightage; it does not appear in the official notices.'],
     ['question' => 'Will CAT 2026 be accepted for IPU MBA 2027-28?',
-     'answer'   => 'Expected, but not yet confirmed. The 2026-27 cycle used CAT 2025, CMAT 2026 and CET 2026, so the 2027-28 cycle is likely to use CAT 2026, CMAT 2027 and CET 2027. This is tentative, based on the 2025 and 2026 cycles, until GGSIPU releases the 2027-28 PG brochure.'],
+     'answer'   => ('Expected, but not yet confirmed. The 2026-27 cycle used CAT 2025, CMAT 2026 and CET 2026, so the 2027-28 cycle is likely to use CAT 2026, CMAT 2027 and CET 2027. This is tentative, based on the 2025 and 2026 cycles, until GGSIPU releases the 2027-28 PG brochure.')],
     ['question' => 'If I have both CAT and CMAT scores, which should I use?',
      'answer'   => 'Use the score that gives you the better rank for the colleges you want, and follow the brochure instructions on how to declare it. In round 3 of 2026-27, MAIT closed at CAT rank 520 and CMAT rank 33,501 for Delhi general category candidates, so both scores worked there. The USMS MBA list shows general category ranks on CAT only (' . off_cut_src('mbacat') . '; ' . off_cut_src('mbacmat') . ').'],
 ];

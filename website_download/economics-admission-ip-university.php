@@ -1,4 +1,4 @@
-<?php
+<?php require_once __DIR__ . '/include/season.php';
 ob_start();
 if (session_status() === PHP_SESSION_NONE) { session_cache_limiter('public'); session_cache_expire(30); session_start(); }
 include_once("include/base-head.php");
@@ -6,9 +6,9 @@ include_once("include/form-handler.php");
 ?>
 
 <!-- SEO META -->
-<title>BA Economics (Hons) in IP University 2027 | MAIMS, VIPS, JIMS Guide</title>
+<title>BA Economics (Hons) in IP University <?= ADM_YEAR ?> | MAIMS, VIPS, JIMS Guide</title>
 
-<meta name="description" content="BA Economics (Hons) in IP University (GGSIPU) for 2027: eligibility, colleges like MAIMS, VIPS and JIMS, and the admission process. Call 9899991342.">
+<meta name="description" content="BA Economics (Hons) in IP University (GGSIPU) for <?= ADM_YEAR ?>: eligibility, colleges like MAIMS, VIPS and JIMS, and the admission process. Call 9899991342.">
 <link rel="canonical" href="https://ipu.co.in/economics-admission-ip-university.php">
 
 <meta name="keywords" content="BA Economics IP University, Eco Hons IPU, Economics Colleges IPU, MAIT Economics, VIPS Economics, JIMS Economics">
@@ -166,7 +166,7 @@ Call <a href="tel:+919899991342">9899991342</a>
 
 <?php
 $related_pages = [
-    ['title' => 'All IPU Colleges List 2027', 'url' => '/ipu-colleges-list.php', 'desc' => 'Complete list of 60+ IPU affiliated colleges in Delhi'],
+    ['title' => ('All IPU Colleges List ' . ADM_YEAR), 'url' => '/ipu-colleges-list.php', 'desc' => 'Complete list of 60+ IPU affiliated colleges in Delhi'],
     ['title' => 'IPU Management Quota Admission', 'url' => '/IP-University-management-quota-admission-eligibility-criteria.php', 'desc' => 'Direct admission to B.Tech, BBA, Law & MBA at IPU colleges'],
     ['title' => 'IPU Helpline – Call 9899991342', 'url' => '/ipu-helpline-contact-number.php', 'desc' => 'Free admission guidance from our expert team. Mon-Sat 9AM-7PM'],
 ];
@@ -175,7 +175,7 @@ include 'include/components/related-pages.php';
 
 <?php
 $related_pages = [
-    ['title' => 'All IPU Colleges List 2027', 'url' => '/ipu-colleges-list.php', 'desc' => 'Complete list of 60+ IPU affiliated colleges in Delhi'],
+    ['title' => ('All IPU Colleges List ' . ADM_YEAR), 'url' => '/ipu-colleges-list.php', 'desc' => 'Complete list of 60+ IPU affiliated colleges in Delhi'],
     ['title' => 'IPU Management Quota Admission', 'url' => '/IP-University-management-quota-admission-eligibility-criteria.php', 'desc' => 'Direct admission to B.Tech, BBA, Law & MBA at IPU colleges'],
     ['title' => 'IPU Helpline – Call 9899991342', 'url' => '/ipu-helpline-contact-number.php', 'desc' => 'Free admission guidance from our expert team. Mon-Sat 9AM-7PM'],
 ];

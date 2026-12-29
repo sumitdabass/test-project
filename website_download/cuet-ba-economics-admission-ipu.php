@@ -1,4 +1,4 @@
-<?php
+<?php require_once __DIR__ . '/include/season.php';
 ob_start();
 if (session_status() === PHP_SESSION_NONE) { session_cache_limiter('public'); session_cache_expire(30); session_start(); }
 include_once("include/base-head.php");
@@ -38,7 +38,7 @@ include __DIR__ . '/include/components/page-hero.php';
 <p>BA Economics (Hons) admission at GGSIPU (Programme Code 197) is granted on the merit of <strong>IPU CET</strong>. Per Important Instruction #37 of the 2026-27 brochure, vacant BA Economics seats remaining after IPU CET counselling are filled on the merit of <strong>CUET (UG)</strong>. CUET-qualified candidates also become eligible for the 10% management quota seats at every unaided affiliated BA Economics college (Important Instruction #21 + Chapter 12). Eligibility: Class 12 with 50% aggregate (best 4 subjects including English), pass in English. CUET subject papers required: Section IA English (Code 101), Section II Economics / Business Economics (Code 309) or Mathematics / Applied Mathematics (Code 319). Free admission counselling: 9899991342.</p>
 </section>
 
-<h2>How CUET Works for IPU BA Economics: 2027 Admission</h2>
+<h2>How CUET Works for IPU BA Economics: <?= ADM_YEAR ?> Admission</h2>
 
 <p>
 Per Section 1.1 ("At a Glance") of the GGSIPU UG Admission Brochure 2026-27, BA Economics (Hons) admission at IP University (Programme Code <strong>197</strong>) is structured as a <strong>two-tier merit list</strong>:
@@ -152,8 +152,8 @@ Per Chapter 12 of the brochure, every unaided affiliated college reserves <stron
 <h2>Step-by-Step: Get BA Economics Admission via CUET</h2>
 
 <ol>
-<li><strong>Register for CUET (UG) 2027</strong> at cuet.nta.nic.in. Choose Section IA English (101), Section II Economics / Business Economics (309) and/or Mathematics / Applied Mathematics (319).</li>
-<li>Appear in CUET (UG) 2027 on the scheduled date.</li>
+<li><strong>Register for CUET (UG) <?= ADM_YEAR ?></strong> at cuet.nta.nic.in. Choose Section IA English (101), Section II Economics / Business Economics (309) and/or Mathematics / Applied Mathematics (319).</li>
+<li>Appear in CUET (UG) <?= ADM_YEAR ?> on the scheduled date.</li>
 <li><strong>Wait for GGSIPU notification</strong> announcing the CUET-based counselling round. This typically opens after IPU CET vacancies are reported.</li>
 <li><strong>Register on ipu.admissions.nic.in</strong> using your CUET roll number, fill college choices in order of preference, lock preferences.</li>
 <li>If allotted, pay the Part Academic Fee, complete online document verification, report to the allotted college.</li>
@@ -182,7 +182,7 @@ We help you check your eligibility, compare the colleges that offer BA Economics
 $faqs = [
   ['question' => 'Can I get BA Economics admission at IPU only with a CUET score?', 'answer' => 'Yes, through two routes. <strong>(1) Vacant-seat round</strong>: per Important Instruction #37, GGSIPU runs IPU CET counselling first; whatever BA Economics seats remain unfilled are then offered on CUET merit. <strong>(2) Management Quota</strong>: per Important Instruction #21 + Chapter 12, every unaided affiliated college reserves 10% seats as management quota where a valid CUET score is one of the accepted qualifiers. The candidate must still meet the Class 12 50% aggregate eligibility (best 4 including English).'],
   ['question' => 'Which CUET (UG) subject papers should I attempt for IPU BA Economics?', 'answer' => 'Per Chapter 2, Programme Code 197 of the 2026-27 brochure, attempt: <strong>Section IA — English (Code 101)</strong>, and at least one of <strong>Section II — Economics / Business Economics (Code 309)</strong> or <strong>Section II — Mathematics / Applied Mathematics (Code 319)</strong>. Attempting all three gives the strongest profile. Commerce-stream students should prioritise Economics (309); Science-stream students should prioritise Mathematics (319).'],
-  ['question' => 'What is the eligibility for BA Economics admission at IPU 2027?', 'answer' => 'Pass in Class 12 of CBSE or equivalent with a minimum aggregate of <strong>50% marks</strong> (best 4 subjects including English). Must have passed English (core/elective/functional) as a subject. Reserved category candidates get a 5% relaxation per university policy. Marks are not rounded off (Instruction #28). These are the 2026-27 brochure rules; the 2027-28 brochure is not out yet.'],
+  ['question' => ('What is the eligibility for BA Economics admission at IPU ' . ADM_YEAR . '?'), 'answer' => 'Pass in Class 12 of CBSE or equivalent with a minimum aggregate of <strong>50% marks</strong> (best 4 subjects including English). Must have passed English (core/elective/functional) as a subject. Reserved category candidates get a 5% relaxation per university policy. Marks are not rounded off (Instruction #28). These are the 2026-27 brochure rules; the 2027-28 brochure is not out yet.'],
   ['question' => 'Do I need Mathematics in Class 12 for BA Economics at IPU?', 'answer' => 'No, Mathematics is not a mandatory Class 12 subject for BA Economics eligibility at IPU. The eligibility requires Class 12 pass with 50% aggregate (best 4 including English) — stream is not restricted. However, taking CUET Mathematics paper (Code 319) in addition to Economics (309) can strengthen your CUET profile for IPU BA Economics admission.'],
   ['question' => 'Which colleges offer BA Economics (Hons) at IPU?', 'answer' => 'USSHSS (University School of Humanities &amp; Social Sciences) at Dwarka is IPU\'s own school for BA Economics. A limited number of affiliated colleges also offer BA Economics under Programme Code 197. Check ipu.ac.in for the current year\'s participating college list.'],
   ['question' => 'Will GGSIPU notify a separate CUET counselling schedule for BA Economics?', 'answer' => 'Yes. Per Section 1.2 of the brochure, CUET-based admissions are carried out after exhausting the IPU CET merit list. GGSIPU will publish a separate notification for CUET vacant-seat counselling. Watch ipu.ac.in and ipu.admissions.nic.in after the IPU CET result.']

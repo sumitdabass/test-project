@@ -1,28 +1,28 @@
-<?php session_cache_limiter('public'); session_cache_expire(30); session_start(); ob_start(); include_once("include/form-handler.php"); ?>
+<?php require_once __DIR__ . '/include/season.php'; session_cache_limiter('public'); session_cache_expire(30); session_start(); ob_start(); include_once("include/form-handler.php"); ?>
 <?php include_once("include/base-head.php"); ?>
-<title>M.Ed Admission 2027 IP University (GGSIPU) | Eligibility, CET, Colleges</title>
-<meta name="description" content="IPU M.Ed admission 2027 (Programme Code 120): eligibility, IPU CET entrance, fee structure, colleges and process. Call 9899991342.">
+<title>M.Ed Admission <?= ADM_YEAR ?> IP University (GGSIPU) | Eligibility, CET, Colleges</title>
+<meta name="description" content="IPU M.Ed admission <?= ADM_YEAR ?> (Programme Code 120): eligibility, IPU CET entrance, fee structure, colleges and process. Call 9899991342.">
 <link rel="canonical" href="https://ipu.co.in/med-admission-ipu.php">
 
 <!-- Open Graph -->
-<meta property="og:title" content="M.Ed Admission 2027 IP University (GGSIPU) | Eligibility, CET, Colleges">
-<meta property="og:description" content="IPU M.Ed admission 2027 (Programme Code 120): eligibility, IPU CET entrance, fee structure, colleges and process. Call 9899991342.">
+<meta property="og:title" content="M.Ed Admission <?= ADM_YEAR ?> IP University (GGSIPU) | Eligibility, CET, Colleges">
+<meta property="og:description" content="IPU M.Ed admission <?= ADM_YEAR ?> (Programme Code 120): eligibility, IPU CET entrance, fee structure, colleges and process. Call 9899991342.">
 <meta property="og:url" content="https://ipu.co.in/med-admission-ipu.php">
 <meta property="og:type" content="article">
 <meta property="og:site_name" content="IPU Admission Guide">
 
 <!-- Twitter Card -->
 <meta name="twitter:card" content="summary_large_image">
-<meta name="twitter:title" content="M.Ed Admission 2027 IP University (GGSIPU) | Eligibility, CET, Colleges">
-<meta name="twitter:description" content="IPU M.Ed admission 2027 (Programme Code 120): eligibility, IPU CET entrance, fee structure, colleges and process. Call 9899991342.">
+<meta name="twitter:title" content="M.Ed Admission <?= ADM_YEAR ?> IP University (GGSIPU) | Eligibility, CET, Colleges">
+<meta name="twitter:description" content="IPU M.Ed admission <?= ADM_YEAR ?> (Programme Code 120): eligibility, IPU CET entrance, fee structure, colleges and process. Call 9899991342.">
 
 <!-- Article Schema -->
 <script type="application/ld+json">
 {
   "@context": "https://schema.org",
   "@type": "Article",
-  "headline": "M.Ed Admission 2027 IP University (GGSIPU) | Eligibility, CET, Colleges",
-  "description": "Complete guide to M.Ed admission at GGSIPU 2027 covering Programme Code 120 eligibility, IPU CET entrance, top B.Ed and M.Ed colleges, fee structure and admission process.",
+  "headline": "M.Ed Admission <?= ADM_YEAR ?> IP University (GGSIPU) | Eligibility, CET, Colleges",
+  "description": "Complete guide to M.Ed admission at GGSIPU <?= ADM_YEAR ?> covering Programme Code 120 eligibility, IPU CET entrance, top B.Ed and M.Ed colleges, fee structure and admission process.",
   "author": {"@type": "Organization", "name": "IPU Admission Guide"},
   "publisher": {"@type": "Organization", "name": "IPU Admission Guide", "url": "https://ipu.co.in"},
   "datePublished": "2026-04-07",
@@ -55,7 +55,7 @@ include 'include/components/breadcrumb-schema.php';
 
 <!-- Hero -->
 <?php
-$hero_h1 = "M.Ed Admission IPU 2027 (Programme Code 120)";
+$hero_h1 = ("M.Ed Admission IPU " . ADM_YEAR . " (Programme Code 120)");
 $hero_breadcrumbs = [['Home', '/'], ['Admissions', '/ipu-admission-guide.php'], ['M.Ed Admission', '']];
 $breadcrumbs = $hero_breadcrumbs;
 include 'include/components/breadcrumb-schema.php';   // hero-banner.php used to emit this; the guard skips it if already emitted
@@ -73,13 +73,13 @@ include __DIR__ . '/include/components/page-hero.php';
   <!-- AI Summary -->
   <section id="ai-summary" style="background:#f0f7ff;border-left:4px solid #1a3a9c;padding:20px 24px;border-radius:0 8px 8px 0;margin-bottom:32px">
     <p style="font-weight:700;color:#0d1b6e;margin-bottom:8px">AI Summary</p>
-    <p style="margin:0;color:#4a5568;font-size:15px">M.Ed admission IPU 2027 is offered under Programme Code 120 as a 2-year PG programme at the University School of Education (USE), which has 50 seats. Eligibility requires a B.Ed degree with 50% aggregate (45% SC/ST). Admission is via IPU CET PG 2027 or CUET PG. M.Ed at USE costs Rs 1,32,300 in year 1 (2026-27), of which tuition is Rs 96,800. B.Ed tuition at affiliated colleges is Rs 56,500 to Rs 98,100 a year in the 2025-26 fee order. Call 9899991342 for free counselling.</p>
+    <p style="margin:0;color:#4a5568;font-size:15px">M.Ed admission IPU <?= ADM_YEAR ?> is offered under Programme Code 120 as a 2-year PG programme at the University School of Education (USE), which has 50 seats. Eligibility requires a B.Ed degree with 50% aggregate (45% SC/ST). Admission is via IPU CET PG <?= ADM_YEAR ?> or CUET PG. M.Ed at USE costs Rs 1,32,300 in year 1 (2026-27), of which tuition is Rs 96,800. B.Ed tuition at affiliated colleges is Rs 56,500 to Rs 98,100 a year in the 2025-26 fee order. Call 9899991342 for free counselling.</p>
   </section>
-  <h2>M.Ed Admission IPU 2027 &ndash; Programme Code 120 Complete Guide</h2>
+  <h2>M.Ed Admission IPU <?= ADM_YEAR ?> &ndash; Programme Code 120 Complete Guide</h2>
 
   <p>The Master of Education (M.Ed) at Guru Gobind Singh Indraprastha University is a 2-year postgraduate programme designed for B.Ed graduates aspiring to teach at higher levels, take up leadership roles in schools or pursue education research. Offered through <strong>Programme Code 120</strong> at the University School of Education (USE), it has 50 seats in the 2026-27 brochure. Affiliated colleges offer B.Ed. The one exception is the National Institute for the Empowerment of Persons with Intellectual Disabilities (NIEPID), which has 7 seats in M.Ed Special Education.</p>
 
-  <p>Want a seat in M.Ed at IPU 2027? Call <a href="tel:+919899991342"><strong>9899991342</strong></a> for free expert guidance on eligibility, IPU CET PG preparation and college selection.</p>
+  <p>Want a seat in M.Ed at IPU <?= ADM_YEAR ?>? Call <a href="tel:+919899991342"><strong>9899991342</strong></a> for free expert guidance on eligibility, IPU CET PG preparation and college selection.</p>
 
   
   </div>
@@ -106,10 +106,10 @@ include __DIR__ . '/include/components/page-hero.php';
     <li><strong>Teaching experience:</strong> Preferred but not mandatory.</li>
   </ul>
 
-  <h2>Entrance Test for M.Ed Admission IPU 2027</h2>
+  <h2>Entrance Test for M.Ed Admission IPU <?= ADM_YEAR ?></h2>
   <ul>
-    <li><strong>IPU CET 2027 (PG)</strong> &mdash; the primary entrance for M.Ed admission IPU 2027.</li>
-    <li><strong>CUET PG 2027</strong> &mdash; accepted where applicable.</li>
+    <li><strong>IPU CET <?= ADM_YEAR ?> (PG)</strong> &mdash; the primary entrance for M.Ed admission IPU <?= ADM_YEAR ?>.</li>
+    <li><strong>CUET PG <?= ADM_YEAR ?></strong> &mdash; accepted where applicable.</li>
   </ul>
 
   <h2>Where to study M.Ed and B.Ed under IPU</h2>
@@ -161,9 +161,9 @@ include __DIR__ . '/include/components/page-hero.php';
   <p>Affiliated colleges add Rs 24,500 a year in university charges, and the order raises tuition each year. Ask the college for its fee for your batch.</p>
   <p>Source: <a href="https://www.ipu.ac.in/adm2026/adm2026br/br280126pgprg/ch14.pdf" target="_blank" rel="noopener">GGSIPU PG Brochure 2026-27, Chapter 14</a>; <?php echo off_link(off_data()['sources']['fee']) . '; ' . off_link(off_data()['sources']['feencr']); ?>.</p>
 
-  <h2>Admission Process 2027 &ndash; Step by Step</h2>
+  <h2>Admission Process <?= ADM_YEAR ?> &ndash; Step by Step</h2>
   <ol>
-    <li>Appear in <strong>IPU CET PG 2027</strong> or CUET PG.</li>
+    <li>Appear in <strong>IPU CET PG <?= ADM_YEAR ?></strong> or CUET PG.</li>
     <li>Register on the official IPU portal (<a href="https://www.ipu.ac.in" target="_blank" rel="noopener">ipu.ac.in</a>).</li>
     <li>Counselling registration on the IPU PG admission portal.</li>
     <li>Choice filling &mdash; preference order of M.Ed/B.Ed colleges.</li>
@@ -197,7 +197,7 @@ include __DIR__ . '/include/components/page-hero.php';
 <?php
 $faqs = [
   ['question' => 'What is the eligibility for M.Ed at IPU?', 'answer' => 'You need a B.Ed (or equivalent like B.A. B.Ed., B.Sc. B.Ed., B.El.Ed.) from a recognised university with at least 50% aggregate (45% for SC/ST). For Special Education M.Ed, B.Ed (Special Education) is required. Call 9899991342 for free eligibility check.'],
-  ['question' => 'Which entrance exam is needed for M.Ed admission?', 'answer' => 'M.Ed admission IPU 2027 is primarily through IPU CET PG 2027, with CUET PG also accepted where applicable. Call 9899991342 for entrance preparation guidance.'],
+  ['question' => 'Which entrance exam is needed for M.Ed admission?', 'answer' => ('M.Ed admission IPU ' . ADM_YEAR . ' is primarily through IPU CET PG ' . ADM_YEAR . ', with CUET PG also accepted where applicable. Call 9899991342 for entrance preparation guidance.')],
   ['question' => 'Which colleges offer M.Ed under IPU?', 'answer' => 'M.Ed is offered at the University School of Education (USE), with 50 seats in 2026-27. NIEPID has 7 seats in M.Ed Special Education. B.Ed is offered at 19 affiliated colleges including MSI, Army Institute of Education, Fairfield, Kasturi Ram, Kalka, Lingayas and SCERT. Call 9899991342 for college recommendations.'],
   ['question' => 'What is the difference between M.Ed and B.Ed?', 'answer' => 'B.Ed is the basic 2-year teacher-training degree required to become a school teacher, while M.Ed is the 2-year postgraduate education degree for those who want to specialise further, become teacher educators, school leaders, education researchers or pursue M.Phil/PhD. Call 9899991342 to discuss your career path.'],
   ['question' => 'What is the M.Ed fee at IPU?', 'answer' => 'M.Ed tuition at USE is Rs 96,800 in year 1 (2026-27) and Rs 1,06,480 in year 2. With all charges it comes to Rs 1,32,300 and Rs 1,39,980. B.Ed tuition at affiliated colleges is Rs 56,500 to Rs 98,100 a year in the 2025-26 fee order. Call 9899991342 for the latest fee details.']
@@ -209,9 +209,9 @@ include 'include/components/faq-section.php';
 <?php
 $related_pages = [
   ['title' => 'BCA Admission Guide IPU', 'url' => '/bca-admission-ipu.php', 'desc' => 'BCA admission process, CUET, top colleges and fees at GGSIPU'],
-  ['title' => 'LLM Admission IPU 2027', 'url' => '/llm-admission-ipu.php', 'desc' => 'Master of Laws admission, USLS specialisations and fees at GGSIPU'],
-  ['title' => 'MCA Admission IPU 2027', 'url' => '/mca-admission-ipu.php', 'desc' => 'MCA Programme Code 105 — eligibility, NIMCET and top colleges'],
-  ['title' => 'IPU Admission Guide 2027', 'url' => '/ipu-admission-guide.php', 'desc' => 'Master guide for all IPU UG and PG courses 2027']
+  ['title' => ('LLM Admission IPU ' . ADM_YEAR), 'url' => '/llm-admission-ipu.php', 'desc' => 'Master of Laws admission, USLS specialisations and fees at GGSIPU'],
+  ['title' => ('MCA Admission IPU ' . ADM_YEAR), 'url' => '/mca-admission-ipu.php', 'desc' => 'MCA Programme Code 105 — eligibility, NIMCET and top colleges'],
+  ['title' => ('IPU Admission Guide ' . ADM_YEAR), 'url' => '/ipu-admission-guide.php', 'desc' => ('Master guide for all IPU UG and PG courses ' . ADM_YEAR)]
 ];
 include 'include/components/related-pages.php';
 ?>

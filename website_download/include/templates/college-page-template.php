@@ -1,4 +1,4 @@
-<?php
+<?php require_once __DIR__ . '/../season.php';
 /**
  * College Page Template — Data-driven admission page
  *
@@ -53,7 +53,7 @@ if (empty($cd['pf']) && $layout === 'v2') { require_once __DIR__ . '/college-aut
 // ── Head ─────────────────────────────────────────────────────────────────────
 include_once("include/base-head.php");
 ?>
-<title><?= htmlspecialchars($cd['title'] ?? $name . ' Admission 2027 – IPU') ?></title>
+<title><?= htmlspecialchars($cd['title'] ?? $name . (' Admission ' . ADM_YEAR . ' – IPU')) ?></title>
 <meta name="description" content="<?= htmlspecialchars($cd['meta_desc'] ?? '') ?>">
 <link rel="canonical" href="<?= htmlspecialchars($page_url) ?>">
 
@@ -74,7 +74,7 @@ include_once("include/base-head.php");
 {
   "@context": "https://schema.org",
   "@type": "Article",
-  "headline": "<?= htmlspecialchars($cd['og_title'] ?? $name . ' Admission 2027', ENT_QUOTES) ?>",
+  "headline": "<?= htmlspecialchars($cd['og_title'] ?? $name . (' Admission ' . ADM_YEAR), ENT_QUOTES) ?>",
   "description": "<?= htmlspecialchars($cd['meta_desc'] ?? '', ENT_QUOTES) ?>",
   "author":    {"@type": "Organization", "name": "IPU Admission Guide"},
   "publisher": {"@type": "Organization", "name": "IPU Admission Guide", "url": "https://ipu.co.in"},
@@ -136,7 +136,7 @@ $short_name = $cd['short_name'] ?? $name;
 
 <?php if ($layout !== 'v2'): ?><!-- Hero -->
 <?php
-$hero_title = htmlspecialchars($short_name . ' Admission 2027 – Courses, Cutoff &amp; Placements');
+$hero_title = htmlspecialchars($short_name . (' Admission ' . ADM_YEAR . ' – Courses, Cutoff &amp; Placements'));
 $hero_breadcrumbs = [
     ['Home',       '/'],
     ['Admissions', '/ipu-admission-guide.php'],
@@ -170,7 +170,7 @@ unset($hero_title, $hero_breadcrumbs, $hero_compact);
   ?>
 
   <!-- H1 -->
-  <h1><?= htmlspecialchars($short_name) ?> IPU Admission 2027 – Complete Guide</h1>
+  <h1><?= htmlspecialchars($short_name) ?> IPU Admission <?= ADM_YEAR ?> – Complete Guide</h1>
 
   <!-- About -->
   <?= str_replace('\n', "\n", $cd['about_text'] ?? '') ?>
@@ -200,7 +200,7 @@ unset($hero_title, $hero_breadcrumbs, $hero_compact);
 
   <!-- Admission Process -->
   <?php if (!empty($cd['admission_text'])): ?>
-  <h2><?= htmlspecialchars($short_name) ?> Admission Process 2027</h2>
+  <h2><?= htmlspecialchars($short_name) ?> Admission Process <?= ADM_YEAR ?></h2>
   <?= str_replace('\n', "\n", $cd['admission_text']) ?>
   <?php endif; ?>
 

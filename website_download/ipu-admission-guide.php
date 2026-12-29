@@ -1,13 +1,13 @@
-<?php
+<?php require_once __DIR__ . '/include/season.php';
 ob_start();
 if (session_status() === PHP_SESSION_NONE) { session_cache_limiter('public'); session_cache_expire(30); session_start(); }
 include_once("include/base-head.php");
 include_once("include/form-handler.php");
 ?>
 
-<title>IPU Admission 2027 Process | Eligibility, Dates, Fees &amp; Online Form Guide</title>
+<title>IPU Admission <?= ADM_YEAR ?> Process | Eligibility, Dates, Fees &amp; Online Form Guide</title>
 
-<meta name="description" content="Complete IPU (GGSIPU) admission process for 2027: eligibility, entrance tests, registration, counselling and fees, course by course. Call 9899991342.">
+<meta name="description" content="Complete IPU (GGSIPU) admission process for <?= ADM_YEAR ?>: eligibility, entrance tests, registration, counselling and fees, course by course. Call 9899991342.">
 
 
 <link rel="canonical" href="https://ipu.co.in/ipu-admission-guide.php" />
@@ -41,7 +41,7 @@ include_once("include/form-handler.php");
 
 <!-- HERO -->
 <?php
-$hero_h1 = 'IP University Admission Guide 2027–28';
+$hero_h1 = ('IP University Admission Guide ' . ADM_YEAR . '–' . ADM_YEAR_END);
 $hero_intro = 'Courses • Colleges • Counselling • Management Quota • Expert Guidance';
 $hero_breadcrumbs = [['Home', '/'], ['IP University Admission Guide', '']];
 $hero_show_form = false;
@@ -125,7 +125,7 @@ Guru Gobind Singh Indraprastha University (GGSIPU) is among the top universities
 <?php
 $faqs = [
   ['question' => 'What is the IPU admission process?', 'answer' => 'Take the entrance test for your course, register on the GGSIPU admission site, fill your college choices, and follow the counselling rounds. When you get a seat, pay the seat fee and report to the college with your documents.'],
-  ['question' => 'When does IPU registration for 2027 start?', 'answer' => 'GGSIPU has not announced it yet. We checked on 27 December 2026. Last year the admission brochure came out on 28 January.'],
+  ['question' => ('When does IPU registration for ' . ADM_YEAR . ' start?'), 'answer' => 'GGSIPU has not announced it yet. We checked on 27 December 2026. Last year the admission brochure came out on 28 January.'],
   ['question' => 'Which entrance exams are accepted for IPU admission?', 'answer' => 'B.Tech uses JEE Main. BA LLB and BBA LLB use CLAT. BBA, B.Com, BJMC, BCA, BA English and BA Economics use the GGSIPU CET. For all of these, CUET UG fills the seats left vacant. MBA uses CAT, then CMAT, GGSIPU CET and CUET PG.'],
   ['question' => 'What is the eligibility for IPU admission?', 'answer' => 'B.Tech needs 55% in Physics, Chemistry and Maths. BBA, B.Com, BJMC, BCA, BA and law need 50% in Class 12. MBA needs 50% in graduation. SC, ST, defence and PwD candidates get a 5% relaxation.'],
   ['question' => 'Is counselling mandatory for IP University admission?', 'answer' => 'Yes, for most seats. The exception is the management quota, up to 10% of seats in private colleges, which the college fills on its own merit list.'],
@@ -146,7 +146,7 @@ include 'include/components/cta-strip.php';
 
 <?php
 $related_pages = [
-    ['title' => 'All IPU Colleges List 2027', 'url' => '/ipu-colleges-list.php', 'desc' => 'Complete list of 60+ IPU affiliated colleges in Delhi'],
+    ['title' => ('All IPU Colleges List ' . ADM_YEAR), 'url' => '/ipu-colleges-list.php', 'desc' => 'Complete list of 60+ IPU affiliated colleges in Delhi'],
     ['title' => 'IPU Cutoff Analysis 2026', 'url' => '/ipu-cutoff-analysis.php', 'desc' => 'Course-wise GGSIPU cutoff data for B.Tech, BBA, Law, MBA & more'],
     ['title' => 'IPU Helpline – Call 9899991342', 'url' => '/ipu-helpline-contact-number.php', 'desc' => 'Free admission guidance from our expert team. Mon-Sat 9AM-7PM'],
     ['title' => 'GGSIPU B.Tech Counselling', 'url' => '/GGSIPU-counselling-for-B-Tech-admission.php', 'desc' => 'Step-by-step IPU B.Tech counselling, dates and registration.'],
@@ -156,8 +156,8 @@ $related_pages = [
     ['title' => 'IPU B.Com Admission', 'url' => '/bcom-admission-ipu.php', 'desc' => 'B.Com (Hons) admission and top colleges under IP University.'],
     ['title' => 'IPU Management Quota Admission', 'url' => '/IP-University-management-quota-admission-eligibility-criteria.php', 'desc' => 'Management-quota eligibility and process across IPU courses.'],
     ['title' => 'IPU Fee Structure 2026', 'url' => '/ipu-fees-structure.php', 'desc' => 'Course-wise annual fees for B.Tech, BBA, MBA, Law and BCA under IPU.'],
-    ['title' => 'IPU B.Arch Admission 2027', 'url' => '/barch-admission-ipu.php', 'desc' => 'B.Arch eligibility, NATA requirement, fees and colleges under GGSIPU.'],
-    ['title' => 'IPU M.Ed Admission 2027', 'url' => '/med-admission-ipu.php', 'desc' => 'Master of Education (M.Ed) eligibility, IPU CET and top colleges.'],
+    ['title' => ('IPU B.Arch Admission ' . ADM_YEAR), 'url' => '/barch-admission-ipu.php', 'desc' => 'B.Arch eligibility, NATA requirement, fees and colleges under GGSIPU.'],
+    ['title' => ('IPU M.Ed Admission ' . ADM_YEAR), 'url' => '/med-admission-ipu.php', 'desc' => 'Master of Education (M.Ed) eligibility, IPU CET and top colleges.'],
 ];
 include 'include/components/related-pages.php';
 ?>

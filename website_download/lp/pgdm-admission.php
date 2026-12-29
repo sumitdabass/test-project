@@ -1,4 +1,4 @@
-<?php
+<?php require_once __DIR__ . '/../include/season.php';
 // Paid lander (Google Ads). One page, two ad groups (owner 2026-12-26):
 //   /lp/pgdm-admission.php            PGDM ads: PGDM headline, PGDM list first, leads saved as PGDM
 //   /lp/pgdm-admission.php?course=mba MBA ads:  MBA headline, IPU MBA list first, leads saved as MBA
@@ -46,10 +46,10 @@ $fact_mba = [
 
 $lp = [
     'slug'        => 'pgdm-admission',
-    'title'       => $is_mba ? 'MBA Colleges in Delhi 2027: IPU MBA and PGDM | Call 9899991342' : 'PGDM Admission 2027 in Delhi: College List | Call 9899991342',
+    'title'       => $is_mba ? ('MBA Colleges in Delhi ' . ADM_YEAR . ': IPU MBA and PGDM | Call 9899991342') : ('PGDM Admission ' . ADM_YEAR . ' in Delhi: College List | Call 9899991342'),
     'description' => 'PGDM colleges in Delhi with accepted entrance scores, and IPU MBA colleges by official 2026 round 3 rank. Free first call.',
-    'h1'          => $is_mba ? 'MBA Admission 2027 in Delhi' : 'PGDM Admission 2027 in Delhi',
-    'h1_accent'   => '2027 in Delhi',
+    'h1'          => $is_mba ? ('MBA Admission ' . ADM_YEAR . ' in Delhi') : ('PGDM Admission ' . ADM_YEAR . ' in Delhi'),
+    'h1_accent'   => (ADM_YEAR . ' in Delhi'),
     'stats'       => $is_mba
         ? [['value' => (string) $mba_colleges, 'label' => 'IPU colleges with MBA'], ['value' => off_inr($mba_seats), 'label' => 'IPU MBA seats in 2026-27'], ['value' => (string) count($pgdm_table['rows']), 'label' => 'PGDM colleges compared']]
         : [['value' => (string) count($pgdm_table['rows']), 'label' => 'PGDM colleges compared'], ['value' => (string) count($pgdm_exams), 'label' => 'Entrance exams accepted'], ['value' => 'Sep–Mar', 'label' => 'Usual application months']],

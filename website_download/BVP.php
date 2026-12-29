@@ -1,4 +1,4 @@
-<?php
+<?php require_once __DIR__ . '/include/season.php';
 ob_start();
 if (session_status() === PHP_SESSION_NONE) { session_cache_limiter('public'); session_cache_expire(30); session_start(); }
 include_once("include/base-head.php");
@@ -8,9 +8,9 @@ include_once("include/base-head.php");
 include_once("include/form-handler.php");
 ?>
 
-<title>BVP College Delhi 2027 | B.Tech Admission, Fees &amp; Placements – IPU</title>
+<title>BVP College Delhi <?= ADM_YEAR ?> | B.Tech Admission, Fees &amp; Placements – IPU</title>
 
-<meta name="description" content="BVP (Bharati Vidyapeeth, BVCOE) Paschim Vihar admission 2027: 960 B.Tech seats, fees, JEE Main closing ranks and process under IPU. Call 9899991342.">
+<meta name="description" content="BVP (Bharati Vidyapeeth, BVCOE) Paschim Vihar admission <?= ADM_YEAR ?>: 960 B.Tech seats, fees, JEE Main closing ranks and process under IPU. Call 9899991342.">
 
 <!-- Canonical URL -->
 <link rel="canonical" href="https://ipu.co.in/BVP.php">
@@ -18,8 +18,8 @@ include_once("include/form-handler.php");
 <!-- Open Graph Tags -->
 <meta property="og:type" content="article">
 <meta property="og:url" content="https://ipu.co.in/BVP.php">
-<meta property="og:title" content="BVP College Delhi 2027 | B.Tech Admission, Fees &amp; Placements – IPU">
-<meta property="og:description" content="BVP (Bharati Vidyapeeth, BVCOE) Paschim Vihar admission 2027: 960 B.Tech seats, fees, JEE Main closing ranks and process under IPU. Call 9899991342.">
+<meta property="og:title" content="BVP College Delhi <?= ADM_YEAR ?> | B.Tech Admission, Fees &amp; Placements – IPU">
+<meta property="og:description" content="BVP (Bharati Vidyapeeth, BVCOE) Paschim Vihar admission <?= ADM_YEAR ?>: 960 B.Tech seats, fees, JEE Main closing ranks and process under IPU. Call 9899991342.">
 <meta property="og:image" content="https://ipu.co.in/assets/images/IP-University-b-tech-admission.jpg">
 
 <?php
@@ -82,7 +82,7 @@ $pf = [
     ['question' => 'Is management quota available at BVP?', 'answer' => 'Yes. BVCOE has 96 management-quota seats in 2026-27, which is 10% of each branch. They are filled on a merit list, and the college puts out a notice with the dates.'],
     ['question' => 'What is the placement record at BVP?', 'answer' => 'We could not verify an average package from a dated college document. Ask the college for last year\'s branch-wise figures: students registered, students placed and the median offer.'],
     ['question' => 'Does BVP offer BJMC or MCA?', 'answer' => 'Not at the engineering college. BA (JMC) and MCA are run by BVICAM, a separate Bharati Vidyapeeth institute at the same Paschim Vihar address.'],
-    ['question' => 'When does BVP admission 2027 start?', 'answer' => 'GGSIPU has not announced the 2027-28 dates. JEE Main 2027 Session 1 is from 20 to 28 January 2027, and Session 2 is in April. Counselling opens after that.'],
+    ['question' => ('When does BVP admission ' . ADM_YEAR . ' start?'), 'answer' => 'GGSIPU has not announced the 2027-28 dates. JEE Main 2027 Session 1 is from 20 to 28 January 2027, and Session 2 is in April. Counselling opens after that.'],
   ],
   'end' => ['Need help with BVP admission?', 'Branch choice, cutoff check, choice filling and management quota', 'Call about BVP'],
   'related' => [

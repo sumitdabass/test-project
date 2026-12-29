@@ -1,14 +1,14 @@
-<?php session_cache_limiter('public'); session_cache_expire(30); session_start(); ob_start(); include_once("include/form-handler.php"); ?>
+<?php require_once __DIR__ . '/include/season.php'; session_cache_limiter('public'); session_cache_expire(30); session_start(); ob_start(); include_once("include/form-handler.php"); ?>
 <?php include_once("include/base-head.php"); ?>
-<title>MABS Admission 2027 | Maharaja Agrasen PGDM, Rohini</title>
-<meta name="description" content="MABS Rohini (Maharaja Agrasen Business School) admission 2027: AICTE-approved PGDM. Eligibility, process and free guidance. Call 9899991342.">
+<title>MABS Admission <?= ADM_YEAR ?> | Maharaja Agrasen PGDM, Rohini</title>
+<meta name="description" content="MABS Rohini (Maharaja Agrasen Business School) admission <?= ADM_YEAR ?>: AICTE-approved PGDM. Eligibility, process and free guidance. Call 9899991342.">
 <link rel="canonical" href="https://ipu.co.in/mabs-admission.php">
-<meta property="og:title" content="MABS Admission 2027 | Maharaja Agrasen PGDM, Rohini">
-<meta property="og:description" content="MABS Rohini (Maharaja Agrasen Business School) admission 2027: AICTE-approved PGDM. Eligibility, process and free guidance. Call 9899991342.">
+<meta property="og:title" content="MABS Admission <?= ADM_YEAR ?> | Maharaja Agrasen PGDM, Rohini">
+<meta property="og:description" content="MABS Rohini (Maharaja Agrasen Business School) admission <?= ADM_YEAR ?>: AICTE-approved PGDM. Eligibility, process and free guidance. Call 9899991342.">
 <meta property="og:url" content="https://ipu.co.in/mabs-admission.php">
 <meta property="og:type" content="article">
 <meta name="twitter:card" content="summary_large_image">
-<meta name="twitter:title" content="MABS Admission 2027 | Maharaja Agrasen PGDM, Rohini">
+<meta name="twitter:title" content="MABS Admission <?= ADM_YEAR ?> | Maharaja Agrasen PGDM, Rohini">
 <?php
 $breadcrumbs = [['Home', '/'], ['Admissions', '/ipu-admission-guide.php'], ['MABS Admission', '']];
 include 'include/components/breadcrumb-schema.php';
@@ -18,7 +18,7 @@ include 'include/components/breadcrumb-schema.php';
 <?php include_once("include/base-nav.php"); ?>
 
 <?php
-$hero_h1 = "MABS Admission 2027 – Maharaja Agrasen Business School PGDM";
+$hero_h1 = ("MABS Admission " . ADM_YEAR . " – Maharaja Agrasen Business School PGDM");
 $hero_breadcrumbs = [['Home', '/'], ['Colleges', '/ipu-colleges-list.php'], ['MABS', '']];
 $breadcrumbs = $hero_breadcrumbs;
 include 'include/components/breadcrumb-schema.php';   // hero-banner.php used to emit this; the guard skips it if already emitted
@@ -83,7 +83,7 @@ include __DIR__ . '/include/components/page-hero.php';
 
 <hr>
 
-<h2>MABS Admission Process 2027</h2>
+<h2>MABS Admission Process <?= ADM_YEAR ?></h2>
 
 <p>Admission to the PGDM programme at MABS is conducted through the institute's own admission process, which is independent of the IPU counselling system. Candidates must have valid scores in any of the accepted national-level entrance exams: CAT, MAT, XAT, CMAT, or ATMA.</p>
 
@@ -130,7 +130,7 @@ include __DIR__ . '/include/components/page-hero.php';
 $faqs = [
   ['question' => 'Is MABS PGDM equivalent to MBA?', 'answer' => 'Yes, the PGDM programme at MABS is AICTE-approved and recognised by AIU as equivalent to an MBA. It is valid for employment and higher education purposes.'],
   ['question' => 'Is MABS part of the Maharaja Agrasen group?', 'answer' => 'Yes, MABS is run by the Maharaja Agrasen Education Society, the same trust that manages MAIT (engineering) and MAIMS (management studies) in Rohini.'],
-  ['question' => 'How to apply for MABS admission 2027?', 'answer' => 'Apply directly to MABS with valid CAT/MAT/XAT/CMAT scores. The process includes WAT, GD, and PI rounds. Call 9899991342 for complete admission guidance.'],
+  ['question' => ('How to apply for MABS admission ' . ADM_YEAR . '?'), 'answer' => 'Apply directly to MABS with valid CAT/MAT/XAT/CMAT scores. The process includes WAT, GD, and PI rounds. Call 9899991342 for complete admission guidance.'],
   ['question' => 'What are the placements like at MABS?', 'answer' => 'MABS has a dedicated placement cell with recruiters from banking, IT, consulting, and FMCG sectors. Graduates are placed in marketing, finance, HR, and business development roles.'],
   ['question' => 'Where is MABS located?', 'answer' => 'MABS is located in PSP Area, Rohini, New Delhi, close to the other Maharaja Agrasen group institutions in the Rohini area.'],
 ];

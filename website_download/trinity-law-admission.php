@@ -1,20 +1,20 @@
-<?php session_cache_limiter('public'); session_cache_expire(30); session_start(); ob_start(); include_once("include/form-handler.php"); ?>
+<?php require_once __DIR__ . '/include/season.php'; session_cache_limiter('public'); session_cache_expire(30); session_start(); ob_start(); include_once("include/form-handler.php"); ?>
 <?php include_once("include/base-head.php"); ?>
-<title>Trinity Law College Admission 2027 | IPU BA LLB</title>
-<meta name="description" content="Trinity Institute (TIPS) Dwarka law admission 2027: BA LLB under IPU at the Sector-9 Dwarka college, through CLAT. Call 9899991342.">
+<title>Trinity Law College Admission <?= ADM_YEAR ?> | IPU BA LLB</title>
+<meta name="description" content="Trinity Institute (TIPS) Dwarka law admission <?= ADM_YEAR ?>: BA LLB under IPU at the Sector-9 Dwarka college, through CLAT. Call 9899991342.">
 <link rel="canonical" href="https://ipu.co.in/trinity-law-admission.php">
-<meta property="og:title" content="Trinity Law College Admission 2027 | IPU BA LLB">
-<meta property="og:description" content="Trinity Institute (TIPS) Dwarka law admission 2027: BA LLB under IPU at the Sector-9 Dwarka college, through CLAT. Call 9899991342.">
+<meta property="og:title" content="Trinity Law College Admission <?= ADM_YEAR ?> | IPU BA LLB">
+<meta property="og:description" content="Trinity Institute (TIPS) Dwarka law admission <?= ADM_YEAR ?>: BA LLB under IPU at the Sector-9 Dwarka college, through CLAT. Call 9899991342.">
 <meta property="og:url" content="https://ipu.co.in/trinity-law-admission.php">
 <meta property="og:type" content="article">
 <meta name="twitter:card" content="summary_large_image">
-<meta name="twitter:title" content="Trinity Law College Admission 2027 | IPU BA LLB">
+<meta name="twitter:title" content="Trinity Law College Admission <?= ADM_YEAR ?> | IPU BA LLB">
 </head>
 <body>
 <?php include_once("include/base-nav.php"); ?>
 
 <?php
-$hero_h1 = "Trinity Institute Law Admission 2027 – BA LLB";
+$hero_h1 = ("Trinity Institute Law Admission " . ADM_YEAR . " – BA LLB");
 $hero_breadcrumbs = [['Home', '/'], ['Colleges', '/ipu-colleges-list.php'], ['Trinity Law', '']];
 $breadcrumbs = $hero_breadcrumbs;
 include 'include/components/breadcrumb-schema.php';   // hero-banner.php used to emit this; the guard skips it if already emitted
@@ -75,7 +75,7 @@ include __DIR__ . '/include/components/page-hero.php';
 
 <hr>
 
-<h2>Trinity Law Admission Process 2027</h2>
+<h2>Trinity Law Admission Process <?= ADM_YEAR ?></h2>
 
 <p>Admission to the BA LLB and BBA LLB programmes at Trinity Institute is conducted through the centralised GGSIPU counselling process. Candidates must appear for CLAT UG and register on the GGSIPU counselling portal. Seats left vacant after CLAT are filled on CUET scores. Seat allotment is based on entrance exam rank, category, and the preference order submitted during counselling.</p>
 
@@ -122,7 +122,7 @@ include __DIR__ . '/include/components/page-hero.php';
 $faqs = [
   ['question' => 'Is Trinity Institute good for law under IPU?', 'answer' => 'Yes, Trinity Institute is a recognised IPU-affiliated law college in Dwarka with BCI approval, experienced faculty, moot court facilities, and a structured approach to legal education.'],
   ['question' => 'What law courses does Trinity offer?', 'answer' => 'Trinity offers two integrated law programmes under IPU: BA LLB (5 years) and BBA LLB (5 years), both approved by the Bar Council of India.'],
-  ['question' => 'How to get admission in Trinity law college 2027?', 'answer' => 'Appear for CLAT UG (CUET is used for seats left vacant), then register for GGSIPU counselling and fill Trinity in your preference list. Call 9899991342 for step-by-step admission guidance.'],
+  ['question' => ('How to get admission in Trinity law college ' . ADM_YEAR . '?'), 'answer' => 'Appear for CLAT UG (CUET is used for seats left vacant), then register for GGSIPU counselling and fill Trinity in your preference list. Call 9899991342 for step-by-step admission guidance.'],
   ['question' => 'Can I practise law after BA LLB from Trinity?', 'answer' => 'Yes. After completing the BA LLB or BBA LLB programme, you can enrol with the Bar Council of India and practise as an advocate in any court in India.'],
   ['question' => 'Where is Trinity Institute located?', 'answer' => 'Trinity Institute is located in Sector-9, Dwarka, New Delhi-110075, near the Dwarka Sector 9 Metro Station on the Blue Line.'],
 ];
@@ -132,7 +132,7 @@ include 'include/components/faq-section.php';
 <?php
 $related_pages = [
     ['title' => 'IPU BA LLB Cutoff', 'url' => '/ipu-ba-llb-cutoff.php', 'desc' => 'Closing CLAT ranks for BA LLB and BBA LLB, college by college'],
-  ['title' => 'IPU Law Admission 2027', 'url' => '/IPU-Law-Admission.php', 'desc' => 'Complete guide to BA LLB and BBA LLB admission at GGSIPU'],
+  ['title' => ('IPU Law Admission ' . ADM_YEAR), 'url' => '/IPU-Law-Admission.php', 'desc' => 'Complete guide to BA LLB and BBA LLB admission at GGSIPU'],
   ['title' => 'BA LLB Management Quota', 'url' => '/ballb-management-quota-ipu.php', 'desc' => 'Management quota options for law admission in IPU'],
   ['title' => 'MAIMS College Profile', 'url' => '/maims-admission.php', 'desc' => 'BA LLB and other courses at MAIMS Rohini'],
 ];

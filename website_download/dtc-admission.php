@@ -1,14 +1,14 @@
-<?php
+<?php require_once __DIR__ . '/include/season.php';
 $college_data = [
     'layout' => 'v2',
     'slug' => 'dtc-admission',
     'cutoff_institute' => 'Delhi Technical Campus',
     'name' => 'Delhi Technical Campus',
     'short_name' => 'DTC',
-    'title' => 'DTC Greater Noida Admission 2027 | B.Tech CSE, AIML, Cutoff – IPU',
-    'meta_desc' => 'DTC (Delhi Technical Campus) Greater Noida admission 2027 under IPU: 600 B.Tech seats, fees, JEE Main closing ranks and process. Call 9899991342.',
-    'og_title' => 'DTC Greater Noida Admission 2027 | B.Tech CSE, AIML, Cutoff – IPU',
-    'og_desc' => 'DTC (Delhi Technical Campus) Greater Noida admission 2027 under IPU: 600 B.Tech seats, fees, JEE Main closing ranks and process. Call 9899991342.',
+    'title' => ('DTC Greater Noida Admission ' . ADM_YEAR . ' | B.Tech CSE, AIML, Cutoff – IPU'),
+    'meta_desc' => ('DTC (Delhi Technical Campus) Greater Noida admission ' . ADM_YEAR . ' under IPU: 600 B.Tech seats, fees, JEE Main closing ranks and process. Call 9899991342.'),
+    'og_title' => ('DTC Greater Noida Admission ' . ADM_YEAR . ' | B.Tech CSE, AIML, Cutoff – IPU'),
+    'og_desc' => ('DTC (Delhi Technical Campus) Greater Noida admission ' . ADM_YEAR . ' under IPU: 600 B.Tech seats, fees, JEE Main closing ranks and process. Call 9899991342.'),
     'address' => '28/1, Knowledge Park-III, Greater Noida, Uttar Pradesh',
     'founded' => '',
     'accreditation' => 'AICTE Approved',
@@ -68,8 +68,8 @@ $college_data = [
         ['question' => 'Is DTC better than JEMTEC for B.Tech under IPU?', 'answer' => 'Both DTC and JEMTEC are located in Greater Noida with similar cutoff ranges. DTC has a larger CSE intake (480 seats) while JEMTEC offers multi-discipline options. Call 9899991342 for a personalised comparison.'],
     ],
     'related_pages' => [
-        ['title' => 'JEMTEC Admission 2027', 'url' => '/jemtec-admission.php', 'desc' => 'Explore JIMS Engineering Management Technical Campus in Greater Noida'],
-        ['title' => 'IPU B.Tech Admission 2027', 'url' => '/IPU-B-Tech-admission-2026.php', 'desc' => 'Complete guide to B.Tech admission process at IP University'],
+        ['title' => ('JEMTEC Admission ' . ADM_YEAR), 'url' => '/jemtec-admission.php', 'desc' => 'Explore JIMS Engineering Management Technical Campus in Greater Noida'],
+        ['title' => ('IPU B.Tech Admission ' . ADM_YEAR), 'url' => '/IPU-B-Tech-admission-2026.php', 'desc' => 'Complete guide to B.Tech admission process at IP University'],
         ['title' => 'Top B.Tech Colleges in IPU', 'url' => '/best-btech-colleges-ipu.php', 'desc' => 'Compare the best engineering colleges under GGSIPU'],
     ],
 ];

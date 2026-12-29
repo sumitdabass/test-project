@@ -1,16 +1,16 @@
-<?php session_cache_limiter('public'); session_cache_expire(30); session_start(); ob_start(); include_once("include/form-handler.php"); ?>
+<?php require_once __DIR__ . '/include/season.php'; session_cache_limiter('public'); session_cache_expire(30); session_start(); ob_start(); include_once("include/form-handler.php"); ?>
 <?php include_once("include/base-head.php"); ?>
-<title>IPU Courses 2027: Admission, Cutoff &amp; Colleges | GGSIPU</title>
-<meta name="description" content="All main IP University (GGSIPU) courses for 2027: MBA, BBA, B.Com, BJMC, law, B.Tech and BA, with entrance exam, cutoff and college links. Call 9899991342.">
+<title>IPU Courses <?= ADM_YEAR ?>: Admission, Cutoff &amp; Colleges | GGSIPU</title>
+<meta name="description" content="All main IP University (GGSIPU) courses for <?= ADM_YEAR ?>: MBA, BBA, B.Com, BJMC, law, B.Tech and BA, with entrance exam, cutoff and college links. Call 9899991342.">
 <link rel="canonical" href="https://ipu.co.in/ipu-courses.php">
 
-<meta property="og:title" content="IPU Courses 2027: Admission, Cutoff &amp; Colleges | GGSIPU">
-<meta property="og:description" content="All main IP University (GGSIPU) courses for 2027, with entrance exam, cutoff and college links.">
+<meta property="og:title" content="IPU Courses <?= ADM_YEAR ?>: Admission, Cutoff &amp; Colleges | GGSIPU">
+<meta property="og:description" content="All main IP University (GGSIPU) courses for <?= ADM_YEAR ?>, with entrance exam, cutoff and college links.">
 <meta property="og:url" content="https://ipu.co.in/ipu-courses.php">
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="IPU Admission Guide">
 <meta name="twitter:card" content="summary_large_image">
-<meta name="twitter:title" content="IPU Courses 2027: Admission, Cutoff &amp; Colleges | GGSIPU">
+<meta name="twitter:title" content="IPU Courses <?= ADM_YEAR ?>: Admission, Cutoff &amp; Colleges | GGSIPU">
 <?php
 require_once 'include/components/official-tables.php';
 $breadcrumbs = [['Home', '/'], ['Courses', '']];

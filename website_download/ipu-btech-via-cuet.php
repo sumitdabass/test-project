@@ -1,10 +1,10 @@
-<?php if (session_status() === PHP_SESSION_NONE) { session_cache_limiter('public'); session_cache_expire(30); session_start(); } ?>
+<?php require_once __DIR__ . '/include/season.php'; if (session_status() === PHP_SESSION_NONE) { session_cache_limiter('public'); session_cache_expire(30); session_start(); } ?>
 <!DOCTYPE html>
 <html lang="en">
 <head><meta charset="utf-8">
     <?php include_once("include/base-head.php"); ?>
-    <title>IPU B.Tech Admission via CUET 2027 | GGSIPU CUET Pathway &amp; Colleges</title>
-    <meta name="description" content="IPU B.Tech admission via CUET 2027: CUET is used for seats left after JEE Main. Eligibility, process, colleges, fees, counselling. Call 9899991342.">
+    <title>IPU B.Tech Admission via CUET <?= ADM_YEAR ?> | GGSIPU CUET Pathway &amp; Colleges</title>
+    <meta name="description" content="IPU B.Tech admission via CUET <?= ADM_YEAR ?>: CUET is used for seats left after JEE Main. Eligibility, process, colleges, fees, counselling. Call 9899991342.">
     <link rel="canonical" href="https://ipu.co.in/ipu-btech-via-cuet.php" />
     <script type="application/ld+json">
     {
@@ -21,7 +21,7 @@
         },
         {
           "@type": "Question",
-          "name": "What is the eligibility for IPU B.Tech via CUET 2027?",
+          "name": "What is the eligibility for IPU B.Tech via CUET <?= ADM_YEAR ?>?",
           "acceptedAnswer": {
             "@type": "Answer",
             "text": "Candidates must have passed Class 12 with Physics, Chemistry and Mathematics with minimum 55% marks (50% for SC/ST/defence/PwD), pass in each subject including English, per UG Brochure 2026-27 Ch 2 (Programme Code 131). A valid CUET (UG) score in Physics + Mathematics + (Chemistry or CS) is required. CUET is the SECOND-priority entrance after JEE Main Paper-I — vacant B.Tech seats remaining after JEE Main counselling are filled on CUET merit per Important Instruction #37."
@@ -66,7 +66,7 @@
         {
           "@type": "ListItem",
           "position": 3,
-          "name": "B.Tech via CUET 2027",
+          "name": "B.Tech via CUET <?= ADM_YEAR ?>",
           "item": "https://ipu.co.in/ipu-btech-via-cuet.php"
         }
       ]
@@ -78,7 +78,7 @@
 <?php include_once("include/base-nav.php"); ?>
 
 <?php
-$hero_h1 = 'IPU B.Tech Admission via CUET 2027';
+$hero_h1 = ('IPU B.Tech Admission via CUET ' . ADM_YEAR);
 $hero_intro = 'Complete Guide: Eligibility, CUET Score, GGSIPU Counselling &amp; Top Colleges';
 $hero_breadcrumbs = [['Home', '/'], ['B.Tech Admission', '/IPU-B-Tech-admission-2026.php'], ['B.Tech via CUET', '']];
 $hero_call_label = 'Call Helpline';
@@ -102,11 +102,11 @@ include __DIR__ . '/include/components/page-hero.php';
   </div>
 
   <div class="ipu-body__rest">
-      <h2>Eligibility for IPU B.Tech via CUET 2027</h2>
+      <h2>Eligibility for IPU B.Tech via CUET <?= ADM_YEAR ?></h2>
       <ul>
         <li>Passed Class 12 (or equivalent) with <strong>Physics + Mathematics</strong> compulsory plus one of <strong>Chemistry / Biotechnology / Biology / Computer Science / Informatics Practices</strong> per UG Brochure 2026-27 Ch 2 (Programme Code 131)</li>
         <li>Minimum <strong>55% aggregate marks</strong> in Class 12 (50% for SC/ST/defence/PwD), pass in each subject including English</li>
-        <li>Valid <strong>CUET (UG) 2027 score</strong> with Physics (Code 322), Mathematics/Applied Mathematics (Code 319), and either Chemistry (Code 306) or Computer Science/Informatics Practices (Code 308)</li>
+        <li>Valid <strong>CUET (UG) <?= ADM_YEAR ?> score</strong> with Physics (Code 322), Mathematics/Applied Mathematics (Code 319), and either Chemistry (Code 306) or Computer Science/Informatics Practices (Code 308)</li>
         <li>Note: this is the <strong>second-priority pathway</strong> &mdash; JEE Main Paper-I (Programme Code 131, priority 1) is the primary entrance; CUET fills vacant seats only per Important Instruction #37</li>
         <li>Must fulfil IPU registration and document requirements</li>
       </ul>
@@ -127,7 +127,7 @@ include __DIR__ . '/include/components/page-hero.php';
         </tbody>
       </table></div>
 
-      <h2 style="margin-top:32px">GGSIPU B.Tech via CUET: Counselling Process 2027</h2>
+      <h2 style="margin-top:32px">GGSIPU B.Tech via CUET: Counselling Process <?= ADM_YEAR ?></h2>
       <ol>
         <li><strong>CUET Exam:</strong> Appear in CUET with Physics, Chemistry and Mathematics subjects</li>
         <li><strong>IPU Registration:</strong> Register on the IPU admissions portal with CUET score</li>
@@ -157,7 +157,7 @@ include __DIR__ . '/include/components/page-hero.php';
       <ul>
         <li>Class 10 Mark Sheet and Certificate</li>
         <li>Class 12 Mark Sheet and Certificate</li>
-        <li>CUET Score Card 2027</li>
+        <li>CUET Score Card <?= ADM_YEAR ?></li>
         <li>IPU Registration/Rank Card</li>
         <li>Category Certificate (SC/ST/OBC/EWS if applicable)</li>
         <li>Delhi Domicile Certificate (for Delhi category seats)</li>
@@ -165,7 +165,7 @@ include __DIR__ . '/include/components/page-hero.php';
         <li>Aadhaar Card / Photo ID Proof</li>
       </ul>
 
-      <p style="margin-top:30px;">Also see: <a href="https://ipu.co.in/ipu-btech-via-jee-main.php">IPU B.Tech Admission via JEE Main 2027</a> for the JEE pathway guide.</p>
+      <p style="margin-top:30px;">Also see: <a href="https://ipu.co.in/ipu-btech-via-jee-main.php">IPU B.Tech Admission via JEE Main <?= ADM_YEAR ?></a> for the JEE pathway guide.</p>
 
       <h2 style="margin-top:32px">Frequently Asked Questions (FAQs)</h2>
 
@@ -175,7 +175,7 @@ include __DIR__ . '/include/components/page-hero.php';
       </div>
 
       <div style="border:1px solid #e0e0e0;border-radius:8px;padding:20px;margin-bottom:15px;">
-        <h3>What is the eligibility for IPU B.Tech via CUET 2027?</h3>
+        <h3>What is the eligibility for IPU B.Tech via CUET <?= ADM_YEAR ?>?</h3>
         <p>Candidates must have passed Class 12 with Physics + Mathematics compulsory plus one of Chemistry / Biotechnology / Biology / Computer Science / Informatics Practices, minimum 55% aggregate (50% for SC/ST/defence/PwD), pass in each subject including English, per UG Brochure 2026-27 Ch 2 (Programme Code 131). Required CUET papers: Physics (322), Mathematics/Applied Mathematics (319), and either Chemistry (306) or Computer Science/Informatics Practices (308). Note: CUET is the second-priority entrance after JEE Main Paper-I per Important Instruction #37.</p>
       </div>
 
@@ -197,7 +197,7 @@ include __DIR__ . '/include/components/page-hero.php';
       <?php
       $cta_card = true;
       $cta_heading = 'Need Admission Guidance?';
-      $cta_subtext = 'Call our experts for help with IPU B.Tech admission via CUET 2027';
+      $cta_subtext = ('Call our experts for help with IPU B.Tech admission via CUET ' . ADM_YEAR);
       include __DIR__ . '/include/components/cta-strip.php';
       ?>
       <p>Prefer to message? <a href="https://wa.me/919899991342">WhatsApp Us</a></p>
@@ -207,7 +207,7 @@ include __DIR__ . '/include/components/page-hero.php';
 
 <?php
 $related_pages = [
-    ['title' => 'IPU B.Tech Admission 2027', 'url' => '/IPU-B-Tech-admission-2026.php', 'desc' => 'JEE Main eligibility, top colleges, cutoffs & admission process'],
+    ['title' => ('IPU B.Tech Admission ' . ADM_YEAR), 'url' => '/IPU-B-Tech-admission-2026.php', 'desc' => 'JEE Main eligibility, top colleges, cutoffs & admission process'],
     ['title' => 'IPU Cutoff Analysis 2026', 'url' => '/ipu-cutoff-analysis.php', 'desc' => 'Course-wise GGSIPU cutoff data for B.Tech, BBA, Law, MBA & more'],
     ['title' => 'IPU Helpline – Call 9899991342', 'url' => '/ipu-helpline-contact-number.php', 'desc' => 'Free admission guidance from our expert team. Mon-Sat 9AM-7PM'],
 ];

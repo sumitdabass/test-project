@@ -1,4 +1,4 @@
-<?php
+<?php require_once __DIR__ . '/include/season.php';
 ob_start();
 if (session_status() === PHP_SESSION_NONE) { session_cache_limiter('public'); session_cache_expire(30); session_start(); }
 include_once("include/base-head.php");
@@ -6,8 +6,8 @@ include_once("include/form-handler.php");
 ?>
 
 <!-- SEO META -->
-<title>IPU Management Seat &amp; Management Quota 2027 | IP University Admission</title>
-<meta name="description" content="IPU management quota 2027 for B.Tech, BBA, Law and MBA: who can apply, entrance score needed, seats by college, fees and process. Call 9899991342.">
+<title>IPU Management Seat &amp; Management Quota <?= ADM_YEAR ?> | IP University Admission</title>
+<meta name="description" content="IPU management quota <?= ADM_YEAR ?> for B.Tech, BBA, Law and MBA: who can apply, entrance score needed, seats by college, fees and process. Call 9899991342.">
 <meta name="keywords" content="ipu management seat, ipu management quota, ip university management seat, ggsipu management quota, management seat in ipu, management quota ipu btech, ipu direct admission, management seat delhi">
 <meta name="robots" content="index, follow">
 <link rel="canonical" href="https://ipu.co.in/IP-University-management-quota-admission-eligibility-criteria.php">
@@ -155,7 +155,7 @@ include_once("include/form-handler.php");
 
 <!-- BANNER -->
 <?php
-$hero_h1 = 'IPU Management Seat / Management Quota Admission 2027';
+$hero_h1 = ('IPU Management Seat / Management Quota Admission ' . ADM_YEAR);
 $hero_intro = 'IP University (GGSIPU) &bull; Eligibility &bull; Direct Admission Process &bull; Top Colleges';
 $hero_breadcrumbs = [['Home', 'https://ipu.co.in/'], ['IPU Admission Guide', 'ipu-admission-guide.php'], ['Management Seat & Quota Admission', '']];
 $hero_show_form = false;

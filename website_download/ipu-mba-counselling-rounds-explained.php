@@ -1,4 +1,4 @@
-<?php
+<?php require_once __DIR__ . '/include/season.php';
 ob_start();
 if (session_status() === PHP_SESSION_NONE) { session_cache_limiter('public'); session_cache_expire(30); session_start(); }
 include_once("include/base-head.php");
@@ -24,7 +24,7 @@ $faqs = [
      'answer'   => 'In 2026, yes: Round 2 opened fresh registration and fresh choice filling on 21-22.07.2026 (' . $a($u['round2_2026'], 'Notification 125/2026') . '). The window was short, so keep an updated choice list ready before the round opens.'],
     ['question' => 'What happens if I miss a round?',
      'answer'   => 'You can usually still join a later round, but each one has its own registration window. In 2026 the online spot round had a separate registration from 13 to 17.08.2026 (' . $a($u['spot_2026'], 'Notification 179/2026') . '). Missing a window means waiting for the next round, where fewer seats are left.'],
-    ['question' => 'When will IPU MBA counselling 2027 start?',
+    ['question' => ('When will IPU MBA counselling ' . ADM_YEAR . ' start?'),
      'answer'   => 'GGSIPU has not announced it. Going by the last two cycles, the Round 1 result is likely between mid June and early July 2027, with rounds 2 and 3 in July, the spot round in August and the final round in September. All of this is tentative, based on the 2025 and 2026 cycles.'],
     ['question' => 'Should I freeze or float my IPU MBA seat?',
      'answer'   => 'Freeze if you are happy with the allotted college and want to leave later rounds. Float if you want to keep the seat but stay in line for a higher choice. Our choice filling guide explains both options in detail.'],
@@ -32,7 +32,7 @@ $faqs = [
 ?>
 
 <title>IPU MBA Counselling Rounds Explained: Dates, Windows, Fees</title>
-<meta name="description" content="IPU MBA counselling, round by round: what happened in 2025 and 2026, the short choice-filling windows, the seat fee and a tentative 2027 calendar.">
+<meta name="description" content="IPU MBA counselling, round by round: what happened in 2025 and 2026, the short choice-filling windows, the seat fee and a tentative <?= ADM_YEAR ?> calendar.">
 <meta name="robots" content="index, follow">
 <link rel="canonical" href="https://ipu.co.in/ipu-mba-counselling-rounds-explained.php">
 <meta property="og:title" content="IPU MBA Counselling Rounds Explained: Dates, Windows, Fees">

@@ -1,27 +1,27 @@
-<?php session_cache_limiter('public'); session_cache_expire(30); session_start(); ob_start(); include_once("include/form-handler.php"); ?>
+<?php require_once __DIR__ . '/include/season.php'; session_cache_limiter('public'); session_cache_expire(30); session_start(); ob_start(); include_once("include/form-handler.php"); ?>
 <?php include_once("include/base-head.php"); ?>
-<title>College Admission in Delhi 2027 – IPU Courses &amp; Process</title>
-<meta name="description" content="College admission in Delhi 2027 through IPU: B.Tech, MBA, Law, BBA and B.Com courses, entrance tests, colleges and process. Call 9899991342.">
+<title>College Admission in Delhi <?= ADM_YEAR ?> – IPU Courses &amp; Process</title>
+<meta name="description" content="College admission in Delhi <?= ADM_YEAR ?> through IPU: B.Tech, MBA, Law, BBA and B.Com courses, entrance tests, colleges and process. Call 9899991342.">
 <link rel="canonical" href="https://ipu.co.in/college-admission-delhi.php">
 
 <!-- Open Graph -->
-<meta property="og:title" content="College Admission in Delhi 2027 – IPU Courses &amp; Process">
-<meta property="og:description" content="College admission in Delhi 2027 through IPU: B.Tech, MBA, Law, BBA and B.Com courses, entrance tests, colleges and process. Call 9899991342.">
+<meta property="og:title" content="College Admission in Delhi <?= ADM_YEAR ?> – IPU Courses &amp; Process">
+<meta property="og:description" content="College admission in Delhi <?= ADM_YEAR ?> through IPU: B.Tech, MBA, Law, BBA and B.Com courses, entrance tests, colleges and process. Call 9899991342.">
 <meta property="og:url" content="https://ipu.co.in/college-admission-delhi.php">
 <meta property="og:type" content="article">
 <meta property="og:site_name" content="IPU Admission Guide">
 
 <!-- Twitter Card -->
 <meta name="twitter:card" content="summary_large_image">
-<meta name="twitter:title" content="College Admission in Delhi 2027 – IPU Courses &amp; Process">
-<meta name="twitter:description" content="College admission in Delhi 2027 through IPU: B.Tech, MBA, Law, BBA and B.Com courses, entrance tests, colleges and process. Call 9899991342.">
+<meta name="twitter:title" content="College Admission in Delhi <?= ADM_YEAR ?> – IPU Courses &amp; Process">
+<meta name="twitter:description" content="College admission in Delhi <?= ADM_YEAR ?> through IPU: B.Tech, MBA, Law, BBA and B.Com courses, entrance tests, colleges and process. Call 9899991342.">
 
 <!-- Article Schema -->
 <script type="application/ld+json">
 {
   "@context": "https://schema.org",
   "@type": "Article",
-  "headline": "College Admission in Delhi 2027 – IPU Courses & Process",
+  "headline": "College Admission in Delhi <?= ADM_YEAR ?> – IPU Courses & Process",
   "description": "Complete guide to college admissions in Delhi through GGSIPU covering B.Tech, MBA, Law, BBA, B.Com and more.",
   "author": {"@type": "Organization", "name": "IPU Admission Guide"},
   "publisher": {"@type": "Organization", "name": "IPU Admission Guide", "url": "https://ipu.co.in"},
@@ -35,7 +35,7 @@
 
 <!-- Hero -->
 <?php
-$hero_h1 = "College Admission in Delhi 2027 Through IPU";
+$hero_h1 = ("College Admission in Delhi " . ADM_YEAR . " Through IPU");
 $hero_breadcrumbs = [['Home', '/'], ['Admissions', '/ipu-admission-guide.php'], ['College Admission Delhi', '']];
 $breadcrumbs = $hero_breadcrumbs;
 include 'include/components/breadcrumb-schema.php';   // hero-banner.php used to emit this; the guard skips it if already emitted
@@ -55,7 +55,7 @@ include __DIR__ . '/include/components/page-hero.php';
     <p style="margin:0;color:#4a5568;font-size:15px">Guru Gobind Singh Indraprastha University (GGSIPU) is the largest state university in Delhi with 60+ affiliated colleges offering B.Tech, MBA, Law, BBA, BJMC, B.Com, and more. Admission is through JEE Main, CUET, CLAT, or CAT depending on the course. IPU provides affordable quality education in Delhi with centralised counselling and transparent seat allotment.</p>
   </section>
 
-  <h2>College Admission in Delhi 2027 – Complete IPU Guide</h2>
+  <h2>College Admission in Delhi <?= ADM_YEAR ?> – Complete IPU Guide</h2>
 
   <p>Looking for college admission in Delhi? Guru Gobind Singh Indraprastha University (GGSIPU) is your gateway to 60+ affiliated colleges across the national capital offering professional courses in engineering, management, law, media, commerce, and more. IPU combines Delhi's educational ecosystem with affordable fees and centralised admission. Call <a href="tel:+919899991342">9899991342</a> for free guidance on the best college and course for your profile.</p>
 

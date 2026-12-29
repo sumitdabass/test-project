@@ -1,13 +1,13 @@
-<?php
+<?php require_once __DIR__ . '/include/season.php';
 $college_data = [
     'layout' => 'v2',
     'slug' => 'lingayas-admission',
     'name' => 'Lingayas Lalita Devi Institute of Management & Sciences',
     'short_name' => 'Lingayas',
-    'title' => 'Lingayas Delhi Admission 2027 | BBA, BCA, B.Com, BJMC, B.Ed – IPU',
-    'meta_desc' => 'Lingayas Lalita Devi, Delhi admission 2027 under IPU: BBA, BCA, B.Com and BJMC seats, fees, closing ranks and process. Call 9899991342.',
-    'og_title' => 'Lingayas Delhi Admission 2027 | BBA, BCA, B.Com, BJMC, B.Ed – IPU',
-    'og_desc' => 'Lingayas Lalita Devi, Delhi admission 2027 under IPU: BBA, BCA, B.Com and BJMC seats, fees, closing ranks and process. Call 9899991342.',
+    'title' => ('Lingayas Delhi Admission ' . ADM_YEAR . ' | BBA, BCA, B.Com, BJMC, B.Ed – IPU'),
+    'meta_desc' => ('Lingayas Lalita Devi, Delhi admission ' . ADM_YEAR . ' under IPU: BBA, BCA, B.Com and BJMC seats, fees, closing ranks and process. Call 9899991342.'),
+    'og_title' => ('Lingayas Delhi Admission ' . ADM_YEAR . ' | BBA, BCA, B.Com, BJMC, B.Ed – IPU'),
+    'og_desc' => ('Lingayas Lalita Devi, Delhi admission ' . ADM_YEAR . ' under IPU: BBA, BCA, B.Com and BJMC seats, fees, closing ranks and process. Call 9899991342.'),
     'address' => '847-848, Mandi Road, Village Mandi, New Delhi-110047',
     'founded' => '',
     'accreditation' => 'AICTE',

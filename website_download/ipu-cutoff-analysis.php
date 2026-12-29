@@ -1,28 +1,28 @@
-<?php session_cache_limiter('public'); session_cache_expire(30); session_start(); ob_start(); include_once("include/form-handler.php"); ?>
+<?php require_once __DIR__ . '/include/season.php'; session_cache_limiter('public'); session_cache_expire(30); session_start(); ob_start(); include_once("include/form-handler.php"); ?>
 <?php include_once("include/base-head.php"); ?>
-<title>IPU Cutoff 2026: Course-wise GGSIPU Ranks for 2027 Admission</title>
-<meta name="description" content="IPU cutoff 2026, course by course: JEE Main, CET and CLAT closing ranks for B.Tech, BBA and law, to plan your 2027 admission. Call 9899991342.">
+<title>IPU Cutoff 2026: Course-wise GGSIPU Ranks for <?= ADM_YEAR ?> Admission</title>
+<meta name="description" content="IPU cutoff 2026, course by course: JEE Main, CET and CLAT closing ranks for B.Tech, BBA and law, to plan your <?= ADM_YEAR ?> admission. Call 9899991342.">
 <meta name="keywords" content="ipu cutoff, ggsipu cutoff, ipu cutoff 2025, ggsipu cutoff 2025, ipu admission cutoff, ipu college cutoff">
 <link rel="canonical" href="https://ipu.co.in/ipu-cutoff-analysis.php">
 
 <!-- Open Graph -->
-<meta property="og:title" content="IPU Cutoff 2026: Course-wise GGSIPU Ranks for 2027 Admission">
-<meta property="og:description" content="IPU cutoff 2026, course by course: JEE Main, CET and CLAT closing ranks for B.Tech, BBA and law, to plan your 2027 admission. Call 9899991342.">
+<meta property="og:title" content="IPU Cutoff 2026: Course-wise GGSIPU Ranks for <?= ADM_YEAR ?> Admission">
+<meta property="og:description" content="IPU cutoff 2026, course by course: JEE Main, CET and CLAT closing ranks for B.Tech, BBA and law, to plan your <?= ADM_YEAR ?> admission. Call 9899991342.">
 <meta property="og:url" content="https://ipu.co.in/ipu-cutoff-analysis.php">
 <meta property="og:type" content="article">
 <meta property="og:site_name" content="IPU Admission Guide">
 
 <!-- Twitter Card -->
 <meta name="twitter:card" content="summary_large_image">
-<meta name="twitter:title" content="IPU Cutoff 2026: Course-wise GGSIPU Ranks for 2027 Admission">
-<meta name="twitter:description" content="IPU cutoff 2026, course by course: JEE Main, CET and CLAT closing ranks for B.Tech, BBA and law, to plan your 2027 admission. Call 9899991342.">
+<meta name="twitter:title" content="IPU Cutoff 2026: Course-wise GGSIPU Ranks for <?= ADM_YEAR ?> Admission">
+<meta name="twitter:description" content="IPU cutoff 2026, course by course: JEE Main, CET and CLAT closing ranks for B.Tech, BBA and law, to plan your <?= ADM_YEAR ?> admission. Call 9899991342.">
 
 <!-- Article Schema -->
 <script type="application/ld+json">
 {
   "@context": "https://schema.org",
   "@type": "Article",
-  "headline": "IPU Cutoff 2026: Course-wise GGSIPU Ranks for 2027 Admission",
+  "headline": "IPU Cutoff 2026: Course-wise GGSIPU Ranks for <?= ADM_YEAR ?> Admission",
   "description": "Master cutoff hub for all IPU courses including B.Tech, BBA and Law with round-wise college-wise analysis.",
   "author": {"@type": "Organization", "name": "IPU Admission Guide"},
   "publisher": {"@type": "Organization", "name": "IPU Admission Guide", "url": "https://ipu.co.in"},
@@ -37,7 +37,7 @@
 
 <!-- Hero -->
 <?php
-$hero_h1 = "IPU Cutoff 2026 – Course-wise GGSIPU Ranks for 2027 Admission";
+$hero_h1 = ("IPU Cutoff 2026 – Course-wise GGSIPU Ranks for " . ADM_YEAR . " Admission");
 $hero_intro = "B.Tech, BBA & Law cutoff data for all major IPU colleges – Round 1 & Round 3";
 $hero_breadcrumbs = [['Home', '/'], ['Admissions', '/ipu-admission-guide.php'], ['IPU Cutoff 2026', '']];
 $breadcrumbs = $hero_breadcrumbs;
@@ -62,7 +62,7 @@ $pf = [
 <?php }],
     ['strip', 'Not sure where your rank fits?', 'Tell us your course, rank and category, and we will check it against the official list', 'Call about IPU cutoff'],
     ['colleges', 'By college', 'Cutoff by college', '<p>MAIT and MSIT have their own pages, with every branch and round: <a href="/mait-cutoff.php">MAIT cutoff</a> and <a href="/msit-cutoff.php">MSIT cutoff</a>. For the other colleges, the cutoff is on the college page. See the <a href="/ipu-colleges-list.php">list of IPU colleges</a>.</p>'],
-    ['use', 'How to use it', 'How to use the cutoff for 2027 admission', '<ol>
+    ['use', 'How to use it', ('How to use the cutoff for ' . ADM_YEAR . ' admission'), '<ol>
 <li>Find the rank that your course uses: JEE Main, GGSIPU CET, CLAT or CAT.</li>
 <li>Pick the right list. Delhi students (Class 12 from a Delhi school) and students from outside Delhi are counted separately.</li>
 <li>Compare your rank with the round 1 and round 3 closing ranks. If you are inside round 1, the seat is realistic. If you are between the two, keep the college in your list and wait for later rounds.</li>

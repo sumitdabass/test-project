@@ -1,13 +1,13 @@
-<?php
+<?php require_once __DIR__ . '/include/season.php';
 $college_data = [
     'layout' => 'v2',
     'slug' => 'bcips-admission',
     'name' => 'Banarsidas Chandiwala Institute of Professional Studies',
     'short_name' => 'BCIPS',
-    'title' => 'BCIPS Dwarka Admission 2027 | BBA, MBA Courses – IPU',
-    'meta_desc' => 'BCIPS Dwarka admission 2027 under IPU: BBA and MBA seats, fees, CET closing ranks and admission process. Call 9899991342.',
-    'og_title' => 'BCIPS Dwarka Admission 2027 | BBA, MBA Courses – IPU',
-    'og_desc' => 'BCIPS Dwarka admission 2027 under IPU: BBA and MBA seats, fees, CET closing ranks and admission process. Call 9899991342.',
+    'title' => ('BCIPS Dwarka Admission ' . ADM_YEAR . ' | BBA, MBA Courses – IPU'),
+    'meta_desc' => ('BCIPS Dwarka admission ' . ADM_YEAR . ' under IPU: BBA and MBA seats, fees, CET closing ranks and admission process. Call 9899991342.'),
+    'og_title' => ('BCIPS Dwarka Admission ' . ADM_YEAR . ' | BBA, MBA Courses – IPU'),
+    'og_desc' => ('BCIPS Dwarka admission ' . ADM_YEAR . ' under IPU: BBA and MBA seats, fees, CET closing ranks and admission process. Call 9899991342.'),
     'address' => 'Phase I, Dwarka, New Delhi-110075',
     'founded' => '',
     'accreditation' => 'AICTE',
@@ -54,7 +54,7 @@ $college_data = [
         ['question' => 'What is the difference between BCIPS and BCIT?', 'answer' => 'BCIPS (Dwarka) focuses on BBA and management studies. BCIT (Kalkaji) focuses on IT with BCA and MCA programmes. Both are under the Banarsidas Chandiwala group. Call 9899991342 for guidance.'],
         ['question' => 'What is the BCIPS BBA cutoff for IPU?', 'answer' => 'In 2026, BBA closed at GGSIPU CET rank 4,522 in round 1 and 11,916 in round 3 for Delhi general students, and at 2,192 and 6,977 for students from outside Delhi. GGSIPU publishes closing ranks, not percentiles. Call 9899991342 to check your rank.'],
         ['question' => 'How are placements at BCIPS?', 'answer' => 'We could not verify an average package for BCIPS from a dated college document, so we do not quote one. Ask the placement cell for last year\'s list for your course: students registered, students placed and the median offer. Call 9899991342 for help comparing colleges.'],
-        ['question' => 'How to get admission in BCIPS 2027?', 'answer' => 'Appear for IPU CET or CUET, register for GGSIPU counselling, and fill BCIPS Dwarka in your preferences. Management quota may also be available. Call 9899991342 for step-by-step guidance.'],
+        ['question' => ('How to get admission in BCIPS ' . ADM_YEAR . '?'), 'answer' => 'Appear for IPU CET or CUET, register for GGSIPU counselling, and fill BCIPS Dwarka in your preferences. Management quota may also be available. Call 9899991342 for step-by-step guidance.'],
     ],
     'related_pages' => [
         ['title' => 'TIPS Dwarka Profile', 'url' => '/tips-admission.php', 'desc' => 'BBA, Law, BCA, B.Com & BJMC at TIPS Dwarka'],

@@ -1,13 +1,13 @@
-<?php
+<?php require_once __DIR__ . '/include/season.php';
 $college_data = [
     'layout' => 'v2',
     'slug' => 'meri-admission',
     'name' => 'Management Education & Research Institute',
     'short_name' => 'MERI',
-    'title' => 'MERI Janakpuri Admission 2027 | BBA, BCA, B.Com, BJMC – IPU',
-    'meta_desc' => 'MERI Janakpuri admission 2027 under IPU: BBA 300 seats, BCA, BJMC, B.Com and MBA. Fees, closing ranks and admission process. Call 9899991342.',
-    'og_title' => 'MERI Janakpuri Admission 2027 | BBA, BCA, B.Com, BJMC – IPU',
-    'og_desc' => 'MERI Janakpuri admission 2027 under IPU: BBA 300 seats, BCA, BJMC, B.Com and MBA. Fees, closing ranks and admission process. Call 9899991342.',
+    'title' => ('MERI Janakpuri Admission ' . ADM_YEAR . ' | BBA, BCA, B.Com, BJMC – IPU'),
+    'meta_desc' => ('MERI Janakpuri admission ' . ADM_YEAR . ' under IPU: BBA 300 seats, BCA, BJMC, B.Com and MBA. Fees, closing ranks and admission process. Call 9899991342.'),
+    'og_title' => ('MERI Janakpuri Admission ' . ADM_YEAR . ' | BBA, BCA, B.Com, BJMC – IPU'),
+    'og_desc' => ('MERI Janakpuri admission ' . ADM_YEAR . ' under IPU: BBA 300 seats, BCA, BJMC, B.Com and MBA. Fees, closing ranks and admission process. Call 9899991342.'),
     'address' => '53-54, Institutional Area, Janak Puri, New Delhi-110058',
     'founded' => '',
     'accreditation' => 'AICTE',

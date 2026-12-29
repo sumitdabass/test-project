@@ -1,4 +1,4 @@
-<?php
+<?php require_once __DIR__ . '/include/season.php';
 ob_start();
 if (session_status() === PHP_SESSION_NONE) { session_cache_limiter('public'); session_cache_expire(30); session_start(); }
 include_once("include/base-head.php");
@@ -38,7 +38,7 @@ include __DIR__ . '/include/components/page-hero.php';
 <p>B.Com (Honours) admission at GGSIPU (Programme Code 146) is a 4-year programme granted on the merit of <strong>IPU CET</strong>. Per Important Instruction #37 of the 2026-27 brochure, vacant B.Com seats remaining after the IPU CET counselling are filled on the merit of <strong>CUET (UG)</strong>. CUET-qualified candidates also become eligible for the 10% management quota seats at every unaided affiliated B.Com college (Important Instruction #21 + Chapter 12). Eligibility: Class 12 with 50% aggregate (one language + four electives), pass in five subjects. CUET subject papers: at least one of Section IA English (Code 101), Section II Accountancy/Book Keeping (Code 301), Section III General Aptitude Test (Code 501). USMS B.Com Hons tuition Rs. 1,21,000 per annum 2026-27; affiliated colleges per the 6th SFRC. Top colleges accepting B.Com via CUET include VIPS-TC, BCIPS, MAIMS, JIMS Vasant Kunj, FairField. Free admission counselling: 9899991342.</p>
 </section>
 
-<h2>How CUET Works for IPU B.Com (Hons): 2027 Admission</h2>
+<h2>How CUET Works for IPU B.Com (Hons): <?= ADM_YEAR ?> Admission</h2>
 
 <p>
 Per Section 1.1 ("At a Glance") of the GGSIPU UG Admission Brochure 2026-27, B.Com Honours admission at IP University (Programme Code <strong>146</strong>) is structured as a <strong>two-tier merit list</strong>:
@@ -170,8 +170,8 @@ Per Chapter 12 of the brochure, every unaided affiliated B.Com college reserves 
 <h2>Step-by-Step: Get B.Com Admission via CUET</h2>
 
 <ol>
-<li><strong>Register for CUET (UG) 2027</strong> at cuet.nta.nic.in. Choose Section IA English (101), Section II Accountancy / Book Keeping (301), Section III General Aptitude Test (501).</li>
-<li>Appear in CUET (UG) 2027 on the scheduled date.</li>
+<li><strong>Register for CUET (UG) <?= ADM_YEAR ?></strong> at cuet.nta.nic.in. Choose Section IA English (101), Section II Accountancy / Book Keeping (301), Section III General Aptitude Test (501).</li>
+<li>Appear in CUET (UG) <?= ADM_YEAR ?> on the scheduled date.</li>
 <li><strong>Wait for GGSIPU notification</strong> announcing the CUET-based counselling round &mdash; this typically opens after IPU CET vacancies are reported.</li>
 <li><strong>Register on ipu.admissions.nic.in</strong> using your CUET roll number, fill college choices in order of preference, lock preferences.</li>
 <li>If allotted, pay the Part Academic Fee, complete online document verification, report to the allotted college.</li>
@@ -200,7 +200,7 @@ We help you check your eligibility, compare the B.Com (Hons) colleges under IPU,
 $faqs = [
   ['question' => 'Can I get B.Com (Hons) admission at IPU only with a CUET score?', 'answer' => 'Yes, through two routes. <strong>(1) Vacant-seat round</strong>: per Important Instruction #37, GGSIPU runs IPU CET counselling first; whatever B.Com seats remain unfilled are then offered on CUET merit. <strong>(2) Management Quota</strong>: per Important Instruction #21 + Chapter 12, every unaided affiliated B.Com college reserves 10% seats as management quota where a valid CUET score is one of the accepted qualifiers. The candidate must still meet the Class 12 50% aggregate eligibility (pass in 5 subjects).'],
   ['question' => 'Which CUET (UG) subject papers should I attempt for IPU B.Com Hons?', 'answer' => 'Per Chapter 2, Programme Code 146 of the 2026-27 brochure, attempt <strong>at least one</strong> of: <strong>Section IA — English (Code 101)</strong>, <strong>Section II — Accountancy / Book Keeping (Code 301)</strong>, <strong>Section III — General Aptitude Test (Code 501)</strong>. Commerce-stream students should attempt Accountancy. The strongest combination is all three.'],
-  ['question' => 'What is the eligibility for B.Com (Hons) admission at IPU 2027?', 'answer' => 'Per Chapter 2: <strong>50% in aggregate in 10+2 / Senior School Certificate Exam of CBSE</strong> as minimum marks, with pass in <strong>five subjects (one language and four elective subjects)</strong>, or equivalent. Other accepted qualifications include Pre-University Exam (Indian school/college), Intermediate Exam of Indian University/Board, ISC, or recognized foreign equivalent. Reserved categories get 5% relaxation. Marks are not rounded off. These are the 2026-27 brochure rules; the 2027-28 brochure is not out yet.'],
+  ['question' => ('What is the eligibility for B.Com (Hons) admission at IPU ' . ADM_YEAR . '?'), 'answer' => 'Per Chapter 2: <strong>50% in aggregate in 10+2 / Senior School Certificate Exam of CBSE</strong> as minimum marks, with pass in <strong>five subjects (one language and four elective subjects)</strong>, or equivalent. Other accepted qualifications include Pre-University Exam (Indian school/college), Intermediate Exam of Indian University/Board, ISC, or recognized foreign equivalent. Reserved categories get 5% relaxation. Marks are not rounded off. These are the 2026-27 brochure rules; the 2027-28 brochure is not out yet.'],
   ['question' => 'Is B.Com Honours at IPU a 3-year or 4-year programme?', 'answer' => 'Per Chapter 2 of the 2026-27 brochure, B.Com (H) at GGSIPU is a <strong>4-year programme</strong> (Programme Code 146) under the new NEP 2020 four-year UG framework. Students earn an Honours degree at the end of Year 4, with multiple-exit options (Certificate after Year 1, Diploma after Year 2, Degree after Year 3) per UGC norms.'],
   ['question' => 'Which IPU B.Com colleges are most likely to have CUET vacant seats?', 'answer' => 'Tier-2 colleges historically have more B.Com Hons seats remaining after IPU CET rounds. Watch for <a href="cpj-admission.php">CPJ College Narela</a>, <a href="dist-admission.php">DIST</a>, <a href="fairfield-admission.php">Fairfield Institute</a>, <a href="ideal-admission.php">Ideal Institute</a>, <a href="dme-admission.php">DME Noida</a>, <a href="don-bosco-admission.php">Don Bosco</a> and B.Com Hons sections at JIMS Greater Noida / Rohini. <a href="vips-admission.php">VIPS-TC</a>, MAIMS and USMS top sections usually fill in IPU CET rounds.'],
   ['question' => 'Is the B.Com Hons fee different for CUET-admitted students?', 'answer' => 'No — the fee is identical regardless of admission route. Per Chapter 14, USMS B.Com Hons tuition 2026-27 is Rs. 1,21,000 per annum (USS is not open to management quota). Affiliated B.Com colleges typically charge Rs. 1,15,000-1,40,000 per year tuition per the 6th SFRC notification dated 14.07.2025, plus university and welfare charges. Management quota seats follow the same regulated fee — capitation fee is illegal.']

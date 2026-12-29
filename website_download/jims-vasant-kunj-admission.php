@@ -1,13 +1,13 @@
-<?php
+<?php require_once __DIR__ . '/include/season.php';
 $college_data = [
     'layout' => 'v2',
     'slug' => 'jims-vasant-kunj-admission',
     'name' => 'Jagannath International Management School (Vasant Kunj)',
     'short_name' => 'JIMS Vasant Kunj',
-    'title' => 'JIMS Vasant Kunj Admission 2027 | BBA, BCA, BJMC Cutoff – IPU',
-    'meta_desc' => 'JIMS Vasant Kunj, Delhi admission 2027 under IPU: BBA 240 seats, BCA 120 and BA (JMC) 120. Fees, closing ranks and process. Call 9899991342.',
-    'og_title' => 'JIMS Vasant Kunj Admission 2027 | BBA, BCA, BJMC Cutoff – IPU',
-    'og_desc' => 'JIMS Vasant Kunj, Delhi admission 2027 under IPU: BBA 240 seats, BCA 120 and BA (JMC) 120. Fees, closing ranks and process. Call 9899991342.',
+    'title' => ('JIMS Vasant Kunj Admission ' . ADM_YEAR . ' | BBA, BCA, BJMC Cutoff – IPU'),
+    'meta_desc' => ('JIMS Vasant Kunj, Delhi admission ' . ADM_YEAR . ' under IPU: BBA 240 seats, BCA 120 and BA (JMC) 120. Fees, closing ranks and process. Call 9899991342.'),
+    'og_title' => ('JIMS Vasant Kunj Admission ' . ADM_YEAR . ' | BBA, BCA, BJMC Cutoff – IPU'),
+    'og_desc' => ('JIMS Vasant Kunj, Delhi admission ' . ADM_YEAR . ' under IPU: BBA 240 seats, BCA 120 and BA (JMC) 120. Fees, closing ranks and process. Call 9899991342.'),
     'address' => 'OCF, Pocket 9, Sector B, Vasant Kunj, Delhi-110070',
     'founded' => '',
     'accreditation' => 'AICTE Approved',
@@ -63,8 +63,8 @@ $college_data = [
         ['question' => 'How does JIMS Vasant Kunj compare to JIMS Kalkaji?', 'answer' => 'JIMS Kalkaji focuses on BBA and B.Com (240 seats) with slightly higher cutoffs, while JIMS Vasant Kunj offers BBA, BCA, and BJMC (480 seats) with more diversity. Both are in South Delhi. Call 9899991342 for a personalised comparison.'],
     ],
     'related_pages' => [
-        ['title' => 'JIMS Kalkaji Admission 2027', 'url' => '/jims-kalkaji-admission.php', 'desc' => 'Explore the Kalkaji campus of Jagannath International Management School'],
-        ['title' => 'IPU BBA Admission 2027', 'url' => '/comprehensive-guide-to-bba-colleges-under-ip-university-top-10-institutions.php', 'desc' => 'Complete guide to BBA admission process at IP University'],
+        ['title' => ('JIMS Kalkaji Admission ' . ADM_YEAR), 'url' => '/jims-kalkaji-admission.php', 'desc' => 'Explore the Kalkaji campus of Jagannath International Management School'],
+        ['title' => ('IPU BBA Admission ' . ADM_YEAR), 'url' => '/comprehensive-guide-to-bba-colleges-under-ip-university-top-10-institutions.php', 'desc' => 'Complete guide to BBA admission process at IP University'],
         ['title' => 'BJMC Colleges Under IPU', 'url' => '/guide-to-bjmc-colleges-under-ip-university.php', 'desc' => 'Guide to BA(JMC) colleges and admission under GGSIPU'],
     ],
 ];

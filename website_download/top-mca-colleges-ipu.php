@@ -1,28 +1,28 @@
-<?php session_cache_limiter('public'); session_cache_expire(30); session_start(); ob_start(); include_once("include/form-handler.php"); ?>
+<?php require_once __DIR__ . '/include/season.php'; session_cache_limiter('public'); session_cache_expire(30); session_start(); ob_start(); include_once("include/form-handler.php"); ?>
 <?php include_once("include/base-head.php"); ?>
-<title>Top 10 MCA Colleges in IPU 2027 | NIMCET, Fees, Compared</title>
-<meta name="description" content="Top 10 MCA colleges in IPU for 2027 compared: official fees, the NIMCET, CET and CUET PG route, and how to choose between them. Call 9899991342.">
+<title>Top 10 MCA Colleges in IPU <?= ADM_YEAR ?> | NIMCET, Fees, Compared</title>
+<meta name="description" content="Top 10 MCA colleges in IPU for <?= ADM_YEAR ?> compared: official fees, the NIMCET, CET and CUET PG route, and how to choose between them. Call 9899991342.">
 <link rel="canonical" href="https://ipu.co.in/top-mca-colleges-ipu.php">
 
 <!-- Open Graph -->
-<meta property="og:title" content="Top 10 MCA Colleges in IPU 2027 | NIMCET, Fees, Compared">
-<meta property="og:description" content="Top 10 MCA colleges in IPU for 2027 compared: official fees, the NIMCET, CET and CUET PG route, and how to choose between them. Call 9899991342.">
+<meta property="og:title" content="Top 10 MCA Colleges in IPU <?= ADM_YEAR ?> | NIMCET, Fees, Compared">
+<meta property="og:description" content="Top 10 MCA colleges in IPU for <?= ADM_YEAR ?> compared: official fees, the NIMCET, CET and CUET PG route, and how to choose between them. Call 9899991342.">
 <meta property="og:url" content="https://ipu.co.in/top-mca-colleges-ipu.php">
 <meta property="og:type" content="article">
 <meta property="og:site_name" content="IPU Admission Guide">
 
 <!-- Twitter Card -->
 <meta name="twitter:card" content="summary_large_image">
-<meta name="twitter:title" content="Top 10 MCA Colleges in IPU 2027 | NIMCET, Fees, Compared">
-<meta name="twitter:description" content="Top 10 MCA colleges in IPU for 2027 compared: official fees, the NIMCET, CET and CUET PG route, and how to choose between them. Call 9899991342.">
+<meta name="twitter:title" content="Top 10 MCA Colleges in IPU <?= ADM_YEAR ?> | NIMCET, Fees, Compared">
+<meta name="twitter:description" content="Top 10 MCA colleges in IPU for <?= ADM_YEAR ?> compared: official fees, the NIMCET, CET and CUET PG route, and how to choose between them. Call 9899991342.">
 
 <!-- Article Schema -->
 <script type="application/ld+json">
 {
   "@context": "https://schema.org",
   "@type": "Article",
-  "headline": "Top 10 MCA Colleges in IPU 2027 | NIMCET, Fees, Compared",
-  "description": "Ranked list of the top 10 MCA colleges under GGSIPU 2027 including USICT, VIPS, Bharati Vidyapeeth, C-DAC Noida, JIMS Rohini, Don Bosco, Tecnia, Banarsidas Chandiwala, Guru Nanak and IITM.",
+  "headline": "Top 10 MCA Colleges in IPU <?= ADM_YEAR ?> | NIMCET, Fees, Compared",
+  "description": "Ranked list of the top 10 MCA colleges under GGSIPU <?= ADM_YEAR ?> including USICT, VIPS, Bharati Vidyapeeth, C-DAC Noida, JIMS Rohini, Don Bosco, Tecnia, Banarsidas Chandiwala, Guru Nanak and IITM.",
   "author": {"@type": "Organization", "name": "IPU Admission Guide"},
   "publisher": {"@type": "Organization", "name": "IPU Admission Guide", "url": "https://ipu.co.in"},
   "datePublished": "2026-04-07",
@@ -36,7 +36,7 @@
 {
   "@context": "https://schema.org",
   "@type": "ItemList",
-  "name": "Top 10 MCA Colleges in IPU 2027",
+  "name": "Top 10 MCA Colleges in IPU <?= ADM_YEAR ?>",
   "itemListOrder": "https://schema.org/ItemListOrderDescending",
   "numberOfItems": 10,
   "itemListElement": [
@@ -66,7 +66,7 @@ include 'include/components/breadcrumb-schema.php';
 
 <!-- Hero -->
 <?php
-$hero_h1 = "Top 10 MCA Colleges in IPU 2027 – NIMCET Ranking";
+$hero_h1 = ("Top 10 MCA Colleges in IPU " . ADM_YEAR . " – NIMCET Ranking");
 $hero_breadcrumbs = [['Home', '/'], ['Colleges', '/ipu-colleges-list.php'], ['Top MCA Colleges', '']];
 $breadcrumbs = $hero_breadcrumbs;
 include 'include/components/breadcrumb-schema.php';   // hero-banner.php used to emit this; the guard skips it if already emitted
@@ -94,12 +94,12 @@ $pf = [
 <li><strong>Lower tuition:</strong> Tecnia, at Rs. 1,41,100 a year.</li>
 <li><strong>Most seats:</strong> VIPS-TC and JIMS Rohini, 180 each.</li>
 </ul>'],
-    ['process', 'Admission', 'MCA admission process for 2027', '<ol>
-<li>Take NIMCET 2027, which is used first.</li>
+    ['process', 'Admission', ('MCA admission process for ' . ADM_YEAR), ('<ol>
+<li>Take NIMCET ' . ADM_YEAR . ', which is used first.</li>
 <li>Take the GGSIPU CET for MCA as your second chance. CUET PG comes last.</li>
 <li>Register for GGSIPU counselling and fill your choices, the college you want most first.</li>
 <li>Follow the rounds and report with your documents.</li>
-</ol>'],
+</ol>')],
     ['placements', null, 'Placements', '<p>We do not quote average packages, because most colleges do not publish one we can verify. Ask the placement cell for last year\'s list for your course: students registered, students placed and the median offer.</p>'],
   ],
   'faqs' => [

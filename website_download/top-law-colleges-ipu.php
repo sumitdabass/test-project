@@ -1,29 +1,29 @@
-<?php session_cache_limiter('public'); session_cache_expire(30); session_start(); ob_start(); include_once("include/form-handler.php"); ?>
+<?php require_once __DIR__ . '/include/season.php'; session_cache_limiter('public'); session_cache_expire(30); session_start(); ob_start(); include_once("include/form-handler.php"); ?>
 <?php include_once("include/base-head.php"); ?>
-<title>Top 10 Law Colleges in IPU 2027 | BA LLB Fees, CLAT Cutoff</title>
-<meta name="description" content="Top 10 law colleges under IP University for 2027: USLLS, VIPS, MAIMS, GIBS, CPJ, DME and Fairfield. BA LLB fees and CLAT cutoff. Call 9899991342.">
-<meta name="keywords" content="top law colleges IPU, best law colleges GGSIPU, USLLS Dwarka, VIPS law, BA LLB IPU, BBA LLB IPU, CLAT cutoff IPU, IPU law admission 2027">
+<title>Top 10 Law Colleges in IPU <?= ADM_YEAR ?> | BA LLB Fees, CLAT Cutoff</title>
+<meta name="description" content="Top 10 law colleges under IP University for <?= ADM_YEAR ?>: USLLS, VIPS, MAIMS, GIBS, CPJ, DME and Fairfield. BA LLB fees and CLAT cutoff. Call 9899991342.">
+<meta name="keywords" content="top law colleges IPU, best law colleges GGSIPU, USLLS Dwarka, VIPS law, BA LLB IPU, BBA LLB IPU, CLAT cutoff IPU, IPU law admission <?= ADM_YEAR ?>">
 <link rel="canonical" href="https://ipu.co.in/top-law-colleges-ipu.php">
 <meta name="robots" content="index, follow">
 
 <!-- Open Graph -->
-<meta property="og:title" content="Top 10 Law Colleges in IPU 2027 | BA LLB Fees, CLAT Cutoff">
-<meta property="og:description" content="Top 10 law colleges under IP University for 2027: USLLS, VIPS, MAIMS, GIBS, CPJ, DME and Fairfield. BA LLB fees and CLAT cutoff. Call 9899991342.">
+<meta property="og:title" content="Top 10 Law Colleges in IPU <?= ADM_YEAR ?> | BA LLB Fees, CLAT Cutoff">
+<meta property="og:description" content="Top 10 law colleges under IP University for <?= ADM_YEAR ?>: USLLS, VIPS, MAIMS, GIBS, CPJ, DME and Fairfield. BA LLB fees and CLAT cutoff. Call 9899991342.">
 <meta property="og:url" content="https://ipu.co.in/top-law-colleges-ipu.php">
 <meta property="og:type" content="article">
 <meta property="og:site_name" content="IPU Admission Guide">
 
 <!-- Twitter Card -->
 <meta name="twitter:card" content="summary_large_image">
-<meta name="twitter:title" content="Top 10 Law Colleges in IPU 2027 | BA LLB Fees, CLAT Cutoff">
-<meta name="twitter:description" content="Top 10 law colleges under IP University for 2027: USLLS, VIPS, MAIMS, GIBS, CPJ, DME and Fairfield. BA LLB fees and CLAT cutoff. Call 9899991342.">
+<meta name="twitter:title" content="Top 10 Law Colleges in IPU <?= ADM_YEAR ?> | BA LLB Fees, CLAT Cutoff">
+<meta name="twitter:description" content="Top 10 law colleges under IP University for <?= ADM_YEAR ?>: USLLS, VIPS, MAIMS, GIBS, CPJ, DME and Fairfield. BA LLB fees and CLAT cutoff. Call 9899991342.">
 
 <!-- Article Schema -->
 <script type="application/ld+json">
 {
   "@context": "https://schema.org",
   "@type": "Article",
-  "headline": "Top 10 Law Colleges in IPU 2027 | BA LLB Fees, CLAT Cutoff",
+  "headline": "Top 10 Law Colleges in IPU <?= ADM_YEAR ?> | BA LLB Fees, CLAT Cutoff",
   "description": "Ranking and comparison of top 10 law colleges under Guru Gobind Singh Indraprastha University (GGSIPU) offering BA LLB, BBA LLB, LLB 3-year and LLM programmes with CLAT cutoffs and fees.",
   "author": {"@type": "Organization", "name": "IPU Admission Guide"},
   "publisher": {"@type": "Organization", "name": "IPU Admission Guide", "url": "https://ipu.co.in"},
@@ -38,7 +38,7 @@
 {
   "@context": "https://schema.org",
   "@type": "ItemList",
-  "name": "Top 10 Law Colleges in IPU 2027",
+  "name": "Top 10 Law Colleges in IPU <?= ADM_YEAR ?>",
   "description": "Ranking of the top 10 law colleges under IP University (GGSIPU) for BA LLB, BBA LLB and LLM programmes in 2026.",
   "itemListOrder": "https://schema.org/ItemListOrderAscending",
   "numberOfItems": 10,
@@ -61,7 +61,7 @@
 $breadcrumbs = [
   ['Home', '/'],
   ['Admissions', '/ipu-admission-guide.php'],
-  ['Top Law Colleges IPU 2027', '']
+  [('Top Law Colleges IPU ' . ADM_YEAR), '']
 ];
 include 'include/components/breadcrumb-schema.php';
 ?>
@@ -94,7 +94,7 @@ include 'include/components/breadcrumb-schema.php';
 
 <!-- Hero -->
 <?php
-$hero_h1 = 'Top 10 Law Colleges in IPU 2027 – Ranking &amp; Fees';
+$hero_h1 = ('Top 10 Law Colleges in IPU ' . ADM_YEAR . ' – Ranking &amp; Fees');
 $hero_breadcrumbs = [['Home', '/'], ['Admissions', '/ipu-admission-guide.php'], ['Top Law Colleges IPU', '']];
 $hero_call_label = 'Call about law admission';
 $hero_show_form = false;
@@ -111,7 +111,7 @@ include __DIR__ . '/include/components/page-hero.php';
   <!-- AI Summary -->
   <section id="ai-summary" class="ai-summary-box">
     <p class="label">AI Summary</p>
-    <p class="body">The top 10 Law colleges under IP University (GGSIPU) in 2027 are led by <strong>USLLS Dwarka</strong> (the university's own law school), followed by <strong>VIPS Pitampura</strong> (largest law school in IPU), <strong>MAIMS Rohini</strong>, <strong>GIBS Rohini</strong>, <strong>CPJ College</strong>, <strong>DME Noida</strong> and <strong>Fairfield Institute</strong>. IPU offers 5-year integrated BA LLB (Code 121), BBA LLB (Code 121), 3-year LLB (Code 238) and 1-year LLM (Code 112). Admission for BA LLB/BBA LLB is via <strong>CLAT UG 2027</strong>, for LLM via CLAT PG, and for LLB 3-year via IPU CET. Yearly tuition is Rs 92,000 to Rs 1,17,200 at affiliated colleges (2025-26 order) and Rs 1,45,200 at USLLS (2026-27). Call <a href="tel:+919899991342">9899991342</a> for free IPU law admission guidance.</p>
+    <p class="body">The top 10 Law colleges under IP University (GGSIPU) in <?= ADM_YEAR ?> are led by <strong>USLLS Dwarka</strong> (the university's own law school), followed by <strong>VIPS Pitampura</strong> (largest law school in IPU), <strong>MAIMS Rohini</strong>, <strong>GIBS Rohini</strong>, <strong>CPJ College</strong>, <strong>DME Noida</strong> and <strong>Fairfield Institute</strong>. IPU offers 5-year integrated BA LLB (Code 121), BBA LLB (Code 121), 3-year LLB (Code 238) and 1-year LLM (Code 112). Admission for BA LLB/BBA LLB is via <strong>CLAT UG <?= ADM_YEAR ?></strong>, for LLM via CLAT PG, and for LLB 3-year via IPU CET. Yearly tuition is Rs 92,000 to Rs 1,17,200 at affiliated colleges (2025-26 order) and Rs 1,45,200 at USLLS (2026-27). Call <a href="tel:+919899991342">9899991342</a> for free IPU law admission guidance.</p>
     <p class="body" style="margin-top:12px">First-timer to GGSIPU admissions? Read the <a href="/GGSIPU-counselling-for-B-Tech-admission.php">IPU Counselling Process (applies to Law too)</a> for the full round-wise walkthrough.</p>
   </section>
 
@@ -124,13 +124,13 @@ include __DIR__ . '/include/components/page-hero.php';
   </div>
 
   <div class="ipu-body__rest">
-  <h2>Top 10 Law Colleges in IPU 2027</h2>
+  <h2>Top 10 Law Colleges in IPU <?= ADM_YEAR ?></h2>
 
-  <p style="font-size:16px;line-height:1.8;color:#334155">Guru Gobind Singh Indraprastha University (GGSIPU) has the largest concentration of affordable, reputed law colleges in Delhi-NCR. From USLLS — the university's flagship law school on the Dwarka campus — to VIPS Pitampura, the largest law school under IPU, students have excellent choices across 5-year integrated BA LLB, BBA LLB, 3-year LLB and LLM programmes. This guide ranks the <strong>top 10 law colleges under IP University</strong> for 2027 admissions based on faculty, moot court performance, placements and fees. Call <a href="tel:+919899991342" style="color:#0d1b6e;font-weight:700">9899991342</a> for free expert law admission counselling.</p>
+  <p style="font-size:16px;line-height:1.8;color:#334155">Guru Gobind Singh Indraprastha University (GGSIPU) has the largest concentration of affordable, reputed law colleges in Delhi-NCR. From USLLS — the university's flagship law school on the Dwarka campus — to VIPS Pitampura, the largest law school under IPU, students have excellent choices across 5-year integrated BA LLB, BBA LLB, 3-year LLB and LLM programmes. This guide ranks the <strong>top 10 law colleges under IP University</strong> for <?= ADM_YEAR ?> admissions based on faculty, moot court performance, placements and fees. Call <a href="tel:+919899991342" style="color:#0d1b6e;font-weight:700">9899991342</a> for free expert law admission counselling.</p>
 
   <p style="font-size:15px;line-height:1.8;color:#334155">For programme-specific guides see the <a href="/law-3-year-admission-ipu.php"><strong>Law (3-Year) admission page</strong></a> (Programme Code 238 via GGSIPU CET) and the <a href="/llm-admission-ipu.php"><strong>LL.M. admission page</strong></a> (Programme Code 112 via CLAT-PG).</p>
 
-  <h2 class="section-h2">Top 10 Law Colleges Under IPU 2027 – Comparison Table</h2>
+  <h2 class="section-h2">Top 10 Law Colleges Under IPU <?= ADM_YEAR ?> – Comparison Table</h2>
   <div style="overflow-x:auto">
   <table class="law-table">
     <thead>
@@ -237,16 +237,16 @@ include __DIR__ . '/include/components/page-hero.php';
     <p>KCC Institute is known for decent infrastructure, experienced faculty and focus on core legal subjects including constitutional law and corporate law.</p>
   </div>
 
-  <h2 class="section-h2">IPU Law Programme Options 2027</h2>
+  <h2 class="section-h2">IPU Law Programme Options <?= ADM_YEAR ?></h2>
   <p style="font-size:15px;line-height:1.8;color:#334155">IPU offers four distinct law programmes under different programme codes:</p>
   <div class="programme-grid">
     <div class="programme-card">
       <h4>BA LLB (Hons) 5-Year</h4>
-      <p><strong>Code 121</strong> &mdash; Integrated programme after 12th. Entry via CLAT UG 2027.</p>
+      <p><strong>Code 121</strong> &mdash; Integrated programme after 12th. Entry via CLAT UG <?= ADM_YEAR ?>.</p>
     </div>
     <div class="programme-card">
       <h4>BBA LLB (Hons) 5-Year</h4>
-      <p><strong>Code 121</strong> &mdash; Integrated business + law after 12th. Entry via CLAT UG 2027.</p>
+      <p><strong>Code 121</strong> &mdash; Integrated business + law after 12th. Entry via CLAT UG <?= ADM_YEAR ?>.</p>
     </div>
     <div class="programme-card">
       <h4>LLB 3-Year</h4>
@@ -254,16 +254,16 @@ include __DIR__ . '/include/components/page-hero.php';
     </div>
     <div class="programme-card">
       <h4>LLM 1-Year</h4>
-      <p><strong>Code 112</strong> &mdash; Postgraduate law specialisation. Available at 8 colleges. Entry via CLAT PG 2027.</p>
+      <p><strong>Code 112</strong> &mdash; Postgraduate law specialisation. Available at 8 colleges. Entry via CLAT PG <?= ADM_YEAR ?>.</p>
     </div>
   </div>
 
-  <h2 class="section-h2">IPU Law Admission Process 2027</h2>
+  <h2 class="section-h2">IPU Law Admission Process <?= ADM_YEAR ?></h2>
   <p style="font-size:15px;line-height:1.8;color:#334155">Admission to IPU law colleges is centralised through GGSIPU counselling:</p>
   <ol style="font-size:15px;line-height:1.9;color:#334155;padding-left:22px">
-    <li><strong>BA LLB / BBA LLB:</strong> Apply via CLAT UG 2027 &mdash; scores imported to IPU counselling.</li>
-    <li><strong>LLM:</strong> Apply via CLAT PG 2027 &mdash; for 1-year postgraduate specialisation.</li>
-    <li><strong>LLB 3-Year:</strong> Apply via IPU CET 2027 &mdash; for graduates seeking law career change.</li>
+    <li><strong>BA LLB / BBA LLB:</strong> Apply via CLAT UG <?= ADM_YEAR ?> &mdash; scores imported to IPU counselling.</li>
+    <li><strong>LLM:</strong> Apply via CLAT PG <?= ADM_YEAR ?> &mdash; for 1-year postgraduate specialisation.</li>
+    <li><strong>LLB 3-Year:</strong> Apply via IPU CET <?= ADM_YEAR ?> &mdash; for graduates seeking law career change.</li>
     <li><strong>Counselling:</strong> Online registration, document verification, choice filling and seat allotment.</li>
     <li><strong>Fee Payment &amp; Reporting:</strong> Pay fees online and report to allotted college with documents.</li>
   </ol>
@@ -294,7 +294,7 @@ $faqs = [
   ['question' => 'Does IPU offer LLB 3-year?', 'answer' => 'Yes. The 3-year LLB (Code 238) is for graduates and had 210 seats in 2026-27 at four colleges: USLLS Dwarka (60), GIBS Rohini (60), CPJ Narela (60) and VIPS Pitampura (30). Admission is through the GGSIPU CET, not CLAT.'],
   ['question' => 'What are the top law colleges under IPU for BA LLB?', 'answer' => 'The top BA LLB colleges under IPU are: (1) USLLS Dwarka, (2) VIPS Pitampura, (3) MAIMS Rohini, (4) GIBS Rohini, (5) CPJ College Narela, (6) DME Noida. Call 9899991342 for personalised recommendations based on your CLAT rank.'],
   ['question' => 'What is the placement of USLLS Dwarka?', 'answer' => 'We have not found an official salary figure for USLLS law graduates, so we do not quote one. Ask the school for its latest placement report before you decide.'],
-  ['question' => 'What is the law admission process in IPU 2027?', 'answer' => 'IPU law admission process: (1) Appear in CLAT UG 2027 (for BA LLB/BBA LLB) or CLAT PG (for LLM), (2) Register on IPU counselling portal, (3) Import CLAT scores and pay counselling fee, (4) Document verification, (5) Choice filling — select colleges in order of preference, (6) Seat allotment, (7) Fee payment and reporting. Call 9899991342 for step-by-step guidance.']
+  ['question' => ('What is the law admission process in IPU ' . ADM_YEAR . '?'), 'answer' => ('IPU law admission process: (1) Appear in CLAT UG ' . ADM_YEAR . ' (for BA LLB/BBA LLB) or CLAT PG (for LLM), (2) Register on IPU counselling portal, (3) Import CLAT scores and pay counselling fee, (4) Document verification, (5) Choice filling — select colleges in order of preference, (6) Seat allotment, (7) Fee payment and reporting. Call 9899991342 for step-by-step guidance.')]
 ];
 $faqs = array_merge($faqs ?? [], [
   ['question' => 'What are IPU law college fees?', 'answer' => 'At USLLS (the university school), BA LLB / BBA LLB (5-year) tuition is Rs. 1,45,200 - 2,12,587 per year, about Rs. 8.9 lakh in total, and the 3-year LLB is Rs. 1,45,200 in year 1, rising to Rs. 1,75,692 in year 3 (PG Brochure 2026-27, Section 14.1(F)). Affiliated law colleges charge Rs. 92,000 to Rs. 1,17,200 a year for BA LLB and BBA LLB in the 2025-26 fee order. See the <a href="/ipu-fees-structure.php#ballb-fees">IPU fee structure</a>.']
@@ -308,12 +308,12 @@ include 'include/components/faq-details.php';
 <!-- Related Pages -->
 <?php
 $related_pages = [
-  ['title' => 'IPU Law Admission 2027', 'url' => '/IPU-Law-Admission.php', 'desc' => 'Complete law admission guide with CLAT eligibility and dates'],
+  ['title' => ('IPU Law Admission ' . ADM_YEAR), 'url' => '/IPU-Law-Admission.php', 'desc' => 'Complete law admission guide with CLAT eligibility and dates'],
   ['title' => 'USLLS Dwarka Admission Guide', 'url' => '/usls-admission.php', 'desc' => 'Detailed guide for USLLS BA LLB and LLM programmes'],
   ['title' => 'VIPS Pitampura Law', 'url' => '/vips-admission.php', 'desc' => 'VIPS Pitampura law programme admission and fees'],
   ['title' => 'IPU BA LLB Admission', 'url' => '/ultimate-guide-to-ballb-admission-in-ip-university.php', 'desc' => '5-year integrated BA LLB admission under IPU'],
-  ['title' => 'Top MBA Colleges in IPU 2027', 'url' => '/top-mba-colleges-ipu.php', 'desc' => 'Top 10 MBA colleges under IP University ranking'],
-  ['title' => 'Top 10 IPU Colleges Overall 2027', 'url' => '/top-ipu-colleges.php', 'desc' => 'Best IPU colleges across all programmes ranked'],
+  ['title' => ('Top MBA Colleges in IPU ' . ADM_YEAR), 'url' => '/top-mba-colleges-ipu.php', 'desc' => 'Top 10 MBA colleges under IP University ranking'],
+  ['title' => ('Top 10 IPU Colleges Overall ' . ADM_YEAR), 'url' => '/top-ipu-colleges.php', 'desc' => 'Best IPU colleges across all programmes ranked'],
   ['title' => 'IPU BA-LLB Cutoff', 'url' => '/ipu-ba-llb-cutoff.php', 'desc' => 'Round-wise CLAT rank cutoffs for BA-LLB and BBA-LLB at top IPU law colleges']
 ];
 include 'include/components/related-pages.php';

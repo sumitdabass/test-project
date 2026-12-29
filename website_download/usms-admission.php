@@ -1,11 +1,11 @@
-<?php session_cache_limiter('public'); session_cache_expire(30); session_start(); ob_start(); include_once("include/form-handler.php"); ?>
+<?php require_once __DIR__ . '/include/season.php'; session_cache_limiter('public'); session_cache_expire(30); session_start(); ob_start(); include_once("include/form-handler.php"); ?>
 <?php include_once("include/base-head.php"); ?>
-<title>USMS IPU Admission 2027 – MBA Programme & Placements</title>
-<meta name="description" content="USMS IPU admission 2027. MBA programme, CAT cutoff, specializations, placements & fees at IPU management school. Call 9899991342 for free guidance.">
+<title>USMS IPU Admission <?= ADM_YEAR ?> – MBA Programme & Placements</title>
+<meta name="description" content="USMS IPU admission <?= ADM_YEAR ?>. MBA programme, CAT cutoff, specializations, placements & fees at IPU management school. Call 9899991342 for free guidance.">
 <link rel="canonical" href="https://ipu.co.in/usms-admission.php">
 
 <!-- Open Graph -->
-<meta property="og:title" content="USMS IPU Admission 2027 – MBA Programme & Placements">
+<meta property="og:title" content="USMS IPU Admission <?= ADM_YEAR ?> – MBA Programme & Placements">
 <meta property="og:description" content="Complete guide to USMS IPU admission. MBA specializations, CAT cutoff and placement details.">
 <meta property="og:url" content="https://ipu.co.in/usms-admission.php">
 <meta property="og:type" content="article">
@@ -13,7 +13,7 @@
 
 <!-- Twitter Card -->
 <meta name="twitter:card" content="summary_large_image">
-<meta name="twitter:title" content="USMS IPU Admission 2027 – MBA Programme & Placements">
+<meta name="twitter:title" content="USMS IPU Admission <?= ADM_YEAR ?> – MBA Programme & Placements">
 <meta name="twitter:description" content="Complete guide to USMS IPU admission. MBA specializations, CAT cutoff and placement details.">
 
 <!-- Article Schema -->
@@ -21,7 +21,7 @@
 {
   "@context": "https://schema.org",
   "@type": "Article",
-  "headline": "USMS IPU Admission 2027 – MBA Programme & Placements",
+  "headline": "USMS IPU Admission <?= ADM_YEAR ?> – MBA Programme & Placements",
   "description": "USMS, Dwarka: MBA, BBA and B.Com seats, fees, entrance order and 2026 closing ranks.",
   "author": {"@type": "Organization", "name": "IPU Admission Guide"},
   "publisher": {"@type": "Organization", "name": "IPU Admission Guide", "url": "https://ipu.co.in"},
@@ -56,7 +56,7 @@ include 'include/components/breadcrumb-schema.php';
 
 <!-- Hero -->
 <?php
-$hero_h1 = "USMS IPU Admission 2027 – MBA Programme & Placements";
+$hero_h1 = ("USMS IPU Admission " . ADM_YEAR . " – MBA Programme & Placements");
 $hero_breadcrumbs = [['Home', '/'], ['Admissions', '/ipu-admission-guide.php'], ['USMS Admission', '']];
 $breadcrumbs = $hero_breadcrumbs;
 include 'include/components/breadcrumb-schema.php';   // hero-banner.php used to emit this; the guard skips it if already emitted

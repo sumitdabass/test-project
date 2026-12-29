@@ -1,4 +1,4 @@
-<?php
+<?php require_once __DIR__ . '/../include/season.php';
 // Paid lander (Google Ads, MBA admission ad group). noindex; not linked from organic pages; not in sitemap.xml.
 ob_start();
 if (session_status() === PHP_SESSION_NONE) { session_cache_limiter('nocache'); session_start(); }
@@ -20,10 +20,10 @@ foreach ($mba['charges_2026'] as $c) { if (strpos($c['label'], 'confirm an allot
 
 $lp = [
     'slug'        => 'mba-admission',
-    'title'       => 'MBA Admission in IP University 2027 | Call 9899991342',
+    'title'       => ('MBA Admission in IP University ' . ADM_YEAR . ' | Call 9899991342'),
     'description' => 'IPU MBA admission 2027-28: CAT, CMAT, IPU CET and CUET PG routes, fees and seats from official GGSIPU notices. Free first call.',
-    'h1'          => 'MBA Admission in IP University 2027',
-    'h1_accent'   => 'IP University 2027',
+    'h1'          => ('MBA Admission in IP University ' . ADM_YEAR),
+    'h1_accent'   => ('IP University ' . ADM_YEAR),
     'support'     => 'CAT, CMAT and CET scores accepted. NAAC A++ university.',
     'course'      => 'MBA',
     'facts'       => [

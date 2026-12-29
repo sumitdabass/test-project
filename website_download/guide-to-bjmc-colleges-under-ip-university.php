@@ -1,13 +1,13 @@
-<?php
+<?php require_once __DIR__ . '/include/season.php';
 ob_start();
 if (session_status() === PHP_SESSION_NONE) { session_cache_limiter('public'); session_cache_expire(30); session_start(); }
 include_once("include/base-head.php");
 include_once("include/form-handler.php");
 ?>
 
-<title>Top BJMC Colleges in IPU 2027 | Fees, CET Cutoff, Eligibility Guide</title>
+<title>Top BJMC Colleges in IPU <?= ADM_YEAR ?> | Fees, CET Cutoff, Eligibility Guide</title>
 
-<meta name="description" content="BJMC admission in IP University 2027: GGSIPU CET first, then CUET. Fees, 2026 closing ranks and colleges like VIPS, MAIMS, JIMS. Call 9899991342.">
+<meta name="description" content="BJMC admission in IP University <?= ADM_YEAR ?>: GGSIPU CET first, then CUET. Fees, 2026 closing ranks and colleges like VIPS, MAIMS, JIMS. Call 9899991342.">
 <link rel="canonical" href="https://ipu.co.in/guide-to-bjmc-colleges-under-ip-university.php">
 
 

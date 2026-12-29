@@ -1,13 +1,13 @@
-<?php
+<?php require_once __DIR__ . '/include/season.php';
 ob_start();
 if (session_status() === PHP_SESSION_NONE) { session_cache_limiter('public'); session_cache_expire(30); session_start(); }
 include_once("include/base-head.php");
 include_once("include/form-handler.php");
 ?>
 
-<title>BA LL.B Management Quota IP University (GGSIPU) 2027 | Law Admission</title>
+<title>BA LL.B Management Quota IP University (GGSIPU) <?= ADM_YEAR ?> | Law Admission</title>
 
-<meta name="description" content="IPU BA LLB management quota 2027: eligibility, CLAT score needed, seats by law college, fees and how to apply. Call 9899991342.">
+<meta name="description" content="IPU BA LLB management quota <?= ADM_YEAR ?>: eligibility, CLAT score needed, seats by law college, fees and how to apply. Call 9899991342.">
 
 <meta name="keywords" content="ballb management quota ipu, ip university law management quota, ggsipu law admission direct">
 

@@ -1,13 +1,13 @@
-<?php
+<?php require_once __DIR__ . '/include/season.php';
 $college_data = [
     'layout' => 'v2',
     'slug' => 'dias-admission',
     'name' => 'Delhi Institute of Advanced Studies',
     'short_name' => 'DIAS',
-    'title' => 'DIAS Rohini Admission 2027 | BBA, B.Com, Cutoff & Fees – IPU',
-    'meta_desc' => 'DIAS Rohini admission 2027 under IPU: BBA 80 seats, B.Com 40 and MBA 90, with fees, closing ranks and admission process. Call 9899991342.',
-    'og_title' => 'DIAS Rohini Admission 2027 | BBA, B.Com, Cutoff & Fees – IPU',
-    'og_desc' => 'DIAS Rohini admission 2027 under IPU: BBA 80 seats, B.Com 40 and MBA 90, with fees, closing ranks and admission process. Call 9899991342.',
+    'title' => ('DIAS Rohini Admission ' . ADM_YEAR . ' | BBA, B.Com, Cutoff & Fees – IPU'),
+    'meta_desc' => ('DIAS Rohini admission ' . ADM_YEAR . ' under IPU: BBA 80 seats, B.Com 40 and MBA 90, with fees, closing ranks and admission process. Call 9899991342.'),
+    'og_title' => ('DIAS Rohini Admission ' . ADM_YEAR . ' | BBA, B.Com, Cutoff & Fees – IPU'),
+    'og_desc' => ('DIAS Rohini admission ' . ADM_YEAR . ' under IPU: BBA 80 seats, B.Com 40 and MBA 90, with fees, closing ranks and admission process. Call 9899991342.'),
     'address' => 'Plot No.6, Sector-25, Rohini, Delhi-110085',
     'founded' => '',
     'accreditation' => 'NAAC, AICTE',
@@ -54,7 +54,7 @@ $college_data = [
     'faqs' => [
         ['question' => 'Is DIAS NAAC accredited?', 'answer' => 'Yes, Delhi Institute of Advanced Studies (DIAS) holds NAAC accreditation, certifying the quality of its academic programmes, infrastructure, and governance. Call 9899991342 for more details.'],
         ['question' => 'What courses does DIAS Rohini offer?', 'answer' => 'DIAS offers BBA (80 seats) and B.Com (40 seats), both affiliated to GGSIPU. Call 9899991342 for course details and admission guidance.'],
-        ['question' => 'How to get admission in DIAS 2027?', 'answer' => 'Appear for IPU CET or CUET, register for GGSIPU counselling, and fill DIAS in your preferences. Management quota may also be available. Call 9899991342 for detailed guidance.'],
+        ['question' => ('How to get admission in DIAS ' . ADM_YEAR . '?'), 'answer' => 'Appear for IPU CET or CUET, register for GGSIPU counselling, and fill DIAS in your preferences. Management quota may also be available. Call 9899991342 for detailed guidance.'],
         ['question' => 'What is the BBA cutoff at DIAS?', 'answer' => 'In 2026, BBA closed at GGSIPU CET rank 4,688 in round 1 and 11,996 in round 3 for Delhi general students, and at 3,189 and 7,962 for students from outside Delhi. GGSIPU publishes closing ranks, not percentiles. Call 9899991342 to check your rank.'],
         ['question' => 'How are placements at DIAS Rohini?', 'answer' => 'We could not verify an average package for DIAS from a dated college document, so we do not quote one. Ask the placement cell for last year\'s list for your course: students registered, students placed and the median offer. Call 9899991342 for help comparing colleges.'],
     ],

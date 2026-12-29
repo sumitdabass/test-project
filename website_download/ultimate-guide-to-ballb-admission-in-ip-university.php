@@ -1,4 +1,4 @@
-<?php
+<?php require_once __DIR__ . '/include/season.php';
 ob_start();
 if (session_status() === PHP_SESSION_NONE) { session_cache_limiter('public'); session_cache_expire(30); session_start(); }
 include_once("include/base-head.php");
@@ -7,9 +7,9 @@ include_once("include/form-handler.php");
 
 <!-- SEO META -->
 
-<title>IPU BA LLB Admission 2027 | Fees, CLAT Cutoff, Top Colleges, Eligibility</title>
+<title>IPU BA LLB Admission <?= ADM_YEAR ?> | Fees, CLAT Cutoff, Top Colleges, Eligibility</title>
 
-<meta name="description" content="IPU BA LLB (Hons) 5-year admission 2027 through CLAT 2027: eligibility, fees, closing ranks and colleges (USLLS, VIPS, MAIMS). Call 9899991342.">
+<meta name="description" content="IPU BA LLB (Hons) 5-year admission <?= ADM_YEAR ?> through CLAT <?= ADM_YEAR ?>: eligibility, fees, closing ranks and colleges (USLLS, VIPS, MAIMS). Call 9899991342.">
 
 <meta name="robots" content="index, follow">
 
@@ -31,7 +31,7 @@ include 'include/components/article-frame-css.php';
 <!-- ===== Banner ===== -->
 
 <?php
-$hero_h1 = 'BA LL.B Admission in IP University (GGSIPU) 2027 – Complete Guide';
+$hero_h1 = ('BA LL.B Admission in IP University (GGSIPU) ' . ADM_YEAR . ' – Complete Guide');
 $hero_show_form = false;
 $hero_show_enquire = true;
 $hero_call_label = 'Call about BA LLB';
@@ -86,7 +86,7 @@ $pf = [
   ],
   'faqs' => [
     ['question' => 'Is CLAT compulsory for BA LLB in IP University?', 'answer' => 'CLAT is the main route. Seats go to CLAT candidates first. Seats left vacant after that are filled on CUET UG scores.'],
-    ['question' => 'Which CLAT is valid for IPU BA LLB admission 2027?', 'answer' => 'CLAT 2027, held on 6 December 2026, is the test for the 2027-28 session. GGSIPU will give the counselling dates in its new brochure.'],
+    ['question' => ('Which CLAT is valid for IPU BA LLB admission ' . ADM_YEAR . '?'), 'answer' => 'CLAT 2027, held on 6 December 2026, is the test for the 2027-28 session. GGSIPU will give the counselling dates in its new brochure.'],
     ['question' => 'What CLAT rank is needed for BA LLB in IPU?', 'answer' => 'In round 3 of 2026, for Delhi general students, USLLS closed at CLAT rank 4,267, VIPS-TC at 17,957, MSI at 31,327 and MAIMS at 33,240. GIBS, CPJ, Fairfield and several others stayed open beyond rank 65,000.'],
     ['question' => 'What is the BA LLB fee in IPU?', 'answer' => 'Affiliated colleges charge Rs. 92,000 to Rs. 1,17,200 a year in tuition under the 2025-26 fee order, plus Rs. 24,500 a year in university charges. USLLS charges Rs. 1,45,200 tuition, or Rs. 1,80,700 in all for the first year (2026-27).'],
     ['question' => 'What is the eligibility for BA LLB in IP University?', 'answer' => 'You need 50% in Class 12 from any stream, with a pass in English. SC, ST, defence and PwD candidates need 45%. Class 12 from an open school does not count.'],

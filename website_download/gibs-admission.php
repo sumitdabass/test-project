@@ -1,13 +1,13 @@
-<?php
+<?php require_once __DIR__ . '/include/season.php';
 $college_data = [
     'layout' => 'v2',
     'slug' => 'gibs-admission',
     'name' => 'Gitarattan International Business School',
     'short_name' => 'GIBS',
-    'title' => 'GIBS Rohini Admission 2027 | MBA, BBA, BCA, BBA-MBA, Law & LLM – IPU',
-    'meta_desc' => 'GIBS Rohini admission 2027 under IPU: MBA, BBA, BCA, BBA-MBA, BA LLB, BBA LLB and LLM. Seats, fees, closing ranks and process. Call 9899991342.',
-    'og_title' => 'GIBS Rohini Admission 2027 | MBA, BBA, BCA, BBA-MBA, Law & LLM – IPU',
-    'og_desc' => 'GIBS Rohini admission 2027 under IPU: MBA, BBA, BCA, BBA-MBA, BA LLB, BBA LLB and LLM. Seats, fees, closing ranks and process. Call 9899991342.',
+    'title' => ('GIBS Rohini Admission ' . ADM_YEAR . ' | MBA, BBA, BCA, BBA-MBA, Law & LLM – IPU'),
+    'meta_desc' => ('GIBS Rohini admission ' . ADM_YEAR . ' under IPU: MBA, BBA, BCA, BBA-MBA, BA LLB, BBA LLB and LLM. Seats, fees, closing ranks and process. Call 9899991342.'),
+    'og_title' => ('GIBS Rohini Admission ' . ADM_YEAR . ' | MBA, BBA, BCA, BBA-MBA, Law & LLM – IPU'),
+    'og_desc' => ('GIBS Rohini admission ' . ADM_YEAR . ' under IPU: MBA, BBA, BCA, BBA-MBA, BA LLB, BBA LLB and LLM. Seats, fees, closing ranks and process. Call 9899991342.'),
     'address' => 'PSP 2A & 2B Complex-II, Madhuban Chowk, Sector-14, Rohini, Delhi – 110085',
     'founded' => '',
     'accreditation' => 'NAAC A, AICTE, BCI, UGC',

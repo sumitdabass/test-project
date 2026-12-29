@@ -1,13 +1,13 @@
-<?php
+<?php require_once __DIR__ . '/include/season.php';
 ob_start();
 if (session_status() === PHP_SESSION_NONE) { session_cache_limiter('public'); session_cache_expire(30); session_start(); }
 include_once("include/base-head.php");
 include_once("include/form-handler.php");
 ?>
 
-<title>Top 10 BBA Colleges in IPU 2027 | Fees, Cutoff, Admission Guide</title>
+<title>Top 10 BBA Colleges in IPU <?= ADM_YEAR ?> | Fees, Cutoff, Admission Guide</title>
 
-<meta name="description" content="BBA admission in IP University 2027: GGSIPU CET, eligibility, tuition Rs. 69,400 to 1,15,300, 2026 closing ranks and top colleges. Call 9899991342.">
+<meta name="description" content="BBA admission in IP University <?= ADM_YEAR ?>: GGSIPU CET, eligibility, tuition Rs. 69,400 to 1,15,300, 2026 closing ranks and top colleges. Call 9899991342.">
 
 
 <link rel="canonical" href="https://ipu.co.in/comprehensive-guide-to-bba-colleges-under-ip-university-top-10-institutions.php" />

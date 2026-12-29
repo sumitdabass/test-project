@@ -1,4 +1,4 @@
-<?php
+<?php require_once __DIR__ . '/include/season.php';
 ob_start();
 if (session_status() === PHP_SESSION_NONE) { session_cache_limiter('public'); session_cache_expire(30); session_start(); }
 include_once("include/base-head.php");
@@ -6,11 +6,11 @@ include_once("include/form-handler.php");
 ?>
 
 <!-- SEO META -->
-<title>IPU CET 2027 – Exam Date Updates, Admit Card, Syllabus &amp; Pattern</title>
+<title>IPU CET <?= ADM_YEAR ?> – Exam Date Updates, Admit Card, Syllabus &amp; Pattern</title>
 
 <meta name="description" content="IPU CET 2027: exam dates are not out yet. See the 2026 schedule, admit card steps, syllabus, exam pattern and CET-based courses. Call 9899991342.">
 
-<meta name="keywords" content="IPU CET 2027, IPU CET Courses, BBA CET IPU, BCA CET IPU, BJMC CET IPU, IPU CET Admit Card">
+<meta name="keywords" content="IPU CET <?= ADM_YEAR ?>, IPU CET Courses, BBA CET IPU, BCA CET IPU, BJMC CET IPU, IPU CET Admit Card">
 
 <meta name="robots" content="index, follow">
 
@@ -31,7 +31,7 @@ include_once("include/form-handler.php");
 <!-- ================= BANNER ================= -->
 
 <?php
-$hero_h1 = 'IPU CET 2027 – Exam Date, Admit Card &amp; CET-Based Courses';
+$hero_h1 = ('IPU CET ' . ADM_YEAR . ' – Exam Date, Admit Card &amp; CET-Based Courses');
 $hero_intro = 'BBA • BCA • B.Com • BJMC | Application • Result • Counselling';
 $hero_show_form = false;
 $hero_show_enquire = true;
@@ -241,7 +241,7 @@ Call <a href="tel:+919899991342">9899991342</a> for admission guidance.
 
 <?php
 $related_pages = [
-    ['title' => 'IPU Admission Guide 2027', 'url' => '/ipu-admission-guide.php', 'desc' => 'Complete guide to all IPU courses, eligibility & admission process'],
+    ['title' => ('IPU Admission Guide ' . ADM_YEAR), 'url' => '/ipu-admission-guide.php', 'desc' => 'Complete guide to all IPU courses, eligibility & admission process'],
     ['title' => 'IPU Cutoff Analysis 2026', 'url' => '/ipu-cutoff-analysis.php', 'desc' => 'Course-wise GGSIPU cutoff data for B.Tech, BBA, Law, MBA & more'],
     ['title' => 'IPU Helpline – Call 9899991342', 'url' => '/ipu-helpline-contact-number.php', 'desc' => 'Free admission guidance from our expert team. Mon-Sat 9AM-7PM'],
 ];

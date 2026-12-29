@@ -1,27 +1,27 @@
-<?php session_cache_limiter('public'); session_cache_expire(30); session_start(); ob_start(); include_once("include/form-handler.php"); ?>
+<?php require_once __DIR__ . '/include/season.php'; session_cache_limiter('public'); session_cache_expire(30); session_start(); ob_start(); include_once("include/form-handler.php"); ?>
 <?php include_once("include/base-head.php"); ?>
-<title>USICT Admission 2027: B.Tech Courses, Cutoff &amp; Placements</title>
-<meta name="description" content="USICT Dwarka admission 2027: 540 B.Tech seats and MCA at the IPU campus. Fees, JEE Main closing ranks and process. Call 9899991342.">
+<title>USICT Admission <?= ADM_YEAR ?>: B.Tech Courses, Cutoff &amp; Placements</title>
+<meta name="description" content="USICT Dwarka admission <?= ADM_YEAR ?>: 540 B.Tech seats and MCA at the IPU campus. Fees, JEE Main closing ranks and process. Call 9899991342.">
 <link rel="canonical" href="https://ipu.co.in/usict-admission.php">
 
 <!-- Open Graph -->
-<meta property="og:title" content="USICT Admission 2027: B.Tech Courses, Cutoff &amp; Placements">
-<meta property="og:description" content="USICT Dwarka admission 2027: 540 B.Tech seats and MCA at the IPU campus. Fees, JEE Main closing ranks and process. Call 9899991342.">
+<meta property="og:title" content="USICT Admission <?= ADM_YEAR ?>: B.Tech Courses, Cutoff &amp; Placements">
+<meta property="og:description" content="USICT Dwarka admission <?= ADM_YEAR ?>: 540 B.Tech seats and MCA at the IPU campus. Fees, JEE Main closing ranks and process. Call 9899991342.">
 <meta property="og:url" content="https://ipu.co.in/usict-admission.php">
 <meta property="og:type" content="article">
 <meta property="og:site_name" content="IPU Admission Guide">
 
 <!-- Twitter Card -->
 <meta name="twitter:card" content="summary_large_image">
-<meta name="twitter:title" content="USICT Admission 2027: B.Tech Courses, Cutoff &amp; Placements">
-<meta name="twitter:description" content="USICT Dwarka admission 2027: 540 B.Tech seats and MCA at the IPU campus. Fees, JEE Main closing ranks and process. Call 9899991342.">
+<meta name="twitter:title" content="USICT Admission <?= ADM_YEAR ?>: B.Tech Courses, Cutoff &amp; Placements">
+<meta name="twitter:description" content="USICT Dwarka admission <?= ADM_YEAR ?>: 540 B.Tech seats and MCA at the IPU campus. Fees, JEE Main closing ranks and process. Call 9899991342.">
 
 <!-- Article Schema -->
 <script type="application/ld+json">
 {
   "@context": "https://schema.org",
   "@type": "Article",
-  "headline": "USICT Admission 2027: B.Tech Courses, Cutoff & Placements",
+  "headline": "USICT Admission <?= ADM_YEAR ?>: B.Tech Courses, Cutoff & Placements",
   "description": "USICT, Dwarka: B.Tech seats, fees and 2026 JEE Main cutoff at the GGSIPU campus.",
   "author": {"@type": "Organization", "name": "IPU Admission Guide"},
   "publisher": {"@type": "Organization", "name": "IPU Admission Guide", "url": "https://ipu.co.in"},
@@ -56,7 +56,7 @@ include 'include/components/breadcrumb-schema.php';
 
 <!-- Hero -->
 <?php
-$hero_h1 = "USICT Admission 2027 – Courses, Cutoff &amp; Placements";
+$hero_h1 = ("USICT Admission " . ADM_YEAR . " – Courses, Cutoff &amp; Placements");
 $hero_breadcrumbs = [['Home', '/'], ['Admissions', '/ipu-admission-guide.php'], ['USICT Admission', '']];
 $breadcrumbs = $hero_breadcrumbs;
 include 'include/components/breadcrumb-schema.php';   // hero-banner.php used to emit this; the guard skips it if already emitted
@@ -102,7 +102,7 @@ $pf = [
     ['question' => 'Is there a management quota at USICT?', 'answer' => 'No. University Schools have no management quota. Every USICT seat is filled through GGSIPU counselling.'],
     ['question' => 'Does USICT have hostel facilities?', 'answer' => 'Yes. The Dwarka campus has separate hostels for boys and girls. Seats are limited and are allotted by the university after admission.'],
     ['question' => 'Is USICT better than MAIT?', 'answer' => 'By cutoff, yes: USICT CSE closed at rank 60,416 and MAIT CSE at 97,331 for Delhi general students in round 3 of 2026. USICT costs more in the first year in tuition, but it is the university\'s own campus.'],
-    ['question' => 'When does USICT admission 2027 start?', 'answer' => 'GGSIPU has not announced the 2027-28 dates. JEE Main 2027 Session 1 is from 20 to 28 January 2027, and Session 2 is in April. Counselling opens after that.'],
+    ['question' => ('When does USICT admission ' . ADM_YEAR . ' start?'), 'answer' => 'GGSIPU has not announced the 2027-28 dates. JEE Main 2027 Session 1 is from 20 to 28 January 2027, and Session 2 is in April. Counselling opens after that.'],
   ],
   'end' => ['Need help with USICT admission?', 'Rank check, branch choice and choice filling', 'Call about USICT'],
   'related' => [

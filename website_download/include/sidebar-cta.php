@@ -1,4 +1,4 @@
-<?php
+<?php require_once __DIR__ . '/season.php';
 /**
  * Sidebar CTA Component — Phone CTA + Enquiry Form + Popular Guides
  * Replaces: bigin-sidebar-form.php, blog-sidebar.php, banner-enquiry.php
@@ -108,9 +108,9 @@ $sidebar_cta_error = ipu_page_form_error($form_error ?? null);
 <div style="margin-top:20px;background:#f8faff;border-radius:12px;padding:20px">
   <h4 style="font-size:15px;color:#0d1b6e;margin-bottom:12px">Popular Guides</h4>
   <ul style="list-style:none;padding:0;margin:0">
-    <li style="margin-bottom:8px"><a href="/IPU-B-Tech-admission-2026.php" style="font-size:13px;color:#1a3a9c;text-decoration:none">→ B.Tech Admission 2027</a></li>
+    <li style="margin-bottom:8px"><a href="/IPU-B-Tech-admission-2026.php" style="font-size:13px;color:#1a3a9c;text-decoration:none">→ B.Tech Admission <?= ADM_YEAR ?></a></li>
     <li style="margin-bottom:8px"><a href="/mba-admission-ip-university.php" style="font-size:13px;color:#1a3a9c;text-decoration:none">→ MBA Admission Guide</a></li>
-    <li style="margin-bottom:8px"><a href="/IPU-Law-Admission.php" style="font-size:13px;color:#1a3a9c;text-decoration:none">→ Law Admission 2027</a></li>
+    <li style="margin-bottom:8px"><a href="/IPU-Law-Admission.php" style="font-size:13px;color:#1a3a9c;text-decoration:none">→ Law Admission <?= ADM_YEAR ?></a></li>
     <li style="margin-bottom:8px"><a href="/comprehensive-guide-to-bba-colleges-under-ip-university-top-10-institutions.php" style="font-size:13px;color:#1a3a9c;text-decoration:none">→ BBA Admission Guide</a></li>
     <li style="margin-bottom:0"><a href="/IP-University-management-quota-admission-eligibility-criteria.php" style="font-size:13px;color:#1a3a9c;text-decoration:none">→ Management Quota</a></li>
   </ul>

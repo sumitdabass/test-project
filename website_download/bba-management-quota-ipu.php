@@ -1,4 +1,4 @@
-<?php
+<?php require_once __DIR__ . '/include/season.php';
 ob_start();
 if (session_status() === PHP_SESSION_NONE) { session_cache_limiter('public'); session_cache_expire(30); session_start(); }
 include_once("include/form-handler.php");
@@ -9,9 +9,9 @@ include_once("include/form-handler.php");
 
 <?php include_once("include/base-head.php"); ?>
 
-<title>BBA Management Quota IP University (GGSIPU) 2027 | Colleges &amp; Process</title>
+<title>BBA Management Quota IP University (GGSIPU) <?= ADM_YEAR ?> | Colleges &amp; Process</title>
 
-<meta name="description" content="IPU BBA management quota 2027: eligibility, the entrance score you need, top BBA colleges, fees and how to apply. Call 9899991342.">
+<meta name="description" content="IPU BBA management quota <?= ADM_YEAR ?>: eligibility, the entrance score you need, top BBA colleges, fees and how to apply. Call 9899991342.">
 
 <meta name="keywords" content="bba management quota ipu, ip university bba admission direct, ggsipu bba colleges, bba management quota delhi">
 

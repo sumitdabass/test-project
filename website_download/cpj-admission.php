@@ -1,13 +1,13 @@
-<?php
+<?php require_once __DIR__ . '/include/season.php';
 $college_data = [
     'layout' => 'v2',
     'slug' => 'cpj-admission',
     'name' => 'Chandarprabhu Jain College of Higher Studies & School of Law',
     'short_name' => 'CPJ',
-    'title' => 'CPJ College Narela Admission 2027 | BBA, Law, BCA, LLM – IPU',
-    'meta_desc' => 'CPJ College Narela admission 2027 under IPU: BA LLB, BBA LLB, LLB, LLM, BBA, BCA and B.Com. Seats, fees, closing ranks and process. Call 9899991342.',
-    'og_title' => 'CPJ College Narela Admission 2027 | BBA, Law, BCA, LLM – IPU',
-    'og_desc' => 'CPJ College Narela admission 2027 under IPU: BA LLB, BBA LLB, LLB, LLM, BBA, BCA and B.Com. Seats, fees, closing ranks and process. Call 9899991342.',
+    'title' => ('CPJ College Narela Admission ' . ADM_YEAR . ' | BBA, Law, BCA, LLM – IPU'),
+    'meta_desc' => ('CPJ College Narela admission ' . ADM_YEAR . ' under IPU: BA LLB, BBA LLB, LLB, LLM, BBA, BCA and B.Com. Seats, fees, closing ranks and process. Call 9899991342.'),
+    'og_title' => ('CPJ College Narela Admission ' . ADM_YEAR . ' | BBA, Law, BCA, LLM – IPU'),
+    'og_desc' => ('CPJ College Narela admission ' . ADM_YEAR . ' under IPU: BA LLB, BBA LLB, LLB, LLM, BBA, BCA and B.Com. Seats, fees, closing ranks and process. Call 9899991342.'),
     'address' => 'Sector A-8, Narela, Delhi-110040',
     'founded' => '',
     'accreditation' => 'AICTE Approved',
@@ -73,8 +73,8 @@ $college_data = [
         ['question' => 'Where is CPJ College located in Delhi?', 'answer' => 'CPJ is located in Sector A-8, Narela, Delhi-110040. It is accessible via Narela Delhi and connected by road to North Delhi. Call 9899991342 for campus visit arrangements.'],
     ],
     'related_pages' => [
-        ['title' => 'DME Admission 2027', 'url' => '/dme-admission.php', 'desc' => 'Explore Delhi Metropolitan Education for BBA and Law in Noida'],
-        ['title' => 'IPU Law Admission 2027', 'url' => '/IPU-Law-Admission.php', 'desc' => 'Complete guide to BA-LLB and BBA-LLB admission under GGSIPU'],
+        ['title' => ('DME Admission ' . ADM_YEAR), 'url' => '/dme-admission.php', 'desc' => 'Explore Delhi Metropolitan Education for BBA and Law in Noida'],
+        ['title' => ('IPU Law Admission ' . ADM_YEAR), 'url' => '/IPU-Law-Admission.php', 'desc' => 'Complete guide to BA-LLB and BBA-LLB admission under GGSIPU'],
         ['title' => 'IPU BBA Cutoff 2026', 'url' => '/ipu-bba-cutoff.php', 'desc' => 'Check BBA cutoff trends across IPU colleges'],
     ],
 ];

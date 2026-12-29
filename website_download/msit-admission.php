@@ -1,27 +1,27 @@
-<?php session_cache_limiter('public'); session_cache_expire(30); session_start(); ob_start(); include_once("include/form-handler.php"); ?>
+<?php require_once __DIR__ . '/include/season.php'; session_cache_limiter('public'); session_cache_expire(30); session_start(); ob_start(); include_once("include/form-handler.php"); ?>
 <?php include_once("include/base-head.php"); ?>
-<title>MSIT Janakpuri Admission 2027 | B.Tech Fees, Cutoff, Placements – IPU</title>
-<meta name="description" content="MSIT Janakpuri admission 2027 under IPU: 780 B.Tech seats, tuition Rs. 1,23,600 (2025-26 order), JEE Main closing ranks and process. Call 9899991342.">
+<title>MSIT Janakpuri Admission <?= ADM_YEAR ?> | B.Tech Fees, Cutoff, Placements – IPU</title>
+<meta name="description" content="MSIT Janakpuri admission <?= ADM_YEAR ?> under IPU: 780 B.Tech seats, tuition Rs. 1,23,600 (2025-26 order), JEE Main closing ranks and process. Call 9899991342.">
 <link rel="canonical" href="https://ipu.co.in/msit-admission.php">
 
 <!-- Open Graph -->
-<meta property="og:title" content="MSIT Janakpuri Admission 2027 | B.Tech Fees, Cutoff, Placements – IPU">
-<meta property="og:description" content="MSIT Janakpuri admission 2027 under IPU: 780 B.Tech seats, tuition Rs. 1,23,600 (2025-26 order), JEE Main closing ranks and process. Call 9899991342.">
+<meta property="og:title" content="MSIT Janakpuri Admission <?= ADM_YEAR ?> | B.Tech Fees, Cutoff, Placements – IPU">
+<meta property="og:description" content="MSIT Janakpuri admission <?= ADM_YEAR ?> under IPU: 780 B.Tech seats, tuition Rs. 1,23,600 (2025-26 order), JEE Main closing ranks and process. Call 9899991342.">
 <meta property="og:url" content="https://ipu.co.in/msit-admission.php">
 <meta property="og:type" content="article">
 <meta property="og:site_name" content="IPU Admission Guide">
 
 <!-- Twitter Card -->
 <meta name="twitter:card" content="summary_large_image">
-<meta name="twitter:title" content="MSIT Janakpuri Admission 2027 | B.Tech Fees, Cutoff, Placements – IPU">
-<meta name="twitter:description" content="MSIT Janakpuri admission 2027 under IPU: 780 B.Tech seats, tuition Rs. 1,23,600 (2025-26 order), JEE Main closing ranks and process. Call 9899991342.">
+<meta name="twitter:title" content="MSIT Janakpuri Admission <?= ADM_YEAR ?> | B.Tech Fees, Cutoff, Placements – IPU">
+<meta name="twitter:description" content="MSIT Janakpuri admission <?= ADM_YEAR ?> under IPU: 780 B.Tech seats, tuition Rs. 1,23,600 (2025-26 order), JEE Main closing ranks and process. Call 9899991342.">
 
 <!-- Article Schema -->
 <script type="application/ld+json">
 {
   "@context": "https://schema.org",
   "@type": "Article",
-  "headline": "MSIT Janakpuri Admission 2027 | B.Tech Fees, Cutoff, Placements – IPU",
+  "headline": "MSIT Janakpuri Admission <?= ADM_YEAR ?> | B.Tech Fees, Cutoff, Placements – IPU",
   "description": "MSIT, Janakpuri: B.Tech seats, fees, 2026 JEE Main cutoff, management quota and published placement figures.",
   "author": {"@type": "Organization", "name": "IPU Admission Guide"},
   "publisher": {"@type": "Organization", "name": "IPU Admission Guide", "url": "https://ipu.co.in"},
@@ -75,7 +75,7 @@ include 'include/components/college-schema.php';
 
 <!-- Hero -->
 <?php
-$hero_h1 = "MSIT Admission 2027 – Courses, Cutoff &amp; Placements";
+$hero_h1 = ("MSIT Admission " . ADM_YEAR . " – Courses, Cutoff &amp; Placements");
 $hero_breadcrumbs = [['Home', '/'], ['Admissions', '/ipu-admission-guide.php'], ['MSIT Admission', '']];
 $breadcrumbs = $hero_breadcrumbs;
 include 'include/components/breadcrumb-schema.php';   // hero-banner.php used to emit this; the guard skips it if already emitted
@@ -119,7 +119,7 @@ $pf = [
     ['question' => 'Does MSIT have management quota seats?', 'answer' => 'Yes. MSIT has 78 management-quota seats in 2026-27: 30 in CSE, 24 in IT, 18 in ECE and 6 in EEE, counting both shifts. They are filled on a merit list.'],
     ['question' => 'Is MSIT better than BPIT or BVP?', 'answer' => 'On 2026 cutoffs, MSIT CSE closed first (rank 1,30,100 for Delhi general students in round 3), then BVCOE CSE (1,72,267) and BPIT CSE (1,89,382). MSIT also has the lowest tuition of the three.'],
     ['question' => 'What is the difference between MSIT and MSI?', 'answer' => 'MSIT runs B.Tech. MSI runs BBA, B.Com, BCA, MBA, B.Ed and law. Both are in Janakpuri and belong to the Maharaja Surajmal trust, but they are separate colleges with separate choice codes.'],
-    ['question' => 'When does MSIT admission 2027 start?', 'answer' => 'GGSIPU has not announced the 2027-28 dates. JEE Main 2027 Session 1 is from 20 to 28 January 2027, and Session 2 is in April. Counselling opens after that.'],
+    ['question' => ('When does MSIT admission ' . ADM_YEAR . ' start?'), 'answer' => 'GGSIPU has not announced the 2027-28 dates. JEE Main 2027 Session 1 is from 20 to 28 January 2027, and Session 2 is in April. Counselling opens after that.'],
   ],
   'end' => ['Need help with MSIT admission?', 'Branch and shift choice, cutoff check and management quota', 'Call about MSIT'],
   'related' => [

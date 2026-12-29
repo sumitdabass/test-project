@@ -1,29 +1,29 @@
-<?php session_cache_limiter('public'); session_cache_expire(30); session_start(); ob_start(); include_once("include/form-handler.php"); ?>
+<?php require_once __DIR__ . '/include/season.php'; session_cache_limiter('public'); session_cache_expire(30); session_start(); ob_start(); include_once("include/form-handler.php"); ?>
 <?php include_once("include/base-head.php"); ?>
-<title>IPU Counselling 2027: Registration, Fees, Rounds &amp; Process</title>
-<meta name="description" content="IPU (GGSIPU) counselling 2027: registration, fee, choice filling and seat allotment rounds, with 2026 dates as a guide. Call 9899991342.">
-<meta name="keywords" content="ipu counselling 2027, ggsipu counselling 2027, ipu counselling date, ggsipu counselling date 2027, ipu counselling registration, ipu counselling last date, ipu counselling fees, when will ipu counselling start 2027, what is ipu counselling, ggsipu counselling registration">
+<title>IPU Counselling <?= ADM_YEAR ?>: Registration, Fees, Rounds &amp; Process</title>
+<meta name="description" content="IPU (GGSIPU) counselling <?= ADM_YEAR ?>: registration, fee, choice filling and seat allotment rounds, with 2026 dates as a guide. Call 9899991342.">
+<meta name="keywords" content="ipu counselling <?= ADM_YEAR ?>, ggsipu counselling <?= ADM_YEAR ?>, ipu counselling date, ggsipu counselling date <?= ADM_YEAR ?>, ipu counselling registration, ipu counselling last date, ipu counselling fees, when will ipu counselling start <?= ADM_YEAR ?>, what is ipu counselling, ggsipu counselling registration">
 <link rel="canonical" href="https://ipu.co.in/ipu-counselling.php">
 
 <!-- Open Graph -->
-<meta property="og:title" content="IPU Counselling 2027: Registration, Fees, Rounds &amp; Process">
-<meta property="og:description" content="IPU (GGSIPU) counselling 2027: registration, fee, choice filling and seat allotment rounds, with 2026 dates as a guide. Call 9899991342.">
+<meta property="og:title" content="IPU Counselling <?= ADM_YEAR ?>: Registration, Fees, Rounds &amp; Process">
+<meta property="og:description" content="IPU (GGSIPU) counselling <?= ADM_YEAR ?>: registration, fee, choice filling and seat allotment rounds, with 2026 dates as a guide. Call 9899991342.">
 <meta property="og:url" content="https://ipu.co.in/ipu-counselling.php">
 <meta property="og:type" content="article">
 <meta property="og:site_name" content="IPU Admission Guide">
 
 <!-- Twitter Card -->
 <meta name="twitter:card" content="summary_large_image">
-<meta name="twitter:title" content="IPU Counselling 2027: Registration, Fees, Rounds &amp; Process">
-<meta name="twitter:description" content="IPU (GGSIPU) counselling 2027: registration, fee, choice filling and seat allotment rounds, with 2026 dates as a guide. Call 9899991342.">
+<meta name="twitter:title" content="IPU Counselling <?= ADM_YEAR ?>: Registration, Fees, Rounds &amp; Process">
+<meta name="twitter:description" content="IPU (GGSIPU) counselling <?= ADM_YEAR ?>: registration, fee, choice filling and seat allotment rounds, with 2026 dates as a guide. Call 9899991342.">
 
 <!-- Article Schema -->
 <script type="application/ld+json">
 {
   "@context": "https://schema.org",
   "@type": "Article",
-  "headline": "IPU Counselling 2027: Registration, Fees, Rounds & Process",
-  "description": "Guide to GGSIPU counselling for 2027 admission, with the 2026 dates, counselling fees, choice filling and seat allotment for all courses.",
+  "headline": "IPU Counselling <?= ADM_YEAR ?>: Registration, Fees, Rounds & Process",
+  "description": "Guide to GGSIPU counselling for <?= ADM_YEAR ?> admission, with the 2026 dates, counselling fees, choice filling and seat allotment for all courses.",
   "author": {"@type": "Organization", "name": "IPU Admission Guide"},
   "publisher": {"@type": "Organization", "name": "IPU Admission Guide", "url": "https://ipu.co.in"},
   "datePublished": "2026-04-07",
@@ -47,7 +47,7 @@
 </script>
 
 <?php
-$breadcrumbs = [['Home', '/'], ['Admissions', '/ipu-admission-guide.php'], ['IPU Counselling 2027', '']];
+$breadcrumbs = [['Home', '/'], ['Admissions', '/ipu-admission-guide.php'], [('IPU Counselling ' . ADM_YEAR), '']];
 include 'include/components/breadcrumb-schema.php';
 ?>
 </head>
@@ -56,9 +56,9 @@ include 'include/components/breadcrumb-schema.php';
 
 <!-- Hero -->
 <?php
-$hero_h1 = "IPU Counselling 2027 – Schedule, Registration &amp; Process";
+$hero_h1 = ("IPU Counselling " . ADM_YEAR . " – Schedule, Registration &amp; Process");
 $hero_intro = "Dates, last date, fees, choice filling & seat allotment for all GGSIPU courses";
-$hero_breadcrumbs = [['Home', '/'], ['Admissions', '/ipu-admission-guide.php'], ['IPU Counselling 2027', '']];
+$hero_breadcrumbs = [['Home', '/'], ['Admissions', '/ipu-admission-guide.php'], [('IPU Counselling ' . ADM_YEAR), '']];
 $breadcrumbs = $hero_breadcrumbs;
 include 'include/components/breadcrumb-schema.php';   // hero-banner.php used to emit this; the guard skips it if already emitted
 $hero_show_form = false;
@@ -77,14 +77,14 @@ include __DIR__ . '/include/components/page-hero.php';
     <p><strong>AI Summary:</strong> IPU (GGSIPU) counselling for 2027-28 has not started and its dates are not out yet. In 2026, enrolment opened on 10 June. The Round 1 result came on 30 June for law, B.Com, BJMC, BA and B.Ed, and on 2 July for B.Tech, BBA, BCA and LLM. There are three online rounds, the last one with sliding, then spot rounds if seats stay vacant. The 2026-27 brochure charges no participation fee for the online rounds, and Rs. 500 for each spot round. After allotment you pay a part academic fee of Rs. 96,000 or Rs. 60,000, depending on the course. For free help, call 9899991342.</p>
   </section>
 
-  <h2>IPU Counselling 2027: What We Know So Far</h2>
+  <h2>IPU Counselling <?= ADM_YEAR ?>: What We Know So Far</h2>
 
   <p>IPU Counselling is the official, centralized admission process conducted by <strong>Guru Gobind Singh Indraprastha University (GGSIPU)</strong>, Delhi for admission to all undergraduate, postgraduate and doctoral programmes at the University Schools of Studies (USS) and 100+ affiliated colleges. If you have appeared for JEE Main, CUET, IPU CET, CLAT, NEET or any other qualifying exam and want a seat at GGSIPU, you must register and participate in the IPU counselling rounds.</p>
 
   <p>For free expert help on registration, choice filling strategy and seat predictions, call our IPU admission helpline at <a href="tel:+919899991342"><strong>9899991342</strong></a>.</p>
 
   <div style="background:#fff8e6;border:1px solid #f59e0b;border-left:5px solid #f59e0b;border-radius:8px;padding:16px 18px;margin:18px 0;">
-    <p style="margin:0 0 6px;font-weight:700;color:#0d1b6e;font-size:1.02rem;">Counselling 2027 update: dates are not out yet</p>
+    <p style="margin:0 0 6px;font-weight:700;color:#0d1b6e;font-size:1.02rem;">Counselling <?= ADM_YEAR ?> update: dates are not out yet</p>
     <p style="margin:0;line-height:1.7;font-size:0.96rem;">IPU counselling for 2026-27 is over. The next one is for 2027-28 admission, and GGSIPU has not announced its dates. Last season, enrolment opened on <strong>10 June 2026</strong> and the Round 1 results came on <strong>30 June and 2 July 2026</strong>, depending on the course, so use that as a guide only. For now, get ready for your entrance test and collect your documents. Check dates on <a href="https://ipu.admissions.nic.in" target="_blank" rel="noopener">ipu.admissions.nic.in</a> or call <a href="tel:+919899991342"><strong>9899991342</strong></a>.</p>
   </div>
 
@@ -165,7 +165,7 @@ include __DIR__ . '/include/components/page-hero.php';
   <h2>Course-wise IPU Counselling</h2>
 
   <h3>B.Tech Counselling (JEE Main based)</h3>
-  <p>B.Tech seats go by JEE Main rank first, then CUET for seats left vacant. For 2027 admission, use your JEE Main 2027 rank. Top colleges include USICT Dwarka, MAIT Rohini, MSIT Janakpuri, BPIT, GTBIT, BVP and ADGITM. Read our <a href="/IPU-B-Tech-admission-2026.php">B.Tech Admission Guide</a> and <a href="/ipu-btech-cutoff-analysis.php">B.Tech Cutoff Analysis</a> for branch-wise rank requirements.</p>
+  <p>B.Tech seats go by JEE Main rank first, then CUET for seats left vacant. For <?= ADM_YEAR ?> admission, use your JEE Main <?= ADM_YEAR ?> rank. Top colleges include USICT Dwarka, MAIT Rohini, MSIT Janakpuri, BPIT, GTBIT, BVP and ADGITM. Read our <a href="/IPU-B-Tech-admission-2026.php">B.Tech Admission Guide</a> and <a href="/ipu-btech-cutoff-analysis.php">B.Tech Cutoff Analysis</a> for branch-wise rank requirements.</p>
 
   <h3>BBA Counselling (GGSIPU CET, then CUET)</h3>
   <p>BBA seats go by GGSIPU CET rank first; CUET UG is used only for seats left vacant. Top BBA colleges: VIPS Pitampura, MAIMS Rohini, JIMS Vasant Kunj, TIPS Dwarka, FAIRFIELD Kapashera. See our <a href="/comprehensive-guide-to-bba-colleges-under-ip-university-top-10-institutions.php">BBA Admission Guide</a>.</p>
@@ -201,15 +201,15 @@ include __DIR__ . '/include/components/page-hero.php';
 </div>
 
 <!-- CTA Strip -->
-<?php $cta_heading = "Need Help with IPU Counselling 2027?"; $cta_subtext = "Talk to our admission expert for free choice filling strategy and seat predictions"; include 'include/components/cta-strip.php'; ?>
+<?php $cta_heading = ("Need Help with IPU Counselling " . ADM_YEAR . "?"); $cta_subtext = "Talk to our admission expert for free choice filling strategy and seat predictions"; include 'include/components/cta-strip.php'; ?>
 
 <!-- FAQ Section -->
 <?php
 $faqs = [
-  ['question' => 'When will IPU Counselling 2027 start?', 'answer' => 'GGSIPU has not announced the 2027 dates yet. In 2026, enrolment opened on 10 June. The Round 1 result came on 30 June for law, B.Com, BJMC, BA and B.Ed, and on 2 July for B.Tech, BBA, BCA and LLM. Call 9899991342 for the latest update.'],
-  ['question' => 'How do I register for GGSIPU Counselling 2027?', 'answer' => 'When the portal opens, go to ipu.admissions.nic.in, create a login, fill your personal and academic details, upload your documents, enrol for counselling and fill your choices. The steps are in our guide above. For free help, call 9899991342.'],
+  ['question' => ('When will IPU Counselling ' . ADM_YEAR . ' start?'), 'answer' => 'GGSIPU has not announced the 2027 dates yet. In 2026, enrolment opened on 10 June. The Round 1 result came on 30 June for law, B.Com, BJMC, BA and B.Ed, and on 2 July for B.Tech, BBA, BCA and LLM. Call 9899991342 for the latest update.'],
+  ['question' => ('How do I register for GGSIPU Counselling ' . ADM_YEAR . '?'), 'answer' => 'When the portal opens, go to ipu.admissions.nic.in, create a login, fill your personal and academic details, upload your documents, enrol for counselling and fill your choices. The steps are in our guide above. For free help, call 9899991342.'],
   ['question' => 'What is the IPU counselling fee?', 'answer' => 'The 2026-27 brochure charges no participation fee for the online rounds. Each spot round costs Rs. 500, non-refundable. After you get a seat, you pay a part academic fee of Rs. 96,000 or Rs. 60,000, depending on the course.'],
-  ['question' => 'What is the last date for IPU counselling 2027?', 'answer' => 'It has not been announced. Counselling for 2026-27 is over. GGSIPU gives a last date for each step on ipu.admissions.nic.in, so enrol and fill your choices early.'],
+  ['question' => ('What is the last date for IPU counselling ' . ADM_YEAR . '?'), 'answer' => 'It has not been announced. Counselling for 2026-27 is over. GGSIPU gives a last date for each step on ipu.admissions.nic.in, so enrol and fill your choices early.'],
   ['question' => 'How many rounds are there in IPU counselling?', 'answer' => 'There are three online rounds, and the third includes sliding. If seats stay vacant, GGSIPU may hold spot rounds. In 2026 it held them online in August, then offline at the Dwarka campus until 14 September.'],
   ['question' => 'What documents are required for IPU counselling?', 'answer' => 'You need: Class 10 & 12 marksheets, entrance exam scorecard (JEE Main/CUET/CLAT/IPU CET), photograph, signature, category certificate, proof of the school where you passed Class 12 (for the Delhi list), Aadhaar card, and EWS/income certificate if applicable. Keep all in PDF/JPEG under 200 KB each.'],
   ['question' => 'What is IPU choice filling and how does it work?', 'answer' => 'After registration, you log in to the portal and select your preferred colleges and courses in order of priority. You can add unlimited choices. The system allots seats based on your rank, category, region and choice priority. Always fill maximum choices to maximise admission chances.'],
@@ -223,10 +223,10 @@ include 'include/components/faq-section.php';
 <!-- Related Pages -->
 <?php
 $related_pages = [
-  ['title' => 'IPU B.Tech Admission 2027', 'url' => '/IPU-B-Tech-admission-2026.php', 'desc' => 'Complete B.Tech admission guide with eligibility, fees and JEE Main cutoffs'],
+  ['title' => ('IPU B.Tech Admission ' . ADM_YEAR), 'url' => '/IPU-B-Tech-admission-2026.php', 'desc' => 'Complete B.Tech admission guide with eligibility, fees and JEE Main cutoffs'],
   ['title' => 'IPU Choice Filling Strategy', 'url' => '/ipu-choice-filling-strategy.php', 'desc' => 'Smart choice filling strategy to maximise your seat at the best IPU college'],
   ['title' => 'IPU B.Tech Cutoff 2025', 'url' => '/ipu-btech-cutoff-2025.php', 'desc' => 'Round-wise JEE Main closing ranks for all IPU B.Tech colleges'],
-  ['title' => 'IPU Law Admission 2027', 'url' => '/IPU-Law-Admission.php', 'desc' => 'BA LLB, BBA LLB and 3-Year LLB admission via CLAT and IPU CET'],
+  ['title' => ('IPU Law Admission ' . ADM_YEAR), 'url' => '/IPU-Law-Admission.php', 'desc' => 'BA LLB, BBA LLB and 3-Year LLB admission via CLAT and IPU CET'],
   ['title' => 'IPU Helpline & Contact Number', 'url' => '/ipu-helpline-contact-number.php', 'desc' => 'Official GGSIPU contact details and admission helpline'],
   ['title' => 'IPU Management Quota Admission', 'url' => '/IP-University-management-quota-admission-eligibility-criteria.php', 'desc' => 'Eligibility, fees and process for management quota seats at IPU colleges'],
   ['title' => 'IPU Fee Structure 2026', 'url' => '/ipu-fees-structure.php', 'desc' => 'Course-wise annual fees for B.Tech, BBA, MBA, Law and BCA across IPU colleges']

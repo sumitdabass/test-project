@@ -1,14 +1,14 @@
-<?php session_cache_limiter('public'); session_cache_expire(30); session_start(); ob_start(); include_once("include/form-handler.php"); ?>
+<?php require_once __DIR__ . '/include/season.php'; session_cache_limiter('public'); session_cache_expire(30); session_start(); ob_start(); include_once("include/form-handler.php"); ?>
 <?php include_once("include/base-head.php"); ?>
-<title>MAIMS Delhi Admission 2027 | BBA, Law Fees &amp; Cutoff – IPU</title>
-<meta name="description" content="MAIMS Rohini, Delhi admission 2027 under IPU: BBA 420 seats, B.Com 240, BA LLB 180, BBA LLB, BCA and BJMC. Fees, cutoff, process. Call 9899991342.">
+<title>MAIMS Delhi Admission <?= ADM_YEAR ?> | BBA, Law Fees &amp; Cutoff – IPU</title>
+<meta name="description" content="MAIMS Rohini, Delhi admission <?= ADM_YEAR ?> under IPU: BBA 420 seats, B.Com 240, BA LLB 180, BBA LLB, BCA and BJMC. Fees, cutoff, process. Call 9899991342.">
 <link rel="canonical" href="https://ipu.co.in/maims-admission.php">
-<meta property="og:title" content="MAIMS Delhi Admission 2027 | BBA, Law Fees &amp; Cutoff – IPU">
-<meta property="og:description" content="MAIMS Rohini, Delhi admission 2027 under IPU: BBA 420 seats, B.Com 240, BA LLB 180, BBA LLB, BCA and BJMC. Fees, cutoff, process. Call 9899991342.">
+<meta property="og:title" content="MAIMS Delhi Admission <?= ADM_YEAR ?> | BBA, Law Fees &amp; Cutoff – IPU">
+<meta property="og:description" content="MAIMS Rohini, Delhi admission <?= ADM_YEAR ?> under IPU: BBA 420 seats, B.Com 240, BA LLB 180, BBA LLB, BCA and BJMC. Fees, cutoff, process. Call 9899991342.">
 <meta property="og:url" content="https://ipu.co.in/maims-admission.php">
 <meta property="og:type" content="article">
 <meta name="twitter:card" content="summary_large_image">
-<meta name="twitter:title" content="MAIMS Delhi Admission 2027 | BBA, Law Fees &amp; Cutoff – IPU">
+<meta name="twitter:title" content="MAIMS Delhi Admission <?= ADM_YEAR ?> | BBA, Law Fees &amp; Cutoff – IPU">
 <?php
 $breadcrumbs = [['Home', '/'], ['Admissions', '/ipu-admission-guide.php'], ['MAIMS Admission', '']];
 include 'include/components/breadcrumb-schema.php';
@@ -19,7 +19,7 @@ include 'include/components/breadcrumb-schema.php';
 <?php include_once("include/base-nav.php"); ?>
 
 <?php
-$hero_h1 = "MAIMS Admission 2027 – Management, Law &amp; Media Courses";
+$hero_h1 = ("MAIMS Admission " . ADM_YEAR . " – Management, Law &amp; Media Courses");
 $hero_breadcrumbs = [['Home', '/'], ['Colleges', '/ipu-colleges-list.php'], ['MAIMS', '']];
 $breadcrumbs = $hero_breadcrumbs;
 include 'include/components/breadcrumb-schema.php';   // hero-banner.php used to emit this; the guard skips it if already emitted
@@ -68,7 +68,7 @@ $pf = [
     ['question' => 'How do I get admission in MAIMS?', 'answer' => 'Take the GGSIPU CET for BBA, B.Com, BCA, BJMC or BA Economics, or CLAT for law. Then register for GGSIPU counselling and add MAIMS to your choices. MAIMS also has management-quota seats, filled on merit.'],
     ['question' => 'Is MAIMS good for BBA under IPU?', 'answer' => 'It has the largest BBA intake in IP University, with 420 seats, and its first shift was among the first private colleges to close in 2026. Compare it with VIPS-TC, MSI and RDIAS on fee and travel time.'],
     ['question' => 'Is MAIMS related to MAIT?', 'answer' => 'Yes. Both belong to the Maharaja Agrasen group and share the Sector 22, Rohini campus. MAIT runs B.Tech, MBA and BBA. MAIMS runs management, law, commerce and media courses.'],
-    ['question' => 'When does MAIMS admission 2027 start?', 'answer' => 'GGSIPU has not announced the 2027-28 dates. Last year the brochure came out on 28 January. For law, the CLAT 2027 score from December 2026 is the one that counts.'],
+    ['question' => ('When does MAIMS admission ' . ADM_YEAR . ' start?'), 'answer' => 'GGSIPU has not announced the 2027-28 dates. Last year the brochure came out on 28 January. For law, the CLAT 2027 score from December 2026 is the one that counts.'],
   ],
   'end' => ['Need help with MAIMS admission?', 'Course choice, cutoff check, choice filling and management quota', 'Call about MAIMS'],
   'related' => [

@@ -1,9 +1,9 @@
-<?php if (session_status() === PHP_SESSION_NONE) { session_cache_limiter('public'); session_cache_expire(30); session_start(); } ?>
+<?php require_once __DIR__ . '/include/season.php'; if (session_status() === PHP_SESSION_NONE) { session_cache_limiter('public'); session_cache_expire(30); session_start(); } ?>
 <!DOCTYPE html>
 <html lang="en">
 <head>
     <?php include_once("include/base-head.php"); ?>
-    <title>IPU B.Tech Admission via JEE Main 2027 | GGSIPU JEE Counselling &amp; Colleges</title>
+    <title>IPU B.Tech Admission via JEE Main <?= ADM_YEAR ?> | GGSIPU JEE Counselling &amp; Colleges</title>
     <meta name="description" content="IPU B.Tech admission via JEE Main 2027: exam dates, eligibility, closing ranks, GGSIPU counselling process and colleges. Call 9899991342.">
     <meta name="robots" content="index, follow">
     <link rel="canonical" href="https://ipu.co.in/ipu-btech-via-jee-main.php">
@@ -20,7 +20,7 @@
 <?php include_once("include/base-nav.php"); ?>
 
 <?php
-$hero_h1 = 'IPU B.Tech Admission via JEE Main 2027';
+$hero_h1 = ('IPU B.Tech Admission via JEE Main ' . ADM_YEAR);
 $hero_intro = 'Complete Guide: Eligibility, JEE Rank, GGSIPU Counselling &amp; Top Colleges';
 $hero_breadcrumbs = [['Home', '/'], ['B.Tech Admission', '/IPU-B-Tech-admission-2026.php'], ['B.Tech via JEE Main', '']];
 $hero_call_label = 'Call Helpline';
@@ -80,7 +80,7 @@ include __DIR__ . '/include/components/page-hero.php';
 $faqs = [
   ['question' => 'Can I get IPU B.Tech with JEE Main?', 'answer' => 'Yes. JEE Main is the first route. Seats go by JEE Main rank through GGSIPU counselling.'],
   ['question' => 'What JEE Main rank is needed for IPU B.Tech?', 'answer' => 'It depends on the college and branch. For CSE in round 3 of 2026, Delhi general, USICT closed at 60,416, MAIT at 97,331, MSIT at 1,30,100 and BPIT at 1,89,382.'],
-  ['question' => 'When is JEE Main 2027?', 'answer' => 'Session 1 is on 20, 21, 22, 23, 24 and 28 January 2027. Session 2 is in April 2027.'],
+  ['question' => ('When is JEE Main ' . ADM_YEAR . '?'), 'answer' => 'Session 1 is on 20, 21, 22, 23, 24 and 28 January 2027. Session 2 is in April 2027.'],
   ['question' => 'What if I did not take JEE Main?', 'answer' => 'Take CUET UG. It is used for B.Tech seats left vacant after the JEE Main list.'],
 ];
 include 'include/components/faq-details.php';
@@ -97,8 +97,8 @@ include 'include/components/faq-details.php';
 <div style="margin-top:30px;">
 <h4>Related Guides</h4>
 <ul>
-<li><a href="IPU-B-Tech-admission-2026.php">IPU B.Tech Admission 2027 – Complete Guide</a></li>
-<li><a href="ipu-btech-via-cuet.php">IPU B.Tech Admission via CUET 2027</a></li>
+<li><a href="IPU-B-Tech-admission-2026.php">IPU B.Tech Admission <?= ADM_YEAR ?> – Complete Guide</a></li>
+<li><a href="ipu-btech-via-cuet.php">IPU B.Tech Admission via CUET <?= ADM_YEAR ?></a></li>
 <li><a href="GGSIPU-counselling-for-B-Tech-admission.php">GGSIPU B.Tech Counselling Process</a></li>
 <li><a href="btech-management-quota-ipu.php">B.Tech Management Quota at IPU</a></li>
 <li><a href="best-btech-colleges-ipu.php">Best B.Tech Colleges under IPU</a></li>
@@ -111,9 +111,9 @@ include 'include/components/faq-details.php';
 
 <?php
 $related_pages = [
-    ['title' => 'IPU B.Tech Admission 2027', 'url' => '/IPU-B-Tech-admission-2026.php', 'desc' => 'JEE Main eligibility, top colleges, cutoffs & admission process'],
+    ['title' => ('IPU B.Tech Admission ' . ADM_YEAR), 'url' => '/IPU-B-Tech-admission-2026.php', 'desc' => 'JEE Main eligibility, top colleges, cutoffs & admission process'],
     ['title' => 'IPU Cutoff Analysis 2026', 'url' => '/ipu-cutoff-analysis.php', 'desc' => 'Course-wise GGSIPU cutoff data for B.Tech, BBA, Law, MBA & more'],
-    ['title' => 'All IPU Colleges List 2027', 'url' => '/ipu-colleges-list.php', 'desc' => 'Complete list of 60+ IPU affiliated colleges in Delhi'],
+    ['title' => ('All IPU Colleges List ' . ADM_YEAR), 'url' => '/ipu-colleges-list.php', 'desc' => 'Complete list of 60+ IPU affiliated colleges in Delhi'],
 ];
 include 'include/components/related-pages.php';
 ?>

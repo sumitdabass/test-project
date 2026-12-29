@@ -1,4 +1,4 @@
-<?php session_cache_limiter('public'); session_cache_expire(30); session_start(); ob_start(); include_once("include/form-handler.php"); ?>
+<?php require_once __DIR__ . '/include/season.php'; session_cache_limiter('public'); session_cache_expire(30); session_start(); ob_start(); include_once("include/form-handler.php"); ?>
 <?php include_once("include/base-head.php"); ?>
 <title>IPU Fee Structure 2026 – B.Tech, BBA, Law, MBA, BCA, B.Com Fees</title>
 <meta name="description" content="IPU fees 2026-27, yearly tuition: B.Tech from Rs. 1,23,600, BBA Rs. 69,400, BCA Rs. 67,300, MBA Rs. 1,37,500, BA LLB Rs. 92,000. Call 9899991342.">
@@ -149,7 +149,7 @@ off_table(['College', 'First-year fee, 2026-27'], [
     <li><strong>Spot rounds:</strong> Rs. 500 for each round, non-refundable.</li>
     <li><strong>After you get a seat:</strong> a part academic fee of Rs. 96,000 or Rs. 60,000, depending on the course.</li>
   </ul>
-  <p>Source: <a href="https://www.ipu.ac.in/adm2026/adm2026br/br280126ugprg/ch10.pdf" target="_blank" rel="noopener">GGSIPU UG Brochure 2026-27, Chapter 10</a>. For the full process, see our <a href="/ipu-counselling.php">IPU Counselling 2027 guide</a>.</p>
+  <p>Source: <a href="https://www.ipu.ac.in/adm2026/adm2026br/br280126ugprg/ch10.pdf" target="_blank" rel="noopener">GGSIPU UG Brochure 2026-27, Chapter 10</a>. For the full process, see our <a href="/ipu-counselling.php">IPU Counselling <?= ADM_YEAR ?> guide</a>.</p>
 
   <h2>IPU Fee Refund Policy</h2>
   <p>GGSIPU follows the UGC refund policy. The 2026-27 brochure does not print refund percentages, but it sets these rules:</p>
@@ -196,12 +196,12 @@ include 'include/components/faq-section.php';
 <!-- Related Pages -->
 <?php
 $related_pages = [
-  ['title' => 'IPU Counselling 2027', 'url' => '/ipu-counselling.php', 'desc' => 'Complete GGSIPU counselling schedule, registration & process'],
+  ['title' => ('IPU Counselling ' . ADM_YEAR), 'url' => '/ipu-counselling.php', 'desc' => 'Complete GGSIPU counselling schedule, registration & process'],
   ['title' => 'MAIT Delhi Fees & Placements', 'url' => '/mait-delhi-fees-courses-placements.php', 'desc' => 'MAIT Rohini B.Tech fees, courses, cutoff and placements'],
   ['title' => 'MAIMS Rohini BBA & Law Fees', 'url' => '/maims-delhi-fees-courses.php', 'desc' => 'Complete MAIMS course list with fees and placements'],
-  ['title' => 'IPU B.Tech Admission 2027', 'url' => '/IPU-B-Tech-admission-2026.php', 'desc' => 'B.Tech admission with eligibility, JEE Main cutoffs and fees'],
-  ['title' => 'IPU Law Admission 2027', 'url' => '/IPU-Law-Admission.php', 'desc' => 'BA LLB, BBA LLB and 3-Year LLB fees and admission process'],
-  ['title' => 'IPU BBA Admission 2027', 'url' => '/comprehensive-guide-to-bba-colleges-under-ip-university-top-10-institutions.php', 'desc' => 'BBA admission, eligibility, fees and best IPU BBA colleges']
+  ['title' => ('IPU B.Tech Admission ' . ADM_YEAR), 'url' => '/IPU-B-Tech-admission-2026.php', 'desc' => 'B.Tech admission with eligibility, JEE Main cutoffs and fees'],
+  ['title' => ('IPU Law Admission ' . ADM_YEAR), 'url' => '/IPU-Law-Admission.php', 'desc' => 'BA LLB, BBA LLB and 3-Year LLB fees and admission process'],
+  ['title' => ('IPU BBA Admission ' . ADM_YEAR), 'url' => '/comprehensive-guide-to-bba-colleges-under-ip-university-top-10-institutions.php', 'desc' => 'BBA admission, eligibility, fees and best IPU BBA colleges']
 ];
 include 'include/components/related-pages.php';
 ?>

@@ -1,13 +1,13 @@
-<?php
+<?php require_once __DIR__ . '/include/season.php';
 $college_data = [
     'layout' => 'v2',
     'slug' => 'kasturi-ram-admission',
     'name' => 'Kasturi Ram College of Higher Education',
     'short_name' => 'KRCHE',
-    'title' => 'Kasturi Ram College Admission 2027 | BBA, BCA, B.Com, B.Ed – IPU',
-    'meta_desc' => 'Kasturi Ram College Narela admission 2027 under IPU: BBA, BCA and B.Com seats, fees, closing ranks and admission process. Call 9899991342.',
-    'og_title' => 'Kasturi Ram College Admission 2027 | BBA, BCA, B.Com, B.Ed – IPU',
-    'og_desc' => 'Kasturi Ram College Narela admission 2027 under IPU: BBA, BCA and B.Com seats, fees, closing ranks and admission process. Call 9899991342.',
+    'title' => ('Kasturi Ram College Admission ' . ADM_YEAR . ' | BBA, BCA, B.Com, B.Ed – IPU'),
+    'meta_desc' => ('Kasturi Ram College Narela admission ' . ADM_YEAR . ' under IPU: BBA, BCA and B.Com seats, fees, closing ranks and admission process. Call 9899991342.'),
+    'og_title' => ('Kasturi Ram College Admission ' . ADM_YEAR . ' | BBA, BCA, B.Com, B.Ed – IPU'),
+    'og_desc' => ('Kasturi Ram College Narela admission ' . ADM_YEAR . ' under IPU: BBA, BCA and B.Com seats, fees, closing ranks and admission process. Call 9899991342.'),
     'address' => 'Village Kureni, Narela, Delhi-110040',
     'founded' => '',
     'accreditation' => 'AICTE',

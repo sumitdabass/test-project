@@ -1,28 +1,28 @@
-<?php session_cache_limiter('public'); session_cache_expire(30); session_start(); ob_start(); include_once("include/form-handler.php"); ?>
+<?php require_once __DIR__ . '/include/season.php'; session_cache_limiter('public'); session_cache_expire(30); session_start(); ob_start(); include_once("include/form-handler.php"); ?>
 <?php include_once("include/base-head.php"); ?>
-<title>Top 10 BCA Colleges in IPU 2027 | Fees, Cutoff, Seats Compared</title>
-<meta name="description" content="Top 10 BCA colleges in IPU for 2027 compared on official seats, tuition and 2026 GGSIPU CET closing ranks. Call 9899991342.">
+<title>Top 10 BCA Colleges in IPU <?= ADM_YEAR ?> | Fees, Cutoff, Seats Compared</title>
+<meta name="description" content="Top 10 BCA colleges in IPU for <?= ADM_YEAR ?> compared on official seats, tuition and 2026 GGSIPU CET closing ranks. Call 9899991342.">
 <link rel="canonical" href="https://ipu.co.in/top-bca-colleges-ipu.php">
 
 <!-- Open Graph -->
-<meta property="og:title" content="Top 10 BCA Colleges in IPU 2027 | Fees, Cutoff, Seats Compared">
-<meta property="og:description" content="Top 10 BCA colleges in IPU for 2027 compared on official seats, tuition and 2026 GGSIPU CET closing ranks. Call 9899991342.">
+<meta property="og:title" content="Top 10 BCA Colleges in IPU <?= ADM_YEAR ?> | Fees, Cutoff, Seats Compared">
+<meta property="og:description" content="Top 10 BCA colleges in IPU for <?= ADM_YEAR ?> compared on official seats, tuition and 2026 GGSIPU CET closing ranks. Call 9899991342.">
 <meta property="og:url" content="https://ipu.co.in/top-bca-colleges-ipu.php">
 <meta property="og:type" content="article">
 <meta property="og:site_name" content="IPU Admission Guide">
 
 <!-- Twitter Card -->
 <meta name="twitter:card" content="summary_large_image">
-<meta name="twitter:title" content="Top 10 BCA Colleges in IPU 2027 | Fees, Cutoff, Seats Compared">
-<meta name="twitter:description" content="Top 10 BCA colleges in IPU for 2027 compared on official seats, tuition and 2026 GGSIPU CET closing ranks. Call 9899991342.">
+<meta name="twitter:title" content="Top 10 BCA Colleges in IPU <?= ADM_YEAR ?> | Fees, Cutoff, Seats Compared">
+<meta name="twitter:description" content="Top 10 BCA colleges in IPU for <?= ADM_YEAR ?> compared on official seats, tuition and 2026 GGSIPU CET closing ranks. Call 9899991342.">
 
 <!-- Article Schema -->
 <script type="application/ld+json">
 {
   "@context": "https://schema.org",
   "@type": "Article",
-  "headline": "Top 10 BCA Colleges in IPU 2027 | Fees, Cutoff, Seats Compared",
-  "description": "Ranked list of the top 10 BCA colleges under GGSIPU 2027 including VIPS, IITM, MSI, MAIMS, GIBS, JIMS, IITM Innovation, SGTBIMIT, Trinity and Don Bosco.",
+  "headline": "Top 10 BCA Colleges in IPU <?= ADM_YEAR ?> | Fees, Cutoff, Seats Compared",
+  "description": "Ranked list of the top 10 BCA colleges under GGSIPU <?= ADM_YEAR ?> including VIPS, IITM, MSI, MAIMS, GIBS, JIMS, IITM Innovation, SGTBIMIT, Trinity and Don Bosco.",
   "author": {"@type": "Organization", "name": "IPU Admission Guide"},
   "publisher": {"@type": "Organization", "name": "IPU Admission Guide", "url": "https://ipu.co.in"},
   "datePublished": "2026-04-07",
@@ -36,7 +36,7 @@
 {
   "@context": "https://schema.org",
   "@type": "ItemList",
-  "name": "Top 10 BCA Colleges in IPU 2027",
+  "name": "Top 10 BCA Colleges in IPU <?= ADM_YEAR ?>",
   "itemListOrder": "https://schema.org/ItemListOrderDescending",
   "numberOfItems": 10,
   "itemListElement": [
@@ -66,7 +66,7 @@ include 'include/components/breadcrumb-schema.php';
 
 <!-- Hero -->
 <?php
-$hero_h1 = "Top 10 BCA Colleges in IPU 2027 – Ranking &amp; Fees";
+$hero_h1 = ("Top 10 BCA Colleges in IPU " . ADM_YEAR . " – Ranking &amp; Fees");
 $hero_breadcrumbs = [['Home', '/'], ['Colleges', '/ipu-colleges-list.php'], ['Top BCA Colleges', '']];
 $breadcrumbs = $hero_breadcrumbs;
 include 'include/components/breadcrumb-schema.php';   // hero-banner.php used to emit this; the guard skips it if already emitted
@@ -94,7 +94,7 @@ $pf = [
 <li><strong>MCA on the same campus:</strong> VIPS-TC, IITM, JIMS Rohini and Don Bosco.</li>
 <li><strong>Two colleges in Janakpuri are called IITM:</strong> the Institute of Information Technology and Management (D-29) and the Institute of Innovation in Technology and Management (D-27/28). Check the code before you fill the choice.</li>
 </ul>'],
-    ['process', 'Admission', 'BCA admission process for 2027', '<ol>
+    ['process', 'Admission', ('BCA admission process for ' . ADM_YEAR), '<ol>
 <li>Check that you have 50% in Class 12 with a pass in English. You also need Maths or a computer subject.</li>
 <li>Take the GGSIPU CET for BCA. Take CUET UG too, as a second chance for vacant seats.</li>
 <li>Register for GGSIPU counselling when it opens and fill your choices, the college you want most first.</li>

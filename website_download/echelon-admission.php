@@ -1,14 +1,14 @@
-<?php
+<?php require_once __DIR__ . '/include/season.php';
 $college_data = [
     'layout' => 'v2',
     'slug' => 'echelon-admission',
     'cutoff_institute' => 'Echelon Institute of Technology',
     'name' => 'Echelon Institute of Technology',
     'short_name' => 'Echelon',
-    'title' => 'Echelon Institute Faridabad Admission 2027 | B.Tech, BBA, BCA – IPU',
-    'meta_desc' => 'Echelon Institute Faridabad admission 2027 under IPU: B.Tech 720 seats, BBA, BCA, MBA and MCA. Fees, closing ranks and process. Call 9899991342.',
-    'og_title' => 'Echelon Institute Faridabad Admission 2027 | B.Tech, BBA, BCA – IPU',
-    'og_desc' => 'Echelon Institute Faridabad admission 2027 under IPU: B.Tech 720 seats, BBA, BCA, MBA and MCA. Fees, closing ranks and process. Call 9899991342.',
+    'title' => ('Echelon Institute Faridabad Admission ' . ADM_YEAR . ' | B.Tech, BBA, BCA – IPU'),
+    'meta_desc' => ('Echelon Institute Faridabad admission ' . ADM_YEAR . ' under IPU: B.Tech 720 seats, BBA, BCA, MBA and MCA. Fees, closing ranks and process. Call 9899991342.'),
+    'og_title' => ('Echelon Institute Faridabad Admission ' . ADM_YEAR . ' | B.Tech, BBA, BCA – IPU'),
+    'og_desc' => ('Echelon Institute Faridabad admission ' . ADM_YEAR . ' under IPU: B.Tech 720 seats, BBA, BCA, MBA and MCA. Fees, closing ranks and process. Call 9899991342.'),
     'address' => 'Village Kabulpur, Faridabad, Haryana (Jain Minority Institution)',
     'founded' => '',
     'accreditation' => 'AICTE Approved, Jain Minority Status',
@@ -77,8 +77,8 @@ $college_data = [
         ['question' => 'Where is Echelon Institute located?', 'answer' => 'Echelon Institute is located in Village Kabulpur, Faridabad, Haryana. It is accessible from Delhi NCR via Faridabad bypass road. Call 9899991342 for campus visit information.'],
     ],
     'related_pages' => [
-        ['title' => 'DTC Admission 2027', 'url' => '/dtc-admission.php', 'desc' => 'Explore Delhi Technical Campus in Greater Noida for B.Tech under IPU'],
-        ['title' => 'IPU B.Tech Admission 2027', 'url' => '/IPU-B-Tech-admission-2026.php', 'desc' => 'Complete guide to B.Tech admission process at IP University'],
+        ['title' => ('DTC Admission ' . ADM_YEAR), 'url' => '/dtc-admission.php', 'desc' => 'Explore Delhi Technical Campus in Greater Noida for B.Tech under IPU'],
+        ['title' => ('IPU B.Tech Admission ' . ADM_YEAR), 'url' => '/IPU-B-Tech-admission-2026.php', 'desc' => 'Complete guide to B.Tech admission process at IP University'],
         ['title' => 'Top B.Tech Colleges in IPU', 'url' => '/best-btech-colleges-ipu.php', 'desc' => 'Compare the best engineering colleges under GGSIPU'],
     ],
 ];

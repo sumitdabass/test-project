@@ -1,13 +1,13 @@
-<?php
+<?php require_once __DIR__ . '/include/season.php';
 $college_data = [
     'layout' => 'v2',
     'slug' => 'tips-admission',
     'name' => 'Trinity Institute of Professional Studies',
     'short_name' => 'TIPS',
-    'title' => 'TIPS Dwarka Admission 2027 | BBA, Law, BCA, B.Com, BJMC – IPU',
-    'meta_desc' => 'TIPS (Trinity) Dwarka admission 2027 under IPU: BBA 240 seats, BCA, BJMC, B.Com and BA LLB. Fees, closing ranks and process. Call 9899991342.',
-    'og_title' => 'TIPS Dwarka Admission 2027 | BBA, Law, BCA, B.Com, BJMC – IPU',
-    'og_desc' => 'TIPS (Trinity) Dwarka admission 2027 under IPU: BBA 240 seats, BCA, BJMC, B.Com and BA LLB. Fees, closing ranks and process. Call 9899991342.',
+    'title' => ('TIPS Dwarka Admission ' . ADM_YEAR . ' | BBA, Law, BCA, B.Com, BJMC – IPU'),
+    'meta_desc' => ('TIPS (Trinity) Dwarka admission ' . ADM_YEAR . ' under IPU: BBA 240 seats, BCA, BJMC, B.Com and BA LLB. Fees, closing ranks and process. Call 9899991342.'),
+    'og_title' => ('TIPS Dwarka Admission ' . ADM_YEAR . ' | BBA, Law, BCA, B.Com, BJMC – IPU'),
+    'og_desc' => ('TIPS (Trinity) Dwarka admission ' . ADM_YEAR . ' under IPU: BBA 240 seats, BCA, BJMC, B.Com and BA LLB. Fees, closing ranks and process. Call 9899991342.'),
     'address' => 'Sector-9, Dwarka, New Delhi-110075',
     'founded' => '',
     'accreditation' => 'AICTE',
@@ -59,7 +59,7 @@ $college_data = [
         ['question' => 'What is the TIPS BBA cutoff for IPU 2026?', 'answer' => 'In 2026, BBA closed at GGSIPU CET rank 3,736 in round 1 and 9,158 in round 3 for Delhi general students, and at 2,191 and 5,310 for students from outside Delhi. GGSIPU publishes closing ranks, not percentiles. Call 9899991342 to check your rank.'],
         ['question' => 'Does TIPS Dwarka offer a law programme?', 'answer' => 'Yes, TIPS offers a 5-year integrated BA-LLB programme with 60 seats under IPU. Admission is through CLAT UG first, then CUET for vacant seats. Call 9899991342 for law admission guidance.'],
         ['question' => 'How are placements at TIPS Dwarka?', 'answer' => 'We could not verify an average package for TIPS from a dated college document, so we do not quote one. Ask the placement cell for last year\'s list for your course: students registered, students placed and the median offer. Call 9899991342 for help comparing colleges.'],
-        ['question' => 'How to get admission in TIPS 2027?', 'answer' => 'Appear for IPU CET/CUET (or CLAT for law), register for GGSIPU counselling, and select TIPS in your preferences. Call 9899991342 for step-by-step guidance.'],
+        ['question' => ('How to get admission in TIPS ' . ADM_YEAR . '?'), 'answer' => 'Appear for IPU CET/CUET (or CLAT for law), register for GGSIPU counselling, and select TIPS in your preferences. Call 9899991342 for step-by-step guidance.'],
     ],
     'related_pages' => [
         ['title' => 'BCIPS Dwarka Profile', 'url' => '/bcips-admission.php', 'desc' => 'BBA and BCA courses at BCIPS Dwarka'],

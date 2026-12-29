@@ -1,14 +1,14 @@
-<?php
+<?php require_once __DIR__ . '/include/season.php';
 $college_data = [
     'layout' => 'v2',
     'slug' => 'gtb4cec-admission',
     'cutoff_institute' => 'Guru Tegh Bahadur 4th Centenary Engineering College',
     'name' => 'Guru Tegh Bahadur 4th Centenary Engineering College',
     'short_name' => 'GTB4CEC',
-    'title' => 'GTB4CEC Admission 2027 | B.Tech CSE, AIML, DS, IT, ECE – IPU',
-    'meta_desc' => 'GTB4CEC Rajouri Garden admission 2027 under IPU: 360 B.Tech seats, fees, JEE Main closing ranks and admission process. Call 9899991342.',
-    'og_title' => 'GTB4CEC Admission 2027 | B.Tech CSE, AIML, DS, IT, ECE – IPU',
-    'og_desc' => 'GTB4CEC Rajouri Garden admission 2027 under IPU: 360 B.Tech seats, fees, JEE Main closing ranks and admission process. Call 9899991342.',
+    'title' => ('GTB4CEC Admission ' . ADM_YEAR . ' | B.Tech CSE, AIML, DS, IT, ECE – IPU'),
+    'meta_desc' => ('GTB4CEC Rajouri Garden admission ' . ADM_YEAR . ' under IPU: 360 B.Tech seats, fees, JEE Main closing ranks and admission process. Call 9899991342.'),
+    'og_title' => ('GTB4CEC Admission ' . ADM_YEAR . ' | B.Tech CSE, AIML, DS, IT, ECE – IPU'),
+    'og_desc' => ('GTB4CEC Rajouri Garden admission ' . ADM_YEAR . ' under IPU: 360 B.Tech seats, fees, JEE Main closing ranks and admission process. Call 9899991342.'),
     'address' => 'G-8 Area, Rajouri Garden, New Delhi-110064',
     'founded' => '',
     'accreditation' => 'AICTE',
@@ -56,7 +56,7 @@ $college_data = [
         ['question' => 'What is the CSE cutoff at GTB4CEC?', 'answer' => 'In 2026, B.Tech CSE closed at JEE Main rank 2,38,080 in round 1 and 3,39,474 in round 3 for Delhi general students, and at 93,052 and 1,32,101 for students from outside Delhi. GGSIPU publishes closing ranks, not percentiles. Call 9899991342 to check your rank.'],
         ['question' => 'Is GTB4CEC related to GTBIT?', 'answer' => 'GTB4CEC and GTBIT are separate colleges but share the Rajouri Garden campus area in West Delhi. Both are IPU-affiliated engineering colleges. Call 9899991342 for details.'],
         ['question' => 'How are placements at GTB4CEC?', 'answer' => 'We could not verify an average package for GTB4CEC from a dated college document, so we do not quote one. Ask the placement cell for last year\'s list for your course: students registered, students placed and the median offer. Call 9899991342 for help comparing colleges.'],
-        ['question' => 'How to get admission in GTB4CEC 2027?', 'answer' => 'Appear for JEE Main or IPU CET B.Tech, register for GGSIPU counselling, and fill GTB4CEC branches in your preferences. Call 9899991342 for step-by-step guidance.'],
+        ['question' => ('How to get admission in GTB4CEC ' . ADM_YEAR . '?'), 'answer' => 'Appear for JEE Main or IPU CET B.Tech, register for GGSIPU counselling, and fill GTB4CEC branches in your preferences. Call 9899991342 for step-by-step guidance.'],
     ],
     'related_pages' => [
         ['title' => 'GTBIT College Profile', 'url' => '/gtbit-admission.php', 'desc' => 'B.Tech CSE, IT and ECE at GTBIT Rajouri Garden'],

@@ -1,4 +1,4 @@
-<?php
+<?php require_once __DIR__ . '/../include/season.php';
 // Paid lander (Google Ads, BBA ads). noindex; not linked from organic pages; not in sitemap.xml.
 ob_start();
 if (session_status() === PHP_SESSION_NONE) { session_cache_limiter('nocache'); session_start(); }
@@ -8,10 +8,10 @@ require_once __DIR__ . '/../include/helpers/lp-course.php';
 [$n, $seats] = off_count('bba');
 $lp = [
     'slug'        => 'bba-admission',
-    'title'       => 'BBA Admission in IP University 2027 | Call 9899991342',
-    'description' => 'IPU BBA admission 2027 through the GGSIPU CET: colleges by 2026 closing rank, tuition and seats from official lists. Free first call.',
-    'h1'          => 'BBA Admission in IP University 2027',
-    'h1_accent'   => 'IP University 2027',
+    'title'       => ('BBA Admission in IP University ' . ADM_YEAR . ' | Call 9899991342'),
+    'description' => ('IPU BBA admission ' . ADM_YEAR . ' through the GGSIPU CET: colleges by 2026 closing rank, tuition and seats from official lists. Free first call.'),
+    'h1'          => ('BBA Admission in IP University ' . ADM_YEAR),
+    'h1_accent'   => ('IP University ' . ADM_YEAR),
     'support'     => 'Admission through the GGSIPU CET. Last year the form closed on 11 April.',
     'course'      => 'BBA',
     'stats'       => [['value' => (string) $n, 'label' => 'IPU colleges with BBA'], ['value' => off_inr($seats), 'label' => 'BBA seats in 2025-26'], ['value' => '50%', 'label' => 'Minimum marks in Class 12']],

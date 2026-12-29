@@ -1,4 +1,4 @@
-<?php
+<?php require_once __DIR__ . '/../season.php';
 /**
  * Paid lander template (Google Ads Search final URLs under /lp/).
  * Spec: docs/seo/audits/2026-11-27/ads-landing-pages.md sections 3.2-3.4.
@@ -278,7 +278,7 @@ include __DIR__ . '/../base-head.php';
 <?php else: ?>
       <h1><?= lp_e($lp_h1) ?></h1>
 <?php endif; ?>
-      <p class="lp-hero__lead">Planning for IPU Admission 2027? Call for free guidance on courses, colleges and dates.</p>
+      <p class="lp-hero__lead">Planning for IPU Admission <?= ADM_YEAR ?>? Call for free guidance on courses, colleges and dates.</p>
       <p class="lp-hero__support"><?= lp_e($lp['support'] ?? '') ?></p>
       <a class="lp-call lp-primary" href="tel:<?= IPU_LP_PHONE_TEL ?>" data-cta-src="lp-hero"><?= lp_phone_svg(20) ?> Call Now: <?= IPU_LP_PHONE_SHOW ?></a>
 <?php if ($lp_hours['open']): ?>

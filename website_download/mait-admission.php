@@ -1,27 +1,27 @@
-<?php session_cache_limiter('public'); session_cache_expire(30); session_start(); ob_start(); include_once("include/form-handler.php"); ?>
+<?php require_once __DIR__ . '/include/season.php'; session_cache_limiter('public'); session_cache_expire(30); session_start(); ob_start(); include_once("include/form-handler.php"); ?>
 <?php include_once("include/base-head.php"); ?>
-<title>MAIT Delhi Admission 2027 | Fees, Cutoff, Govt/Private, Placements – IPU</title>
-<meta name="description" content="MAIT Rohini, Delhi admission 2027: private IPU college with 1,440 B.Tech seats. Fees, CSE closing rank 97,331 in 2026, and process. Call 9899991342.">
+<title>MAIT Delhi Admission <?= ADM_YEAR ?> | Fees, Cutoff, Govt/Private, Placements – IPU</title>
+<meta name="description" content="MAIT Rohini, Delhi admission <?= ADM_YEAR ?>: private IPU college with 1,440 B.Tech seats. Fees, CSE closing rank 97,331 in 2026, and process. Call 9899991342.">
 <link rel="canonical" href="https://ipu.co.in/mait-admission.php">
 
 <!-- Open Graph -->
-<meta property="og:title" content="MAIT Delhi Admission 2027 | Fees, Cutoff, Govt/Private, Placements – IPU">
-<meta property="og:description" content="MAIT Rohini, Delhi admission 2027: private IPU college with 1,440 B.Tech seats. Fees, CSE closing rank 97,331 in 2026, and process. Call 9899991342.">
+<meta property="og:title" content="MAIT Delhi Admission <?= ADM_YEAR ?> | Fees, Cutoff, Govt/Private, Placements – IPU">
+<meta property="og:description" content="MAIT Rohini, Delhi admission <?= ADM_YEAR ?>: private IPU college with 1,440 B.Tech seats. Fees, CSE closing rank 97,331 in 2026, and process. Call 9899991342.">
 <meta property="og:url" content="https://ipu.co.in/mait-admission.php">
 <meta property="og:type" content="article">
 <meta property="og:site_name" content="IPU Admission Guide">
 
 <!-- Twitter Card -->
 <meta name="twitter:card" content="summary_large_image">
-<meta name="twitter:title" content="MAIT Delhi Admission 2027 | Fees, Cutoff, Govt/Private, Placements – IPU">
-<meta name="twitter:description" content="MAIT Rohini, Delhi admission 2027: private IPU college with 1,440 B.Tech seats. Fees, CSE closing rank 97,331 in 2026, and process. Call 9899991342.">
+<meta name="twitter:title" content="MAIT Delhi Admission <?= ADM_YEAR ?> | Fees, Cutoff, Govt/Private, Placements – IPU">
+<meta name="twitter:description" content="MAIT Rohini, Delhi admission <?= ADM_YEAR ?>: private IPU college with 1,440 B.Tech seats. Fees, CSE closing rank 97,331 in 2026, and process. Call 9899991342.">
 
 <!-- Article Schema -->
 <script type="application/ld+json">
 {
   "@context": "https://schema.org",
   "@type": "Article",
-  "headline": "MAIT Delhi Admission 2027 | Fees, Cutoff, Govt/Private, Placements – IPU",
+  "headline": "MAIT Delhi Admission <?= ADM_YEAR ?> | Fees, Cutoff, Govt/Private, Placements – IPU",
   "description": "MAIT, Rohini: courses, seats, fees, 2026 JEE Main cutoff, management quota and published placement figures.",
   "author": {"@type": "Organization", "name": "IPU Admission Guide"},
   "publisher": {"@type": "Organization", "name": "IPU Admission Guide", "url": "https://ipu.co.in"},
@@ -84,7 +84,7 @@ include 'include/components/college-schema.php';
 
 <!-- Hero -->
 <?php
-$hero_h1 = "MAIT Admission 2027 – Courses, Cutoff &amp; Placements";
+$hero_h1 = ("MAIT Admission " . ADM_YEAR . " – Courses, Cutoff &amp; Placements");
 $hero_breadcrumbs = [['Home', '/'], ['Admissions', '/ipu-admission-guide.php'], ['MAIT Admission', '']];
 $breadcrumbs = $hero_breadcrumbs;
 include 'include/components/breadcrumb-schema.php';   // hero-banner.php used to emit this; the guard skips it if already emitted
@@ -134,7 +134,7 @@ $pf = [
     ['question' => 'Does MAIT offer B.Tech in AI and ML?', 'answer' => 'Yes. MAIT has 180 seats in B.Tech CSE (AI and ML) for 2026-27. In round 3 of 2026 it closed at JEE Main rank 1,10,947 for Delhi general students and 61,322 for students from outside Delhi.'],
     ['question' => 'Is MAIT a government or private college?', 'answer' => 'MAIT is a private, self-financed college affiliated to Guru Gobind Singh Indraprastha University. Its fees are fixed by a Delhi government fee committee, and 90% of its seats are filled through university counselling.'],
     ['question' => 'Is MAIT better than MSIT or BPIT?', 'answer' => 'On 2026 cutoffs, MAIT CSE closed first (rank 97,331 for Delhi general students in round 3), then MSIT CSE (1,30,100), then BPIT CSE (1,89,382). MSIT has the lowest tuition of the three. Compare your branch, the fee and the travel before you decide.'],
-    ['question' => 'When does MAIT admission 2027 start?', 'answer' => 'GGSIPU has not announced the 2027-28 dates yet. JEE Main 2027 Session 1 is from 20 to 28 January 2027 and Session 2 is in April. Counselling registration opens after that on the GGSIPU admission portal.'],
+    ['question' => ('When does MAIT admission ' . ADM_YEAR . ' start?'), 'answer' => 'GGSIPU has not announced the 2027-28 dates yet. JEE Main 2027 Session 1 is from 20 to 28 January 2027 and Session 2 is in April. Counselling registration opens after that on the GGSIPU admission portal.'],
   ],
   'end' => ['Need help with MAIT admission?', 'Branch choice, cutoff check, choice filling and management quota', 'Call about MAIT'],
   'related' => [

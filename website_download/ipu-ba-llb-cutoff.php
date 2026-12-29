@@ -1,10 +1,10 @@
-<?php session_cache_limiter('public'); session_cache_expire(30); session_start(); ob_start(); include_once("include/form-handler.php"); ?>
+<?php require_once __DIR__ . '/include/season.php'; session_cache_limiter('public'); session_cache_expire(30); session_start(); ob_start(); include_once("include/form-handler.php"); ?>
 <?php
 $og_image = 'https://ipu.co.in/assets/images/IPU-Law-Admission-2025.jpg';
 include_once("include/base-head.php");
 ?>
 
-<title>IPU BA-LLB / BBA-LLB Cutoff — Latest Round-wise CLAT Rank Cutoffs (2026 Session · 2027 Guide)</title>
+<title>IPU BA-LLB / BBA-LLB Cutoff — Latest Round-wise CLAT Rank Cutoffs (2026 Session · <?= ADM_YEAR ?> Guide)</title>
 <meta name="description" content="GGSIPU integrated Law cutoff — round-wise CLAT rank cutoffs for BA-LLB and BBA-LLB across 14 IPU-affiliated law colleges. Delhi vs Outside Delhi. Free admission help: 9899991342.">
 <meta name="keywords" content="ipu law cutoff, ipu ballb cutoff, ipu bballb cutoff, ggsipu law cutoff, ipu clat cutoff, vips law cutoff, usls cutoff, msi law cutoff, ipu ba llb rank, ipu bba llb cutoff 2025, ipu law round 1 cutoff">
 <link rel="canonical" href="https://ipu.co.in/ipu-ba-llb-cutoff.php">
@@ -83,10 +83,10 @@ include_once("include/base-head.php");
 <?php include_once("include/base-nav.php"); ?>
 
 <?php
-$hero_kicker = 'Round-wise CLAT Rank Cutoffs · 2026 and 2025 Sessions · Guide for 2027 Admission';
+$hero_kicker = ('Round-wise CLAT Rank Cutoffs · 2026 and 2025 Sessions · Guide for ' . ADM_YEAR . ' Admission');
 $hero_h1 = 'IPU <span style="color:#f59e0b">BA-LLB / BBA-LLB</span> Cutoff
 <span style="display:block;font-size:.55em;font-weight:500;color:rgba(255,255,255,.85);margin-top:6px">Round 1, 2 &amp; 3 · 14 Colleges · Delhi &amp; Outside-Delhi</span>';
-$hero_intro = 'Official closing CLAT ranks for the integrated 5-year law colleges under GGSIPU in the <strong>2026-27 admission session</strong>, for BA-LLB and BBA-LLB, Delhi and Outside-Delhi. The 2025-26 ranks are below for comparison. Use both to plan for 2027.';
+$hero_intro = ('Official closing CLAT ranks for the integrated 5-year law colleges under GGSIPU in the <strong>2026-27 admission session</strong>, for BA-LLB and BBA-LLB, Delhi and Outside-Delhi. The 2025-26 ranks are below for comparison. Use both to plan for ' . ADM_YEAR . '.');
 $hero_breadcrumbs = [['Home', '/'], ['Law Admission', '/IPU-Law-Admission.php'], ['BA-LLB / BBA-LLB Cutoff', '']];
 $hero_call_label = 'Free CLAT Rank Counselling';
 $hero_show_form = false;
@@ -131,7 +131,7 @@ foreach ($rows as $k => $c): $e = $c[$course]; $col = off_data()['colleges'][$k]
 </table>
 </div>
 <?php endforeach; ?>
-<p style="color:#475569;font-size:14px;line-height:1.7;margin:0 0 28px">The closing rank is the last rank that got a seat in that round. Ideal joined from round 2, so it has no round 1 rank. For BBA-LLB, KCC, JEMTEC and DME show a lower closing rank in round 3 than in round 1; that is how GGSIPU's lists print it. OBC, SC, ST, EWS and defence seats close at different ranks, given in the same lists. These ranks do not promise a seat in 2027. Source: GGSIPU cutoff lists 2026-27, <?= off_cut_src('llb') ?>.</p>
+<p style="color:#475569;font-size:14px;line-height:1.7;margin:0 0 28px">The closing rank is the last rank that got a seat in that round. Ideal joined from round 2, so it has no round 1 rank. For BBA-LLB, KCC, JEMTEC and DME show a lower closing rank in round 3 than in round 1; that is how GGSIPU's lists print it. OBC, SC, ST, EWS and defence seats close at different ranks, given in the same lists. These ranks do not promise a seat in <?= ADM_YEAR ?>. Source: GGSIPU cutoff lists 2026-27, <?= off_cut_src('llb') ?>.</p>
 
 <!-- Round 1 -->
 <h2 style="margin:32px 0 8px">Round 1 Cutoffs — 2025 Session — Complete List (14 Colleges)</h2>
@@ -661,7 +661,7 @@ foreach ($rows as $k => $c): $e = $c[$course]; $col = off_data()['colleges'][$k]
 <!-- Eligibility recap -->
 <h2 style="margin:36px 0 12px">BA-LLB / BBA-LLB Eligibility — Quick Recap</h2>
 <p style="color:#334155;font-size:15px;line-height:1.7">
-For 2027 admission, GGSIPU integrated Law (BA-LLB / BBA-LLB) requires: <strong>Class 12 with 50% aggregate</strong> (best of 4 subjects including English; SC, ST, defence and PwD: 45%) plus a valid <strong>CLAT (UG) 2027 score</strong>. These are the 2026-27 brochure rules, and that brochure gives no age limit in its eligibility rule for this course. GGSIPU will print the rules for 2027 in its new brochure. For full eligibility + application process, see the <a href="/ultimate-guide-to-ballb-admission-in-ip-university.php" style="color:#1a3a9c;font-weight:600">BA-LLB admission guide</a> and <a href="/comprehensive-guide-to-bballb-admission-in-ip-university.php" style="color:#1a3a9c;font-weight:600">BBA-LLB admission guide</a>.
+For <?= ADM_YEAR ?> admission, GGSIPU integrated Law (BA-LLB / BBA-LLB) requires: <strong>Class 12 with 50% aggregate</strong> (best of 4 subjects including English; SC, ST, defence and PwD: 45%) plus a valid <strong>CLAT (UG) <?= ADM_YEAR ?> score</strong>. These are the 2026-27 brochure rules, and that brochure gives no age limit in its eligibility rule for this course. GGSIPU will print the rules for 2027 in its new brochure. For full eligibility + application process, see the <a href="/ultimate-guide-to-ballb-admission-in-ip-university.php" style="color:#1a3a9c;font-weight:600">BA-LLB admission guide</a> and <a href="/comprehensive-guide-to-bballb-admission-in-ip-university.php" style="color:#1a3a9c;font-weight:600">BBA-LLB admission guide</a>.
 </p>
 
 <!-- Management Quota CTA -->

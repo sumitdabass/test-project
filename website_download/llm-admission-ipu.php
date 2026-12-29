@@ -1,27 +1,27 @@
-<?php session_cache_limiter('public'); session_cache_expire(30); session_start(); ob_start(); include_once("include/form-handler.php"); ?>
+<?php require_once __DIR__ . '/include/season.php'; session_cache_limiter('public'); session_cache_expire(30); session_start(); ob_start(); include_once("include/form-handler.php"); ?>
 <?php include_once("include/base-head.php"); ?>
-<title>IPU LLM Admission 2027 | Programme Code 112, CLAT PG, USLLS Specialisations</title>
-<meta name="description" content="IPU LLM 1-year admission 2027 (Programme Code 112) via CLAT PG: LLB with 55%, specialisations at USLLS Dwarka, colleges, process. Call 9899991342.">
+<title>IPU LLM Admission <?= ADM_YEAR ?> | Programme Code 112, CLAT PG, USLLS Specialisations</title>
+<meta name="description" content="IPU LLM 1-year admission <?= ADM_YEAR ?> (Programme Code 112) via CLAT PG: LLB with 55%, specialisations at USLLS Dwarka, colleges, process. Call 9899991342.">
 <link rel="canonical" href="https://ipu.co.in/llm-admission-ipu.php">
 
 <!-- Open Graph -->
-<meta property="og:title" content="IPU LLM Admission 2027 | Programme Code 112, CLAT PG, USLLS Specialisations">
-<meta property="og:description" content="IPU LLM 1-year admission 2027 (Programme Code 112) via CLAT PG: LLB with 55%, specialisations at USLLS Dwarka, colleges, process. Call 9899991342.">
+<meta property="og:title" content="IPU LLM Admission <?= ADM_YEAR ?> | Programme Code 112, CLAT PG, USLLS Specialisations">
+<meta property="og:description" content="IPU LLM 1-year admission <?= ADM_YEAR ?> (Programme Code 112) via CLAT PG: LLB with 55%, specialisations at USLLS Dwarka, colleges, process. Call 9899991342.">
 <meta property="og:url" content="https://ipu.co.in/llm-admission-ipu.php">
 <meta property="og:type" content="article">
 <meta property="og:site_name" content="IPU Admission Guide">
 
 <!-- Twitter Card -->
 <meta name="twitter:card" content="summary_large_image">
-<meta name="twitter:title" content="IPU LLM Admission 2027 | Programme Code 112, CLAT PG, USLLS Specialisations">
-<meta name="twitter:description" content="IPU LLM 1-year admission 2027 (Programme Code 112) via CLAT PG: LLB with 55%, specialisations at USLLS Dwarka, colleges, process. Call 9899991342.">
+<meta name="twitter:title" content="IPU LLM Admission <?= ADM_YEAR ?> | Programme Code 112, CLAT PG, USLLS Specialisations">
+<meta name="twitter:description" content="IPU LLM 1-year admission <?= ADM_YEAR ?> (Programme Code 112) via CLAT PG: LLB with 55%, specialisations at USLLS Dwarka, colleges, process. Call 9899991342.">
 
 <!-- Article Schema -->
 <script type="application/ld+json">
 {
   "@context": "https://schema.org",
   "@type": "Article",
-  "headline": "IPU LLM Admission 2027 | Programme Code 112, CLAT PG, USLLS Specialisations",
+  "headline": "IPU LLM Admission <?= ADM_YEAR ?> | Programme Code 112, CLAT PG, USLLS Specialisations",
   "description": "Complete guide to LLM admission at Guru Gobind Singh Indraprastha University including eligibility, process, specialisations and career scope.",
   "author": {"@type": "Organization", "name": "IPU Admission Guide"},
   "publisher": {"@type": "Organization", "name": "IPU Admission Guide", "url": "https://ipu.co.in"},
@@ -54,7 +54,7 @@ include 'include/components/breadcrumb-schema.php';
 
 <!-- Hero -->
 <?php
-$hero_h1 = "LLM Admission in IP University 2027";
+$hero_h1 = ("LLM Admission in IP University " . ADM_YEAR);
 $hero_breadcrumbs = [['Home', '/'], ['Admissions', '/ipu-admission-guide.php'], ['LLM Admission', '']];
 $breadcrumbs = $hero_breadcrumbs;
 include 'include/components/breadcrumb-schema.php';   // hero-banner.php used to emit this; the guard skips it if already emitted
@@ -74,7 +74,7 @@ include __DIR__ . '/include/components/page-hero.php';
     <p style="font-weight:700;color:#0d1b6e;margin-bottom:8px">AI Summary</p>
     <p style="margin:0;color:#4a5568;font-size:15px">LLM (Master of Laws) at IPU is a 1-year postgraduate law programme (Programme Code 112) offered by USLLS (University School of Law &amp; Legal Studies) on the Dwarka campus. Per Chapter 2 of the PG Brochure 2026-27 (page 36), admission requires an LL.B Degree as required by the BCI for advocate enrolment with not less than 55% marks. GGSIPU does not conduct its own CET for LL.M. — admission is through CLAT-PG merit (CUET PG fills vacant seats only). Four specialisations: Corporate Law, Intellectual Property Right, Criminal Justice System, Alternate Dispute Resolution.</p>
   </section>
-  <h2>LLM Admission in IP University 2027 &ndash; Complete Guide</h2>
+  <h2>LLM Admission in IP University <?= ADM_YEAR ?> &ndash; Complete Guide</h2>
 
   <p>The Master of Laws (LLM) at Guru Gobind Singh Indraprastha University (GGSIPU) is a prestigious 1-year postgraduate programme designed for law graduates who want to specialise in a specific area of law. Offered primarily by <strong>USLLS (University School of Law &amp; Legal Studies)</strong> on the IPU Dwarka campus, the LLM programme combines advanced legal theory with practical application, preparing graduates for careers in legal practice, academia, judiciary, and corporate law.</p>
 
@@ -99,13 +99,13 @@ include __DIR__ . '/include/components/page-hero.php';
     <li><strong>Research opportunities:</strong> The programme emphasises legal research and dissertation work, valuable for those pursuing academic or judicial careers.</li>
   </ul>
 
-  <h2>LLM Eligibility Criteria at IPU 2027 (Programme Code 112)</h2>
+  <h2>LLM Eligibility Criteria at IPU <?= ADM_YEAR ?> (Programme Code 112)</h2>
   <p>Per <strong>Chapter 2 of the GGSIPU PG Admission Brochure 2026-27 (page 36)</strong>:</p>
   <blockquote style="border-left:4px solid #1a3a9c;padding:8px 16px;margin:16px 0;background:#f0f7ff;color:#0d1b6e;font-style:italic">"LL.B Degree as required by the Bar Council of India for Enrollment as an Advocate or an equivalent Law Degree from a Foreign University, with not less than 55% marks."</blockquote>
   <ul>
     <li><strong>Educational qualification:</strong> LL.B degree (3-year or 5-year Integrated BA-LLB / BBA-LLB) from a recognised university, BCI-recognised for advocate enrolment.</li>
     <li><strong>Minimum marks:</strong> Not less than <strong>55% in LL.B</strong> (the brochure does not specify a separate reserved-category relaxation for Code 112; refer brochure Chapter 6 for category-wise relaxation rules).</li>
-    <li><strong>Entrance exam:</strong> <strong>CLAT-PG 2027</strong> is the main route. Seats left vacant after CLAT-PG are filled on CUET PG scores. GGSIPU does not conduct its own CET for LL.M. admission.</li>
+    <li><strong>Entrance exam:</strong> <strong>CLAT-PG <?= ADM_YEAR ?></strong> is the main route. Seats left vacant after CLAT-PG are filled on CUET PG scores. GGSIPU does not conduct its own CET for LL.M. admission.</li>
     <li><strong>Foreign Law Degree:</strong> An equivalent Law Degree from a Foreign University is also accepted, subject to the same 55% threshold.</li>
   </ul>
 
@@ -119,8 +119,8 @@ include __DIR__ . '/include/components/page-hero.php';
       </tr>
     </thead>
     <tbody>
-      <tr style="border-bottom:1px solid #e2e8f0"><td style="padding:10px 14px"><strong>1</strong></td><td style="padding:10px 14px">CLAT-PG 2027 (main route; conducted by Consortium of National Law Universities)</td></tr>
-      <tr style="border-bottom:1px solid #e2e8f0;background:#f8faff"><td style="padding:10px 14px"><strong>2</strong></td><td style="padding:10px 14px">CUET PG 2027 # (vacant-seat round only, after CLAT-PG counselling)</td></tr>
+      <tr style="border-bottom:1px solid #e2e8f0"><td style="padding:10px 14px"><strong>1</strong></td><td style="padding:10px 14px">CLAT-PG <?= ADM_YEAR ?> (main route; conducted by Consortium of National Law Universities)</td></tr>
+      <tr style="border-bottom:1px solid #e2e8f0;background:#f8faff"><td style="padding:10px 14px"><strong>2</strong></td><td style="padding:10px 14px">CUET PG <?= ADM_YEAR ?> # (vacant-seat round only, after CLAT-PG counselling)</td></tr>
     </tbody>
   </table>
   </div>
@@ -162,10 +162,10 @@ include __DIR__ . '/include/components/page-hero.php';
 
   <p style="font-size:13px;color:#666;margin-top:8px"><em>Source: Official GGSIPU PG Admission Brochure 2026-27 Chapters 2 &amp; 14. Call <a href="tel:+919899991342"><strong>9899991342</strong></a> for free LLM admission guidance.</em></p>
 
-  <h2>LLM Admission Process at IPU 2027</h2>
+  <h2>LLM Admission Process at IPU <?= ADM_YEAR ?></h2>
   <p>The LLM admission process at IPU involves these steps:</p>
   <ol>
-    <li><strong>Appear for the entrance exam:</strong> Take CLAT-PG 2027 — the first-priority entrance per PG Brochure 2026-27 Table 1.1. CUET PG is the second-priority pathway for vacant seats only per Important Instruction #37. GGSIPU does NOT conduct its own CET for LL.M. The exam tests legal aptitude, constitutional law, jurisprudence, and other core law subjects.</li>
+    <li><strong>Appear for the entrance exam:</strong> Take CLAT-PG <?= ADM_YEAR ?> — the first-priority entrance per PG Brochure 2026-27 Table 1.1. CUET PG is the second-priority pathway for vacant seats only per Important Instruction #37. GGSIPU does NOT conduct its own CET for LL.M. The exam tests legal aptitude, constitutional law, jurisprudence, and other core law subjects.</li>
     <li><strong>Register on IPU portal:</strong> After results are declared, register on the official IPU website (ipu.ac.in) for centralised counselling.</li>
     <li><strong>Document verification:</strong> Upload your LLB marksheet, degree certificate, and other required documents during the online verification process.</li>
     <li><strong>Choice filling:</strong> Select your preferred LLM specialisation and college (USLS is the primary option for LLM at IPU).</li>
@@ -249,11 +249,11 @@ include 'include/components/faq-section.php';
 <!-- Related Pages -->
 <?php
 $related_pages = [
-  ['title' => 'IPU Law Admission 2027', 'url' => '/IPU-Law-Admission.php', 'desc' => 'Complete guide to BA LLB, BBA LLB and LLM admission at IPU'],
+  ['title' => ('IPU Law Admission ' . ADM_YEAR), 'url' => '/IPU-Law-Admission.php', 'desc' => 'Complete guide to BA LLB, BBA LLB and LLM admission at IPU'],
   ['title' => 'Law (3-Year) Admission (Code 238)', 'url' => '/law-3-year-admission-ipu.php', 'desc' => 'Graduate-entry 3-year LLB via IPU CET (Programme Code 238)'],
   ['title' => 'CUET Law Admission', 'url' => '/cuet-law-admission-ipu.php', 'desc' => 'CUET vacant-seat round for 5-year Integrated Law'],
-  ['title' => 'IPU Colleges List 2027', 'url' => '/ipu-colleges-list.php', 'desc' => 'Complete list of all 60+ colleges affiliated to GGSIPU'],
-  ['title' => 'IPU Admission Guide 2027', 'url' => '/ipu-admission-guide.php', 'desc' => 'Master guide for all IPU courses and admission process']
+  ['title' => ('IPU Colleges List ' . ADM_YEAR), 'url' => '/ipu-colleges-list.php', 'desc' => 'Complete list of all 60+ colleges affiliated to GGSIPU'],
+  ['title' => ('IPU Admission Guide ' . ADM_YEAR), 'url' => '/ipu-admission-guide.php', 'desc' => 'Master guide for all IPU courses and admission process']
 ];
 include 'include/components/related-pages.php';
 ?>

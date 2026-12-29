@@ -1,4 +1,4 @@
-<?php
+<?php require_once __DIR__ . '/include/season.php';
 ob_start();
 if (session_status() === PHP_SESSION_NONE) { session_cache_limiter('public'); session_cache_expire(30); session_start(); }
 include_once("include/base-head.php");
@@ -8,15 +8,15 @@ include_once("include/base-head.php");
 include_once("include/form-handler.php");
 ?>
 
-<title>BPIT Rohini 2027 | B.Tech Admission, Courses &amp; Placements – IPU</title>
-<meta name="description" content="BPIT Rohini admission 2027 under IPU: 660 B.Tech seats, BBA and MBA. Fees, JEE Main closing ranks and admission process. Call 9899991342.">
+<title>BPIT Rohini <?= ADM_YEAR ?> | B.Tech Admission, Courses &amp; Placements – IPU</title>
+<meta name="description" content="BPIT Rohini admission <?= ADM_YEAR ?> under IPU: 660 B.Tech seats, BBA and MBA. Fees, JEE Main closing ranks and admission process. Call 9899991342.">
 <link rel="canonical" href="https://ipu.co.in/BPIT.php">
-<meta property="og:title" content="BPIT Rohini 2027 | B.Tech Admission, Courses &amp; Placements – IPU">
-<meta property="og:description" content="BPIT Rohini admission 2027 under IPU: 660 B.Tech seats, BBA and MBA. Fees, JEE Main closing ranks and admission process. Call 9899991342.">
+<meta property="og:title" content="BPIT Rohini <?= ADM_YEAR ?> | B.Tech Admission, Courses &amp; Placements – IPU">
+<meta property="og:description" content="BPIT Rohini admission <?= ADM_YEAR ?> under IPU: 660 B.Tech seats, BBA and MBA. Fees, JEE Main closing ranks and admission process. Call 9899991342.">
 <meta property="og:url" content="https://ipu.co.in/BPIT.php">
 <meta property="og:type" content="website">
-<meta name="twitter:title" content="BPIT Rohini 2027 | B.Tech Admission, Courses &amp; Placements – IPU">
-<meta name="twitter:description" content="BPIT Rohini admission 2027 under IPU: 660 B.Tech seats, BBA and MBA. Fees, JEE Main closing ranks and admission process. Call 9899991342.">
+<meta name="twitter:title" content="BPIT Rohini <?= ADM_YEAR ?> | B.Tech Admission, Courses &amp; Placements – IPU">
+<meta name="twitter:description" content="BPIT Rohini admission <?= ADM_YEAR ?> under IPU: 660 B.Tech seats, BBA and MBA. Fees, JEE Main closing ranks and admission process. Call 9899991342.">
 
 
 <?php
@@ -97,7 +97,7 @@ $pf = [
     ['question' => 'What is the B.Tech fee at BPIT?', 'answer' => 'BPIT\'s notice for 2026-27 gives Rs. 1,65,770 tuition and Rs. 2,02,270 in all for the first year, including university charges and the deposit. The 2027-28 fee is not out yet.'],
     ['question' => 'Does BPIT have a management quota?', 'answer' => 'Yes. For 2026-27 it has 66 B.Tech management seats (18 each in CSE and IT, 12 each in Data Science and ECE, and 6 in EEE) and 6 in MBA. They are filled on a merit list.'],
     ['question' => 'Is BPIT better than other IPU colleges?', 'answer' => 'By 2026 cutoff it sits behind USICT, MAIT and MSIT in CSE, and close to BVCOE. If you live in Rohini or your rank is past the MSIT cutoff, it is one of the first colleges to add.'],
-    ['question' => 'When does BPIT admission 2027 start?', 'answer' => 'GGSIPU has not announced the 2027-28 dates. JEE Main 2027 Session 1 is from 20 to 28 January 2027, and Session 2 is in April. Counselling opens after that.'],
+    ['question' => ('When does BPIT admission ' . ADM_YEAR . ' start?'), 'answer' => 'GGSIPU has not announced the 2027-28 dates. JEE Main 2027 Session 1 is from 20 to 28 January 2027, and Session 2 is in April. Counselling opens after that.'],
   ],
   'end' => ['Need help with BPIT admission?', 'Branch choice, cutoff check, choice filling and management quota', 'Call about BPIT'],
   'related' => [

@@ -1,4 +1,4 @@
-<?php
+<?php require_once __DIR__ . '/include/season.php';
 ob_start();
 if (session_status() === PHP_SESSION_NONE) { session_cache_limiter('public'); session_cache_expire(30); session_start(); }
 include_once("include/base-head.php");
@@ -51,7 +51,7 @@ $pf = [
     ['strip', 'Not sure which list you are in?', 'Tell us where you passed Class 12 and your rank, and we will check both lists', 'Call about B.Tech cutoff'],
     ['who', 'Which list', 'Who counts as a Delhi student', '<p>It depends on the school where you passed Class 12, not on where you live. If your school is in Delhi, you are on the Delhi list. If it is in Noida, Gurugram, Ghaziabad or any other place, you are on the outside-Delhi list.</p>'],
     ['it', 'IT and ECE', 'IT cutoff 2026 by college', function () { off_cutoff_course('btech', 'JEE Main rank', 'Information Technology (IT)', 12); }],
-    ['use', 'How to use it', 'How to use these ranks for 2027', '<ol>
+    ['use', 'How to use it', ('How to use these ranks for ' . ADM_YEAR), '<ol>
 <li>Find your JEE Main rank (CRL). Do not use the percentile.</li>
 <li>Pick your list, Delhi or outside Delhi.</li>
 <li>If your rank is better than the round 1 figure, the seat is realistic early. If it falls between round 1 and round 3, keep the choice and wait.</li>

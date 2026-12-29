@@ -1,11 +1,11 @@
-<?php
+<?php require_once __DIR__ . '/../season.php';
 /**
  * College page: unified-shell (v2) body.
  * Included by college-page-template.php when $college_data['layout'] === 'v2'.
  * Uses the template's scope: $cd, $short_name, $crumb_label, $last_updated.
  */
-$hero_h1 = htmlspecialchars($short_name . ' Admission 2027 – Courses, Cutoff & Placements');
-$hero_intro = htmlspecialchars($short_name) . ' IPU Admission 2027 – Complete Guide';
+$hero_h1 = htmlspecialchars($short_name . (' Admission ' . ADM_YEAR . ' – Courses, Cutoff & Placements'));
+$hero_intro = htmlspecialchars($short_name) . (' IPU Admission ' . ADM_YEAR . ' – Complete Guide');
 $hero_breadcrumbs = [['Home', '/'], ['Colleges', '/ipu-colleges-list.php'], [$crumb_label, '']];
 $hero_show_form = false;
 $hero_show_enquire = true;
@@ -65,7 +65,7 @@ if (!empty($cd['pf'])) { $pf = $cd['pf']; include 'include/templates/page-frame.
     <!-- Admission Process -->
     <?php if (!empty($cd['admission_text'])): ?>
     <section>
-      <h2><?= htmlspecialchars($short_name) ?> Admission Process 2027</h2>
+      <h2><?= htmlspecialchars($short_name) ?> Admission Process <?= ADM_YEAR ?></h2>
       <?= str_replace('\n', "\n", $cd['admission_text']) ?>
     </section>
     <?php endif; ?>

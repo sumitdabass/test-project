@@ -1,10 +1,10 @@
-<?php session_cache_limiter('public'); session_cache_expire(30); session_start(); ob_start(); include_once("include/form-handler.php"); ?>
+<?php require_once __DIR__ . '/include/season.php'; session_cache_limiter('public'); session_cache_expire(30); session_start(); ob_start(); include_once("include/form-handler.php"); ?>
 <?php include_once("include/base-head.php"); ?>
 <title>Institute of Innovation in Technology &amp; Management (IITM)</title>
-<meta name="description" content="Institute of Innovation in Technology and Management (IITM) admission 2027: BBA, BCA and B.Com seats, fees and 2026 cutoff. Call 9899991342.">
+<meta name="description" content="Institute of Innovation in Technology and Management (IITM) admission <?= ADM_YEAR ?>: BBA, BCA and B.Com seats, fees and 2026 cutoff. Call 9899991342.">
 <link rel="canonical" href="https://ipu.co.in/iintm-admission.php">
 <meta property="og:title" content="Institute of Innovation in Technology &amp; Management (IITM)">
-<meta property="og:description" content="Institute of Innovation in Technology and Management (IITM) admission 2027: BBA, BCA and B.Com seats, fees and 2026 cutoff. Call 9899991342.">
+<meta property="og:description" content="Institute of Innovation in Technology and Management (IITM) admission <?= ADM_YEAR ?>: BBA, BCA and B.Com seats, fees and 2026 cutoff. Call 9899991342.">
 <meta property="og:url" content="https://ipu.co.in/iintm-admission.php">
 <meta property="og:type" content="article">
 <meta name="twitter:card" content="summary_large_image">
@@ -19,7 +19,7 @@ include 'include/components/breadcrumb-schema.php';
 <?php include_once("include/base-nav.php"); ?>
 
 <?php
-$hero_h1 = "Institute of Innovation in Technology and Management (IITM) Admission 2027";
+$hero_h1 = ("Institute of Innovation in Technology and Management (IITM) Admission " . ADM_YEAR);
 $hero_breadcrumbs = [['Home', '/'], ['Colleges', '/ipu-colleges-list.php'], ['IITM', '']];
 $breadcrumbs = $hero_breadcrumbs;
 include 'include/components/breadcrumb-schema.php';   // hero-banner.php used to emit this; the guard skips it if already emitted
@@ -67,7 +67,7 @@ $pf = [
     ['question' => 'What is the fee at the Institute of Innovation in Technology and Management?', 'answer' => 'In the 2025-26 fee order, yearly tuition is Rs. 1,15,300 for BBA, Rs. 1,13,200 for BCA and Rs. 1,09,800 for B.Com (Hons). University charges add Rs. 24,500 a year.'],
     ['question' => 'How do I get admission in the Institute of Innovation in Technology and Management?', 'answer' => 'Take the GGSIPU CET for your course, register for GGSIPU counselling and add the Institute of Innovation in Technology and Management to your choices. Seats are allotted by rank.'],
     ['question' => 'Does the Institute of Innovation in Technology and Management have management quota seats?', 'answer' => 'Yes. GGSIPU\'s 2026-27 notice lists 24 management-quota seats in BCA and 12 in B.Com (Hons). The notice does not give a number for BBA. They are filled on a merit list.'],
-    ['question' => 'When does admission 2027 start at the Institute of Innovation in Technology and Management?', 'answer' => 'GGSIPU has not announced the 2027-28 dates or the CET 2027 dates. Last year the brochure came out on 28 January.'],
+    ['question' => ('When does admission ' . ADM_YEAR . ' start at the Institute of Innovation in Technology and Management?'), 'answer' => 'GGSIPU has not announced the 2027-28 dates or the CET 2027 dates. Last year the brochure came out on 28 January.'],
   ],
   'end' => ['Need help with IITM admission?', 'Course choice, cutoff check, choice filling and management quota', 'Call about IITM'],
   'related' => [

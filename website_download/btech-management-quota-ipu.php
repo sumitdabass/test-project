@@ -1,13 +1,13 @@
-<?php
+<?php require_once __DIR__ . '/include/season.php';
 ob_start();
 if (session_status() === PHP_SESSION_NONE) { session_cache_limiter('public'); session_cache_expire(30); session_start(); }
 include_once("include/base-head.php");
 include_once("include/form-handler.php");
 ?>
 
-<title>B.Tech Management Quota IP University (GGSIPU) 2027 | Colleges &amp; Process</title>
+<title>B.Tech Management Quota IP University (GGSIPU) <?= ADM_YEAR ?> | Colleges &amp; Process</title>
 
-<meta name="description" content="IPU B.Tech management quota 2027: seats by college from the official notice, JEE Main or CUET score needed, fees and process. Call 9899991342.">
+<meta name="description" content="IPU B.Tech management quota <?= ADM_YEAR ?>: seats by college from the official notice, JEE Main or CUET score needed, fees and process. Call 9899991342.">
 
 <meta name="keywords" content="btech management quota ipu, ip university management quota engineering, ggsipu direct admission btech">
 

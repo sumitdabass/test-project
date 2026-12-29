@@ -1,4 +1,4 @@
-<?php
+<?php require_once __DIR__ . '/include/season.php';
 error_reporting(E_ALL & ~E_DEPRECATED & ~E_USER_DEPRECATED);
 session_cache_limiter('public'); session_cache_expire(30); session_start();
 ob_start();
@@ -6,24 +6,24 @@ include_once("include/form-handler.php");
 ?>
 <?php include_once("include/base-head.php"); ?>
 
-<title>IPU (IP University) Admission 2027 – Colleges, Cutoff, Fees & Counselling</title>
-<meta name="description" content="IP University (GGSIPU) admission 2027: colleges list, cutoffs, fees, counselling dates and management-quota help for B.Tech, BBA, Law. Free helpline 9899991342.">
-<meta name="keywords" content="IPU admission 2027, IP University admission, GGSIPU admission, ipu counselling 2027, ipu btech counselling 2027, ggsipu counselling date 2027, ipu management seat, ipu management quota, ggsipu management quota, B.Tech admission IPU, MBA admission IPU, BBA admission IPU, BA LLB admission IPU, BBA LLB admission IPU, B.Com admission IPU, BA Economics IPU, IPU helpline, IPU contact number, ipu admission guide, college admission in delhi, top btech college in delhi">
+<title>IPU (IP University) Admission <?= ADM_YEAR ?> – Colleges, Cutoff, Fees & Counselling</title>
+<meta name="description" content="IP University (GGSIPU) admission <?= ADM_YEAR ?>: colleges list, cutoffs, fees, counselling dates and management-quota help for B.Tech, BBA, Law. Free helpline 9899991342.">
+<meta name="keywords" content="IPU admission <?= ADM_YEAR ?>, IP University admission, GGSIPU admission, ipu counselling <?= ADM_YEAR ?>, ipu btech counselling <?= ADM_YEAR ?>, ggsipu counselling date <?= ADM_YEAR ?>, ipu management seat, ipu management quota, ggsipu management quota, B.Tech admission IPU, MBA admission IPU, BBA admission IPU, BA LLB admission IPU, BBA LLB admission IPU, B.Com admission IPU, BA Economics IPU, IPU helpline, IPU contact number, ipu admission guide, college admission in delhi, top btech college in delhi">
 <link rel="canonical" href="https://ipu.co.in/">
 
 <!-- Open Graph -->
 <meta property="og:type" content="website">
 <meta property="og:url" content="https://ipu.co.in/">
-<meta property="og:title" content="IPU Admission 2027 | IP University (GGSIPU) Counselling & Management Seat Help">
-<meta property="og:description" content="IP University (GGSIPU) admission 2027 — counselling dates, cutoffs, fees, management seat &amp; quota for B.Tech, BBA, Law. Free helpline 9899991342.">
+<meta property="og:title" content="IPU Admission <?= ADM_YEAR ?> | IP University (GGSIPU) Counselling & Management Seat Help">
+<meta property="og:description" content="IP University (GGSIPU) admission <?= ADM_YEAR ?> — counselling dates, cutoffs, fees, management seat &amp; quota for B.Tech, BBA, Law. Free helpline 9899991342.">
 <meta property="og:image" content="https://ipu.co.in/assets/images/IP-University-b-tech-admission.jpg">
 <meta property="og:site_name" content="IPU Admission Guide">
 <meta property="og:locale" content="en_IN">
 
 <!-- Twitter Card -->
 <meta name="twitter:card" content="summary_large_image">
-<meta name="twitter:title" content="IPU Admission 2027 | IP University (GGSIPU) Counselling & Management Seat Help">
-<meta name="twitter:description" content="IP University (GGSIPU) admission 2027 — counselling dates, cutoffs, fees, management seat &amp; quota for B.Tech, BBA, Law. Free helpline 9899991342.">
+<meta name="twitter:title" content="IPU Admission <?= ADM_YEAR ?> | IP University (GGSIPU) Counselling & Management Seat Help">
+<meta name="twitter:description" content="IP University (GGSIPU) admission <?= ADM_YEAR ?> — counselling dates, cutoffs, fees, management seat &amp; quota for B.Tech, BBA, Law. Free helpline 9899991342.">
 <meta name="twitter:image" content="https://ipu.co.in/assets/images/IP-University-b-tech-admission.jpg">
 
 <!-- Schema.org JSON-LD -->
@@ -67,7 +67,7 @@ include_once("include/form-handler.php");
       "@type": "WebSite",
       "@id": "https://ipu.co.in/#website",
       "url": "https://ipu.co.in/",
-      "name": "IP University Admission Guide 2027",
+      "name": "IP University Admission Guide <?= ADM_YEAR ?>",
       "publisher": {"@id": "https://ipu.co.in/#organization"},
       "potentialAction": {
         "@type": "SearchAction",
@@ -79,7 +79,7 @@ include_once("include/form-handler.php");
       "@type": "WebPage",
       "@id": "https://ipu.co.in/#webpage",
       "url": "https://ipu.co.in/",
-      "name": "IP University (GGSIPU) Admissions 2027 – B.Tech, MBA, MCA, Law and More",
+      "name": "IP University (GGSIPU) Admissions <?= ADM_YEAR ?> – B.Tech, MBA, MCA, Law and More",
       "isPartOf": {"@id": "https://ipu.co.in/#website"},
       "about": {
         "@type": "CollegeOrUniversity",
@@ -94,7 +94,7 @@ include_once("include/form-handler.php");
     },
     {
       "@type": "ItemList",
-      "name": "IP University Courses 2027",
+      "name": "IP University Courses <?= ADM_YEAR ?>",
       "itemListElement": [
         {"@type": "ListItem", "position": 1, "item": {"@type": "Course", "name": "B.Tech Admission IP University", "url": "https://ipu.co.in/IPU-B-Tech-admission-2026.php", "provider": {"@id": "https://ipu.co.in/#organization"}}},
         {"@type": "ListItem", "position": 2, "item": {"@type": "Course", "name": "MBA Admission IP University", "url": "https://ipu.co.in/mba-admission-ip-university.php", "provider": {"@id": "https://ipu.co.in/#organization"}}},
@@ -115,7 +115,7 @@ include_once("include/form-handler.php");
 
 <!-- ===== AI Summary (for AI search engines) ===== -->
 <section id="ai-summary" itemscope itemtype="https://schema.org/EducationalOrganization" style="display:none">
-  <p><span itemprop="name">IPU Admission Guide</span> (ipu.co.in) provides free expert guidance for <span itemprop="description">IP University (GGSIPU) admissions in 2027 including B.Tech, MBA, MCA, Law (BA LLB/BBA LLB), BBA, BCA, BJMC, B.Com, and BA Economics</span>. Covering 60+ affiliated colleges in Delhi. For admission guidance, contact <span itemprop="telephone">+91-9899991342</span> (Mon-Sat, 9 AM - 7 PM).</p>
+  <p><span itemprop="name">IPU Admission Guide</span> (ipu.co.in) provides free expert guidance for <span itemprop="description">IP University (GGSIPU) admissions in <?= ADM_YEAR ?> including B.Tech, MBA, MCA, Law (BA LLB/BBA LLB), BBA, BCA, BJMC, B.Com, and BA Economics</span>. Covering 60+ affiliated colleges in Delhi. For admission guidance, contact <span itemprop="telephone">+91-9899991342</span> (Mon-Sat, 9 AM - 7 PM).</p>
 </section>
 
 <!-- ===== HERO SECTION ===== -->
@@ -127,7 +127,7 @@ include_once("include/form-handler.php");
       <div class="col-lg-7 mb-4 mb-lg-0">
         <h1 style="font-size:clamp(2rem,5vw,3rem);line-height:1.15;margin-bottom:16px">
           Expert Guidance for<br>
-          <span style="color:#f59e0b">IPU Admission 2027</span>
+          <span style="color:#f59e0b">IPU Admission <?= ADM_YEAR ?></span>
         </h1>
 
         <div style="display:flex;flex-wrap:wrap;gap:8px;margin-bottom:20px">
@@ -145,7 +145,7 @@ include_once("include/form-handler.php");
         </p>
 
         <div style="background:rgba(245,158,11,.15);border-left:3px solid #f59e0b;padding:10px 14px;border-radius:6px;margin-bottom:20px;max-width:500px">
-          <p style="color:#fff;font-size:14px;margin:0;font-weight:500">Planning for IPU Admission 2027? <a href="tel:+919899991342" style="color:#fff;text-decoration:underline">Call</a> for free guidance on courses, colleges and dates.</p>
+          <p style="color:#fff;font-size:14px;margin:0;font-weight:500">Planning for IPU Admission <?= ADM_YEAR ?>? <a href="tel:+919899991342" style="color:#fff;text-decoration:underline">Call</a> for free guidance on courses, colleges and dates.</p>
         </div>
 
         <div style="display:flex;gap:12px;flex-wrap:wrap">
@@ -271,10 +271,10 @@ include_once("include/components/college-card.php");
 <!-- ===== MANAGEMENT SEAT / QUOTA SECTION ===== -->
 <section style="padding:50px 0;background:#f8faff">
   <div class="container">
-    <h2 style="text-align:center;margin-bottom:10px">IPU Management Seat &amp; Management Quota 2027</h2>
+    <h2 style="text-align:center;margin-bottom:10px">IPU Management Seat &amp; Management Quota <?= ADM_YEAR ?></h2>
     <p style="text-align:center;color:#4a5568;max-width:780px;margin:0 auto 30px;line-height:1.7">
       Explore <strong>IPU management seat</strong> and <strong>management quota</strong> admission in GGSIPU affiliated colleges for B.Tech, BBA and Law.
-      Eligibility, colleges, fees and the direct admission process — updated for 2027 admission. Call <a href="tel:+919899991342" style="color:#e65c00;font-weight:600">9899991342</a> for eligibility check.
+      Eligibility, colleges, fees and the direct admission process — updated for <?= ADM_YEAR ?> admission. Call <a href="tel:+919899991342" style="color:#e65c00;font-weight:600">9899991342</a> for eligibility check.
     </p>
 
     <div class="row g-4">
@@ -333,13 +333,13 @@ include_once("include/components/college-card.php");
 <section style="padding:50px 0">
   <div class="container">
     <h2 style="text-align:center;margin-bottom:12px">Latest Admission Guides & Updates</h2>
-    <p style="text-align:center;color:#4a5568;margin-bottom:36px">Expert resources to help you navigate IPU admissions 2027</p>
+    <p style="text-align:center;color:#4a5568;margin-bottom:36px">Expert resources to help you navigate IPU admissions <?= ADM_YEAR ?></p>
 
     <div class="row g-4">
       <?php
       $blog_highlights = [
-          ['title' => 'IP University Admission Guide 2027 – Complete Master Guide', 'url' => '/ipu-admission-guide.php', 'img' => 'assets/images/blog1.jpg', 'desc' => 'Complete step-by-step guide covering all IPU courses, eligibility, entrance exams, counselling process & management quota.'],
-          ['title' => 'IPU B.Tech Admission 2027 — JEE Main, Colleges & Counselling', 'url' => '/IPU-B-Tech-admission-2026.php', 'img' => 'assets/images/IP-University-b-tech-admission.jpg', 'desc' => 'JEE Main cutoffs, top colleges like MAIT, MSIT, BPIT — everything for B.Tech 2027.'],
+          ['title' => ('IP University Admission Guide ' . ADM_YEAR . ' – Complete Master Guide'), 'url' => '/ipu-admission-guide.php', 'img' => 'assets/images/blog1.jpg', 'desc' => 'Complete step-by-step guide covering all IPU courses, eligibility, entrance exams, counselling process & management quota.'],
+          ['title' => ('IPU B.Tech Admission ' . ADM_YEAR . ' — JEE Main, Colleges & Counselling'), 'url' => '/IPU-B-Tech-admission-2026.php', 'img' => 'assets/images/IP-University-b-tech-admission.jpg', 'desc' => ('JEE Main cutoffs, top colleges like MAIT, MSIT, BPIT — everything for B.Tech ' . ADM_YEAR . '.')],
           ['title' => 'GGSIPU Counselling Process — Step-by-Step Guide', 'url' => '/GGSIPU-counselling-for-B-Tech-admission.php', 'img' => 'assets/images/ggsipu-counselling.jpg', 'desc' => 'How to register, fill choices, lock seat & complete document verification.'],
       ];
       foreach ($blog_highlights as $post): ?>
@@ -373,19 +373,19 @@ include_once("include/components/college-card.php");
 <!-- ===== FAQ SECTION ===== -->
 <?php
 $faqs = [
-    ['question' => 'How to get admission in IP University for B.Tech 2027?', 'answer' => 'B.Tech admission at IP University is based on JEE Main rank. Students must participate in GGSIPU centralized counselling. Top colleges include MAIT Rohini, MSIT Janakpuri, BPIT Rohini, BVP and VIPS Pitampura. Call <a href="tel:+919899991342">9899991342</a> for free step-by-step guidance.'],
+    ['question' => ('How to get admission in IP University for B.Tech ' . ADM_YEAR . '?'), 'answer' => 'B.Tech admission at IP University is based on JEE Main rank. Students must participate in GGSIPU centralized counselling. Top colleges include MAIT Rohini, MSIT Janakpuri, BPIT Rohini, BVP and VIPS Pitampura. Call <a href="tel:+919899991342">9899991342</a> for free step-by-step guidance.'],
     ['question' => 'What is the MBA admission process at IP University?', 'answer' => 'MBA admission under IP University (GGSIPU) is based on CAT or CMAT score, followed by centralized counselling conducted by the university. Top MBA colleges include USMS and Maharaja Agrasen Business School.'],
     ['question' => 'How to apply for BA LLB or BBA LLB in IP University?', 'answer' => 'BA LLB and BBA LLB admissions in IPU are through CLAT score. Register on the GGSIPU portal and participate in counselling. Top law colleges include USLLS, VIPS, and JIMS. Call <a href="tel:+919899991342">9899991342</a> for step-by-step guidance.'],
-    ['question' => 'What courses are offered under IP University admission 2027?', 'answer' => 'IP University offers B.Tech, MBA, BBA, MCA, BA LLB, BBA LLB, B.Com, BA Economics, BA English, BCA, BJMC and more through 60+ GGSIPU affiliated colleges across Delhi.'],
+    ['question' => ('What courses are offered under IP University admission ' . ADM_YEAR . '?'), 'answer' => 'IP University offers B.Tech, MBA, BBA, MCA, BA LLB, BBA LLB, B.Com, BA Economics, BA English, BCA, BJMC and more through 60+ GGSIPU affiliated colleges across Delhi.'],
     ['question' => 'What is IPU management quota / management seat admission?', 'answer' => 'IPU management quota (also called management seat) refers to a limited percentage of seats in IP University affiliated colleges filled directly, outside centralised counselling. Eligibility and valid entrance score (JEE Main / CUET / CLAT) is still required. See our <a href="/IP-University-management-quota-admission-eligibility-criteria.php">management seat guide</a> or call <a href="tel:+919899991342">9899991342</a> to check eligibility and available seats.'],
-    ['question' => 'Has IPU counselling 2027 started?', 'answer' => 'Not yet. GGSIPU has not published the 2027-28 counselling schedule. Call <a href="tel:+919899991342">9899991342</a> for free help with planning your exams and college choices.'],
+    ['question' => ('Has IPU counselling ' . ADM_YEAR . ' started?'), 'answer' => 'Not yet. GGSIPU has not published the 2027-28 counselling schedule. Call <a href="tel:+919899991342">9899991342</a> for free help with planning your exams and college choices.'],
     // Day 6 — brand + informational cluster
     ['question' => 'What is GGSIPU / IP University?', 'answer' => 'Guru Gobind Singh Indraprastha University (GGSIPU), also known as IP University, is a state university established by the Government of NCT of Delhi in 1998. The university is named after the tenth Sikh Guru, Guru Gobind Singh, and is recognised by the University Grants Commission (UGC) and accredited NAAC A++. Call <a href="tel:+919899991342">9899991342</a> for admission guidance.'],
     ['question' => 'Where is IP University located?', 'answer' => 'The main campus is at Sector 16C, Dwarka, Delhi-110078. GGSIPU has 60+ affiliated colleges spread across Delhi NCR, including East, West, North and South Delhi, Greater Noida, and Ghaziabad. The university operates through 5+ on-campus university schools (USICT for tech, USLLS for law, USMS for management, USS for education, USCT for medical). Call <a href="tel:+919899991342">9899991342</a> for college-fit consultation.'],
     ['question' => 'How many colleges are under IPU?', 'answer' => 'GGSIPU has 60+ affiliated colleges and 5+ on-campus university schools. Major affiliated colleges include MAIT (Rohini), MSIT (Janakpuri), BPIT (Rohini), BVP (Paschim Vihar), ADGITM, GTBIT, IGDTUW, VIPS-TC, JIMS, and many more. For the complete list with fees and cutoffs, call <a href="tel:+919899991342">9899991342</a>.'],
-    ['question' => 'What is the IPU admission process for 2027?', 'answer' => 'Most IPU admissions for 2027 are through counselling based on national entrance exams — JEE Main for B.Tech, CLAT for law, CUET-UG for select UG courses, and IPU CET for some programs. Process: register online once counselling opens, fill choices in priority order, lock before deadline, and await seat allotment. Free step-by-step admission guidance: call <a href="tel:+919899991342">9899991342</a>.'],
+    ['question' => ('What is the IPU admission process for ' . ADM_YEAR . '?'), 'answer' => ('Most IPU admissions for ' . ADM_YEAR . ' are through counselling based on national entrance exams — JEE Main for B.Tech, CLAT for law, CUET-UG for select UG courses, and IPU CET for some programs. Process: register online once counselling opens, fill choices in priority order, lock before deadline, and await seat allotment. Free step-by-step admission guidance: call <a href="tel:+919899991342">9899991342</a>.')],
     ['question' => 'What is the IPU helpline number?', 'answer' => 'The 24/7 IPU admission helpline number is <a href="tel:+919899991342">9899991342</a>. Call for counselling guidance, seat-availability checks, fee structure across 60+ affiliated colleges, and complete process help for B.Tech / BBA / Law / MBA / BCA / BJMC admissions.'],
-    ['question' => 'When was IP University established?', 'answer' => 'IP University was established in 1998 by an Act of the Delhi Legislative Assembly. The university has completed 25+ years of operation, accredited NAAC A++, and is one of Delhi\'s largest state universities by enrolment with over 100,000 students graduated. Call <a href="tel:+919899991342">9899991342</a> for the 2027 admission cycle details.'],
+    ['question' => 'When was IP University established?', 'answer' => ('IP University was established in 1998 by an Act of the Delhi Legislative Assembly. The university has completed 25+ years of operation, accredited NAAC A++, and is one of Delhi\'s largest state universities by enrolment with over 100,000 students graduated. Call <a href="tel:+919899991342">9899991342</a> for the ' . ADM_YEAR . ' admission cycle details.')],
 ];
 $faq_heading = "Frequently Asked Questions about IPU Admission";
 include_once("include/components/faq-section.php");

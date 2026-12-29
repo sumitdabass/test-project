@@ -1,4 +1,4 @@
-<?php
+<?php require_once __DIR__ . '/include/season.php';
 ob_start();
 if (session_status() === PHP_SESSION_NONE) { session_cache_limiter('public'); session_cache_expire(30); session_start(); }
 include_once("include/base-head.php");
@@ -6,9 +6,9 @@ include_once("include/form-handler.php");
 ?>
 
 <!-- SEO META -->
-<title>IPU MBA Admission 2027 | Programme Code 101, CAT/CMAT/CET, USMS Fee Rs.1.93L (2026-27)</title>
+<title>IPU MBA Admission <?= ADM_YEAR ?> | Programme Code 101, CAT/CMAT/CET, USMS Fee Rs.1.93L (2026-27)</title>
 
-<meta name="description" content="IPU MBA 2027 (Code 101): 2026 cycle accepted CAT 2025, CMAT 2026, CET 2026. USMS 2026-27 tuition Rs 1,93,600/yr; 2027-28 fee to be notified. Call 9899991342.">
+<meta name="description" content="IPU MBA <?= ADM_YEAR ?> (Code 101): 2026 cycle accepted CAT 2025, CMAT 2026, CET 2026. USMS 2026-27 tuition Rs 1,93,600/yr; 2027-28 fee to be notified. Call 9899991342.">
 
 <meta name="robots" content="index, follow">
 
@@ -23,13 +23,13 @@ include 'include/components/breadcrumb-schema.php';
 <?php
 // One list feeds both the FAQPage schema and the visible FAQ, so the two always match.
 $mba_faqs = [
-    ['What is IPU MBA admission 2027 process?',
+    [('What is IPU MBA admission ' . ADM_YEAR . ' process?'),
      'The 2027-28 brochure is not out yet. In the 2026-27 cycle, IPU MBA admission (Programme Code 101) was through a 4-tier merit list per Section 1.1 of the PG Brochure 2026-27: priority 1 CAT 2025 (IIM-conducted), priority 2 CMAT 2026 (after CAT counselling exhausts vacant seats), priority 3 GGSIPU CET 2026 (vacant after CMAT), priority 4 CUET PG. Steps: register at ipu.admissions.nic.in, appear in the relevant entrance, register for IPU counselling, fill college choices (USMS, MAIT, MSI, RDIAS), get seat allotment, complete document verification, pay fees. Call 9899991342 for free MBA admission help.'],
-    ['What is the eligibility for IPU MBA 2027?',
+    [('What is the eligibility for IPU MBA ' . ADM_YEAR . '?'),
      'Per Chapter 2 of the PG Brochure 2026-27 (page 31) for Programme Code 101: any recognised 3-year-or-more Bachelor\'s Degree in any discipline with a minimum of 50 percent marks in aggregate, OR Bachelor\'s in Engineering/Technology with min 50 percent, OR Final Examination of ICAI/ICWAI (England or India) or ICSI. Final-year graduation students may apply provisionally. A valid CAT/CMAT/CET or CUET PG score is mandatory; MAT is NOT listed as an accepted entrance for Code 101. Call 9899991342 for eligibility check.'],
     ['What entrance exam is required for IPU MBA?',
      'Per Section 1.1 of the GGSIPU PG Admission Brochure 2026-27, IPU MBA (Code 101) accepts entrance scores in this priority order: (1) CAT 2025 conducted by IIM, (2) CMAT 2026 (used to fill seats vacant after CAT counselling), (3) GGSIPU CET 2026 (used to fill seats vacant after CMAT counselling), (4) CUET PG. MAT is NOT in the brochure\'s accept-list for Code 101. Call 9899991342 to know which entrance fits your situation.'],
-    ['What are IPU MBA fees for 2027?',
+    [('What are IPU MBA fees for ' . ADM_YEAR . '?'),
      'GGSIPU has not announced the fee for the 2027 batch yet. Per Chapter 14 Section 14.1(H) of the PG Brochure 2026-27, USMS USS MBA (Code 101) tuition is Rs. 1,93,600 per annum for A.Y. 2026-27 (Total Year 1: Rs. 2,29,100 incl. university charges Rs. 20,000, exam fee Rs. 3,000, innovation fee Rs. 500, development fee Rs. 10,000, plus one-time alumni Rs. 2,000). For that batch, tuition in A.Y. 2027-28 is Rs. 2,12,960. Affiliated colleges (MAIT, MSI, RDIAS, BPIT etc.) charge per the 6th SFRC notification F.No. DHE.18(1)/6th SFRC/2023/3205-15 dated 14th July 2025. Call 9899991342 for college-wise fee comparison.'],
     ['Which are the top MBA colleges under IPU?',
      'Top MBA colleges under GGSIPU Delhi include USMS (University School of Management Studies, Dwarka), MAIT Rohini, MSI Janakpuri, RDIAS Rohini, BPIT Rohini, IITM Janakpuri, and Tecnia Institute. USMS is the flagship govt school. Call 9899991342 for MBA college shortlisting based on score.'],
@@ -54,7 +54,7 @@ include 'include/components/article-frame-css.php';
 <!-- ===== Banner ===== -->
 
 <?php
-$hero_h1 = 'MBA Admission in IP University 2027 (Programme Code 101) — CAT/CMAT/CET Guide';
+$hero_h1 = ('MBA Admission in IP University ' . ADM_YEAR . ' (Programme Code 101) — CAT/CMAT/CET Guide');
 $hero_intro = 'CAT • CMAT • Counselling • Fees • Placements • Top MBA Colleges';
 $hero_show_form = false;
 $hero_show_enquire = true;
@@ -216,7 +216,7 @@ GGSIPU <strong>does</strong> conduct its own CET for Programme Code 101 (after C
 
 <h2>Important Dates 2026-27</h2>
 
-<p>These are the actual dates of the 2026-27 cycle, from GGSIPU's notices. CET registration closed on <strong>11 April 2026</strong>, long before counselling began in July. If you plan to use the IPU CET for 2027, register as soon as GGSIPU opens the form.</p>
+<p>These are the actual dates of the 2026-27 cycle, from GGSIPU's notices. CET registration closed on <strong>11 April 2026</strong>, long before counselling began in July. If you plan to use the IPU CET for <?= ADM_YEAR ?>, register as soon as GGSIPU opens the form.</p>
 
 <?php mba_dates_2026(); ?>
 
@@ -363,7 +363,7 @@ $related_pages = [
     ['title' => 'IPU MBA Cutoff', 'url' => '/ipu-mba-cutoff-2025.php', 'desc' => 'Official 2025 MBA closing ranks and 2026 vacant seats, college by college'],
     ['title' => 'Top MBA Colleges in IPU', 'url' => '/top-mba-colleges-ipu.php', 'desc' => 'Tuition, seats and closing ranks compared'],
     ['title' => 'IPU Management Quota Admission', 'url' => '/IP-University-management-quota-admission-eligibility-criteria.php', 'desc' => 'Direct admission to B.Tech, BBA, Law & MBA at IPU colleges'],
-    ['title' => 'All IPU Colleges List 2027', 'url' => '/ipu-colleges-list.php', 'desc' => 'Complete list of 60+ IPU affiliated colleges in Delhi'],
+    ['title' => ('All IPU Colleges List ' . ADM_YEAR), 'url' => '/ipu-colleges-list.php', 'desc' => 'Complete list of 60+ IPU affiliated colleges in Delhi'],
     ['title' => 'IPU Helpline – Call 9899991342', 'url' => '/ipu-helpline-contact-number.php', 'desc' => 'Free admission guidance from our expert team. Mon-Sat 9AM-7PM'],
     ['title' => 'MBA vs PGDM', 'url' => '/mba-vs-pgdm.php', 'desc' => 'IPU MBA degree or AICTE-approved PGDM diploma: routes, calendars, fees'],
     ['title' => 'Low CAT Score? MBA Options in Delhi', 'url' => '/low-cat-score-mba-options-delhi.php', 'desc' => 'CMAT and CET routes, spot rounds and vacant seats'],

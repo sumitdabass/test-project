@@ -1,20 +1,20 @@
-<?php session_cache_limiter('public'); session_cache_expire(30); session_start(); ob_start(); include_once("include/form-handler.php"); ?>
+<?php require_once __DIR__ . '/include/season.php'; session_cache_limiter('public'); session_cache_expire(30); session_start(); ob_start(); include_once("include/form-handler.php"); ?>
 <?php
 $og_image    = 'https://ipu.co.in/assets/images/BBA.jpg';
 include_once("include/base-head.php");
 ?>
 
-<title>IPU BBA Cutoff 2026: CET Ranks for 2027 Admission</title>
-<meta name="description" content="IPU BBA cutoff 2026: closing GGSIPU CET ranks by college, Delhi and outside Delhi, to plan your 2027 admission. Free help: 9899991342.">
+<title>IPU BBA Cutoff 2026: CET Ranks for <?= ADM_YEAR ?> Admission</title>
+<meta name="description" content="IPU BBA cutoff 2026: closing GGSIPU CET ranks by college, Delhi and outside Delhi, to plan your <?= ADM_YEAR ?> admission. Free help: 9899991342.">
 <meta name="keywords" content="ipu bba cutoff 2025, ipu bba cutoff, ggsipu bba cutoff, bba cutoff ipu, ipu bba cuet cutoff, ipu bba round 1 cutoff, ipu bba round 2 cutoff, ipu bba round 3 cutoff, bba colleges ipu cutoff, vips bba cutoff, msi bba cutoff, maims bba cutoff">
 <link rel="canonical" href="https://ipu.co.in/ipu-bba-cutoff.php">
 
 <meta property="og:type" content="article">
 <meta property="og:url" content="https://ipu.co.in/ipu-bba-cutoff.php">
-<meta property="og:title" content="IPU BBA Cutoff 2026: CET Ranks for 2027 Admission">
-<meta property="og:description" content="IPU BBA cutoff 2026: closing GGSIPU CET ranks by college, Delhi and outside Delhi, to plan your 2027 admission. Free help: 9899991342.">
-<meta name="twitter:title" content="IPU BBA Cutoff 2026: CET Ranks for 2027 Admission">
-<meta name="twitter:description" content="IPU BBA cutoff 2026: closing GGSIPU CET ranks by college, Delhi and outside Delhi, to plan your 2027 admission. Free help: 9899991342.">
+<meta property="og:title" content="IPU BBA Cutoff 2026: CET Ranks for <?= ADM_YEAR ?> Admission">
+<meta property="og:description" content="IPU BBA cutoff 2026: closing GGSIPU CET ranks by college, Delhi and outside Delhi, to plan your <?= ADM_YEAR ?> admission. Free help: 9899991342.">
+<meta name="twitter:title" content="IPU BBA Cutoff 2026: CET Ranks for <?= ADM_YEAR ?> Admission">
+<meta name="twitter:description" content="IPU BBA cutoff 2026: closing GGSIPU CET ranks by college, Delhi and outside Delhi, to plan your <?= ADM_YEAR ?> admission. Free help: 9899991342.">
 
 <script type="application/ld+json">
 {
@@ -50,7 +50,7 @@ include_once("include/base-head.php");
 
 <?php
 $hero_kicker = 'Round-wise CET ranks, 2026 lists with 2025 for comparison';
-$hero_h1 = 'IPU BBA Cutoff <span style="color:#f59e0b">2026</span> &ndash; CET Ranks for 2027 Admission';
+$hero_h1 = ('IPU BBA Cutoff <span style="color:#f59e0b">2026</span> &ndash; CET Ranks for ' . ADM_YEAR . ' Admission');
 $hero_breadcrumbs = [['Home', '/'], ['BBA Admission', '/comprehensive-guide-to-bba-colleges-under-ip-university-top-10-institutions.php'], ['IPU BBA Cutoff 2026', '']];
 $hero_call_label = 'Call about BBA cutoff';
 $hero_show_form = false;
@@ -63,7 +63,7 @@ require_once 'include/components/official-tables.php';
 $pf = [
   'enquiry' => 'BBA',
   'answer'  => 'In 2026, BBA at USMS closed at GGSIPU CET rank 151 in round 3 for Delhi general students. VIPS-TC closed at 540, MSI at 1,058 and MAIMS at 1,944 (first shift). These are GGSIPU CET ranks, not CUET ranks. CUET is used only for seats left vacant. The table below gives every college, from the official lists.',
-  'intro'   => '<p>Colleges in 2027 will not close at exactly these ranks, but the order of colleges changes little from year to year.</p>',
+  'intro'   => ('<p>Colleges in ' . ADM_YEAR . ' will not close at exactly these ranks, but the order of colleges changes little from year to year.</p>'),
   'sections' => [
     ['cutoff', 'Cutoff 2026', 'BBA cutoff 2026 by college', function () { off_cutoff_course('bba', 'CET rank', null, 25); }],
     ['strip', 'Not sure where your rank fits?', 'Tell us your rank and category, and we will check it against these lists', 'Call about BBA cutoff'],
@@ -71,7 +71,7 @@ $pf = [
 <p>These are closing CET ranks for Delhi general students in round 1.</p>
 <p class="ipu-src">Source: <a href="https://cdnbbsr.s3waas.gov.in/s3ea119a40c1592979f51819b0bd38d39d/uploads/2025/06/2025062797.pdf" target="_blank" rel="noopener">GGSIPU BBA cutoff, round 1, 25 June 2025</a> and the 2026-27 lists above.</p>
 <?php }],
-    ['use', 'How to use it', 'How to use these ranks for 2027 admission', '<ol>
+    ['use', 'How to use it', ('How to use these ranks for ' . ADM_YEAR . ' admission'), '<ol>
 <li>Find your GGSIPU CET rank when the 2027 result is out. Use the rank, not the marks.</li>
 <li>Pick the right column. Delhi students (Class 12 from a Delhi school) and students from outside Delhi have separate lists.</li>
 <li>Put the colleges you want most at the top, then add some that closed later than your rank.</li>

@@ -1,14 +1,14 @@
-<?php session_cache_limiter('public'); session_cache_expire(30); session_start(); ob_start(); include_once("include/form-handler.php"); ?>
+<?php require_once __DIR__ . '/include/season.php'; session_cache_limiter('public'); session_cache_expire(30); session_start(); ob_start(); include_once("include/form-handler.php"); ?>
 <?php include_once("include/base-head.php"); ?>
-<title>VIPS-TC Pitampura Admission 2027 | BBA, BCA, BCom, BJMC, Law, B.Tech – IPU</title>
-<meta name="description" content="VIPS-TC Pitampura admission 2027 under IPU: B.Tech 900 seats, BBA, BCA, B.Com, BJMC, BA LLB and BBA LLB. Fees, cutoff, process. Call 9899991342.">
+<title>VIPS-TC Pitampura Admission <?= ADM_YEAR ?> | BBA, BCA, BCom, BJMC, Law, B.Tech – IPU</title>
+<meta name="description" content="VIPS-TC Pitampura admission <?= ADM_YEAR ?> under IPU: B.Tech 900 seats, BBA, BCA, B.Com, BJMC, BA LLB and BBA LLB. Fees, cutoff, process. Call 9899991342.">
 <link rel="canonical" href="https://ipu.co.in/vips-admission.php">
-<meta property="og:title" content="VIPS-TC Pitampura Admission 2027 | BBA, BCA, BCom, BJMC, Law, B.Tech – IPU">
-<meta property="og:description" content="VIPS-TC Pitampura admission 2027 under IPU: B.Tech 900 seats, BBA, BCA, B.Com, BJMC, BA LLB and BBA LLB. Fees, cutoff, process. Call 9899991342.">
+<meta property="og:title" content="VIPS-TC Pitampura Admission <?= ADM_YEAR ?> | BBA, BCA, BCom, BJMC, Law, B.Tech – IPU">
+<meta property="og:description" content="VIPS-TC Pitampura admission <?= ADM_YEAR ?> under IPU: B.Tech 900 seats, BBA, BCA, B.Com, BJMC, BA LLB and BBA LLB. Fees, cutoff, process. Call 9899991342.">
 <meta property="og:url" content="https://ipu.co.in/vips-admission.php">
 <meta property="og:type" content="article">
 <meta name="twitter:card" content="summary_large_image">
-<meta name="twitter:title" content="VIPS-TC Pitampura Admission 2027 | BBA, BCA, BCom, BJMC, Law, B.Tech – IPU">
+<meta name="twitter:title" content="VIPS-TC Pitampura Admission <?= ADM_YEAR ?> | BBA, BCA, BCom, BJMC, Law, B.Tech – IPU">
 <?php
 $breadcrumbs = [['Home', '/'], ['Colleges', '/ipu-colleges-list.php'], ['VIPS-TC Pitampura', '']];
 include 'include/components/breadcrumb-schema.php';
@@ -19,7 +19,7 @@ include 'include/components/breadcrumb-schema.php';
 <?php include_once("include/base-nav.php"); ?>
 
 <?php
-$hero_h1 = "VIPS-TC Pitampura Admission 2027 – BBA, BCA, BCom, BJMC, Law &amp; B.Tech";
+$hero_h1 = ("VIPS-TC Pitampura Admission " . ADM_YEAR . " – BBA, BCA, BCom, BJMC, Law &amp; B.Tech");
 $hero_breadcrumbs = [['Home', '/'], ['Colleges', '/ipu-colleges-list.php'], ['VIPS-TC', '']];
 $breadcrumbs = $hero_breadcrumbs;
 include 'include/components/breadcrumb-schema.php';   // hero-banner.php used to emit this; the guard skips it if already emitted

@@ -1,4 +1,4 @@
-<?php
+<?php require_once __DIR__ . '/../include/season.php';
 // Paid lander (Google Ads, BJMC ads use the plain URL, BA Economics ads ?course=eco, BA English ads ?course=eng). noindex; not linked from organic pages; not in sitemap.xml.
 ob_start();
 if (session_status() === PHP_SESSION_NONE) { session_cache_limiter('nocache'); session_start(); }
@@ -17,10 +17,10 @@ $code = (is_string($code) && isset($variants[$code])) ? $code : 'jmc';      // w
 
 $lp = [
     'slug'        => 'bjmc-ba-admission',
-    'title'       => $name . ' Admission in IP University 2027 | Call 9899991342',
-    'description' => 'IPU ' . $name . ' admission 2027 through the GGSIPU CET: colleges by 2026 closing rank, tuition and seats from official lists. Free first call.',
-    'h1'          => $name . ' Admission in IP University 2027',
-    'h1_accent'   => 'IP University 2027',
+    'title'       => $name . (' Admission in IP University ' . ADM_YEAR . ' | Call 9899991342'),
+    'description' => 'IPU ' . $name . (' admission ' . ADM_YEAR . ' through the GGSIPU CET: colleges by 2026 closing rank, tuition and seats from official lists. Free first call.'),
+    'h1'          => $name . (' Admission in IP University ' . ADM_YEAR),
+    'h1_accent'   => ('IP University ' . ADM_YEAR),
     'support'     => 'Admission through the GGSIPU CET. Last year the form closed on 11 April.',
     'course'      => $name,
     'stats'       => [['value' => (string) $n, 'label' => 'IPU colleges with ' . $name], ['value' => off_inr($seats), 'label' => $name . ' seats in 2026-27'], ['value' => '50%', 'label' => 'Minimum marks in Class 12']],

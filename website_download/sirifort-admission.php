@@ -1,13 +1,13 @@
-<?php
+<?php require_once __DIR__ . '/include/season.php';
 $college_data = [
     'layout' => 'v2',
     'slug' => 'sirifort-admission',
     'name' => 'Sirifort Institute of Management Studies',
     'short_name' => 'Sirifort',
-    'title' => 'Sirifort Institute Rohini Admission 2027 | BBA, BCA, B.Com – IPU',
-    'meta_desc' => 'Sirifort Institute Rohini admission 2027 under IPU: BBA 120 seats, BCA 120 and B.Com 30, with fees, closing ranks and process. Call 9899991342.',
-    'og_title' => 'Sirifort Institute Rohini Admission 2027 | BBA, BCA, B.Com – IPU',
-    'og_desc' => 'Sirifort Institute Rohini admission 2027 under IPU: BBA 120 seats, BCA 120 and B.Com 30, with fees, closing ranks and process. Call 9899991342.',
+    'title' => ('Sirifort Institute Rohini Admission ' . ADM_YEAR . ' | BBA, BCA, B.Com – IPU'),
+    'meta_desc' => ('Sirifort Institute Rohini admission ' . ADM_YEAR . ' under IPU: BBA 120 seats, BCA 120 and B.Com 30, with fees, closing ranks and process. Call 9899991342.'),
+    'og_title' => ('Sirifort Institute Rohini Admission ' . ADM_YEAR . ' | BBA, BCA, B.Com – IPU'),
+    'og_desc' => ('Sirifort Institute Rohini admission ' . ADM_YEAR . ' under IPU: BBA 120 seats, BCA 120 and B.Com 30, with fees, closing ranks and process. Call 9899991342.'),
     'address' => 'Plot No. 8, Sector-25, Rohini, New Delhi',
     'founded' => '',
     'accreditation' => 'AICTE',
@@ -55,7 +55,7 @@ $college_data = [
         ['question' => 'Is Sirifort good for BCA under IPU?', 'answer' => 'Yes, Sirifort has 150 BCA seats across two shifts, making it one of the larger BCA programmes in Rohini. Call 9899991342 for BCA admission guidance.'],
         ['question' => 'What is the BBA cutoff at Sirifort?', 'answer' => 'In 2026, BBA closed at GGSIPU CET rank 7,163 in round 1 and 10,958 in round 3 for Delhi general students, and at 4,490 and 9,694 for students from outside Delhi. GGSIPU publishes closing ranks, not percentiles. Call 9899991342 to check your rank.'],
         ['question' => 'Where is Sirifort Institute located?', 'answer' => 'Sirifort Institute is at Plot No. 8, Sector-25, Rohini, New Delhi, in the same educational hub as DIAS. Call 9899991342 for campus visit details.'],
-        ['question' => 'How to get admission in Sirifort 2027?', 'answer' => 'Appear for IPU CET or CUET, register for GGSIPU counselling, and select Sirifort in your preferences. Call 9899991342 for step-by-step guidance.'],
+        ['question' => ('How to get admission in Sirifort ' . ADM_YEAR . '?'), 'answer' => 'Appear for IPU CET or CUET, register for GGSIPU counselling, and select Sirifort in your preferences. Call 9899991342 for step-by-step guidance.'],
     ],
     'related_pages' => [
         ['title' => 'DIAS College Profile', 'url' => '/dias-admission.php', 'desc' => 'BBA & B.Com at DIAS Rohini Sector-25'],

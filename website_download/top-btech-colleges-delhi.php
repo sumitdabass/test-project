@@ -1,27 +1,27 @@
-<?php session_cache_limiter('public'); session_cache_expire(30); session_start(); ob_start(); include_once("include/form-handler.php"); ?>
+<?php require_once __DIR__ . '/include/season.php'; session_cache_limiter('public'); session_cache_expire(30); session_start(); ob_start(); include_once("include/form-handler.php"); ?>
 <?php include_once("include/base-head.php"); ?>
-<title>Best B.Tech Colleges in Delhi 2027 | Top 10 IPU Engineering Colleges</title>
-<meta name="description" content="Top B.Tech colleges in Delhi under IPU for 2027: USICT, MAIT, MSIT, BVP and BPIT by 2026 closing rank, seats and fees. Call 9899991342.">
+<title>Best B.Tech Colleges in Delhi <?= ADM_YEAR ?> | Top 10 IPU Engineering Colleges</title>
+<meta name="description" content="Top B.Tech colleges in Delhi under IPU for <?= ADM_YEAR ?>: USICT, MAIT, MSIT, BVP and BPIT by 2026 closing rank, seats and fees. Call 9899991342.">
 <link rel="canonical" href="https://ipu.co.in/top-btech-colleges-delhi.php">
 
 <!-- Open Graph -->
-<meta property="og:title" content="Best B.Tech Colleges in Delhi 2027 | Top 10 IPU Engineering Colleges">
-<meta property="og:description" content="Top B.Tech colleges in Delhi under IPU for 2027: USICT, MAIT, MSIT, BVP and BPIT by 2026 closing rank, seats and fees. Call 9899991342.">
+<meta property="og:title" content="Best B.Tech Colleges in Delhi <?= ADM_YEAR ?> | Top 10 IPU Engineering Colleges">
+<meta property="og:description" content="Top B.Tech colleges in Delhi under IPU for <?= ADM_YEAR ?>: USICT, MAIT, MSIT, BVP and BPIT by 2026 closing rank, seats and fees. Call 9899991342.">
 <meta property="og:url" content="https://ipu.co.in/top-btech-colleges-delhi.php">
 <meta property="og:type" content="article">
 <meta property="og:site_name" content="IPU Admission Guide">
 
 <!-- Twitter Card -->
 <meta name="twitter:card" content="summary_large_image">
-<meta name="twitter:title" content="Best B.Tech Colleges in Delhi 2027 | Top 10 IPU Engineering Colleges">
-<meta name="twitter:description" content="Top B.Tech colleges in Delhi under IPU for 2027: USICT, MAIT, MSIT, BVP and BPIT by 2026 closing rank, seats and fees. Call 9899991342.">
+<meta name="twitter:title" content="Best B.Tech Colleges in Delhi <?= ADM_YEAR ?> | Top 10 IPU Engineering Colleges">
+<meta name="twitter:description" content="Top B.Tech colleges in Delhi under IPU for <?= ADM_YEAR ?>: USICT, MAIT, MSIT, BVP and BPIT by 2026 closing rank, seats and fees. Call 9899991342.">
 
 <!-- Article Schema -->
 <script type="application/ld+json">
 {
   "@context": "https://schema.org",
   "@type": "Article",
-  "headline": "Best B.Tech Colleges in Delhi 2027 | Top 10 IPU Engineering Colleges",
+  "headline": "Best B.Tech Colleges in Delhi <?= ADM_YEAR ?> | Top 10 IPU Engineering Colleges",
   "description": "Ranking and comparison of top B.Tech colleges in Delhi under GGSIPU including MAIT, MSIT, BPIT, BVP, USICT and GTBIT.",
   "author": {"@type": "Organization", "name": "IPU Admission Guide"},
   "publisher": {"@type": "Organization", "name": "IPU Admission Guide", "url": "https://ipu.co.in"},
@@ -36,7 +36,7 @@
 
 <!-- Hero -->
 <?php
-$hero_h1 = "Top B.Tech Colleges in Delhi 2027 – IPU Rankings";
+$hero_h1 = ("Top B.Tech Colleges in Delhi " . ADM_YEAR . " – IPU Rankings");
 $hero_breadcrumbs = [['Home', '/'], ['Admissions', '/ipu-admission-guide.php'], ['Top B.Tech Colleges Delhi', '']];
 $breadcrumbs = $hero_breadcrumbs;
 include 'include/components/breadcrumb-schema.php';   // hero-banner.php used to emit this; the guard skips it if already emitted

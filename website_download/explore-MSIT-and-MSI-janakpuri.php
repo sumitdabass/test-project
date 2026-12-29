@@ -1,4 +1,4 @@
-<?php
+<?php require_once __DIR__ . '/include/season.php';
 ob_start();
 if (session_status() === PHP_SESSION_NONE) { session_cache_limiter('public'); session_cache_expire(30); session_start(); }
 include_once("include/base-head.php");
@@ -12,10 +12,10 @@ include_once("include/form-handler.php");
 ?>
 
 <!--====== Title ======-->
-<title>MSIT &amp; MSI Janakpuri 2027 | B.Tech, BBA Admission &amp; Cutoff</title>
+<title>MSIT &amp; MSI Janakpuri <?= ADM_YEAR ?> | B.Tech, BBA Admission &amp; Cutoff</title>
 
-<meta name="description" content="MSIT and MSI Janakpuri for 2027 admission: which has B.Tech, BBA or law, with seats, fees, closing ranks and management quota. Call 9899991342.">
-<meta name="keywords" content="MSIT B.Tech, MSI Janakpuri, MSIT admission 2027, MSIT engineering college, MSI BBA, law program MSIT, MSIT placement data, GGSIPU engineering, MSIT management quota, MSIT JEE Main">
+<meta name="description" content="MSIT and MSI Janakpuri for <?= ADM_YEAR ?> admission: which has B.Tech, BBA or law, with seats, fees, closing ranks and management quota. Call 9899991342.">
+<meta name="keywords" content="MSIT B.Tech, MSI Janakpuri, MSIT admission <?= ADM_YEAR ?>, MSIT engineering college, MSI BBA, law program MSIT, MSIT placement data, GGSIPU engineering, MSIT management quota, MSIT JEE Main">
 
 <!-- Canonical URL -->
 <link rel="canonical" href="https://ipu.co.in/explore-MSIT-and-MSI-janakpuri.php">
@@ -23,15 +23,15 @@ include_once("include/form-handler.php");
 <!-- Open Graph Tags -->
 <meta property="og:type" content="article">
 <meta property="og:url" content="https://ipu.co.in/explore-MSIT-and-MSI-janakpuri.php">
-<meta property="og:title" content="MSIT &amp; MSI Janakpuri 2027 | B.Tech, BBA Admission &amp; Cutoff">
-<meta property="og:description" content="MSIT and MSI Janakpuri for 2027 admission: which has B.Tech, BBA or law, with seats, fees, closing ranks and management quota. Call 9899991342.">
+<meta property="og:title" content="MSIT &amp; MSI Janakpuri <?= ADM_YEAR ?> | B.Tech, BBA Admission &amp; Cutoff">
+<meta property="og:description" content="MSIT and MSI Janakpuri for <?= ADM_YEAR ?> admission: which has B.Tech, BBA or law, with seats, fees, closing ranks and management quota. Call 9899991342.">
 <meta property="og:image" content="https://ipu.co.in/assets/images/explore-MSIT-and-MSI-janakpuri.jpg">
 <meta property="og:site_name" content="IPU Admission Guide">
 
 <!-- Twitter Card -->
 <meta name="twitter:card" content="summary_large_image">
-<meta name="twitter:title" content="MSIT &amp; MSI Janakpuri 2027 | B.Tech, BBA Admission &amp; Cutoff">
-<meta name="twitter:description" content="MSIT and MSI Janakpuri for 2027 admission: which has B.Tech, BBA or law, with seats, fees, closing ranks and management quota. Call 9899991342.">
+<meta name="twitter:title" content="MSIT &amp; MSI Janakpuri <?= ADM_YEAR ?> | B.Tech, BBA Admission &amp; Cutoff">
+<meta name="twitter:description" content="MSIT and MSI Janakpuri for <?= ADM_YEAR ?> admission: which has B.Tech, BBA or law, with seats, fees, closing ranks and management quota. Call 9899991342.">
 <meta name="twitter:image" content="https://ipu.co.in/assets/images/explore-MSIT-and-MSI-janakpuri.jpg">
 
 <!-- EducationalOrganization Schema -->

@@ -1,28 +1,28 @@
-<?php session_cache_limiter('public'); session_cache_expire(30); session_start(); ob_start(); include_once("include/form-handler.php"); ?>
+<?php require_once __DIR__ . '/include/season.php'; session_cache_limiter('public'); session_cache_expire(30); session_start(); ob_start(); include_once("include/form-handler.php"); ?>
 <?php include_once("include/base-head.php"); ?>
-<title>IPU CET Cutoff 2026: BBA, BCA, BJMC, B.Com Ranks for 2027</title>
-<meta name="description" content="IPU CET cutoff 2026: closing CET ranks for BBA, BCA, BJMC and B.Com, and why CET still comes before CUET for 2027 admission. Call 9899991342.">
+<title>IPU CET Cutoff 2026: BBA, BCA, BJMC, B.Com Ranks for <?= ADM_YEAR ?></title>
+<meta name="description" content="IPU CET cutoff 2026: closing CET ranks for BBA, BCA, BJMC and B.Com, and why CET still comes before CUET for <?= ADM_YEAR ?> admission. Call 9899991342.">
 <meta name="keywords" content="ipu cet cutoff, ggsipu cet cutoff, ipu cet score, ipu cet cutoff 2025, ipu cet vs cuet, ggsipu cet closing score">
 <link rel="canonical" href="https://ipu.co.in/ipu-cet-cutoff-2025.php">
 
 <!-- Open Graph -->
-<meta property="og:title" content="IPU CET Cutoff 2026: BBA, BCA, BJMC, B.Com Ranks for 2027">
-<meta property="og:description" content="IPU CET cutoff 2026: closing CET ranks for BBA, BCA, BJMC and B.Com, and why CET still comes before CUET for 2027 admission. Call 9899991342.">
+<meta property="og:title" content="IPU CET Cutoff 2026: BBA, BCA, BJMC, B.Com Ranks for <?= ADM_YEAR ?>">
+<meta property="og:description" content="IPU CET cutoff 2026: closing CET ranks for BBA, BCA, BJMC and B.Com, and why CET still comes before CUET for <?= ADM_YEAR ?> admission. Call 9899991342.">
 <meta property="og:url" content="https://ipu.co.in/ipu-cet-cutoff-2025.php">
 <meta property="og:type" content="article">
 <meta property="og:site_name" content="IPU Admission Guide">
 
 <!-- Twitter Card -->
 <meta name="twitter:card" content="summary_large_image">
-<meta name="twitter:title" content="IPU CET Cutoff 2026: BBA, BCA, BJMC, B.Com Ranks for 2027">
-<meta name="twitter:description" content="IPU CET cutoff 2026: closing CET ranks for BBA, BCA, BJMC and B.Com, and why CET still comes before CUET for 2027 admission. Call 9899991342.">
+<meta name="twitter:title" content="IPU CET Cutoff 2026: BBA, BCA, BJMC, B.Com Ranks for <?= ADM_YEAR ?>">
+<meta name="twitter:description" content="IPU CET cutoff 2026: closing CET ranks for BBA, BCA, BJMC and B.Com, and why CET still comes before CUET for <?= ADM_YEAR ?> admission. Call 9899991342.">
 
 <!-- Article Schema -->
 <script type="application/ld+json">
 {
   "@context": "https://schema.org",
   "@type": "Article",
-  "headline": "IPU CET Cutoff 2026: BBA, BCA, BJMC, B.Com Ranks for 2027",
+  "headline": "IPU CET Cutoff 2026: BBA, BCA, BJMC, B.Com Ranks for <?= ADM_YEAR ?>",
   "description": "Course-wise IPU CET cutoff analysis for BBA, BCA, BJMC, B.Com with the official 2026 closing ranks.",
   "author": {"@type": "Organization", "name": "IPU Admission Guide"},
   "publisher": {"@type": "Organization", "name": "IPU Admission Guide", "url": "https://ipu.co.in"},
@@ -50,7 +50,7 @@
 
 <!-- Hero -->
 <?php
-$hero_h1 = "IPU CET Cutoff 2026 – Course-wise Ranks for 2027 Admission";
+$hero_h1 = ("IPU CET Cutoff 2026 – Course-wise Ranks for " . ADM_YEAR . " Admission");
 $hero_intro = "Official 2026 closing ranks, and which exam is used first";
 $hero_breadcrumbs = [['Home', '/'], ['Cutoff Analysis', '/ipu-cutoff-analysis.php'], ['IPU CET Cutoff 2026', '']];
 $breadcrumbs = $hero_breadcrumbs;
@@ -77,7 +77,7 @@ $pf = [
     ['exams', 'Which exam', 'Which exam is used for which course', function () { off_table(['Course', 'Used first', 'Used next'], [['BBA, B.Com, BJMC, BCA, BA English, BA Economics', 'GGSIPU CET', 'CUET UG, for vacant seats'], ['B.Tech', 'JEE Main', 'CUET UG, for vacant seats'], ['BA LLB, BBA LLB', 'CLAT', 'CUET UG, for vacant seats'], ['LLB (3 years)', 'GGSIPU CET', 'None'], ['MBA', 'CAT, then CMAT', 'GGSIPU CET, then CUET PG'], ['MCA', 'NIMCET', 'GGSIPU CET, then CUET PG']], 'Entrance exams at IP University'); ?>
 <p class="ipu-src">Source: GGSIPU admission brochures for 2026-27.</p>
 <?php }],
-    ['plan', 'CET 2027', 'Should you take the CET or CUET in 2027?', '<p>Take both if you can. The CET decides most seats in these courses, so prepare for it first. CUET is a second chance if seats stay vacant, and it also counts at other universities. The CET 2027 and CUET UG 2027 dates are not out yet. We checked on 27 December 2026.</p>'],
+    ['plan', ('CET ' . ADM_YEAR), ('Should you take the CET or CUET in ' . ADM_YEAR . '?'), '<p>Take both if you can. The CET decides most seats in these courses, so prepare for it first. CUET is a second chance if seats stay vacant, and it also counts at other universities. The CET 2027 and CUET UG 2027 dates are not out yet. We checked on 27 December 2026.</p>'],
   ],
   'faqs' => [
     ['question' => 'Is the IPU CET still conducted?', 'answer' => 'Yes. The CET was held in 2026 and was used first for BBA, B.Com, BJMC, BCA, BA English and BA Economics. The 2027 dates are not announced yet.'],

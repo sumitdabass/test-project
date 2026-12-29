@@ -1,11 +1,11 @@
-<?php
+<?php require_once __DIR__ . '/include/season.php';
 ob_start();
 if (session_status() === PHP_SESSION_NONE) { session_cache_limiter('public'); session_cache_expire(30); session_start(); }
 include_once("include/base-head.php");
 include_once("include/form-handler.php");
 ?>
 
-<title>IPU B.Tech Admission Hub 2027–28 | Counselling, Cutoff &amp; Top Colleges Guide</title>
+<title>IPU B.Tech Admission Hub <?= ADM_YEAR ?>–<?= ADM_YEAR_END ?> | Counselling, Cutoff &amp; Top Colleges Guide</title>
 
 <meta name="description" content="IPU B.Tech admission hub for 2027-28: links to eligibility, JEE Main cutoff, counselling, top colleges and management quota guides. Call 9899991342.">
 
@@ -21,7 +21,7 @@ include_once("include/form-handler.php");
 <!-- ===== BANNER ===== -->
 
 <?php
-$hero_h1 = 'IPU B.Tech Admission Hub 2027–28';
+$hero_h1 = ('IPU B.Tech Admission Hub ' . ADM_YEAR . '–' . ADM_YEAR_END);
 $hero_intro = 'All Counselling, Eligibility, Cutoff &amp; College Guides in One Place';
 $hero_show_form = false;
 $hero_show_enquire = true;
@@ -39,7 +39,7 @@ include __DIR__ . '/include/components/page-hero.php';
 
 <p>
 This pillar page connects all important B.Tech admission resources under
-Guru Gobind Singh Indraprastha University (GGSIPU) for the 2027–28 session.
+Guru Gobind Singh Indraprastha University (GGSIPU) for the <?= ADM_YEAR ?>–<?= ADM_YEAR_END ?> session.
 Students can navigate eligibility, counselling process, top colleges,
 cutoff trends and admission strategy from one centralized hub.
 </p>
@@ -56,7 +56,7 @@ cutoff trends and admission strategy from one centralized hub.
 
 <li>
 <a href="IPU-B-Tech-admission-2026.php">
-<strong>IPU B.Tech Admission 2027–28 – Eligibility, JEE Main & CUET Guide</strong>
+<strong>IPU B.Tech Admission <?= ADM_YEAR ?>–<?= ADM_YEAR_END ?> – Eligibility, JEE Main & CUET Guide</strong>
 </a>
 </li>
 
@@ -119,9 +119,9 @@ include 'include/components/faq-details.php';
 
 <?php
 $related_pages = [
-    ['title' => 'IPU B.Tech Admission 2027', 'url' => '/IPU-B-Tech-admission-2026.php', 'desc' => 'JEE Main eligibility, top colleges, cutoffs & admission process'],
+    ['title' => ('IPU B.Tech Admission ' . ADM_YEAR), 'url' => '/IPU-B-Tech-admission-2026.php', 'desc' => 'JEE Main eligibility, top colleges, cutoffs & admission process'],
     ['title' => 'IPU Cutoff Analysis 2026', 'url' => '/ipu-cutoff-analysis.php', 'desc' => 'Course-wise GGSIPU cutoff data for B.Tech, BBA, Law, MBA & more'],
-    ['title' => 'All IPU Colleges List 2027', 'url' => '/ipu-colleges-list.php', 'desc' => 'Complete list of 60+ IPU affiliated colleges in Delhi'],
+    ['title' => ('All IPU Colleges List ' . ADM_YEAR), 'url' => '/ipu-colleges-list.php', 'desc' => 'Complete list of 60+ IPU affiliated colleges in Delhi'],
     ['title' => 'IPU B.Tech Cutoff 2025 (Round-wise)', 'url' => '/ipu-btech-cutoff-2025.php', 'desc' => 'Branch & college-wise closing ranks across counselling rounds.'],
     ['title' => 'Best B.Tech Colleges under IPU — Compared', 'url' => '/best-btech-colleges-ipu.php', 'desc' => 'Compare top IPU engineering colleges on cutoff, fees and placements.'],
     ['title' => 'IPU B.Tech via CUET', 'url' => '/ipu-btech-via-cuet.php', 'desc' => 'How CUET scores map to IPU B.Tech admission.'],
@@ -142,7 +142,7 @@ include 'include/components/related-pages.php';
 {
 "@context":"https://schema.org",
 "@type":"Article",
-"headline":"IPU B.Tech Admission Hub 2027–28 | Counselling, Cutoff & Top Colleges Guide",
+"headline":"IPU B.Tech Admission Hub <?= ADM_YEAR ?>–<?= ADM_YEAR_END ?> | Counselling, Cutoff & Top Colleges Guide",
 "publisher":{"@type":"Organization","name":"ipu.co.in"},
 "mainEntityOfPage":{"@type":"WebPage","@id":"https://ipu.co.in/ipu-b-tech-pillar.php"}
 }

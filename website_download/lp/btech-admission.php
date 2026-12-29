@@ -1,4 +1,4 @@
-<?php
+<?php require_once __DIR__ . '/../include/season.php';
 // Paid lander (Google Ads, B.Tech ads). noindex; not linked from organic pages; not in sitemap.xml.
 ob_start();
 if (session_status() === PHP_SESSION_NONE) { session_cache_limiter('nocache'); session_start(); }
@@ -9,11 +9,11 @@ require_once __DIR__ . '/../include/helpers/lp-course.php';
 $table = lp_rank_table('btech', 'btech', 'Computer Science & Engineering (CSE)', 'B.Tech CSE', 'JEE Main rank');
 $lp = [
     'slug'        => 'btech-admission',
-    'title'       => 'B.Tech Admission in IP University 2027 | Call 9899991342',
-    'description' => 'IPU B.Tech admission 2027 through JEE Main: CSE colleges by 2026 closing rank, tuition and seats from official GGSIPU lists. Free first call.',
-    'h1'          => 'B.Tech Admission in IP University 2027',
-    'h1_accent'   => 'IP University 2027',
-    'support'     => 'Admission through JEE Main 2027. Session 1 runs from 20 to 28 January.',
+    'title'       => ('B.Tech Admission in IP University ' . ADM_YEAR . ' | Call 9899991342'),
+    'description' => ('IPU B.Tech admission ' . ADM_YEAR . ' through JEE Main: CSE colleges by 2026 closing rank, tuition and seats from official GGSIPU lists. Free first call.'),
+    'h1'          => ('B.Tech Admission in IP University ' . ADM_YEAR),
+    'h1_accent'   => ('IP University ' . ADM_YEAR),
+    'support'     => ('Admission through JEE Main ' . ADM_YEAR . '. Session 1 runs from 20 to 28 January.'),
     'course'      => 'B.Tech',
     'stats'       => [['value' => (string) $n, 'label' => 'IPU colleges with B.Tech'], ['value' => off_inr($seats), 'label' => 'B.Tech seats in 2026-27'], ['value' => off_inr(lp_quota_seats('btech')), 'label' => 'Management quota seats']],
     'college_tables' => [$table],

@@ -1,4 +1,4 @@
-<?php
+<?php require_once __DIR__ . '/include/season.php';
 ob_start();
 if (session_status() === PHP_SESSION_NONE) { session_cache_limiter('public'); session_cache_expire(30); session_start(); }
 include_once("include/base-head.php");
@@ -6,8 +6,8 @@ include_once("include/form-handler.php");
 ?>
 
 <!-- SEO META -->
-<title>Best B.Tech Colleges under IP University (GGSIPU) – Complete 2027 Guide</title>
-<meta name="description" content="Best B.Tech colleges under IP University for 2027: MAIT, MSIT, BPIT, BVP, VIPS, USICT and USAR. Courses, location and process. Call 9899991342.">
+<title>Best B.Tech Colleges under IP University (GGSIPU) – Complete <?= ADM_YEAR ?> Guide</title>
+<meta name="description" content="Best B.Tech colleges under IP University for <?= ADM_YEAR ?>: MAIT, MSIT, BPIT, BVP, VIPS, USICT and USAR. Courses, location and process. Call 9899991342.">
 <meta name="robots" content="index, follow">
 
 <link rel="canonical" href="https://ipu.co.in/best-btech-colleges-ipu.php" />
@@ -386,7 +386,7 @@ include __DIR__ . '/include/components/page-hero.php';
 
 <?php
 $related_pages = [
-    ['title' => 'IPU B.Tech Admission 2027', 'url' => '/IPU-B-Tech-admission-2026.php', 'desc' => 'JEE Main eligibility, top colleges, cutoffs & counselling process'],
+    ['title' => ('IPU B.Tech Admission ' . ADM_YEAR), 'url' => '/IPU-B-Tech-admission-2026.php', 'desc' => 'JEE Main eligibility, top colleges, cutoffs & counselling process'],
     ['title' => 'IPU Management Quota Admission', 'url' => '/IP-University-management-quota-admission-eligibility-criteria.php', 'desc' => 'Direct admission to B.Tech, BBA, Law & MBA at IPU colleges'],
     ['title' => 'IPU Helpline – Call 9899991342', 'url' => '/ipu-helpline-contact-number.php', 'desc' => 'Free admission guidance from our expert team. Mon-Sat 9AM-7PM'],
 ];

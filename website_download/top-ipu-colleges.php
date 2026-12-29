@@ -1,13 +1,13 @@
-<?php session_cache_limiter('public'); session_cache_expire(30); session_start(); ob_start(); include_once("include/form-handler.php"); ?>
+<?php require_once __DIR__ . '/include/season.php'; session_cache_limiter('public'); session_cache_expire(30); session_start(); ob_start(); include_once("include/form-handler.php"); ?>
 <?php include_once("include/base-head.php"); ?>
-<title>Top 10 IPU Colleges 2027: Ranking, Fees, Cutoff & Placements</title>
-<meta name="description" content="Top 10 best IPU (GGSIPU) colleges 2027 ranked overall: VIPS, MAIT, USICT, MAIMS, MSIT, BPIT, BVP, MSI, JIMS, Tecnia. Fees, cutoff, placements. Call 9899991342.">
-<meta name="keywords" content="top IPU colleges, best GGSIPU colleges 2027, top 10 IPU colleges, IPU college ranking, best IP University colleges, VIPS MAIT USICT ranking">
+<title>Top 10 IPU Colleges <?= ADM_YEAR ?>: Ranking, Fees, Cutoff & Placements</title>
+<meta name="description" content="Top 10 best IPU (GGSIPU) colleges <?= ADM_YEAR ?> ranked overall: VIPS, MAIT, USICT, MAIMS, MSIT, BPIT, BVP, MSI, JIMS, Tecnia. Fees, cutoff, placements. Call 9899991342.">
+<meta name="keywords" content="top IPU colleges, best GGSIPU colleges <?= ADM_YEAR ?>, top 10 IPU colleges, IPU college ranking, best IP University colleges, VIPS MAIT USICT ranking">
 <link rel="canonical" href="https://ipu.co.in/top-ipu-colleges.php">
 <meta name="robots" content="index, follow">
 
 <!-- Open Graph -->
-<meta property="og:title" content="Top 10 IPU Colleges 2027 – Best GGSIPU Affiliated Colleges Ranking">
+<meta property="og:title" content="Top 10 IPU Colleges <?= ADM_YEAR ?> – Best GGSIPU Affiliated Colleges Ranking">
 <meta property="og:description" content="Complete ranking of the top 10 IPU colleges across all programmes. VIPS, MAIT, USICT, MAIMS, MSIT, BPIT compared by fees, placements and cutoffs.">
 <meta property="og:url" content="https://ipu.co.in/top-ipu-colleges.php">
 <meta property="og:type" content="article">
@@ -15,7 +15,7 @@
 
 <!-- Twitter Card -->
 <meta name="twitter:card" content="summary_large_image">
-<meta name="twitter:title" content="Top 10 IPU Colleges 2027 – Best GGSIPU Affiliated Colleges Ranking">
+<meta name="twitter:title" content="Top 10 IPU Colleges <?= ADM_YEAR ?> – Best GGSIPU Affiliated Colleges Ranking">
 <meta name="twitter:description" content="Complete ranking of the top 10 IPU colleges across all programmes. VIPS, MAIT, USICT, MAIMS, MSIT, BPIT compared by fees, placements and cutoffs.">
 
 <!-- Article Schema -->
@@ -23,7 +23,7 @@
 {
   "@context": "https://schema.org",
   "@type": "Article",
-  "headline": "Top 10 IPU Colleges 2027 – Best GGSIPU Affiliated Colleges Ranking",
+  "headline": "Top 10 IPU Colleges <?= ADM_YEAR ?> – Best GGSIPU Affiliated Colleges Ranking",
   "description": "Comprehensive ranking of the top 10 IPU (GGSIPU) affiliated colleges across all programmes including B.Tech, BBA, BCA, Law, MBA, MCA and BJMC. Compare VIPS, MAIT, USICT, MAIMS, MSIT, BPIT, BVP, MSI, JIMS and Tecnia by fees, seats and cutoffs.",
   "author": {"@type": "Organization", "name": "IPU Admission Guide"},
   "publisher": {"@type": "Organization", "name": "IPU Admission Guide", "url": "https://ipu.co.in"},
@@ -38,8 +38,8 @@
 {
   "@context": "https://schema.org",
   "@type": "ItemList",
-  "name": "Top 10 IPU Colleges 2027 – Best GGSIPU Affiliated Colleges",
-  "description": "Ranking of the top 10 best colleges under Guru Gobind Singh Indraprastha University (GGSIPU) for 2027 admissions across B.Tech, BBA, BCA, Law, MBA, MCA and BJMC programmes.",
+  "name": "Top 10 IPU Colleges <?= ADM_YEAR ?> – Best GGSIPU Affiliated Colleges",
+  "description": "Ranking of the top 10 best colleges under Guru Gobind Singh Indraprastha University (GGSIPU) for <?= ADM_YEAR ?> admissions across B.Tech, BBA, BCA, Law, MBA, MCA and BJMC programmes.",
   "itemListOrder": "https://schema.org/ItemListOrderAscending",
   "numberOfItems": 10,
   "itemListElement": [
@@ -161,7 +161,7 @@
 $breadcrumbs = [
   ['Home', '/'],
   ['Admissions', '/ipu-admission-guide.php'],
-  ['Top IPU Colleges 2027', '']
+  [('Top IPU Colleges ' . ADM_YEAR), '']
 ];
 include 'include/components/breadcrumb-schema.php';
 ?>
@@ -193,8 +193,8 @@ include 'include/components/breadcrumb-schema.php';
 <?php include_once("include/base-nav.php"); ?>
 
 <?php
-$hero_h1 = "Top 10 IPU Colleges 2027 – Best GGSIPU Affiliated Colleges";
-$hero_breadcrumbs = [['Home', '/'], ['Admissions', '/ipu-admission-guide.php'], ['Top IPU Colleges 2027', '']];
+$hero_h1 = ("Top 10 IPU Colleges " . ADM_YEAR . " – Best GGSIPU Affiliated Colleges");
+$hero_breadcrumbs = [['Home', '/'], ['Admissions', '/ipu-admission-guide.php'], [('Top IPU Colleges ' . ADM_YEAR), '']];
 $hero_call_label = 'Call about IPU colleges';
 $hero_show_form = false;
 $hero_show_enquire = true;
@@ -221,11 +221,11 @@ include __DIR__ . '/include/components/page-hero.php';
   </div>
 
   <div class="ipu-body__rest">
-  <h2>Top 10 IPU Colleges 2027 – Overall Ranking</h2>
+  <h2>Top 10 IPU Colleges <?= ADM_YEAR ?> – Overall Ranking</h2>
 
-  <p style="font-size:16px;line-height:1.8;color:#334155">Guru Gobind Singh Indraprastha University (GGSIPU) has <strong>110+ affiliated colleges</strong> in Delhi-NCR offering programmes across engineering, management, law, computer applications, commerce, journalism and more. Choosing the best college depends on your target programme, location preference, budget and placement expectations. This comprehensive guide ranks the <strong>top 10 best IPU colleges overall for 2027</strong> in an order that is our own suggestion, not an official ranking. Use the official tuition, seats and closing ranks to compare them for your course. Call <a href="tel:+919899991342" style="color:#0d1b6e;font-weight:700">9899991342</a> for free college selection guidance tailored to your profile.</p>
+  <p style="font-size:16px;line-height:1.8;color:#334155">Guru Gobind Singh Indraprastha University (GGSIPU) has <strong>110+ affiliated colleges</strong> in Delhi-NCR offering programmes across engineering, management, law, computer applications, commerce, journalism and more. Choosing the best college depends on your target programme, location preference, budget and placement expectations. This comprehensive guide ranks the <strong>top 10 best IPU colleges overall for <?= ADM_YEAR ?></strong> in an order that is our own suggestion, not an official ranking. Use the official tuition, seats and closing ranks to compare them for your course. Call <a href="tel:+919899991342" style="color:#0d1b6e;font-weight:700">9899991342</a> for free college selection guidance tailored to your profile.</p>
 
-  <h2 class="section-h2">Top 10 IPU Colleges 2027 – Overall Comparison Table</h2>
+  <h2 class="section-h2">Top 10 IPU Colleges <?= ADM_YEAR ?> – Overall Comparison Table</h2>
   <div style="overflow-x:auto">
   <table class="ipu-table">
     <thead>
@@ -330,7 +330,7 @@ include __DIR__ . '/include/components/page-hero.php';
     <p>Tecnia Institute is a well-established non-engineering IPU college offering diverse programmes at affordable fees. Known for its BJMC programme, active media lab, and focus on holistic development through soft skills training and industry exposure.</p>
   </div>
 
-  <h2 class="section-h2">Category-Wise Best IPU Colleges 2027</h2>
+  <h2 class="section-h2">Category-Wise Best IPU Colleges <?= ADM_YEAR ?></h2>
   <p style="font-size:15px;line-height:1.8;color:#334155">Beyond the overall ranking, here are the best IPU colleges for specific programmes:</p>
 
   <div class="category-grid">
@@ -370,15 +370,15 @@ include __DIR__ . '/include/components/page-hero.php';
     <li><strong>Industry-ready curriculum:</strong> Regular updates aligned with AICTE, UGC and BCI norms.</li>
   </ul>
 
-  <h2 class="section-h2">IPU College Admission Process 2027</h2>
+  <h2 class="section-h2">IPU College Admission Process <?= ADM_YEAR ?></h2>
   <p style="font-size:15px;line-height:1.8;color:#334155">IPU follows a centralised counselling process for all programmes. Depending on your target programme, the entrance exam varies:</p>
   <ol style="font-size:15px;line-height:1.9;color:#334155;padding-left:22px">
-    <li><strong>B.Tech:</strong> JEE Main 2027 scores &rarr; GGSIPU counselling.</li>
+    <li><strong>B.Tech:</strong> JEE Main <?= ADM_YEAR ?> scores &rarr; GGSIPU counselling.</li>
     <li><strong>MBA:</strong> CAT, then CMAT, then IPU CET PG.</li>
-    <li><strong>BA LLB / BBA LLB:</strong> CLAT UG 2027 scores &rarr; IPU counselling.</li>
-    <li><strong>BBA / BCA / B.Com / BJMC:</strong> IPU CET 2027 or CUET-based admission.</li>
-    <li><strong>MCA:</strong> NIMCET 2027 / IPU CET PG 2027.</li>
-    <li><strong>LLM:</strong> CLAT PG 2027 scores.</li>
+    <li><strong>BA LLB / BBA LLB:</strong> CLAT UG <?= ADM_YEAR ?> scores &rarr; IPU counselling.</li>
+    <li><strong>BBA / BCA / B.Com / BJMC:</strong> IPU CET <?= ADM_YEAR ?> or CUET-based admission.</li>
+    <li><strong>MCA:</strong> NIMCET <?= ADM_YEAR ?> / IPU CET PG <?= ADM_YEAR ?>.</li>
+    <li><strong>LLM:</strong> CLAT PG <?= ADM_YEAR ?> scores.</li>
   </ol>
   <p style="font-size:15px;line-height:1.8;color:#334155">All admissions are finalised through online choice filling and seat allotment rounds conducted by GGSIPU. Call <a href="tel:+919899991342" style="color:#0d1b6e;font-weight:700">9899991342</a> for free step-by-step admission guidance.</p>
 
@@ -409,11 +409,11 @@ include 'include/components/faq-details.php';
 <?php
 $related_pages = [
   ['title' => 'IPU Colleges in Dwarka', 'url' => '/ipu-colleges-in-dwarka.php', 'desc' => 'GGSIPU campus schools and affiliated colleges near Dwarka metro'],
-  ['title' => 'IPU Admission Guide 2027', 'url' => '/ipu-admission-guide.php', 'desc' => 'Complete IPU admission guide for all programmes'],
-  ['title' => 'All IPU Colleges List 2027', 'url' => '/ipu-colleges-list.php', 'desc' => 'Complete list of 110+ IPU affiliated colleges in Delhi'],
-  ['title' => 'Top B.Tech Colleges in Delhi', 'url' => '/top-btech-colleges-delhi.php', 'desc' => 'Top IPU engineering colleges ranking for 2027'],
-  ['title' => 'Top MBA Colleges in IPU 2027', 'url' => '/top-mba-colleges-ipu.php', 'desc' => 'Top 10 MBA colleges under IP University ranking'],
-  ['title' => 'Top Law Colleges in IPU 2027', 'url' => '/top-law-colleges-ipu.php', 'desc' => 'Top 10 Law colleges under IP University ranking'],
+  ['title' => ('IPU Admission Guide ' . ADM_YEAR), 'url' => '/ipu-admission-guide.php', 'desc' => 'Complete IPU admission guide for all programmes'],
+  ['title' => ('All IPU Colleges List ' . ADM_YEAR), 'url' => '/ipu-colleges-list.php', 'desc' => 'Complete list of 110+ IPU affiliated colleges in Delhi'],
+  ['title' => 'Top B.Tech Colleges in Delhi', 'url' => '/top-btech-colleges-delhi.php', 'desc' => ('Top IPU engineering colleges ranking for ' . ADM_YEAR)],
+  ['title' => ('Top MBA Colleges in IPU ' . ADM_YEAR), 'url' => '/top-mba-colleges-ipu.php', 'desc' => 'Top 10 MBA colleges under IP University ranking'],
+  ['title' => ('Top Law Colleges in IPU ' . ADM_YEAR), 'url' => '/top-law-colleges-ipu.php', 'desc' => 'Top 10 Law colleges under IP University ranking'],
   ['title' => 'IPU Management Quota Admission', 'url' => '/IP-University-management-quota-admission-eligibility-criteria.php', 'desc' => 'Direct admission to B.Tech, BBA, Law and MBA at IPU colleges']
 ];
 include 'include/components/related-pages.php';

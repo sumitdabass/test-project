@@ -1,13 +1,13 @@
-<?php
+<?php require_once __DIR__ . '/include/season.php';
 $college_data = [
     'layout' => 'v2',
     'slug' => 'kcc-admission',
     'name' => 'KCC Institute of Legal & Higher Education',
     'short_name' => 'KCC',
-    'title' => 'KCC Institute Greater Noida Admission 2027 | BBA, Law, BCA, BJMC – IPU',
-    'meta_desc' => 'KCC Institute Greater Noida admission 2027 under IPU: BBA 240 seats, BA LLB, BBA LLB, BCA, B.Com and BJMC. Fees, ranks, process. Call 9899991342.',
-    'og_title' => 'KCC Institute Greater Noida Admission 2027 | BBA, Law, BCA, BJMC – IPU',
-    'og_desc' => 'KCC Institute Greater Noida admission 2027 under IPU: BBA 240 seats, BA LLB, BBA LLB, BCA, B.Com and BJMC. Fees, ranks, process. Call 9899991342.',
+    'title' => ('KCC Institute Greater Noida Admission ' . ADM_YEAR . ' | BBA, Law, BCA, BJMC – IPU'),
+    'meta_desc' => ('KCC Institute Greater Noida admission ' . ADM_YEAR . ' under IPU: BBA 240 seats, BA LLB, BBA LLB, BCA, B.Com and BJMC. Fees, ranks, process. Call 9899991342.'),
+    'og_title' => ('KCC Institute Greater Noida Admission ' . ADM_YEAR . ' | BBA, Law, BCA, BJMC – IPU'),
+    'og_desc' => ('KCC Institute Greater Noida admission ' . ADM_YEAR . ' under IPU: BBA 240 seats, BA LLB, BBA LLB, BCA, B.Com and BJMC. Fees, ranks, process. Call 9899991342.'),
     'address' => '2B-2C, Knowledge Park III, Greater Noida, Uttar Pradesh',
     'founded' => '',
     'accreditation' => 'AICTE Approved',
@@ -63,9 +63,9 @@ $college_data = [
         ['question' => 'How are placements at KCC Greater Noida?', 'answer' => 'We could not verify an average package for KCC from a dated college document, so we do not quote one. Ask the placement cell for last year\'s list for your course: students registered, students placed and the median offer. Call 9899991342 for help comparing colleges.'],
     ],
     'related_pages' => [
-        ['title' => 'JEMTEC Admission 2027', 'url' => '/jemtec-admission.php', 'desc' => 'Explore JEMTEC for multi-discipline courses in Greater Noida'],
-        ['title' => 'IPU BBA Admission 2027', 'url' => '/comprehensive-guide-to-bba-colleges-under-ip-university-top-10-institutions.php', 'desc' => 'Complete guide to BBA admission process at IP University'],
-        ['title' => 'IPU Law Admission 2027', 'url' => '/IPU-Law-Admission.php', 'desc' => 'Guide to BA-LLB and BBA-LLB admission under GGSIPU'],
+        ['title' => ('JEMTEC Admission ' . ADM_YEAR), 'url' => '/jemtec-admission.php', 'desc' => 'Explore JEMTEC for multi-discipline courses in Greater Noida'],
+        ['title' => ('IPU BBA Admission ' . ADM_YEAR), 'url' => '/comprehensive-guide-to-bba-colleges-under-ip-university-top-10-institutions.php', 'desc' => 'Complete guide to BBA admission process at IP University'],
+        ['title' => ('IPU Law Admission ' . ADM_YEAR), 'url' => '/IPU-Law-Admission.php', 'desc' => 'Guide to BA-LLB and BBA-LLB admission under GGSIPU'],
     ],
 ];
 include 'include/templates/college-page-template.php';
