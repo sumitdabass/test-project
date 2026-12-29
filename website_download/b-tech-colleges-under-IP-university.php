@@ -11,7 +11,7 @@ include_once("include/form-handler.php");
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title>Best B.Tech Colleges under IP University (GGSIPU) 2027 | Admission Guide</title>
 <meta name="description" content="B.Tech colleges under IP University (GGSIPU) for 2027: compare seats, fees and 2026 JEE Main closing ranks, college by college. Call 9899991342.">
-<meta name="keywords" content="B.Tech colleges IP University, GGSIPU B.Tech admission, IPU B.Tech colleges 2026, best engineering colleges Delhi IP University">
+<meta name="keywords" content="B.Tech colleges IP University, GGSIPU B.Tech admission, IPU B.Tech colleges 2027, best engineering colleges Delhi IP University">
 <link rel="canonical" href="https://ipu.co.in/b-tech-colleges-under-IP-university.php">
 <meta name="robots" content="index, follow">
 <!-- Open Graph Tags -->

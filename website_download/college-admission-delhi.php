@@ -55,7 +55,7 @@ include __DIR__ . '/include/components/page-hero.php';
     <p style="margin:0;color:#4a5568;font-size:15px">Guru Gobind Singh Indraprastha University (GGSIPU) is the largest state university in Delhi with 60+ affiliated colleges offering B.Tech, MBA, Law, BBA, BJMC, B.Com, and more. Admission is through JEE Main, CUET, CLAT, or CAT depending on the course. IPU provides affordable quality education in Delhi with centralised counselling and transparent seat allotment.</p>
   </section>
 
-  <h2>College Admission in Delhi 2026 – Complete IPU Guide</h2>
+  <h2>College Admission in Delhi 2027 – Complete IPU Guide</h2>
 
   <p>Looking for college admission in Delhi? Guru Gobind Singh Indraprastha University (GGSIPU) is your gateway to 60+ affiliated colleges across the national capital offering professional courses in engineering, management, law, media, commerce, and more. IPU combines Delhi's educational ecosystem with affordable fees and centralised admission. Call <a href="tel:+919899991342">9899991342</a> for free guidance on the best college and course for your profile.</p>
 

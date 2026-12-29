@@ -97,8 +97,8 @@ include 'include/components/faq-details.php';
 <div style="margin-top:30px;">
 <h4>Related Guides</h4>
 <ul>
-<li><a href="IPU-B-Tech-admission-2026.php">IPU B.Tech Admission 2026 – Complete Guide</a></li>
-<li><a href="ipu-btech-via-cuet.php">IPU B.Tech Admission via CUET 2026</a></li>
+<li><a href="IPU-B-Tech-admission-2026.php">IPU B.Tech Admission 2027 – Complete Guide</a></li>
+<li><a href="ipu-btech-via-cuet.php">IPU B.Tech Admission via CUET 2027</a></li>
 <li><a href="GGSIPU-counselling-for-B-Tech-admission.php">GGSIPU B.Tech Counselling Process</a></li>
 <li><a href="btech-management-quota-ipu.php">B.Tech Management Quota at IPU</a></li>
 <li><a href="best-btech-colleges-ipu.php">Best B.Tech Colleges under IPU</a></li>

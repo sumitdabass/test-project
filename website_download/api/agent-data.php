@@ -522,7 +522,7 @@ unset($college);
 
 // Pages directory with content summaries
 $pages = [
-    ['url' => 'https://ipu.co.in/', 'title' => 'IP University Admission', 'type' => 'homepage', 'keywords' => ['ipu admission', 'ip university admission 2026']],
+    ['url' => 'https://ipu.co.in/', 'title' => 'IP University Admission', 'type' => 'homepage', 'keywords' => ['ipu admission', 'ip university admission 2027']],
     ['url' => 'https://ipu.co.in/IPU-B-Tech-admission-2026.php', 'title' => 'B.Tech Admission in IP University', 'type' => 'admission-guide', 'keywords' => ['ipu btech admission', 'btech admission through cuet']],
     ['url' => 'https://ipu.co.in/mba-admission-ip-university.php', 'title' => 'MBA Admission in IP University', 'type' => 'admission-guide', 'keywords' => ['ipu mba admission']],
     ['url' => 'https://ipu.co.in/IPU-Law-Admission.php', 'title' => 'Law Admission in IP University', 'type' => 'admission-guide', 'keywords' => ['ipu ballb admission', 'ipu bballb admission']],

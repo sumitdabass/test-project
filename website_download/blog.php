@@ -5,11 +5,11 @@ include_once("include/base-head.php");
 include_once("include/form-handler.php");
 
 /* ================================================
-   ALL IP UNIVERSITY BLOGS - ENHANCED 2026
+   ALL IP UNIVERSITY BLOGS - ENHANCED 2027
    ================================================ */
 
 $blogs = [
-    ["category"=>"MBA","title"=>"MBA Admission in IP University 2026–27: Fees, CAT Cutoff & Colleges","url"=>"mba-admission-ip-university.php","img"=>"assets/images/blog-ipu-mba.jpg","alt"=>"MBA Admission in IP University","excerpt"=>"Complete guide to MBA admission at GGSIPU — CAT/CMAT cutoffs, top colleges, fees structure & career scope.","read_time"=>"7"],
+    ["category"=>"MBA","title"=>"MBA Admission in IP University 2027–28: Fees, CAT Cutoff & Colleges","url"=>"mba-admission-ip-university.php","img"=>"assets/images/blog-ipu-mba.jpg","alt"=>"MBA Admission in IP University","excerpt"=>"Complete guide to MBA admission at GGSIPU — CAT/CMAT cutoffs, top colleges, fees structure & career scope.","read_time"=>"7"],
     ["category"=>"MBA","title"=>"MBA vs PGDM: IPU MBA or PGDM in Delhi?","url"=>"mba-vs-pgdm.php","img"=>"assets/images/blog-ipu-mba.jpg","alt"=>"MBA vs PGDM","excerpt"=>"GGSIPU MBA degree or AICTE-approved PGDM diploma: admission routes, calendars, fees and how to check AIU equivalence.","read_time"=>"7"],
     ["category"=>"MBA","title"=>"Low CAT Score or Missed IPU? MBA Options in Delhi","url"=>"low-cat-score-mba-options-delhi.php","img"=>"assets/images/blog-ipu-mba.jpg","alt"=>"Low CAT score MBA options Delhi","excerpt"=>"CMAT and IPU CET routes, spot rounds, official vacant-seat data, management quota and PGDM options.","read_time"=>"6"],
     ["category"=>"MBA","title"=>"Is CAT Compulsory for IPU MBA? The Four Accepted Routes","url"=>"is-cat-compulsory-for-ipu-mba.php","img"=>"assets/images/blog-ipu-mba.jpg","alt"=>"Is CAT compulsory for IPU MBA","excerpt"=>"CAT, CMAT, IPU CET and CUET PG: which scores GGSIPU accepts for MBA and how the order changed between 2025 and 2026.","read_time"=>"5"],
@@ -17,13 +17,13 @@ $blogs = [
     ["category"=>"MBA","title"=>"IPU MBA Counselling Rounds Explained: Dates, Windows, Fees","url"=>"ipu-mba-counselling-rounds-explained.php","img"=>"assets/images/blog-ipu-mba.jpg","alt"=>"IPU MBA counselling rounds","excerpt"=>"Round 1 to the final offline round: official 2025 and 2026 dates, the 24 to 30 hour windows, the seat fee and a tentative calendar.","read_time"=>"7"],
     ["category"=>"MBA","title"=>"IPU MBA Application Form: A Step-by-Step Guide","url"=>"ipu-mba-application-form-guide.php","img"=>"assets/images/blog-ipu-mba.jpg","alt"=>"IPU MBA application form","excerpt"=>"Choosing your route, filling the GGSIPU form, the registration fee and the CAT/CMAT and CET deadlines from past cycles.","read_time"=>"6"],
     ["category"=>"MBA","title"=>"USMS vs MAIT vs MSI for MBA: What the Official Data Shows","url"=>"usms-vs-mait-vs-msi-mba.php","img"=>"assets/images/blog-ipu-mba.jpg","alt"=>"USMS vs MAIT vs MSI MBA","excerpt"=>"Three IPU MBA colleges that fill, compared on GGSIPU data: closing ranks, vacant seats, fees and management quota.","read_time"=>"5"],
-    ["category"=>"Economics","title"=>"Economics Admission 2026: Eligibility, Colleges & Career Scope","url"=>"economics-admission-ip-university.php","img"=>"assets/images/economics-admission-2025.jpg","alt"=>"Economics Admission 2026","excerpt"=>"Everything you need to know about Economics programmes under IPU — eligibility, top colleges & career paths.","read_time"=>"5"],
-    ["category"=>"Law","title"=>"IPU Law Admission 2026: Eligibility, Colleges & Guidance Process","url"=>"IPU-Law-Admission.php","img"=>"assets/images/IPU-Law-Admission-2025.jpg","alt"=>"IPU Law Admission","excerpt"=>"Step-by-step guide to IPU Law admission — eligibility criteria, top law colleges, fees & admission process.","read_time"=>"6"],
+    ["category"=>"Economics","title"=>"Economics Admission 2027: Eligibility, Colleges & Career Scope","url"=>"economics-admission-ip-university.php","img"=>"assets/images/economics-admission-2025.jpg","alt"=>"Economics Admission 2027","excerpt"=>"Everything you need to know about Economics programmes under IPU — eligibility, top colleges & career paths.","read_time"=>"5"],
+    ["category"=>"Law","title"=>"IPU Law Admission 2027: Eligibility, Colleges & Guidance Process","url"=>"IPU-Law-Admission.php","img"=>"assets/images/IPU-Law-Admission-2025.jpg","alt"=>"IPU Law Admission","excerpt"=>"Step-by-step guide to IPU Law admission — eligibility criteria, top law colleges, fees & admission process.","read_time"=>"6"],
     ["category"=>"Law","title"=>"Ultimate Guide to BA LL.B & BBA LL.B Admission in IP University","url"=>"ultimate-guide-to-ballb-admission-in-ip-university.php","img"=>"assets/images/ipu-bballb.jpg","alt"=>"BALLB Admission","excerpt"=>"Detailed guide covering BA LL.B and BBA LL.B admissions at IP University — process, cutoffs & top colleges.","read_time"=>"8"],
     ["category"=>"Law","title"=>"Comprehensive Guide to BBA LL.B Admission in IP University","url"=>"comprehensive-guide-to-bballb-admission-in-ip-university.php","img"=>"assets/images/ipu-bballb.jpg","alt"=>"BBALLB Admission","excerpt"=>"All you need to know about BBA LL.B admission — eligibility, entrance process, best colleges & placement.","read_time"=>"7"],
     ["category"=>"BJMC","title"=>"Guide to BJMC Colleges under IP University","url"=>"guide-to-bjmc-colleges-under-ip-university.php","img"=>"assets/images/IPU-BJMC-Admission.jpg","alt"=>"BJMC Colleges","excerpt"=>"Top BJMC colleges affiliated with IP University — admission process, seats, fees & media career scope.","read_time"=>"5"],
-    ["category"=>"CET","title"=>"IPU CET Exam Date, Result & Admit Card","url"=>"ipu-cet-admit-card-exam-date-examination-schedule-and-admit-card.php","img"=>"assets/images/ipu-cet-2025-exam-dates-and-admit-card.jpg","alt"=>"IPU CET","excerpt"=>"Stay updated on IPU CET 2026 exam schedule, admit card release dates, result declaration & how to apply.","read_time"=>"4"],
-    ["category"=>"B.Tech","title"=>"IPU B.Tech Admission 2026: Eligibility & Guidance","url"=>"IPU-B-Tech-admission-2026.php","img"=>"assets/images/ipu-b-tech-admission-2025.jpg","alt"=>"IPU BTech Admission","excerpt"=>"Complete B.Tech admission guide for GGSIPU — JEE cutoffs, eligibility, top engineering colleges & fees.","read_time"=>"8"],
+    ["category"=>"CET","title"=>"IPU CET Exam Date, Result & Admit Card","url"=>"ipu-cet-admit-card-exam-date-examination-schedule-and-admit-card.php","img"=>"assets/images/ipu-cet-2025-exam-dates-and-admit-card.jpg","alt"=>"IPU CET","excerpt"=>"Stay updated on IPU CET 2027 exam schedule, admit card release dates, result declaration & how to apply.","read_time"=>"4"],
+    ["category"=>"B.Tech","title"=>"IPU B.Tech Admission 2027: Eligibility & Guidance","url"=>"IPU-B-Tech-admission-2026.php","img"=>"assets/images/ipu-b-tech-admission-2025.jpg","alt"=>"IPU BTech Admission","excerpt"=>"Complete B.Tech admission guide for GGSIPU — JEE cutoffs, eligibility, top engineering colleges & fees.","read_time"=>"8"],
     ["category"=>"B.Tech","title"=>"How to Participate in GGSIPU Guidance Process","url"=>"GGSIPU-counselling-for-B-Tech-admission.php","img"=>"assets/images/ggsipu-counselling.jpg","alt"=>"GGSIPU Guidance Process","excerpt"=>"Step-by-step walkthrough of the GGSIPU guidance process — document checklist, round schedule & allotment.","read_time"=>"6"],
     ["category"=>"B.Tech","title"=>"Best B.Tech Colleges under IP University","url"=>"b-tech-colleges-under-IP-university.php","img"=>"assets/images/IP-University-b-tech-admission.jpg","alt"=>"Best BTech Colleges IPU","excerpt"=>"Ranked list of top B.Tech colleges under IP University with placement records, fees & admission cut-offs.","read_time"=>"7"],
     ["category"=>"BBA","title"=>"Top BBA Colleges under IP University","url"=>"comprehensive-guide-to-bba-colleges-under-ip-university-top-10-institutions.php","img"=>"assets/images/BBA.jpg","alt"=>"Top BBA Colleges IPU","excerpt"=>"Discover the best BBA colleges under GGSIPU — placements, fees, specialisations & entrance requirements.","read_time"=>"6"],
@@ -36,9 +36,9 @@ $blogs = [
     ["category"=>"CUET","title"=>"IPU BBA Admission Through CUET (UG)","url"=>"cuet-bba-admission-ipu.php","img"=>"assets/images/BBA.jpg","alt"=>"IPU BBA CUET","excerpt"=>"Business Studies + General Aptitude papers, vacant-seat round after IPU CET, management quota route for BBA.","read_time"=>"6"],
     ["category"=>"CUET","title"=>"IPU B.Com (Hons) Admission Through CUET","url"=>"cuet-bcom-admission-ipu.php","img"=>"assets/images/Bcom.jpg","alt"=>"IPU B.Com CUET","excerpt"=>"Accountancy + General Aptitude papers, eligibility, top B.Com Hons colleges accepting CUET vacant seats.","read_time"=>"6"],
     ["category"=>"CUET","title"=>"IPU Law (BA-LLB / BBA-LLB) Admission Through CUET","url"=>"cuet-law-admission-ipu.php","img"=>"assets/images/IPU-Law-Admission-2025.jpg","alt"=>"IPU Law CUET","excerpt"=>"Legal Studies + General Aptitude papers, BCI eligibility bar, vacant-seat round after CLAT, management quota.","read_time"=>"7"],
-    ["category"=>"Law","title"=>"IPU Law (3-Year) Admission 2026: Programme Code 238 Eligibility, Fees & Top Colleges","url"=>"law-3-year-admission-ipu.php","img"=>"assets/images/IPU-Law-Admission-2025.jpg","alt"=>"IPU Law 3-Year Admission","excerpt"=>"Complete guide to Programme Code 238 — graduate-entry 3-yr LLB via GGSIPU CET, USLLS Rs.1.45L tuition, BCI rules.","read_time"=>"7"],
-    ["category"=>"Law","title"=>"IPU LL.M. Admission 2026: Programme Code 112, CLAT-PG, USLLS Specialisations","url"=>"llm-admission-ipu.php","img"=>"assets/images/IPU-Law-Admission-2025.jpg","alt"=>"IPU LLM Admission","excerpt"=>"1-year LL.M. via CLAT-PG — Corporate Law/IPR/Criminal Justice/ADR specialisations at USLLS Dwarka. LL.B + 55%.","read_time"=>"6"],
-    ["category"=>"MCA","title"=>"IPU MCA Admission 2026: Programme Code 105, NIMCET, USICT Fee Rs.1.45L","url"=>"mca-admission-ipu.php","img"=>"assets/images/mca.jpg","alt"=>"IPU MCA Admission","excerpt"=>"2-year MCA via NIMCET → CET → CUET#. USICT USS tuition Rs.1,45,200/yr per PG Brochure Ch 14. 12+ affiliated colleges.","read_time"=>"6"],
+    ["category"=>"Law","title"=>"IPU Law (3-Year) Admission 2027: Programme Code 238 Eligibility, Fees & Top Colleges","url"=>"law-3-year-admission-ipu.php","img"=>"assets/images/IPU-Law-Admission-2025.jpg","alt"=>"IPU Law 3-Year Admission","excerpt"=>"Complete guide to Programme Code 238 — graduate-entry 3-yr LLB via GGSIPU CET, USLLS Rs.1.45L tuition, BCI rules.","read_time"=>"7"],
+    ["category"=>"Law","title"=>"IPU LL.M. Admission 2027: Programme Code 112, CLAT-PG, USLLS Specialisations","url"=>"llm-admission-ipu.php","img"=>"assets/images/IPU-Law-Admission-2025.jpg","alt"=>"IPU LLM Admission","excerpt"=>"1-year LL.M. via CLAT-PG — Corporate Law/IPR/Criminal Justice/ADR specialisations at USLLS Dwarka. LL.B + 55%.","read_time"=>"6"],
+    ["category"=>"MCA","title"=>"IPU MCA Admission 2027: Programme Code 105, NIMCET, USICT Fee Rs.1.45L","url"=>"mca-admission-ipu.php","img"=>"assets/images/mca.jpg","alt"=>"IPU MCA Admission","excerpt"=>"2-year MCA via NIMCET → CET → CUET#. USICT USS tuition Rs.1,45,200/yr per PG Brochure Ch 14. 12+ affiliated colleges.","read_time"=>"6"],
 ];
 
 $categories = ["All","B.Tech","MBA","MCA","Law","BBA","BJMC","CET","CUET","Economics","Colleges","Admissions"];
@@ -48,11 +48,11 @@ $categories = ["All","B.Tech","MBA","MCA","Law","BBA","BJMC","CET","CUET","Econo
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>IPU Admission Blogs 2026 | GGSIPU Guidance Hub – B.Tech, MBA, Law & More</title>
-<meta name="description" content="Read expert IPU admission blogs for 2026 — B.Tech, MBA, Law, BBA, BJMC guidance. Get free expert help. Call 9899991342.">
+<title>IPU Admission Blogs 2027 | GGSIPU Guidance Hub – B.Tech, MBA, Law & More</title>
+<meta name="description" content="Read expert IPU admission blogs for 2027 — B.Tech, MBA, Law, BBA, BJMC guidance. Get free expert help. Call 9899991342.">
 <link rel="canonical" href="https://ipu.co.in/blog.php">
 <meta name="robots" content="index, follow">
-<meta property="og:title" content="IPU Admission Blogs 2026 | GGSIPU Expert Guidance Hub">
+<meta property="og:title" content="IPU Admission Blogs 2027 | GGSIPU Expert Guidance Hub">
 <meta property="og:description" content="All IP University admission blogs — B.Tech, MBA, Law, BBA, BJMC & more. Free expert guidance. Call 9899991342.">
 <meta property="og:url" content="https://ipu.co.in/blog.php">
 <meta property="og:type" content="website">
@@ -72,8 +72,8 @@ $categories = ["All","B.Tech","MBA","MCA","Law","BBA","BJMC","CET","CUET","Econo
       "@type":"WebPage",
       "@id":"https://ipu.co.in/blog.php",
       "url":"https://ipu.co.in/blog.php",
-      "name":"IPU Admission Blogs 2026",
-      "description":"Expert blogs on IPU admission 2026 — B.Tech, MBA, Law, BBA, BJMC guidance hub.",
+      "name":"IPU Admission Blogs 2027",
+      "description":"Expert blogs on IPU admission 2027 — B.Tech, MBA, Law, BBA, BJMC guidance hub.",
       "publisher":{"@type":"Organization","name":"ipu.co.in","url":"https://ipu.co.in"}
     },
     {
@@ -307,7 +307,7 @@ $categories = ["All","B.Tech","MBA","MCA","Law","BBA","BJMC","CET","CUET","Econo
 <?php include_once("include/base-nav.php"); ?>
 
 <?php
-$hero_h1 = 'IP University (GGSIPU) Blogs 2026';
+$hero_h1 = 'IP University (GGSIPU) Blogs 2027';
 $hero_intro = 'Complete Admission & Expert Guidance Knowledge Hub';
 $hero_breadcrumbs = [['Home', '/'], ['Blog', '']];
 $hero_show_form = false;
@@ -363,7 +363,7 @@ include __DIR__ . '/include/components/page-hero.php';
         <div class="col-12 mid-cta-strip-col">
           <div class="mid-cta-strip">
             <div class="cta-text">
-              <h3>&#128222; Confused About IPU Admission 2026?</h3>
+              <h3>&#128222; Confused About IPU Admission 2027?</h3>
               <p>Talk to our expert right now — Free guidance, no charges, instant answers.</p>
             </div>
             <a href="tel:+919899991342" class="cta-btn">📞 Call Free: 9899991342</a>

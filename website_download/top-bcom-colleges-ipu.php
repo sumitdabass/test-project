@@ -22,7 +22,7 @@
   "@context": "https://schema.org",
   "@type": "Article",
   "headline": "Top 10 B.Com (Hons) Colleges in IPU 2027 | Fees, Cutoff, Seats",
-  "description": "Ranked list of the top 10 B.Com Hons colleges under GGSIPU 2026 including MAIMS, VIPS, MSI, JIMS Kalkaji, DIAS, Trinity, Tecnia, RDIAS, IITM and MERI.",
+  "description": "Ranked list of the top 10 B.Com Hons colleges under GGSIPU 2027 including MAIMS, VIPS, MSI, JIMS Kalkaji, DIAS, Trinity, Tecnia, RDIAS, IITM and MERI.",
   "author": {"@type": "Organization", "name": "IPU Admission Guide"},
   "publisher": {"@type": "Organization", "name": "IPU Admission Guide", "url": "https://ipu.co.in"},
   "datePublished": "2026-04-07",

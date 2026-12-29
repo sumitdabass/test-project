@@ -35,19 +35,19 @@ include __DIR__ . '/include/components/page-hero.php';
 
 <!-- AI Summary -->
 <section id="ai-summary" style="display:none">
-<p>BCA admission at GGSIPU (Programme Code 114) is granted on the merit of <strong>IPU CET 2026</strong>. Per Important Instruction #37 of the 2026-27 brochure, vacant BCA seats remaining after IPU CET counselling are filled on the merit of <strong>CUET (UG) 2026</strong>. CUET-qualified candidates also become eligible for the 10% management quota seats at every unaided affiliated BCA college (Important Instruction #21 + Chapter 12). Eligibility: Class 12 with 50% aggregate (best 4 subjects including English), pass in English. CUET subject papers required: Section IA English (Code 101), Section II Mathematics / Applied Mathematics (Code 319), Section II Computer Science / Informatics Practices (Code 308), Section III General Aptitude Test (Code 501). Top colleges: BVICAM, USICT (no management quota), JIMS, Fairfield, CPJ. Free admission counselling: 9899991342.</p>
+<p>BCA admission at GGSIPU (Programme Code 114) is granted on the merit of <strong>IPU CET</strong>. Per Important Instruction #37 of the 2026-27 brochure, vacant BCA seats remaining after IPU CET counselling are filled on the merit of <strong>CUET (UG)</strong>. CUET-qualified candidates also become eligible for the 10% management quota seats at every unaided affiliated BCA college (Important Instruction #21 + Chapter 12). Eligibility: Class 12 with 50% aggregate (best 4 subjects including English), pass in English. CUET subject papers required: Section IA English (Code 101), Section II Mathematics / Applied Mathematics (Code 319), Section II Computer Science / Informatics Practices (Code 308), Section III General Aptitude Test (Code 501). Top colleges: BVICAM, USICT (no management quota), JIMS, Fairfield, CPJ. Free admission counselling: 9899991342.</p>
 </section>
 
-<h2>How CUET Works for IPU BCA 2026-27</h2>
+<h2>How CUET Works for IPU BCA: 2027 Admission</h2>
 
 <p>
 Per Section 1.1 ("At a Glance") of the GGSIPU UG Admission Brochure 2026-27, BCA admission at IP University (Programme Code <strong>114</strong>) is structured as a <strong>two-tier merit list</strong>:
 </p>
 
 <ol>
-<li><strong>First preference:</strong> <strong>GGSIPU CET 2026</strong> conducted by the University.</li>
-<li><strong>Second pathway:</strong> <strong>CUET (UG) 2026 #</strong> &mdash; used to fill vacant seats remaining after IPU CET counselling rounds (Important Instruction #37).</li>
-</ol>
+<li><strong>First preference:</strong> <strong>GGSIPU CET</strong> conducted by the University.</li>
+<li><strong>Second pathway:</strong> <strong>CUET (UG) #</strong> &mdash; used to fill vacant seats remaining after IPU CET counselling rounds (Important Instruction #37).</li>
+</ol><p>This order is from the 2026-27 brochure. The 2027-28 brochure is not out yet.</p>
 
 <p>
 A BCA aspirant who only has a CUET score (and not IPU CET) is still admissible &mdash; through the CUET vacant-seat round and through the management quota route at IPU's affiliated BCA colleges.
@@ -160,8 +160,8 @@ Per Chapter 12 of the brochure, every unaided affiliated BCA college reserves <s
 <h2>Step-by-Step: Get BCA Admission via CUET</h2>
 
 <ol>
-<li><strong>Register for CUET (UG) 2026</strong> at cuet.nta.nic.in. Choose Section IA English (101), Section II Mathematics/Applied Mathematics (319), Section II Computer Science/Informatics Practices (308), Section III General Aptitude Test (501).</li>
-<li>Appear in CUET (UG) 2026 on the scheduled date.</li>
+<li><strong>Register for CUET (UG) 2027</strong> at cuet.nta.nic.in. Choose Section IA English (101), Section II Mathematics/Applied Mathematics (319), Section II Computer Science/Informatics Practices (308), Section III General Aptitude Test (501).</li>
+<li>Appear in CUET (UG) 2027 on the scheduled date.</li>
 <li><strong>Wait for GGSIPU notification</strong> announcing the CUET-based counselling round. This typically opens after IPU CET vacancies are reported.</li>
 <li><strong>Register on ipu.admissions.nic.in</strong> using your CUET roll number, fill college choices in order of preference, lock preferences.</li>
 <li>If allotted, pay the Part Academic Fee, complete online document verification, report to the allotted college.</li>
@@ -190,7 +190,7 @@ We help you check your eligibility, compare the BCA colleges under IPU, and unde
 $faqs = [
   ['question' => 'Can I get BCA admission at IPU only with a CUET score?', 'answer' => 'Yes, through two routes. <strong>(1) Vacant-seat round</strong>: per Important Instruction #37, GGSIPU runs IPU CET counselling first; whatever BCA seats remain unfilled are then offered on CUET merit. <strong>(2) Management Quota</strong>: per Important Instruction #21 + Chapter 12, every unaided affiliated BCA college (BVICAM, JIMS, Fairfield, CPJ, Ideal etc.) reserves 10% seats as management quota where a valid CUET score is one of the accepted qualifiers. The candidate must still meet the Class 12 50% aggregate eligibility (best 4 including English).'],
   ['question' => 'Which CUET (UG) subject papers should I attempt for IPU BCA?', 'answer' => 'Per Chapter 2, Programme Code 114 of the 2026-27 brochure, attempt: <strong>Section IA — English (Code 101)</strong>, <strong>Section II — Mathematics / Applied Mathematics (Code 319)</strong>, <strong>Section II — Computer Science / Informatics Practices (Code 308)</strong>, <strong>Section III — General Aptitude Test (Code 501)</strong>. The strongest profile uses all four papers. Candidates without Maths in Class 12 can use CS/Informatics (308) + English (101) + General Aptitude (501).'],
-  ['question' => 'What is the eligibility for BCA admission at IPU 2026-27?', 'answer' => 'Pass in Class 12 of CBSE or equivalent with a minimum aggregate of <strong>50% marks</strong> (best 4 subjects including English). Must have passed English (core/elective/functional) as a subject. Reserved category candidates get a 5% relaxation per university policy. Marks are not rounded off (Instruction #28).'],
+  ['question' => 'What is the eligibility for BCA admission at IPU 2027?', 'answer' => 'Pass in Class 12 of CBSE or equivalent with a minimum aggregate of <strong>50% marks</strong> (best 4 subjects including English). Must have passed English (core/elective/functional) as a subject. Reserved category candidates get a 5% relaxation per university policy. Marks are not rounded off (Instruction #28). These are the 2026-27 brochure rules; the 2027-28 brochure is not out yet.'],
   ['question' => 'Do I need Mathematics in Class 12 for BCA at IPU?', 'answer' => 'No, Mathematics is not a mandatory Class 12 subject for BCA eligibility at IPU. The eligibility requires Class 12 pass with 50% aggregate (best 4 including English) — stream is not restricted. However, attempting both Mathematics (Code 319) and Computer Science/Informatics Practices (Code 308) in CUET (UG) strengthens your CUET profile for IPU BCA admission.'],
   ['question' => 'Which IPU BCA colleges are most likely to have CUET vacant seats?', 'answer' => 'Vacant-seat availability changes year to year. USICT (USS) usually fills in IPU CET rounds. Tier-2 affiliated colleges historically have more seats remaining after CET rounds — watch BVICAM, Fairfield, CPJ College, Ideal Institute and Don Bosco. Apply to multiple colleges to maximise chances.'],
   ['question' => 'What is the Computer Science subject code in CUET for IPU BCA?', 'answer' => '<strong>Computer Science / Informatics Practices is Code 308</strong> under Section II of CUET (UG). Mathematics / Applied Mathematics is Code 319. Both are relevant domain papers for IPU BCA (Programme Code 114). Combining CS/Informatics (308) + Maths (319) + English (101) + General Aptitude (501) gives the strongest CUET profile for BCA vacant-seat and management quota admission at IPU.']
@@ -216,7 +216,7 @@ include 'include/components/related-pages.php';
   "@context": "https://schema.org",
   "@type": "Course",
   "name": "Bachelor of Computer Applications (BCA) at GGSIPU — Admission Through CUET (UG)",
-  "description": "4-year BCA programme at Guru Gobind Singh Indraprastha University admitting through GGSIPU CET 2026 (primary) and CUET (UG) for vacant-seat filling and management quota qualification, per the 2026-27 admission brochure.",
+  "description": "4-year BCA programme at Guru Gobind Singh Indraprastha University admitting through GGSIPU CET (primary) and CUET (UG) for vacant-seat filling and management quota qualification, per the 2026-27 admission brochure.",
   "provider": {
     "@type": "CollegeOrUniversity",
     "name": "Guru Gobind Singh Indraprastha University (GGSIPU)",

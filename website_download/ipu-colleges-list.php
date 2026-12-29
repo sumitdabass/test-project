@@ -93,7 +93,7 @@ include __DIR__ . '/include/components/page-hero.php';
     <p style="margin:0;color:#4a5568;font-size:15px">Guru Gobind Singh Indraprastha University (GGSIPU) has 80+ affiliated colleges and university schools across Delhi NCR. These include top engineering colleges (USICT, MAIT, MSIT, BPIT, BVP), law colleges (USLS, VIPS Law), management institutes (USMS, MAIMS, DIAS), media colleges (VIPS, MAIMS), and commerce/humanities colleges. All admissions happen through centralised IPU counselling based on JEE Main, CUET, CLAT, or NATA scores.</p>
   </section>
 
-  <h2>Complete List of IPU Colleges 2026 &ndash; All GGSIPU Affiliated Colleges in Delhi</h2>
+  <h2>Complete List of IPU Colleges 2027 &ndash; All GGSIPU Affiliated Colleges in Delhi</h2>
 
   <p>Guru Gobind Singh Indraprastha University (GGSIPU) is one of Delhi's largest state universities, operating a network of 80+ affiliated colleges and constituent university schools. Whether you are looking for engineering, law, management, media, or commerce programmes, IPU has a college for you. This complete directory lists every major IPU college organised by course type, with location details and key programmes offered.</p>
 
@@ -267,7 +267,7 @@ include __DIR__ . '/include/components/page-hero.php';
   </table>
   </div>
 
-  <p>Law admissions at IPU are based on <strong>CLAT</strong> scores or the <strong>IPU CET</strong> for BA LLB and BBA LLB programmes. LLM admission requires a valid LLB degree. See our <a href="/IPU-Law-Admission.php">IPU Law Admission 2026</a> guide for the complete process.</p>
+  <p>Law admissions at IPU are based on <strong>CLAT</strong> scores or the <strong>IPU CET</strong> for BA LLB and BBA LLB programmes. LLM admission requires a valid LLB degree. See our <a href="/IPU-Law-Admission.php">IPU Law Admission 2027</a> guide for the complete process.</p>
 
   <!-- Management Colleges -->
   <h2 id="management">Management &amp; Commerce Colleges (MBA / BBA / B.Com) Under IPU</h2>

@@ -79,9 +79,9 @@ include __DIR__ . '/include/components/page-hero.php';
   <p>BCA admission at Guru Gobind Singh Indraprastha University (GGSIPU / IP University) is offered for 2026-27 at 30+ affiliated colleges in Delhi NCR with a combined intake of approximately 3,500+ seats; BCA is not offered at any on-campus University School of Studies. The largest single-college intake is at VIPS-TC Pitampura (300 seats — 180 Shift 1 + 120 Shift 2), followed by Maharaja Surajmal Institute Janakpuri (240) and IITM Innovation Janakpuri (240). Admission priority is <strong>1. GGSIPU CET</strong> / <strong>2. CUET#</strong> (per UG Brochure 2026-27 Table 1.1; CUET fills vacant seats per Important Instruction #37), followed by centralised online counselling at ipu.ac.in. Affiliated colleges charge Rs. 70,000-1,20,000/year tuition per the 6th SFRC Delhi Gazette Notification dated 14.07.2025. Eligibility: Class 12 pass with Mathematics OR Computer Science OR any subject related to Computer Science, min 50% aggregate with English pass (45% reserved). The BCA programme is 4 years (Code 114) under NEP 2020. For free admission counselling call 9899991342.</p>
   </section>
 
-  <h2>BCA Admission in IP University 2026 &ndash; Complete Guide</h2>
+  <h2>BCA Admission in IP University 2027 &ndash; Complete Guide</h2>
 
-  <p>The Bachelor of Computer Applications (BCA) is one of the most popular undergraduate programmes at Guru Gobind Singh Indraprastha University (GGSIPU). This <strong>4-year degree programme (Programme Code 114, NEP 2020 four-year UG framework)</strong> is ideal for students who want to build a career in information technology, software development, or data science without pursuing a B.Tech. IPU BCA admission 2026 priority per the UG Brochure 2026-27 is <strong>1. GGSIPU CET</strong> followed by <strong>2. CUET#</strong> (which fills vacant seats per Important Instruction #37), then centralised IPU counselling.</p>
+  <p>The Bachelor of Computer Applications (BCA) is one of the most popular undergraduate programmes at Guru Gobind Singh Indraprastha University (GGSIPU). This <strong>4-year degree programme (Programme Code 114, NEP 2020 four-year UG framework)</strong> is ideal for students who want to build a career in information technology, software development, or data science without pursuing a B.Tech. IPU BCA admission priority per the UG Brochure 2026-27 is <strong>1. GGSIPU CET</strong> followed by <strong>2. CUET#</strong> (which fills vacant seats per Important Instruction #37), then centralised IPU counselling.</p>
 
   <p>If you are planning to apply for BCA at IPU, call <a href="tel:+919899991342"><strong>9899991342</strong></a> for free expert guidance on college selection and the admission process.</p>
   <p style="margin-top:12px">First-timer to GGSIPU admissions? Read the <a href="/GGSIPU-counselling-for-B-Tech-admission.php">IPU Counselling &mdash; Step by Step</a> for the full round-wise walkthrough.</p>
@@ -104,7 +104,7 @@ include __DIR__ . '/include/components/page-hero.php';
     <li><strong>Gateway to MCA:</strong> A BCA degree from IPU is an excellent foundation for pursuing MCA (Master of Computer Applications) at top universities.</li>
   </ul>
 
-  <h2>BCA Eligibility Criteria at IPU 2026</h2>
+  <h2>BCA Eligibility Criteria at IPU 2027</h2>
   <p>To be eligible for BCA admission at IPU, candidates must meet the following requirements:</p>
   <ul>
     <li><strong>Educational qualification:</strong> 10+2 pass from a recognised board with Mathematics OR Computer Science OR any subject related to Computer Science (e.g. Informatics Practices) as one of the subjects.</li>
@@ -151,7 +151,7 @@ include __DIR__ . '/include/components/page-hero.php';
 
   <p style="font-size:13px;color:#666;margin-top:8px"><em>Source: Official GGSIPU UG Admission Brochure 2026-27 (Ch 2 p.35 eligibility, Table 1.1 entrance priority, Ch 14 fee structure). Call <a href="tel:+919899991342"><strong>9899991342</strong></a> for free BCA admission guidance.</em></p>
 
-  <h2>BCA Admission Process at IPU 2026</h2>
+  <h2>BCA Admission Process at IPU 2027</h2>
   <p>The BCA admission process at IPU follows these steps:</p>
   <ol>
     <li><strong>Appear for GGSIPU CET (primary):</strong> Register and appear for the GGSIPU CET (BCA) conducted by the University. CUET (UG) is also accepted as the second-priority pathway for the vacant-seat round.</li>
@@ -161,7 +161,7 @@ include __DIR__ . '/include/components/page-hero.php';
     <li><strong>Report to college:</strong> Pay the admission fee and complete document verification at the allotted college.</li>
   </ol>
 
-  <h2>Top BCA Colleges Under IPU 2026</h2>
+  <h2>Top BCA Colleges Under IPU 2027</h2>
   <div style="overflow-x:auto">
   <table style="width:100%;border-collapse:collapse;margin:16px 0;min-width:500px">
     <thead>
@@ -227,7 +227,7 @@ $faqs = [
   ['question' => 'Which colleges offer BCA under IPU 2026-27?', 'answer' => 'Per the GGSIPU UG Admission Brochure 2026-27 (Chapter 13), <strong>30+ affiliated colleges</strong> offer BCA — including <a href="vips-admission.php">VIPS Pitampura</a> (180+120), Maharaja Surajmal Institute Janakpuri (120+120), <a href="bcips-admission.php">Banarsidas Chandiwala (BCIPS)</a> (60), Tecnia Rohini (120+120), JIMS Rohini, JIMS Kalkaji, JIMS Vasant Kunj, IITM Janakpuri (120+120), IITM Innovation Janakpuri (120+120), <a href="maims-admission.php">MAIMS Rohini</a> (60), <a href="dspsr-admission.php">DSPSR Rohini</a> (50), Trinity Dwarka (60+60), KCC Greater Noida (120), MERI Janakpuri (60+60), Don Bosco Okhla (120), MBS College Dwarka (60), Echelon Faridabad (120), Sirifort Rohini (90+60), Lingayas Mandi, Kasturi Ram Narela, Kalka Institute Alaknanda, Ideal Karkardooma, Bharatiya Vidya Bhavan, Fairfield Bijwasan, Chanderprabhu Jain Narela (60+60), and more.'],
   ['question' => 'How many BCA seats does IPU offer in total?', 'answer' => 'The 2026-27 brochure shows roughly <strong>3,500+ BCA seats</strong> across affiliated IPU colleges (Shift 1 + Shift 2 combined). VIPS Pitampura is the single largest with 300 seats, followed by Maharaja Surajmal Institute (240) and IITM Janakpuri Innovation (240). Final sanctioned intake for 2026-27 is notified on ipu.ac.in before counselling.'],
   ['question' => 'What is the BCA fee at IPU colleges 2026-27?', 'answer' => 'BCA is offered <strong>only at affiliated colleges</strong> (not at the IPU campus). Per the 6th SFRC Delhi Gazette Notification (14.07.2025) referenced in Chapter 14 of the brochure, BCA tuition typically ranges from <strong>Rs. 70,000 to Rs. 1,20,000 per year</strong>, plus university charges (Rs. 20,000), exam fee (Rs. 3,000), innovation fee (Rs. 500), one-time alumni contribution (Rs. 2,000), and student welfare fee (Rs. 1,000) — adding ~Rs. 25,000-30,000 per year.'],
-  ['question' => 'What is the eligibility & entrance for IPU BCA 2026?', 'answer' => 'Class 12 (10+2) pass with <strong>Mathematics OR Computer Science OR any subject related to Computer Science</strong> (e.g. Informatics Practices) as one subject and minimum 50% aggregate with English pass (45% for SC/ST/defence/PwD) per UG Brochure 2026-27 Ch 2 p.35. The programme is 4 years (Code 114) under NEP 2020. Admission priority: <strong>1. GGSIPU CET</strong> / <strong>2. CUET#</strong> (Table 1.1) — CUET fills vacant seats per Important Instruction #37, followed by centralised online counselling at ipu.ac.in. Marks are not rounded off (Important Instruction #28).'],
+  ['question' => 'What is the eligibility & entrance for IPU BCA 2027?', 'answer' => 'Class 12 (10+2) pass with <strong>Mathematics OR Computer Science OR any subject related to Computer Science</strong> (e.g. Informatics Practices) as one subject and minimum 50% aggregate with English pass (45% for SC/ST/defence/PwD) per UG Brochure 2026-27 Ch 2 p.35. The programme is 4 years (Code 114) under NEP 2020. Admission priority: <strong>1. GGSIPU CET</strong> / <strong>2. CUET#</strong> (Table 1.1) — CUET fills vacant seats per Important Instruction #37, followed by centralised online counselling at ipu.ac.in. Marks are not rounded off (Important Instruction #28).'],
   ['question' => 'Does IPU itself offer BCA at the university campus?', 'answer' => 'No — BCA is not offered at any University School of Studies (USS) on the GGSIPU Dwarka or East Delhi campus. It runs only at affiliated colleges. The on-campus equivalent is the integrated B.Tech/M.Tech (CSE/IT) at USIC&T (USICT) which requires JEE Main.'],
   ['question' => 'Which is the most affordable BCA college under IPU?', 'answer' => 'Kalka Institute, Kamal Institute and DIST have the lowest BCA tuition in the 2025-26 fee order, Rs. 67,300 a year. MSI, MERI, DSPSR and Kasturi Ram charge Rs. 86,400. Most other colleges charge Rs. 1,11,100 to Rs. 1,13,200. Call 9899991342 for college-wise fee comparisons updated to the 2026-27 SFRC notification.']
 ];

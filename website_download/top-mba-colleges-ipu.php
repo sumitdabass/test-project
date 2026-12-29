@@ -39,7 +39,7 @@
   "@context": "https://schema.org",
   "@type": "ItemList",
   "name": "Top 10 MBA Colleges in IPU 2027",
-  "description": "Ranking of the top 10 MBA colleges under IP University (GGSIPU) for 2026 admissions.",
+  "description": "Ranking of the top 10 MBA colleges under IP University (GGSIPU) for 2027 admissions.",
   "itemListOrder": "https://schema.org/ItemListOrderAscending",
   "numberOfItems": 10,
   "itemListElement": [
@@ -167,7 +167,7 @@ include __DIR__ . '/include/components/page-hero.php';
     <h3><span class="rank-badge">1</span>USMS – University School of Management Studies</h3>
     <p><strong>Location:</strong> Sector 16C, Dwarka &nbsp;|&nbsp; <strong>Type:</strong> Government (Constituent School of GGSIPU)</p>
     <p><strong>Seats:</strong> MBA 120, MBA (Financial Analysis) 60, MBA (Analytics) 60 &nbsp;|&nbsp; <strong>Fees:</strong> Rs 1,93,600/year tuition (Total Y1 Rs 2,29,100 per PG Brochure 2026-27 §14.1H)</p>
-    <p>USMS is the flagship management school of GGSIPU and our first choice for an <strong>MBA in IPU</strong>. Located on the Dwarka campus alongside USICT, it offers three MBA programmes: MBA, MBA (Financial Analysis) and MBA (Analytics). Entry priority follows CAT 2025 &rarr; CMAT 2026 &rarr; IPU CET PG. Top recruiters include Deloitte, KPMG, ICICI Bank, HDFC, TCS and Infosys. USMS is the university's own school. Its tuition is higher than the affiliated colleges on this page, so compare it on faculty, batch and location as well as cost.</p>
+    <p>USMS is the flagship management school of GGSIPU and our first choice for an <strong>MBA in IPU</strong>. Located on the Dwarka campus alongside USICT, it offers three MBA programmes: MBA, MBA (Financial Analysis) and MBA (Analytics). Entry priority follows CAT &rarr; CMAT &rarr; IPU CET PG. Top recruiters include Deloitte, KPMG, ICICI Bank, HDFC, TCS and Infosys. USMS is the university's own school. Its tuition is higher than the affiliated colleges on this page, so compare it on faculty, batch and location as well as cost.</p>
   </div>
 
   <div class="college-block" id="mait">
@@ -247,9 +247,9 @@ include __DIR__ . '/include/components/page-hero.php';
   <h2 class="section-h2">IPU MBA Admission Process 2027</h2>
   <p style="font-size:15px;line-height:1.8;color:#334155">IPU follows a <strong>three-tier priority system</strong> for MBA admissions:</p>
   <ol style="font-size:15px;line-height:1.9;color:#334155;padding-left:22px">
-    <li><strong>Priority 1 &mdash; CAT 2025:</strong> Students with valid CAT 2025 scores get first preference in seat allotment.</li>
-    <li><strong>Priority 2 &mdash; CMAT 2026:</strong> After CAT-based allotment, vacant seats are filled through CMAT scores.</li>
-    <li><strong>Priority 3 &mdash; IPU CET PG 2026:</strong> Remaining seats are filled through IPU's own MBA entrance test.</li>
+    <li><strong>Priority 1 &mdash; CAT:</strong> Students with valid CAT scores get first preference in seat allotment.</li>
+    <li><strong>Priority 2 &mdash; CMAT:</strong> After CAT-based allotment, vacant seats are filled through CMAT scores.</li>
+    <li><strong>Priority 3 &mdash; IPU CET PG:</strong> Remaining seats are filled through IPU's own MBA entrance test.</li>
   </ol>
   <p style="font-size:13px;color:#64748b">Exam years above are from the PG Brochure 2026-27 (2027-28 to be notified by GGSIPU).</p>
   <p style="font-size:15px;line-height:1.8;color:#334155">All admissions happen through centralised online counselling conducted by GGSIPU. Candidates must register, complete document verification, participate in choice filling and accept allotted seats. Call <a href="tel:+919899991342" style="color:#0d1b6e;font-weight:700">9899991342</a> for free step-by-step counselling guidance.</p>
@@ -266,10 +266,10 @@ include __DIR__ . '/include/components/page-hero.php';
 $faqs = [
   ['question' => 'Which is the best MBA college in IPU?', 'answer' => 'USMS (University School of Management Studies), Dwarka is the best MBA college under IP University. It is the management school run by the university itself. Its tuition is Rs 1,93,600 for 2026-27, which is higher than the affiliated colleges (Rs 1,37,500 to Rs 1,88,700 in the 2025-26 fee order). MAIT, MSI and RDIAS are the next options to compare. Call 9899991342 for personalised MBA college recommendations.'],
   ['question' => 'What is the MBA fee at USMS?', 'answer' => 'USMS MBA (Programme Code 101) tuition is Rs 1,93,600 per year per PG Brochure 2026-27 §14.1H (Total Y1 ~Rs 2,29,100 incl. university charges). Affiliated colleges charge Rs 1,37,500 to Rs 1,88,700 a year in the 2025-26 fee order (6th SFRC, 14.07.2025), plus university charges. Call 9899991342 for the exact fee breakdown.'],
-  ['question' => 'Is CAT mandatory for IPU MBA 2026?', 'answer' => 'CAT is not mandatory but is given the highest priority in IPU MBA admissions. The priority order is CAT 2025 → CMAT 2026 → IPU CET PG 2026. Students with valid scores in any of these exams can apply for IPU MBA.'],
+  ['question' => 'Is CAT mandatory for IPU MBA 2027?', 'answer' => 'CAT is not mandatory but is given the highest priority in IPU MBA admissions. In the 2026-27 cycle the order was CAT 2025 → CMAT 2026 → IPU CET PG 2026, and the 2027-28 brochure is not out yet. Students with valid scores in any of these exams can apply for IPU MBA.'],
   ['question' => 'What are placements at USMS MBA?', 'answer' => 'We could not find an official GGSIPU report with an average package for the USMS MBA, so we do not quote one. Ask the placement cell for the last batch: students registered, students placed and the median offer. A summer internship is part of the MBA.'],
   ['question' => 'Do MAIMS and JIMS offer an IPU MBA?', 'answer' => 'No. The Maharaja Agrasen group runs its IPU MBA at MAIT, not MAIMS. JIMS Rohini offers a PGDM, which is an AICTE-approved diploma with its own admission process, not an IPU MBA.'],
-  ['question' => 'What is the MBA admission process in IPU 2026?', 'answer' => 'IPU MBA admission is through centralised counselling. Steps: (1) Register online on ipu.ac.in, (2) Enter CAT/CMAT/CET scores, (3) Pay counselling fee, (4) Document verification, (5) Choice filling, (6) Seat allotment, (7) Fee payment and reporting. Call 9899991342 for step-by-step help.'],
+  ['question' => 'What is the MBA admission process in IPU 2027?', 'answer' => 'IPU MBA admission is through centralised counselling. Steps: (1) Register online on ipu.ac.in, (2) Enter CAT/CMAT/CET scores, (3) Pay counselling fee, (4) Document verification, (5) Choice filling, (6) Seat allotment, (7) Fee payment and reporting. Call 9899991342 for step-by-step help.'],
   ['question' => 'What is the CAT cutoff for USMS?', 'answer' => 'GGSIPU publishes closing ranks, not percentiles. In round 3 of 2026-27, the general category closing CAT rank at USMS for MBA was 304 for Delhi candidates and 188 for candidates from outside Delhi. MBA (Analytics) closed at 517 and MBA (Financial Analysis) at 515 for Delhi. These are places in GGSIPU\'s CAT list, not all-India CAT ranks. Past ranks do not promise a seat next year.'],
   ['question' => 'Is IPU MBA worth it compared to private colleges?', 'answer' => 'It depends on the college and your score. Tuition is Rs 1,37,500 to Rs 1,88,700 a year at affiliated colleges (2025-26 fee order) and Rs 1,93,600 at USMS (2026-27), plus university charges. Compare that two-year total with the private college you are considering, and ask both for last year\'s placement list and median offer.']
 ];
@@ -285,7 +285,7 @@ $related_pages = [
   ['title' => 'USMS Dwarka Admission Guide', 'url' => '/usms-admission.php', 'desc' => 'Admission guide for University School of Management Studies'],
   ['title' => 'IPU CET PG 2027', 'url' => '/ipu-cet-admit-card-exam-date-examination-schedule-and-admit-card.php', 'desc' => 'IPU CET PG exam dates, eligibility and syllabus'],
   ['title' => 'Top Law Colleges in IPU 2027', 'url' => '/top-law-colleges-ipu.php', 'desc' => 'Top 10 law colleges under IP University ranking'],
-  ['title' => 'Top 10 IPU Colleges Overall 2026', 'url' => '/top-ipu-colleges.php', 'desc' => 'Best IPU colleges across all programmes ranked']
+  ['title' => 'Top 10 IPU Colleges Overall 2027', 'url' => '/top-ipu-colleges.php', 'desc' => 'Best IPU colleges across all programmes ranked']
 ];
 include 'include/components/related-pages.php';
 ?>

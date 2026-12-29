@@ -168,8 +168,8 @@ include __DIR__ . '/include/components/page-hero.php';
 
   <div class="ipu-body__rest">
 <?php $cta_card = true; include 'include/components/cta-strip.php'; ?>
-<h2>How to Use Cutoff Data for 2026 Admission</h2>
-  <p>Cutoff data from 2025 serves as the best reference point for 2026 counselling strategy. Here is how to use it effectively:</p>
+<h2>How to Use Cutoff Data for 2027 Admission</h2>
+  <p>The 2025 lists on this page show how ranks move from round to round. The <a href="/ipu-btech-cutoff-analysis.php">2026 B.Tech cutoff</a> is newer, so use both to plan for 2027:</p>
   <ul>
     <li><strong>Identify your range:</strong> Check which colleges had closing ranks near your JEE Main rank. These are your realistic targets.</li>
     <li><strong>Plan choice filling:</strong> List 3–4 aspirational choices (slightly better than your rank), 3–4 realistic choices, and 2–3 safe/backup choices.</li>

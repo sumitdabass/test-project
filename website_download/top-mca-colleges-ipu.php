@@ -22,7 +22,7 @@
   "@context": "https://schema.org",
   "@type": "Article",
   "headline": "Top 10 MCA Colleges in IPU 2027 | NIMCET, Fees, Compared",
-  "description": "Ranked list of the top 10 MCA colleges under GGSIPU 2026 including USICT, VIPS, Bharati Vidyapeeth, C-DAC Noida, JIMS Rohini, Don Bosco, Tecnia, Banarsidas Chandiwala, Guru Nanak and IITM.",
+  "description": "Ranked list of the top 10 MCA colleges under GGSIPU 2027 including USICT, VIPS, Bharati Vidyapeeth, C-DAC Noida, JIMS Rohini, Don Bosco, Tecnia, Banarsidas Chandiwala, Guru Nanak and IITM.",
   "author": {"@type": "Organization", "name": "IPU Admission Guide"},
   "publisher": {"@type": "Organization", "name": "IPU Admission Guide", "url": "https://ipu.co.in"},
   "datePublished": "2026-04-07",

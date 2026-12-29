@@ -22,7 +22,7 @@
   "@context": "https://schema.org",
   "@type": "Article",
   "headline": "Top 10 BCA Colleges in IPU 2027 | Fees, Cutoff, Seats Compared",
-  "description": "Ranked list of the top 10 BCA colleges under GGSIPU 2026 including VIPS, IITM, MSI, MAIMS, GIBS, JIMS, IITM Innovation, SGTBIMIT, Trinity and Don Bosco.",
+  "description": "Ranked list of the top 10 BCA colleges under GGSIPU 2027 including VIPS, IITM, MSI, MAIMS, GIBS, JIMS, IITM Innovation, SGTBIMIT, Trinity and Don Bosco.",
   "author": {"@type": "Organization", "name": "IPU Admission Guide"},
   "publisher": {"@type": "Organization", "name": "IPU Admission Guide", "url": "https://ipu.co.in"},
   "datePublished": "2026-04-07",

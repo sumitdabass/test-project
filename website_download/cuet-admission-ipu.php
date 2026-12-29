@@ -39,7 +39,7 @@ include __DIR__ . '/include/components/page-hero.php';
 
 <!-- AI Summary (sourced from GGSIPU UG Admission Brochure 2026-27) -->
 <section id="ai-summary" style="display:none">
-<p>Guru Gobind Singh Indraprastha University (GGSIPU / IP University) accepts the Common University Entrance Test (CUET UG) as a valid admission pathway for several undergraduate programmes including B.Tech (Programme Code 131), BBA (125), B.Com Hons (146) and Integrated Law (BA-LLB / BBA-LLB, 121). Per Important Instruction #37 of the 2026-27 brochure, CUET is used to fill <strong>vacant seats</strong> after the merit list of the National Level Test (JEE Main / CLAT) or GGSIPU CET is exhausted. Per Important Instruction #21 read with Chapter 12 (Management Quota Admissions), candidates seeking admission via management quota at any IPU self-financing institution must have qualified <strong>NLT or GGSIPU CET 2026 or CUET</strong> — making CUET a recognised qualifier for the 10% management quota seats reserved at every unaided affiliated college (excluding USS, minority and government institutions). CUET registration is done at the official NTA portal. Subject papers vary by course: PCM for B.Tech; English + Business Studies/General Aptitude for BBA; English + Accountancy + General Aptitude for B.Com Hons; English + Legal Studies + General Aptitude for Law. Class 12 eligibility, fee structure and counselling process follow the standard GGSIPU rules. Free admission guidance: 9899991342.</p>
+<p>Guru Gobind Singh Indraprastha University (GGSIPU / IP University) accepts the Common University Entrance Test (CUET UG) as a valid admission pathway for several undergraduate programmes including B.Tech (Programme Code 131), BBA (125), B.Com Hons (146) and Integrated Law (BA-LLB / BBA-LLB, 121). Per Important Instruction #37 of the 2026-27 brochure, CUET is used to fill <strong>vacant seats</strong> after the merit list of the National Level Test (JEE Main / CLAT) or GGSIPU CET is exhausted. Per Important Instruction #21 read with Chapter 12 (Management Quota Admissions), candidates seeking admission via management quota at any IPU self-financing institution must have qualified <strong>NLT or GGSIPU CET or CUET</strong> — making CUET a recognised qualifier for the 10% management quota seats reserved at every unaided affiliated college (excluding USS, minority and government institutions). CUET registration is done at the official NTA portal. Subject papers vary by course: PCM for B.Tech; English + Business Studies/General Aptitude for BBA; English + Accountancy + General Aptitude for B.Com Hons; English + Legal Studies + General Aptitude for Law. Class 12 eligibility, fee structure and counselling process follow the standard GGSIPU rules. Free admission guidance: 9899991342.</p>
 </section>
 
 <h2>What is CUET-Based Admission at IPU?</h2>
@@ -103,7 +103,7 @@ This is reinforced in <em>Chapter 12, Note 2</em> of the Management Quota chapte
 <tr style="border-bottom:1px solid #e2e8f0"><td style="padding:10px 14px">B.Tech</td><td style="padding:10px 14px">131</td><td style="padding:10px 14px">JEE Main Paper-I</td><td style="padding:10px 14px"><a href="cuet-btech-admission-ipu.php"><strong>B.Tech via CUET &rarr;</strong></a></td></tr>
 <tr style="border-bottom:1px solid #e2e8f0;background:#f8faff"><td style="padding:10px 14px">BBA &amp; 5-yr BBA-MBA</td><td style="padding:10px 14px">125</td><td style="padding:10px 14px">IPU CET</td><td style="padding:10px 14px"><a href="cuet-bba-admission-ipu.php"><strong>BBA via CUET &rarr;</strong></a></td></tr>
 <tr style="border-bottom:1px solid #e2e8f0"><td style="padding:10px 14px">B.Com (Honours)</td><td style="padding:10px 14px">146</td><td style="padding:10px 14px">IPU CET</td><td style="padding:10px 14px"><a href="cuet-bcom-admission-ipu.php"><strong>B.Com via CUET &rarr;</strong></a></td></tr>
-<tr style="border-bottom:1px solid #e2e8f0;background:#f8faff"><td style="padding:10px 14px">Integrated BA-LLB / BBA-LLB</td><td style="padding:10px 14px">121</td><td style="padding:10px 14px">CLAT UG 2026</td><td style="padding:10px 14px"><a href="cuet-law-admission-ipu.php"><strong>Law via CUET &rarr;</strong></a></td></tr>
+<tr style="border-bottom:1px solid #e2e8f0;background:#f8faff"><td style="padding:10px 14px">Integrated BA-LLB / BBA-LLB</td><td style="padding:10px 14px">121</td><td style="padding:10px 14px">CLAT UG 2027</td><td style="padding:10px 14px"><a href="cuet-law-admission-ipu.php"><strong>Law via CUET &rarr;</strong></a></td></tr>
 <tr style="border-bottom:1px solid #e2e8f0"><td style="padding:10px 14px">BA(JMC) / BJMC</td><td style="padding:10px 14px">126</td><td style="padding:10px 14px">IPU CET</td><td style="padding:10px 14px"><a href="cuet-bjmc-admission-ipu.php"><strong>BJMC via CUET &rarr;</strong></a></td></tr>
 <tr style="border-bottom:1px solid #e2e8f0;background:#f8faff"><td style="padding:10px 14px">BA Economics (Hons)</td><td style="padding:10px 14px">197</td><td style="padding:10px 14px">IPU CET</td><td style="padding:10px 14px"><a href="cuet-ba-economics-admission-ipu.php"><strong>BA Economics via CUET &rarr;</strong></a></td></tr>
 <tr style="border-bottom:1px solid #e2e8f0"><td style="padding:10px 14px">BCA</td><td style="padding:10px 14px">114</td><td style="padding:10px 14px">IPU CET</td><td style="padding:10px 14px"><a href="cuet-bca-admission-ipu.php"><strong>BCA via CUET &rarr;</strong></a></td></tr>
@@ -114,7 +114,7 @@ This is reinforced in <em>Chapter 12, Note 2</em> of the Management Quota chapte
 
 <hr>
 
-<h2>All IPU Courses That Accept CUET (UG) 2026</h2>
+<h2>All IPU Courses That Accept CUET (UG) 2027</h2>
 
 <p>Per Section 1.1 ("At a Glance — Details of Programmes offered and applicable Entrance Test") of the brochure, CUET is the secondary admission pathway for the following UG programmes at IPU:</p>
 
@@ -133,11 +133,11 @@ This is reinforced in <em>Chapter 12, Note 2</em> of the Management Quota chapte
 <li>4-year BA in English (184), Economics (197), Liberal Arts (451)</li>
 </ul>
 
-<p style="font-size:13px;color:#666"><em>For B.Arch, MBBS, BDS, BAMS, BHMS, B.Sc. (Hons) Nursing — CUET is not applicable. These follow NATA / NEET UG 2026.</em></p>
+<p style="font-size:13px;color:#666"><em>For B.Arch, MBBS, BDS, BAMS, BHMS, B.Sc. (Hons) Nursing — CUET is not applicable. These follow NATA / NEET UG.</em></p>
 
 <hr>
 
-<h2>How to Register for CUET (UG) 2026</h2>
+<h2>How to Register for CUET (UG) 2027</h2>
 
 <ol>
 <li>Visit the official CUET portal at the National Testing Agency (NTA) website &mdash; <strong>cuet.nta.nic.in</strong>.</li>
@@ -145,11 +145,11 @@ This is reinforced in <em>Chapter 12, Note 2</em> of the Management Quota chapte
 <li>Fill the application form &mdash; you will choose your Section IA language paper (English etc.), Section II domain subjects (up to 6 papers based on Class 12 subjects) and Section III General Aptitude Test (optional but useful for BBA / B.Com / Law / Liberal Arts).</li>
 <li>Pick the right domain papers for your target IPU course &mdash; see the per-course guides above.</li>
 <li>Pay the application fee, upload documents, and submit. Download the confirmation page.</li>
-<li>Appear in CUET (UG) 2026 on the scheduled date. NTA declares the result on its website.</li>
+<li>Appear in CUET (UG) 2027 on the scheduled date. NTA declares the result on its website.</li>
 <li>Once GGSIPU notifies CUET-based counselling, register separately on <strong>ipu.admissions.nic.in</strong> with your CUET roll number and score.</li>
 </ol>
 
-<p style="font-size:13px;color:#666"><em>Per the brochure footnote: "The Candidates may visit the concerned official website for registration for CUET 2026." Registration for CUET is independent of GGSIPU CET 2026 &mdash; you can register for both.</em></p>
+<p style="font-size:13px;color:#666"><em>Per the brochure footnote: "The Candidates may visit the concerned official website for registration for CUET 2026." Registration for CUET is independent of GGSIPU CET &mdash; you can register for both.</em></p>
 
 <hr>
 
@@ -158,7 +158,7 @@ This is reinforced in <em>Chapter 12, Note 2</em> of the Management Quota chapte
 <ul>
 <li><strong>10% of total seats</strong> at every unaided affiliated IPU college are reserved as Management Quota seats (Section 12(1)(a) of the Delhi Professional Colleges Act, 2007).</li>
 <li>Excluded from management quota: <strong>University Schools of Studies (USS), Minority Status institutions, Government institutions, ACMS, AIE, AIMT</strong>.</li>
-<li>To apply, the candidate <strong>must</strong> have a valid CUET / NLT / IPU CET 2026 score (Important Instruction #21 + Chapter 12, Note 2).</li>
+<li>To apply, the candidate <strong>must</strong> have a valid CUET / NLT / IPU CET score (Important Instruction #21 + Chapter 12, Note 2).</li>
 <li>Each college runs its own management-quota counselling, advertised in 2 newspapers (1 Hindi + 1 English) at least 14 days before closing.</li>
 <li>Application window: minimum 18 days. Registration fee capped at <strong>Rs. 2,500</strong> by the Admission Regulatory Committee.</li>
 <li>Last date to fill management seats: <strong>9 calendar days after</strong> the last regular reporting date in the University.</li>
@@ -178,9 +178,9 @@ The honest answer: <strong>take both your primary test and CUET</strong>. Per In
 </p>
 
 <ul>
-<li><strong>B.Tech aspirants</strong>: take JEE Main 2026 (compulsory; IPU does not run its own engineering CET) and add CUET (UG) with PCM domain papers as a backup.</li>
+<li><strong>B.Tech aspirants</strong>: take JEE Main 2027 (compulsory; IPU does not run its own engineering CET) and add CUET (UG) with PCM domain papers as a backup.</li>
 <li><strong>BBA / B.Com aspirants</strong>: take IPU CET (primary) and CUET (UG) with English + Business Studies / Accountancy + General Aptitude.</li>
-<li><strong>Law aspirants</strong>: take CLAT UG 2026 (primary) and CUET (UG) with English + Legal Studies + General Aptitude.</li>
+<li><strong>Law aspirants</strong>: take CLAT UG 2027 (primary) and CUET (UG) with English + Legal Studies + General Aptitude.</li>
 </ul>
 
 <hr>
@@ -206,8 +206,8 @@ $faqs = [
   ['question' => 'Does IPU accept CUET (UG) score for admission?', 'answer' => 'Yes. Per <strong>Section 1.1 ("At a Glance")</strong> of the GGSIPU UG Admission Brochure 2026-27, CUET (marked with #) is the secondary admission pathway for B.Tech, BBA, B.Com Hons, BCA, BJMC, BMS, Integrated Law (BA-LLB / BBA-LLB), B.Pharm, BHMCT, B.Ed and most other UG programmes. Per <strong>Important Instruction #37</strong>, CUET is used to fill <em>vacant seats</em> after the National Level Test / IPU CET merit list is exhausted. CUET is not applicable for B.Arch (NATA), MBBS/BDS/BAMS/BHMS (NEET UG) and BSc Hons Nursing.'],
   ['question' => 'Can I get a management quota seat at IPU using a CUET score?', 'answer' => 'Yes. Per <strong>Important Instruction #21</strong> and <strong>Chapter 12, Note 2</strong> of the brochure, a candidate seeking admission through management quota at any IPU self-financing affiliated college must have qualified the <em>"notified National Level Test / GGSIPU CET 2026 / <strong>CUET</strong> or any other applicable entrance test"</em>. A valid CUET score therefore unlocks the 10% management seats reserved at every unaided affiliated college (MAIT, MSIT, BPIT, GTBIT, VIPS-TC, ADGITM, BVP, MAIMS, Echelon Faridabad and most others). Management quota does not apply to USS, minority-status, or government institutions.'],
   ['question' => 'Do I need to take both IPU CET and CUET (UG) for IPU admission?', 'answer' => 'You should take both whenever practical. Per Instruction #37, IPU first allots seats to NLT/CET qualifiers; CUET-only candidates are considered against the seats that remain vacant. So your best chance is to clear the primary test (JEE Main for B.Tech, CLAT for Law, IPU CET for BBA/B.Com/BCA/BJMC) <strong>and</strong> CUET as a backup. Note: a candidate already admitted via NLT/CET cannot then take a CUET seat (Instruction #37, second sentence).'],
-  ['question' => 'How do I register for CUET (UG) 2026?', 'answer' => 'CUET (UG) registration is independent of GGSIPU. Visit the official NTA CUET portal (<strong>cuet.nta.nic.in</strong>) when registration opens, create your candidate account, choose your Section IA language paper, your Section II domain subjects (PCM for B.Tech; Business Studies / Accountancy / Legal Studies / Economics etc. for non-engineering courses) and Section III General Aptitude Test if relevant, pay the fee and submit. After CUET results, register separately on <strong>ipu.admissions.nic.in</strong> for IPU CUET-based counselling.'],
-  ['question' => 'Which IPU programmes do not accept CUET?', 'answer' => 'Per the "At a Glance" table on pages 22-23 of the brochure: <strong>B.Arch (Code 100)</strong> uses only NATA; <strong>MBBS (103), BDS (104), BAMS (153), BHMS (154)</strong> use only NEET UG 2026; <strong>B.Sc. (Hons) Nursing (115)</strong> uses NEET UG + IPU CET; <strong>3-year LLB (238), Lateral Entry to B.Tech (128/129)</strong> and Lateral Entry programmes use only IPU CET; <strong>D.Pharm (190)</strong> is admitted on Class 12 merit only.'],
+  ['question' => 'How do I register for CUET (UG) 2027?', 'answer' => 'CUET (UG) registration is independent of GGSIPU. Visit the official NTA CUET portal (<strong>cuet.nta.nic.in</strong>) when registration opens, create your candidate account, choose your Section IA language paper, your Section II domain subjects (PCM for B.Tech; Business Studies / Accountancy / Legal Studies / Economics etc. for non-engineering courses) and Section III General Aptitude Test if relevant, pay the fee and submit. After CUET results, register separately on <strong>ipu.admissions.nic.in</strong> for IPU CUET-based counselling.'],
+  ['question' => 'Which IPU programmes do not accept CUET?', 'answer' => 'Per the "At a Glance" table on pages 22-23 of the brochure: <strong>B.Arch (Code 100)</strong> uses only NATA; <strong>MBBS (103), BDS (104), BAMS (153), BHMS (154)</strong> use only NEET UG; <strong>B.Sc. (Hons) Nursing (115)</strong> uses NEET UG + IPU CET; <strong>3-year LLB (238), Lateral Entry to B.Tech (128/129)</strong> and Lateral Entry programmes use only IPU CET; <strong>D.Pharm (190)</strong> is admitted on Class 12 merit only.'],
   ['question' => 'Will GGSIPU notify a separate CUET counselling schedule?', 'answer' => 'Yes. Per Section 1.2 ("Admissions Through The Merit Of CUET") of the brochure: <em>"the methodology for conduct of CUET may be as per the notification to be issued by the University in due course of time"</em>, and CUET-based admissions are <em>"carried out after exhausting of merit of respective National Level Test / Common Entrance Tests conducted by the University"</em>. Watch <strong>ipu.ac.in</strong> and <strong>ipu.admissions.nic.in</strong> after the IPU CET / JEE Main result for the CUET-counselling notification.']
 ];
 include 'include/components/faq-section.php';

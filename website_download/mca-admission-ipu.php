@@ -22,7 +22,7 @@
   "@context": "https://schema.org",
   "@type": "Article",
   "headline": "IPU MCA Admission 2027 | Programme Code 105, NIMCET, Fees, Colleges",
-  "description": "Complete guide to MCA admission at Guru Gobind Singh Indraprastha University 2026 including Programme Code 105 eligibility, NIMCET/CET entrance, top colleges and fee structure.",
+  "description": "Complete guide to MCA admission at Guru Gobind Singh Indraprastha University 2027 including Programme Code 105 eligibility, NIMCET/CET entrance, top colleges and fee structure.",
   "author": {"@type": "Organization", "name": "IPU Admission Guide"},
   "publisher": {"@type": "Organization", "name": "IPU Admission Guide", "url": "https://ipu.co.in"},
   "datePublished": "2026-04-07",
@@ -73,9 +73,9 @@ include __DIR__ . '/include/components/page-hero.php';
   <!-- AI Summary -->
   <section id="ai-summary" style="background:#f0f7ff;border-left:4px solid #1a3a9c;padding:20px 24px;border-radius:0 8px 8px 0;margin-bottom:32px">
     <p style="font-weight:700;color:#0d1b6e;margin-bottom:8px">AI Summary</p>
-    <p style="margin:0;color:#4a5568;font-size:15px">MCA admission at IPU (<strong>Programme Code 105</strong>, MCA / MCA Software Engineering) is a 2-year postgraduate course at USICT (Dwarka) and 12+ affiliated colleges. Per Chapter 2 of the GGSIPU PG Admission Brochure 2026-27 (page 33), eligibility requires either (i) BCA / B.Sc (CS) / B.Sc (IT) / B.Voc (Software Development) or equivalent OR (ii) at least 3-year Bachelor's degree with Mathematics / Business Statistics / Operation Research or equivalent at 10+2 or graduation level — minimum 50% (45% for reserved categories). Admission priority per Section 1.1: (1) NIMCET, (2) GGSIPU CET 2026, (3) CUET PG 2026. Per Chapter 14 Section 14.1(G), USICT USS tuition is <strong>Rs. 1,45,200 per annum</strong> (Total Year 1: Rs. 1,80,700). Affiliated colleges follow the 6th SFRC notification dated 14.07.2025. Note: A separate Rs. 1,30,000 C-DAC fee structure applies only to MCA at C-DAC Greater Noida (Ch 14 page 161), not to USICT or other affiliated colleges. Call 9899991342.</p>
+    <p style="margin:0;color:#4a5568;font-size:15px">MCA admission at IPU (<strong>Programme Code 105</strong>, MCA / MCA Software Engineering) is a 2-year postgraduate course at USICT (Dwarka) and 12+ affiliated colleges. Per Chapter 2 of the GGSIPU PG Admission Brochure 2026-27 (page 33), eligibility requires either (i) BCA / B.Sc (CS) / B.Sc (IT) / B.Voc (Software Development) or equivalent OR (ii) at least 3-year Bachelor's degree with Mathematics / Business Statistics / Operation Research or equivalent at 10+2 or graduation level — minimum 50% (45% for reserved categories). Admission priority per Section 1.1: (1) NIMCET, (2) GGSIPU CET, (3) CUET PG. Per Chapter 14 Section 14.1(G), USICT USS tuition is <strong>Rs. 1,45,200 per annum</strong> (Total Year 1: Rs. 1,80,700). Affiliated colleges follow the 6th SFRC notification dated 14.07.2025. Note: A separate Rs. 1,30,000 C-DAC fee structure applies only to MCA at C-DAC Greater Noida (Ch 14 page 161), not to USICT or other affiliated colleges. Call 9899991342.</p>
   </section>
-  <h2>MCA Admission IPU 2026 &ndash; Programme Code 105 Complete Guide</h2>
+  <h2>MCA Admission IPU 2027 &ndash; Programme Code 105 Complete Guide</h2>
 
   <p>The Master of Computer Applications (MCA) at Guru Gobind Singh Indraprastha University (GGSIPU) is one of the most sought-after postgraduate IT programmes in Delhi NCR. Offered under <strong>Programme Code 105</strong>, this 2-year course prepares graduates for careers in software development, data engineering, cloud, cybersecurity and IT consulting. MCA at IPU is delivered both at the flagship University School of Information &amp; Communication Technology (USICT) and at 12+ affiliated colleges spread across Delhi NCR.</p>
 
@@ -108,14 +108,14 @@ include __DIR__ . '/include/components/page-hero.php';
     <li>Equivalence (where required) is determined by a committee constituted by the Dean, USICT.</li>
   </ul>
 
-  <h2>Entrance Tests for MCA Admission IPU 2026 (per PG Brochure Section 1.1)</h2>
+  <h2>Entrance Tests for MCA Admission IPU 2027 (per PG Brochure Section 1.1)</h2>
 
-  <p>Per Section 1.1 of the GGSIPU PG Admission Brochure 2026-27, MCA / MCA(SE) (Programme Code 105) admission follows a 3-tier merit list:</p>
+  <p>Per Section 1.1 of the GGSIPU PG Admission Brochure 2026-27, MCA / MCA(SE) (Programme Code 105) admission follows a 3-tier merit list. The exam years below are for 2027:</p>
 
   <ol>
-    <li><strong>NIMCET 2026</strong> &mdash; National Level Test (NIT MCA Common Entrance Test). <em>Highest priority.</em></li>
-    <li><strong>GGSIPU CET 2026</strong> &mdash; the University's own Common Entrance Test. Used to fill seats remaining vacant after NIMCET counselling. CET subjects: Mathematics (25%), English Language &amp; Comprehension (25%), Computer Awareness (25%), Logical &amp; Analytical Ability (25%).</li>
-    <li><strong>CUET PG 2026 #</strong> &mdash; CUET PG paper SCQP09 fills any seats still vacant after CET counselling.</li>
+    <li><strong>NIMCET 2027</strong> &mdash; National Level Test (NIT MCA Common Entrance Test). <em>Highest priority.</em></li>
+    <li><strong>GGSIPU CET 2027</strong> &mdash; the University's own Common Entrance Test. Used to fill seats remaining vacant after NIMCET counselling. CET subjects: Mathematics (25%), English Language &amp; Comprehension (25%), Computer Awareness (25%), Logical &amp; Analytical Ability (25%).</li>
+    <li><strong>CUET PG 2027 #</strong> &mdash; CUET PG paper SCQP09 fills any seats still vacant after CET counselling.</li>
   </ol>
 
   <p style="font-size:13px;color:#666"><em>Bridge courses: per Chapter 2 note, MCA/MCA(SE) admits may be required to study additional bridge courses as per University norms.</em></p>
@@ -127,7 +127,7 @@ include __DIR__ . '/include/components/page-hero.php';
     <li><strong>MCA (Lateral Entry / 2nd Shift):</strong> Available at multiple affiliated institutes for working/eligible candidates.</li>
   </ul>
 
-  <h2>Top MCA Colleges Under IPU 2026</h2>
+  <h2>Top MCA Colleges Under IPU 2027</h2>
   <div style="overflow-x:auto">
   <table style="width:100%;border-collapse:collapse;margin:16px 0;min-width:560px">
     <thead>
@@ -186,9 +186,9 @@ include __DIR__ . '/include/components/page-hero.php';
 
   <p style="font-size:13px;background:#fff8e6;padding:12px 16px;border-left:4px solid #f59e0b;border-radius:4px;color:#7c5410"><strong>Affiliated Colleges in Delhi</strong> (VIPS, Bharati Vidyapeeth ICAM, JIMS Rohini, IITM Janakpuri, Tecnia, Banarsidas Chandiwala, HMR etc.): tuition fee per <strong>F.No. DHE.18(1)/6th SFRC/2023/3205-15 dated 14th July 2025</strong> (6th SFRC notification, Appendix 13(i) of the brochure). Plus University Charges Rs. 20,000/year, Security Deposit Rs. 10,000 (one-time refundable), Alumni Fund Rs. 2,000, Examination Fee Rs. 3,000/year, Innovation &amp; Incubation Fee Rs. 500/year, Student Welfare Activity Fee Rs. 1,000/year. Capitation fee in any form is illegal under the Delhi Professional Colleges Act, 2007 (Section 6).</p>
 
-  <h2>Admission Process 2026 &ndash; Step by Step</h2>
+  <h2>Admission Process 2027 &ndash; Step by Step</h2>
   <ol>
-    <li>Appear in <strong>NIMCET 2026</strong> or <strong>IPU CET PG 2026</strong>.</li>
+    <li>Appear in <strong>NIMCET 2027</strong> or <strong>IPU CET PG 2027</strong>.</li>
     <li>Register on the official IPU portal (<a href="https://www.ipu.ac.in" target="_blank" rel="noopener">ipu.ac.in</a>).</li>
     <li>Counselling registration in July 2026.</li>
     <li>Choice filling &mdash; preference order of colleges.</li>
@@ -211,7 +211,7 @@ include __DIR__ . '/include/components/page-hero.php';
   <h2>Refund Policy</h2>
 <?php $refund_brochure = 'pg'; include __DIR__ . '/include/components/refund-rules.php'; ?>
 
-  <p>For end-to-end guidance on MCA admission IPU 2026 &mdash; from NIMCET strategy to final seat allotment &mdash; call <a href="tel:+919899991342"><strong>9899991342</strong></a>.</p>
+  <p>For end-to-end guidance on MCA admission IPU 2027 &mdash; from NIMCET strategy to final seat allotment &mdash; call <a href="tel:+919899991342"><strong>9899991342</strong></a>.</p>
 
   <p style="font-size:13px;color:#64748b;margin-top:32px;font-style:italic">Source: Official GGSIPU PG Admission Brochure 2026-27.</p>
   </div>
@@ -219,16 +219,16 @@ include __DIR__ . '/include/components/page-hero.php';
 </div>
 
 <!-- CTA Strip -->
-<?php $cta_heading = "Need Help With MCA Admission at IPU?"; $cta_subtext = "Get free expert counselling on NIMCET, IPU CET PG and college selection for MCA 2026"; include 'include/components/cta-strip.php'; ?>
+<?php $cta_heading = "Need Help With MCA Admission at IPU?"; $cta_subtext = "Get free expert counselling on NIMCET, IPU CET PG and college selection for MCA 2027"; include 'include/components/cta-strip.php'; ?>
 
 <!-- FAQ Section -->
 <?php
 $faqs = [
   ['question' => 'What is the eligibility for MCA at IPU?', 'answer' => 'Per Chapter 2 of the PG Brochure 2026-27 (page 33) for Programme Code 105: Path A — BCA / B.Sc (Computer Science) / B.Sc (Information Technology) / B.Voc (Software Development) or equivalent. OR Path B — at least 3-year Bachelor\'s degree with Mathematics / Business Statistics / Operation Research or equivalent at 10+2 or graduation level. Minimum 50% (45% for reserved categories). For free eligibility assessment call 9899991342.'],
-  ['question' => 'Which entrance exam is required for MCA admission at IPU 2026?', 'answer' => 'Per Section 1.1 of the PG Brochure 2026-27, MCA / MCA(SE) admission priority is: (1) NIMCET 2026, (2) GGSIPU CET 2026 (used after NIMCET counselling), (3) CUET PG 2026 (paper SCQP09, used to fill seats vacant after CET). The IPU CET pattern: Mathematics 25% + English Language & Comprehension 25% + Computer Awareness 25% + Logical & Analytical Ability 25%. Call 9899991342 for entrance preparation guidance.'],
+  ['question' => 'Which entrance exam is required for MCA admission at IPU 2027?', 'answer' => 'Per Section 1.1 of the PG Brochure 2026-27, MCA / MCA(SE) admission priority is: (1) NIMCET 2026, (2) GGSIPU CET 2026 (used after NIMCET counselling), (3) CUET PG 2026 (paper SCQP09, used to fill seats vacant after CET). The IPU CET pattern: Mathematics 25% + English Language & Comprehension 25% + Computer Awareness 25% + Logical & Analytical Ability 25%. Call 9899991342 for entrance preparation guidance.'],
   ['question' => 'Which colleges offer MCA under IPU?', 'answer' => 'USICT (Dwarka, MCA SE 120 seats), VIPS Pitampura, Bharati Vidyapeeth ICAM, C-DAC Greater Noida (separate fee structure), JIMS Rohini, Don Bosco Okhla, Echelon Faridabad, IITM Janakpuri, Tecnia, Banarsidas Chandiwala, HMR and others offer MCA under GGSIPU. Final 2026-27 intake per college appears in Chapter 13 of the brochure. Call 9899991342 for college recommendations.'],
   ['question' => 'What is the MCA fee at IPU?', 'answer' => 'Per Chapter 14 Section 14.1(G) of the PG Brochure 2026-27, USICT USS MCA tuition is <strong>Rs. 1,45,200 per annum</strong> for A.Y. 2026-27 (Total Year 1: Rs. 1,80,700 incl. university charges Rs. 20,000, exam fee Rs. 3,000, innovation fee Rs. 500, development charges Rs. 10,000, plus one-time alumni Rs. 2,000). C-DAC Greater Noida has a separate Rs. 1,30,000/yr fee structure (CDAC Fee + University Share + other Charges per Ch 14 page 161) — distinct from USICT. Affiliated colleges follow the 6th SFRC notification dated 14.07.2025. Call 9899991342 for the latest fee details.'],
-  ['question' => 'Can I get MCA admission without NIMCET?', 'answer' => 'Yes. If NIMCET seats are exhausted, IPU fills remaining MCA seats through GGSIPU CET 2026 (priority 2) and then CUET PG 2026 (priority 3) per Section 1.1 of the brochure. Call 9899991342 to plan an alternate entrance strategy.']
+  ['question' => 'Can I get MCA admission without NIMCET?', 'answer' => 'Yes. If NIMCET seats are exhausted, IPU fills remaining MCA seats through GGSIPU CET (priority 2) and then CUET PG (priority 3) per Section 1.1 of the brochure. Call 9899991342 to plan an alternate entrance strategy.']
 ];
 include 'include/components/faq-section.php';
 ?>
@@ -240,7 +240,7 @@ $related_pages = [
   ['title' => 'MBA Admission IPU (Code 101)', 'url' => '/mba-admission-ip-university.php', 'desc' => 'MBA admission via CAT/CMAT/CET — companion 2-year PG path'],
   ['title' => 'LL.M. Admission (Code 112)', 'url' => '/llm-admission-ipu.php', 'desc' => '1-year master of law via CLAT-PG at USLLS Dwarka'],
   ['title' => 'M.Tech Admission IPU 2027', 'url' => '/mtech-admission-ipu.php', 'desc' => 'M.Tech specialisations, GATE eligibility and fee structure at GGSIPU'],
-  ['title' => 'IPU Admission Guide 2027', 'url' => '/ipu-admission-guide.php', 'desc' => 'Master guide for all IPU UG and PG courses 2026']
+  ['title' => 'IPU Admission Guide 2027', 'url' => '/ipu-admission-guide.php', 'desc' => 'Master guide for all IPU UG and PG courses 2027']
 ];
 include 'include/components/related-pages.php';
 ?>

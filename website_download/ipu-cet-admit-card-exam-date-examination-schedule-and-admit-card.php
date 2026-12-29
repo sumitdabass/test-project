@@ -10,7 +10,7 @@ include_once("include/form-handler.php");
 
 <meta name="description" content="IPU CET 2027: exam dates are not out yet. See the 2026 schedule, admit card steps, syllabus, exam pattern and CET-based courses. Call 9899991342.">
 
-<meta name="keywords" content="IPU CET 2026, IPU CET Courses, BBA CET IPU, BCA CET IPU, BJMC CET IPU, IPU CET Admit Card">
+<meta name="keywords" content="IPU CET 2027, IPU CET Courses, BBA CET IPU, BCA CET IPU, BJMC CET IPU, IPU CET Admit Card">
 
 <meta name="robots" content="index, follow">
 
@@ -117,7 +117,7 @@ Complete IP University Admission Guide
 <h2>Complete List of IPU Programmes with CET Codes 2026-27</h2>
 
 <p>
-The table below lists all UG and PG programmes at GGSIPU along with their official Programme Codes and the relevant entrance test for 2026-27 admission.
+The table below lists all UG and PG programmes at GGSIPU along with their official Programme Codes and the relevant entrance test in the 2026-27 brochure. The 2027-28 brochure is not out yet.
 </p>
 
 <div style="overflow-x:auto">

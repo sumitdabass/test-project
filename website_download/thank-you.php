@@ -25,8 +25,8 @@ $ty_user_data = $ty_real_lead ? ipu_enhanced_user_data((string)$email, (string)$
 $ty_user_data_json = $ty_user_data ? json_encode($ty_user_data, JSON_HEX_TAG | JSON_HEX_APOS | JSON_HEX_QUOT | JSON_HEX_AMP) : '';
 ?>
 
-<title>Thank You – Enquiry Received | IPU Admission 2026 Helpline</title>
-<meta name="description" content="Your IPU admission enquiry has been received. Call 9899991342 now for instant guidance on B.Tech, MBA, Law, BBA & more under IP University 2026.">
+<title>Thank You – Enquiry Received | IPU Admission 2027 Helpline</title>
+<meta name="description" content="Your IPU admission enquiry has been received. Call 9899991342 now for instant guidance on B.Tech, MBA, Law, BBA & more under IP University 2027.">
 <meta name="robots" content="noindex, follow">
 <link rel="canonical" href="https://ipu.co.in/thank-you.php">
 
@@ -358,7 +358,7 @@ $ty_user_data_json = $ty_user_data ? json_encode($ty_user_data, JSON_HEX_TAG | J
       <svg width="1em" height="1em" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true" style="vertical-align:-0.125em"><path d="M6.62 10.79a15.05 15.05 0 006.59 6.59l2.2-2.2a1 1 0 011.01-.24 11.36 11.36 0 003.58.57 1 1 0 011 1V20a1 1 0 01-1 1A17 17 0 013 4a1 1 0 011-1h3.5a1 1 0 011 1 11.36 11.36 0 00.57 3.58 1 1 0 01-.25 1.01l-2.2 2.2z"/></svg> 9899991342 — Call Free
     </a>
     <br>
-    <a href="https://wa.me/919899991342?text=Hi%2C+I+just+submitted+an+enquiry+for+IPU+Admission+2026.+Please+guide+me." class="ty-whatsapp-btn" target="_blank" rel="noopener">
+    <a href="https://wa.me/919899991342?text=Hi%2C+I+just+submitted+an+enquiry+for+IPU+Admission+2027.+Please+guide+me." class="ty-whatsapp-btn" target="_blank" rel="noopener">
       <svg width="1em" height="1em" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true" style="vertical-align:-0.125em"><path d="M12 2a10 10 0 00-8.6 15l-1.4 5 5.1-1.3A10 10 0 1012 2zm5.8 14.2c-.2.7-1.4 1.3-2 1.4-.5.1-1.2.1-1.9-.1-.4-.1-1-.3-1.7-.6-3-1.3-4.9-4.3-5-4.5-.2-.2-1.2-1.6-1.2-3s.7-2.1 1-2.4c.2-.3.5-.3.7-.3h.5c.2 0 .4 0 .6.5l.8 1.9c.1.2.1.4 0 .6l-.4.5-.3.3c-.2.2-.3.4-.1.7.2.3.9 1.5 2 2.4 1.4 1.2 2.5 1.6 2.8 1.7.3.1.5.1.7-.1l1-1.2c.2-.3.4-.2.7-.1l1.9.9c.3.1.5.2.5.4.1.2.1.7-.1 1.3z"/></svg> WhatsApp Us Instead
     </a>
     <p class="ty-timing"><svg width="1em" height="1em" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true" style="vertical-align:-0.125em"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg> Mon–Sat &nbsp;9:00 AM – 7:00 PM &nbsp;|&nbsp; 100% Free Guidance</p>

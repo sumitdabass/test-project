@@ -72,9 +72,9 @@ include __DIR__ . '/include/components/page-hero.php';
   <!-- AI Summary -->
   <section id="ai-summary" style="background:#f0f7ff;border-left:4px solid #1a3a9c;padding:20px 24px;border-radius:0 8px 8px 0;margin-bottom:32px">
     <p style="font-weight:700;color:#0d1b6e;margin-bottom:8px">AI Summary</p>
-    <p style="margin:0;color:#4a5568;font-size:15px">LLM (Master of Laws) at IPU is a 1-year postgraduate law programme (Programme Code 112) offered by USLLS (University School of Law &amp; Legal Studies) on the Dwarka campus. Per Chapter 2 of the PG Brochure 2026-27 (page 36), admission requires an LL.B Degree as required by the BCI for advocate enrolment with not less than 55% marks. GGSIPU does not conduct its own CET for LL.M. — admission is through CLAT-PG 2026 merit (CUET PG fills vacant seats only). Four specialisations: Corporate Law, Intellectual Property Right, Criminal Justice System, Alternate Dispute Resolution.</p>
+    <p style="margin:0;color:#4a5568;font-size:15px">LLM (Master of Laws) at IPU is a 1-year postgraduate law programme (Programme Code 112) offered by USLLS (University School of Law &amp; Legal Studies) on the Dwarka campus. Per Chapter 2 of the PG Brochure 2026-27 (page 36), admission requires an LL.B Degree as required by the BCI for advocate enrolment with not less than 55% marks. GGSIPU does not conduct its own CET for LL.M. — admission is through CLAT-PG merit (CUET PG fills vacant seats only). Four specialisations: Corporate Law, Intellectual Property Right, Criminal Justice System, Alternate Dispute Resolution.</p>
   </section>
-  <h2>LLM Admission in IP University 2026 &ndash; Complete Guide</h2>
+  <h2>LLM Admission in IP University 2027 &ndash; Complete Guide</h2>
 
   <p>The Master of Laws (LLM) at Guru Gobind Singh Indraprastha University (GGSIPU) is a prestigious 1-year postgraduate programme designed for law graduates who want to specialise in a specific area of law. Offered primarily by <strong>USLLS (University School of Law &amp; Legal Studies)</strong> on the IPU Dwarka campus, the LLM programme combines advanced legal theory with practical application, preparing graduates for careers in legal practice, academia, judiciary, and corporate law.</p>
 
@@ -99,13 +99,13 @@ include __DIR__ . '/include/components/page-hero.php';
     <li><strong>Research opportunities:</strong> The programme emphasises legal research and dissertation work, valuable for those pursuing academic or judicial careers.</li>
   </ul>
 
-  <h2>LLM Eligibility Criteria at IPU 2026 (Programme Code 112)</h2>
+  <h2>LLM Eligibility Criteria at IPU 2027 (Programme Code 112)</h2>
   <p>Per <strong>Chapter 2 of the GGSIPU PG Admission Brochure 2026-27 (page 36)</strong>:</p>
   <blockquote style="border-left:4px solid #1a3a9c;padding:8px 16px;margin:16px 0;background:#f0f7ff;color:#0d1b6e;font-style:italic">"LL.B Degree as required by the Bar Council of India for Enrollment as an Advocate or an equivalent Law Degree from a Foreign University, with not less than 55% marks."</blockquote>
   <ul>
     <li><strong>Educational qualification:</strong> LL.B degree (3-year or 5-year Integrated BA-LLB / BBA-LLB) from a recognised university, BCI-recognised for advocate enrolment.</li>
     <li><strong>Minimum marks:</strong> Not less than <strong>55% in LL.B</strong> (the brochure does not specify a separate reserved-category relaxation for Code 112; refer brochure Chapter 6 for category-wise relaxation rules).</li>
-    <li><strong>Entrance exam:</strong> <strong>CLAT-PG 2026</strong> is the main route. Seats left vacant after CLAT-PG are filled on CUET PG scores. GGSIPU does not conduct its own CET for LL.M. admission.</li>
+    <li><strong>Entrance exam:</strong> <strong>CLAT-PG 2027</strong> is the main route. Seats left vacant after CLAT-PG are filled on CUET PG scores. GGSIPU does not conduct its own CET for LL.M. admission.</li>
     <li><strong>Foreign Law Degree:</strong> An equivalent Law Degree from a Foreign University is also accepted, subject to the same 55% threshold.</li>
   </ul>
 
@@ -119,8 +119,8 @@ include __DIR__ . '/include/components/page-hero.php';
       </tr>
     </thead>
     <tbody>
-      <tr style="border-bottom:1px solid #e2e8f0"><td style="padding:10px 14px"><strong>1</strong></td><td style="padding:10px 14px">CLAT-PG 2026 (main route; conducted by Consortium of National Law Universities)</td></tr>
-      <tr style="border-bottom:1px solid #e2e8f0;background:#f8faff"><td style="padding:10px 14px"><strong>2</strong></td><td style="padding:10px 14px">CUET PG 2026 # (vacant-seat round only, after CLAT-PG counselling)</td></tr>
+      <tr style="border-bottom:1px solid #e2e8f0"><td style="padding:10px 14px"><strong>1</strong></td><td style="padding:10px 14px">CLAT-PG 2027 (main route; conducted by Consortium of National Law Universities)</td></tr>
+      <tr style="border-bottom:1px solid #e2e8f0;background:#f8faff"><td style="padding:10px 14px"><strong>2</strong></td><td style="padding:10px 14px">CUET PG 2027 # (vacant-seat round only, after CLAT-PG counselling)</td></tr>
     </tbody>
   </table>
   </div>
@@ -162,10 +162,10 @@ include __DIR__ . '/include/components/page-hero.php';
 
   <p style="font-size:13px;color:#666;margin-top:8px"><em>Source: Official GGSIPU PG Admission Brochure 2026-27 Chapters 2 &amp; 14. Call <a href="tel:+919899991342"><strong>9899991342</strong></a> for free LLM admission guidance.</em></p>
 
-  <h2>LLM Admission Process at IPU 2026</h2>
+  <h2>LLM Admission Process at IPU 2027</h2>
   <p>The LLM admission process at IPU involves these steps:</p>
   <ol>
-    <li><strong>Appear for the entrance exam:</strong> Take CLAT-PG 2026 — the first-priority entrance per PG Brochure 2026-27 Table 1.1. CUET PG is the second-priority pathway for vacant seats only per Important Instruction #37. GGSIPU does NOT conduct its own CET for LL.M. The exam tests legal aptitude, constitutional law, jurisprudence, and other core law subjects.</li>
+    <li><strong>Appear for the entrance exam:</strong> Take CLAT-PG 2027 — the first-priority entrance per PG Brochure 2026-27 Table 1.1. CUET PG is the second-priority pathway for vacant seats only per Important Instruction #37. GGSIPU does NOT conduct its own CET for LL.M. The exam tests legal aptitude, constitutional law, jurisprudence, and other core law subjects.</li>
     <li><strong>Register on IPU portal:</strong> After results are declared, register on the official IPU website (ipu.ac.in) for centralised counselling.</li>
     <li><strong>Document verification:</strong> Upload your LLB marksheet, degree certificate, and other required documents during the online verification process.</li>
     <li><strong>Choice filling:</strong> Select your preferred LLM specialisation and college (USLS is the primary option for LLM at IPU).</li>
@@ -234,11 +234,11 @@ include __DIR__ . '/include/components/page-hero.php';
 <!-- FAQ Section -->
 <?php
 $faqs = [
-  ['question' => 'What is the eligibility for LLM admission at IPU?', 'answer' => 'Per Chapter 2 of the PG Brochure 2026-27 (page 36): "LL.B Degree as required by the Bar Council of India for Enrollment as an Advocate or an equivalent Law Degree from a Foreign University, with not less than <strong>55% marks</strong>." Both 3-year LLB and 5-year Integrated BA-LLB / BBA-LLB are accepted. CLAT-PG 2026 candidates get seats first, and CUET PG fills any seats left vacant. GGSIPU does NOT conduct its own CET for LL.M.'],
+  ['question' => 'What is the eligibility for LLM admission at IPU?', 'answer' => 'Per Chapter 2 of the PG Brochure 2026-27 (page 36): "LL.B Degree as required by the Bar Council of India for Enrollment as an Advocate or an equivalent Law Degree from a Foreign University, with not less than <strong>55% marks</strong>." Both 3-year LLB and 5-year Integrated BA-LLB / BBA-LLB are accepted. CLAT-PG candidates get seats first, and CUET PG fills any seats left vacant. GGSIPU does NOT conduct its own CET for LL.M.'],
   ['question' => 'Which college offers LLM at IPU?', 'answer' => 'USLLS (University School of Law & Legal Studies) on the IPU Dwarka campus is the primary institution offering LL.M. at GGSIPU. Per Chapter 13 page 159 of the PG Brochure 2026-27, USLLS LL.M. intake is 30 seats per Corporate Law specialisation + 30 seats per IPR specialisation. Refer Chapter 13 for the final 2026-27 intake of the Criminal Justice and ADR specialisations.'],
   ['question' => 'What specialisations are available in LLM at IPU?', 'answer' => 'Per Chapter 2 (page 36-37) of the PG Brochure 2026-27, four LL.M. specialisations are offered under Programme Code 112: <strong>(1) Corporate Law, (2) Intellectual Property Right, (3) Criminal Justice System, (4) Alternate Dispute Resolution</strong>. The choice of specialisation is made during centralised online counselling preference-locking.'],
   ['question' => 'What is the duration and fee of LLM at IPU?', 'answer' => 'LL.M. at IPU is a 1-year programme (2 semesters). Per Chapter 14 of the PG Brochure 2026-27, USLLS USS fee includes tuition + university charges Rs. 20,000/year + examination fee Rs. 3,000/year + innovation & incubation fee Rs. 500/year + development charges Rs. 10,000/year + one-time alumni Rs. 2,000. Affiliated colleges follow the 6th SFRC notification dated 14.07.2025. Call 9899991342 for the latest LL.M. tuition figure.'],
-  ['question' => 'How is the LLM (Code 112) different from the 3-year LLB (Code 238)?', 'answer' => 'Code 112 (LL.M.) is a 1-year postgraduate Master of Law degree, requires LL.B + 55%, admission via CLAT-PG 2026, then CUET PG for vacant seats (no IPU CET). <a href="/law-3-year-admission-ipu.php">Code 238 (LLB 3-Year)</a> is a 3-year graduate-entry Bachelor of Laws degree, requires graduation in any discipline + 50%, admission only via GGSIPU CET 2026 (no CUET, no CLAT). They are entirely different programmes — Code 238 is the LLB itself, Code 112 is the master degree built on top of LLB.']
+  ['question' => 'How is the LLM (Code 112) different from the 3-year LLB (Code 238)?', 'answer' => 'Code 112 (LL.M.) is a 1-year postgraduate Master of Law degree, requires LL.B + 55%, admission via CLAT-PG, then CUET PG for vacant seats (no IPU CET). <a href="/law-3-year-admission-ipu.php">Code 238 (LLB 3-Year)</a> is a 3-year graduate-entry Bachelor of Laws degree, requires graduation in any discipline + 50%, admission only via GGSIPU CET (no CUET, no CLAT). They are entirely different programmes — Code 238 is the LLB itself, Code 112 is the master degree built on top of LLB.']
 ];
 $faqs = array_merge($faqs ?? [], [
   ['question' => 'What are IPU LLM fees?', 'answer' => 'At USLLS (the university school), the 1-year LLM fee is tuition plus university charges (Rs. 20,000), exam fee (Rs. 3,000), innovation fee (Rs. 500) and development charges (Rs. 10,000) per year, plus a one-time alumni contribution of Rs. 2,000 (PG Brochure 2026-27, Section 14.1). Confirm the current tuition with USLLS. Affiliated colleges have their own SFRC-regulated fees. See the <a href="/ipu-fees-structure.php#llm-fees">IPU fee structure</a>.']

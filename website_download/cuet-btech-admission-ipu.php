@@ -35,19 +35,19 @@ include __DIR__ . '/include/components/page-hero.php';
 
 <!-- AI Summary -->
 <section id="ai-summary" style="display:none">
-<p>B.Tech admission at GGSIPU (Programme Code 131) is granted on the merit of <strong>JEE Main Paper-I</strong> (the University does not conduct its own engineering CET). Per Important Instruction #37 of the 2026-27 brochure, vacant B.Tech seats remaining after JEE Main counselling are then filled on the merit of <strong>CUET (UG) 2026</strong>. CUET-qualified candidates also become eligible for the 10% management quota seats reserved at every unaided affiliated IPU engineering college (Important Instruction #21 + Chapter 12). Eligibility: Class 12 with PCM, minimum 55% aggregate (50% for SC/ST/defence/PwD), pass in each subject including English. CUET subject papers required: Physics (322), Mathematics/Applied Mathematics (319), and either Chemistry (306) or Computer Science/Informatics Practices (308). USS tuition Rs. 1,69,400 per annum 2026-27; affiliated colleges Rs. 1,23,600 to Rs. 1,53,500 per annum in the 2025-26 fee order. Top colleges accepting B.Tech via CUET include MAIT, MSIT, BPIT, GTBIT, BVP, ADGITM and Echelon Faridabad. Free admission counselling: 9899991342.</p>
+<p>B.Tech admission at GGSIPU (Programme Code 131) is granted on the merit of <strong>JEE Main Paper-I</strong> (the University does not conduct its own engineering CET). Per Important Instruction #37 of the 2026-27 brochure, vacant B.Tech seats remaining after JEE Main counselling are then filled on the merit of <strong>CUET (UG)</strong>. CUET-qualified candidates also become eligible for the 10% management quota seats reserved at every unaided affiliated IPU engineering college (Important Instruction #21 + Chapter 12). Eligibility: Class 12 with PCM, minimum 55% aggregate (50% for SC/ST/defence/PwD), pass in each subject including English. CUET subject papers required: Physics (322), Mathematics/Applied Mathematics (319), and either Chemistry (306) or Computer Science/Informatics Practices (308). USS tuition Rs. 1,69,400 per annum 2026-27; affiliated colleges Rs. 1,23,600 to Rs. 1,53,500 per annum in the 2025-26 fee order. Top colleges accepting B.Tech via CUET include MAIT, MSIT, BPIT, GTBIT, BVP, ADGITM and Echelon Faridabad. Free admission counselling: 9899991342.</p>
 </section>
 
-<h2>How CUET Works for IPU B.Tech 2026-27</h2>
+<h2>How CUET Works for IPU B.Tech: 2027 Admission</h2>
 
 <p>
 Per the GGSIPU UG Admission Brochure 2026-27 (Section 1.1, "At a Glance"), B.Tech admission at IP University is structured as a <strong>two-tier merit list</strong>:
 </p>
 
 <ol>
-<li><strong>First preference:</strong> National Level Test &mdash; <strong>JEE Main Paper-I</strong>. The University does not conduct a separate engineering CET; it directly uses JEE Main 2026 NTA merit.</li>
-<li><strong>Second pathway:</strong> <strong>CUET (UG) 2026 #</strong> &mdash; used to fill vacant seats remaining after JEE Main counselling rounds (Important Instruction #37).</li>
-</ol>
+<li><strong>First preference:</strong> National Level Test &mdash; <strong>JEE Main Paper-I</strong>. The University does not conduct a separate engineering CET; it directly uses JEE Main NTA merit.</li>
+<li><strong>Second pathway:</strong> <strong>CUET (UG) #</strong> &mdash; used to fill vacant seats remaining after JEE Main counselling rounds (Important Instruction #37).</li>
+</ol><p>This order is from the 2026-27 brochure. The 2027-28 brochure is not out yet.</p>
 
 <p>
 This means a B.Tech aspirant who only has a CUET score (and not JEE Main) is still eligible for IPU admission &mdash; through the CUET vacant-seat round and through the management quota route at affiliated colleges.
@@ -147,7 +147,7 @@ Per Chapter 12 (Management Quota Admissions) of the brochure, every unaided affi
 </p>
 
 <ul>
-<li><strong>Eligibility (Important Instruction #21 + Chapter 12 Note 2):</strong> The candidate must have qualified <em>JEE Main / GGSIPU CET 2026 / <strong>CUET</strong></em>, plus meet the Class 12 PCM 55% rule.</li>
+<li><strong>Eligibility (Important Instruction #21 + Chapter 12 Note 2):</strong> The candidate must have qualified <em>JEE Main / GGSIPU CET / <strong>CUET</strong></em>, plus meet the Class 12 PCM 55% rule.</li>
 <li><strong>Application:</strong> Each college runs its own management-quota counselling. Apply directly to the college during the 18-day window advertised in 2 newspapers (1 Hindi + 1 English).</li>
 <li><strong>Registration fee cap:</strong> Rs. 2,500 (Admission Regulatory Committee).</li>
 <li><strong>Timing:</strong> Last date is 9 calendar days after the regular reporting date of the last GGSIPU online round.</li>
@@ -175,8 +175,8 @@ Per Chapter 12 (Management Quota Admissions) of the brochure, every unaided affi
 <h2>Step-by-Step: Get B.Tech Admission via CUET</h2>
 
 <ol>
-<li><strong>Register for CUET (UG) 2026</strong> at cuet.nta.nic.in. Choose Section II Physics (322), Mathematics (319) and Chemistry (306) or Computer Science (308). Add Section IA English (101).</li>
-<li>Appear in CUET (UG) 2026 on the scheduled date. NTA declares the result on its website.</li>
+<li><strong>Register for CUET (UG) 2027</strong> at cuet.nta.nic.in. Choose Section II Physics (322), Mathematics (319) and Chemistry (306) or Computer Science (308). Add Section IA English (101).</li>
+<li>Appear in CUET (UG) 2027 on the scheduled date. NTA declares the result on its website.</li>
 <li><strong>Wait for GGSIPU notification</strong> on ipu.ac.in announcing the CUET-based counselling round. This typically opens after JEE Main vacancies are reported.</li>
 <li><strong>Register on ipu.admissions.nic.in</strong> using your CUET roll number, fill choices and lock preferences.</li>
 <li>If allotted, pay the Part Academic Fee, complete online document verification, and report to the allotted college.</li>
@@ -205,8 +205,8 @@ We help you check your eligibility, compare the B.Tech colleges and branches und
 $faqs = [
   ['question' => 'Can I get B.Tech admission at IPU only with a CUET score (without JEE Main)?', 'answer' => 'Yes, through two routes. <strong>(1) Vacant-seat round</strong>: per Important Instruction #37, GGSIPU runs JEE Main counselling first; whatever B.Tech seats remain unfilled are then offered on CUET merit through additional rounds. <strong>(2) Management Quota</strong>: per Important Instruction #21 + Chapter 12, every unaided affiliated B.Tech college (MAIT/MSIT/BPIT/GTBIT/BVP/ADGITM/Echelon etc.) reserves 10% seats as management quota where a valid CUET score is one of the accepted qualifiers. The candidate must still meet the Class 12 PCM 55% eligibility.'],
   ['question' => 'Which CUET (UG) subject papers should I attempt for IPU B.Tech?', 'answer' => 'Per Chapter 2, Programme Code 131 of the 2026-27 brochure, attempt: <strong>Section II — Physics (Code 322)</strong>, <strong>Section II — Mathematics / Applied Mathematics (Code 319)</strong>, and <strong>Section II — Chemistry (Code 306)</strong> or <strong>Computer Science / Informatics Practices (Code 308)</strong> for CSE/IT/AI majors. Add <strong>Section IA — English (Code 101)</strong> as the language paper. Final paper-mapping is notified by GGSIPU before counselling per Section 1.2 of the brochure.'],
-  ['question' => 'Will GGSIPU conduct its own engineering CET in 2026-27?', 'answer' => 'No. Per Chapter 2, Programme Code 131: <em>"All applicants are required to appear in Joint Entrance Exam (JEE) Main Paper 1 Conducted by National Testing Agency (NTA). The University shall not conduct its own CET for admissions, but shall be utilizing the merit of JEE Main Paper 1 for its admissions."</em> CUET (UG) is the secondary admission pathway used only to fill seats remaining vacant after JEE Main counselling.'],
-  ['question' => 'What is the eligibility for B.Tech admission at IPU 2026-27?', 'answer' => 'Pass in Class 12 of CBSE or equivalent with a minimum aggregate of <strong>55% in Physics, Chemistry &amp; Mathematics</strong> (PCM), provided the candidate has passed in each subject separately. The candidate must additionally have passed English as a subject (core/elective/functional). SC, ST, defence and PwD candidates get a 5% relaxation to 50%. Marks are not rounded off (Instruction #28). Blind, deaf or dumb candidates are not eligible for B.Tech per the Chapter 2 footnote.'],
+  ['question' => 'Will GGSIPU conduct its own engineering CET for 2027?', 'answer' => 'The 2026-27 brochure says no, and the 2027-28 one is not out yet. Per Chapter 2, Programme Code 131: <em>"All applicants are required to appear in Joint Entrance Exam (JEE) Main Paper 1 Conducted by National Testing Agency (NTA). The University shall not conduct its own CET for admissions, but shall be utilizing the merit of JEE Main Paper 1 for its admissions."</em> CUET (UG) is the secondary admission pathway used only to fill seats remaining vacant after JEE Main counselling.'],
+  ['question' => 'What is the eligibility for B.Tech admission at IPU 2027?', 'answer' => 'Pass in Class 12 of CBSE or equivalent with a minimum aggregate of <strong>55% in Physics, Chemistry &amp; Mathematics</strong> (PCM), provided the candidate has passed in each subject separately. The candidate must additionally have passed English as a subject (core/elective/functional). SC, ST, defence and PwD candidates get a 5% relaxation to 50%. Marks are not rounded off (Instruction #28). Blind, deaf or dumb candidates are not eligible for B.Tech per the Chapter 2 footnote. These are the 2026-27 brochure rules; the 2027-28 brochure is not out yet.'],
   ['question' => 'Which IPU colleges are most likely to have CUET vacant seats for B.Tech?', 'answer' => 'Vacant-seat availability changes year to year, but Tier-2 and Tier-3 affiliated colleges historically have more seats remaining after the JEE Main rounds. Watch for openings at <a href="bharati-vidyapeeth-engineering-college-delhi-admission-courses-placement.php">BVP Paschim Vihar</a>, <a href="dist-admission.php">DIST</a>, Echelon Faridabad, JEMTEC Greater Noida, GTBIT specialisations beyond CSE, and HMR IT&amp;M. Top USS (USICT/USAR) and MAIT-tier seats usually fill in JEE Main rounds, so plan with realistic college-rank targets.'],
   ['question' => 'Is the B.Tech fee different for CUET-admitted students?', 'answer' => 'No. The fee is identical regardless of admission route. Per Chapter 14, USS B.Tech fee 2026-27 is Rs. 2,04,900 in Year 1 (tuition Rs. 1,69,400 + Rs. 35,500 university/exam/infra/alumni charges). At affiliated colleges, tuition is Rs. 1,23,600 to Rs. 1,53,500 a year in the 2025-26 government fee order, depending on the college. BPIT and BVCOE announced Rs. 1,65,770 for 2026-27, and ADGIPS a first-year fee of Rs. 1,60,100. Management quota seats at the same colleges follow the same regulated fee — be cautious of any agent quoting higher.']
 ];

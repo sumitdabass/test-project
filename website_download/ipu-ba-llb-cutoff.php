@@ -4,7 +4,7 @@ $og_image = 'https://ipu.co.in/assets/images/IPU-Law-Admission-2025.jpg';
 include_once("include/base-head.php");
 ?>
 
-<title>IPU BA-LLB / BBA-LLB Cutoff — Latest Round-wise CLAT Rank Cutoffs (2025 Session · 2026 Guide)</title>
+<title>IPU BA-LLB / BBA-LLB Cutoff — Latest Round-wise CLAT Rank Cutoffs (2026 Session · 2027 Guide)</title>
 <meta name="description" content="GGSIPU integrated Law cutoff — round-wise CLAT rank cutoffs for BA-LLB and BBA-LLB across 14 IPU-affiliated law colleges. Delhi vs Outside Delhi. Free admission help: 9899991342.">
 <meta name="keywords" content="ipu law cutoff, ipu ballb cutoff, ipu bballb cutoff, ggsipu law cutoff, ipu clat cutoff, vips law cutoff, usls cutoff, msi law cutoff, ipu ba llb rank, ipu bba llb cutoff 2025, ipu law round 1 cutoff">
 <link rel="canonical" href="https://ipu.co.in/ipu-ba-llb-cutoff.php">
@@ -71,7 +71,7 @@ include_once("include/base-head.php");
     {
       "@type": "Question",
       "name": "Can I get IPU Law admission via management quota?",
-      "acceptedAnswer": {"@type": "Answer", "text": "Yes — every unaided IPU-affiliated private law college (VIPS, JIMS, DME, CPJ, MAIMS, etc.) has a 10% management quota seat reserved (Important Instruction #21 + Chapter 12 of the 2026-27 brochure). A valid CLAT 2026 score is still required, but cutoffs are softer. Call 9899991342 to check seat availability."}
+      "acceptedAnswer": {"@type": "Answer", "text": "Yes — every unaided IPU-affiliated private law college (VIPS, JIMS, DME, CPJ, MAIMS, etc.) has a 10% management quota seat reserved (Important Instruction #21 + Chapter 12 of the 2026-27 brochure). A valid CLAT score is still required, but cutoffs are softer. Call 9899991342 to check seat availability."}
     }
   ]
 }
@@ -661,7 +661,7 @@ foreach ($rows as $k => $c): $e = $c[$course]; $col = off_data()['colleges'][$k]
 <!-- Eligibility recap -->
 <h2 style="margin:36px 0 12px">BA-LLB / BBA-LLB Eligibility — Quick Recap</h2>
 <p style="color:#334155;font-size:15px;line-height:1.7">
-For 2026 admission, GGSIPU integrated Law (BA-LLB / BBA-LLB) requires: <strong>Class 12 with 50% aggregate</strong> (best of 4 subjects including English; SC, ST, defence and PwD: 45%) plus a valid <strong>CLAT (UG) 2026 score</strong>. The 2026-27 brochure gives no age limit in its eligibility rule for this course. GGSIPU will print the rules for 2027 in its new brochure. For full eligibility + application process, see the <a href="/ultimate-guide-to-ballb-admission-in-ip-university.php" style="color:#1a3a9c;font-weight:600">BA-LLB admission guide</a> and <a href="/comprehensive-guide-to-bballb-admission-in-ip-university.php" style="color:#1a3a9c;font-weight:600">BBA-LLB admission guide</a>.
+For 2027 admission, GGSIPU integrated Law (BA-LLB / BBA-LLB) requires: <strong>Class 12 with 50% aggregate</strong> (best of 4 subjects including English; SC, ST, defence and PwD: 45%) plus a valid <strong>CLAT (UG) 2027 score</strong>. These are the 2026-27 brochure rules, and that brochure gives no age limit in its eligibility rule for this course. GGSIPU will print the rules for 2027 in its new brochure. For full eligibility + application process, see the <a href="/ultimate-guide-to-ballb-admission-in-ip-university.php" style="color:#1a3a9c;font-weight:600">BA-LLB admission guide</a> and <a href="/comprehensive-guide-to-bballb-admission-in-ip-university.php" style="color:#1a3a9c;font-weight:600">BBA-LLB admission guide</a>.
 </p>
 
 <!-- Management Quota CTA -->
@@ -698,7 +698,7 @@ include __DIR__ . '/include/components/cta-strip.php';
 
 <details style="margin:0 0 10px;border:1px solid #e2e8f0;border-radius:8px;padding:14px 18px;background:#fff">
 <summary style="font-weight:700;color:#0d1b6e;cursor:pointer;font-size:16px">Can I get IPU Law admission via management quota?</summary>
-<p style="margin:10px 0 0;color:#334155;font-size:15px;line-height:1.65">Yes — every unaided IPU-affiliated private law college (VIPS, JIMS, DME, CPJ, MAIMS, etc.) has a <strong>10% management quota</strong> seat reserved (Important Instruction #21 + Chapter 12, 2026-27 brochure). A valid CLAT 2026 score is still required, but cutoffs are softer. Call <a href="tel:+919899991342" style="color:#1a3a9c">9899991342</a> to check seat availability.</p>
+<p style="margin:10px 0 0;color:#334155;font-size:15px;line-height:1.65">Yes — every unaided IPU-affiliated private law college (VIPS, JIMS, DME, CPJ, MAIMS, etc.) has a <strong>10% management quota</strong> seat reserved (Important Instruction #21 + Chapter 12, 2026-27 brochure). A valid CLAT score is still required, but cutoffs are softer. Call <a href="tel:+919899991342" style="color:#1a3a9c">9899991342</a> to check seat availability.</p>
 </details>
 
 <!-- Related links -->

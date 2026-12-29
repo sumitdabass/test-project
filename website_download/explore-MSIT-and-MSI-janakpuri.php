@@ -15,7 +15,7 @@ include_once("include/form-handler.php");
 <title>MSIT &amp; MSI Janakpuri 2027 | B.Tech, BBA Admission &amp; Cutoff</title>
 
 <meta name="description" content="MSIT and MSI Janakpuri for 2027 admission: which has B.Tech, BBA or law, with seats, fees, closing ranks and management quota. Call 9899991342.">
-<meta name="keywords" content="MSIT B.Tech, MSI Janakpuri, MSIT admission 2026, MSIT engineering college, MSI BBA, law program MSIT, MSIT placement data, GGSIPU engineering, MSIT management quota, MSIT JEE Main">
+<meta name="keywords" content="MSIT B.Tech, MSI Janakpuri, MSIT admission 2027, MSIT engineering college, MSI BBA, law program MSIT, MSIT placement data, GGSIPU engineering, MSIT management quota, MSIT JEE Main">
 
 <!-- Canonical URL -->
 <link rel="canonical" href="https://ipu.co.in/explore-MSIT-and-MSI-janakpuri.php">

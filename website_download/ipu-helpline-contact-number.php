@@ -17,16 +17,16 @@
     <!-- Open Graph -->
     <meta property="og:type" content="website">
     <meta property="og:url" content="https://ipu.co.in/ipu-helpline-contact-number.php">
-    <meta property="og:title" content="IPU Helpline Number 9899991342 | GGSIPU Contact, Email &amp; Helpdesk 2026">
-    <meta property="og:description" content="IPU helpline number 9899991342 (Mon-Sat 9AM-7PM). GGSIPU / IP University admission contact number, email, helpdesk hours &amp; counselling help for 2026 — free expert guidance.">
+    <meta property="og:title" content="IPU Helpline Number 9899991342 | GGSIPU Contact, Email &amp; Helpdesk 2027">
+    <meta property="og:description" content="IPU helpline number 9899991342 (Mon-Sat 9AM-7PM). GGSIPU / IP University admission contact number, email, helpdesk hours &amp; counselling help for 2027 — free expert guidance.">
     <meta property="og:image" content="https://ipu.co.in/assets/images/IP-University-b-tech-admission.jpg">
     <meta property="og:site_name" content="IPU Admission Guide">
     <meta property="og:locale" content="en_IN">
 
     <!-- Twitter Card -->
     <meta name="twitter:card" content="summary_large_image">
-    <meta name="twitter:title" content="IPU Helpline Number 9899991342 | GGSIPU Contact, Email &amp; Helpdesk 2026">
-    <meta name="twitter:description" content="IPU helpline number 9899991342 (Mon-Sat 9AM-7PM). GGSIPU / IP University admission contact number, email, helpdesk hours &amp; counselling help for 2026 — free expert guidance.">
+    <meta name="twitter:title" content="IPU Helpline Number 9899991342 | GGSIPU Contact, Email &amp; Helpdesk 2027">
+    <meta name="twitter:description" content="IPU helpline number 9899991342 (Mon-Sat 9AM-7PM). GGSIPU / IP University admission contact number, email, helpdesk hours &amp; counselling help for 2027 — free expert guidance.">
     <meta name="twitter:image" content="https://ipu.co.in/assets/images/IP-University-b-tech-admission.jpg">
     
     <!-- Schema.org JSON-LD -->
@@ -104,7 +104,7 @@
 <?php include_once("include/base-nav.php"); ?>
 
 <?php
-$hero_h1 = 'IPU Admission Helpline &amp; Contact Number 2026';
+$hero_h1 = 'IPU Admission Helpline &amp; Contact Number 2027';
 $hero_intro = 'Get expert guidance for GGSIPU B.Tech, BBA, Law, MBA &amp; Management Quota Admissions';
 $hero_breadcrumbs = [['Home', '/'], ['IPU Helpline & Contact Number', '']];
 $hero_call_label = 'Call Helpline';

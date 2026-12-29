@@ -22,7 +22,7 @@
   "@context": "https://schema.org",
   "@type": "Article",
   "headline": "M.Tech Admission 2027 IP University (GGSIPU) | Eligibility, GATE, Fees",
-  "description": "Complete guide to M.Tech admission at GGSIPU 2026 covering specialisations, GATE eligibility, programme codes, fee structure and top colleges including USICT, USAR and USCT.",
+  "description": "Complete guide to M.Tech admission at GGSIPU 2027 covering specialisations, GATE eligibility, programme codes, fee structure and top colleges including USICT, USAR and USCT.",
   "author": {"@type": "Organization", "name": "IPU Admission Guide"},
   "publisher": {"@type": "Organization", "name": "IPU Admission Guide", "url": "https://ipu.co.in"},
   "datePublished": "2026-04-07",
@@ -73,13 +73,13 @@ include __DIR__ . '/include/components/page-hero.php';
   <!-- AI Summary -->
   <section id="ai-summary" style="background:#f0f7ff;border-left:4px solid #1a3a9c;padding:20px 24px;border-radius:0 8px 8px 0;margin-bottom:32px">
     <p style="font-weight:700;color:#0d1b6e;margin-bottom:8px">AI Summary</p>
-    <p style="margin:0;color:#4a5568;font-size:15px">M.Tech admission IPU GATE 2026 is offered as a 2-year full-time PG programme at USICT, USAR, USCT and USBT with specialisations in CSE, IT, ECE, AI & DS, Robotics & AI, VLSI, Information Security, Chemical Engineering and Biotechnology. Eligibility requires B.Tech/B.E. with 60% aggregate (55% SC/ST) and a valid GATE 2026 score. The first-year fee at the University Schools is Rs 1,80,700 (2026-27). Call 9899991342 for free expert counselling.</p>
+    <p style="margin:0;color:#4a5568;font-size:15px">M.Tech admission IPU GATE 2027 is offered as a 2-year full-time PG programme at USICT, USAR, USCT and USBT with specialisations in CSE, IT, ECE, AI & DS, Robotics & AI, VLSI, Information Security, Chemical Engineering and Biotechnology. Eligibility requires B.Tech/B.E. with 60% aggregate (55% SC/ST) and a valid GATE 2027 score. The first-year fee at the University Schools is Rs 1,80,700 (2026-27). Call 9899991342 for free expert counselling.</p>
   </section>
-  <h2>M.Tech Admission IPU GATE 2026 &ndash; Specialisations, Eligibility &amp; Fees</h2>
+  <h2>M.Tech Admission IPU GATE 2027 &ndash; Specialisations, Eligibility &amp; Fees</h2>
 
   <p>The Master of Technology (M.Tech) at Guru Gobind Singh Indraprastha University (GGSIPU) is a 2-year postgraduate engineering programme offered through the university's flagship schools &mdash; <strong>USICT, USAR, USCT and USBT</strong> &mdash; and select affiliated colleges. With multiple cutting-edge specialisations and strict GATE-based merit admissions, IPU's M.Tech programme is one of the most competitive PG engineering tracks in Delhi NCR.</p>
 
-  <p>Planning to apply for M.Tech admission IPU 2026? Call <a href="tel:+919899991342"><strong>9899991342</strong></a> for free expert guidance on GATE counselling and the IPU PG admission process.</p>
+  <p>Planning to apply for M.Tech admission IPU 2027? Call <a href="tel:+919899991342"><strong>9899991342</strong></a> for free expert guidance on GATE counselling and the IPU PG admission process.</p>
 
   
   </div>
@@ -91,7 +91,7 @@ include __DIR__ . '/include/components/page-hero.php';
   <div class="ipu-body__rest">
 <?php $cta_card = true; include 'include/components/cta-strip.php'; ?>
 <h2>About M.Tech at GGSIPU</h2>
-  <p>M.Tech at IPU is a 4-semester full-time programme covering core engineering, specialisation electives, lab work, seminar and a final-year dissertation. Admission is strictly through <strong>GATE 2026</strong> rank, and the university also offers seats under the sponsored category for working engineers with industry experience. The programme prepares graduates for R&amp;D, advanced engineering, technology consulting and PhD studies.</p>
+  <p>M.Tech at IPU is a 4-semester full-time programme covering core engineering, specialisation electives, lab work, seminar and a final-year dissertation. Admission is strictly through <strong>GATE 2027</strong> rank, and the university also offers seats under the sponsored category for working engineers with industry experience. The programme prepares graduates for R&amp;D, advanced engineering, technology consulting and PhD studies.</p>
 
   <h2>M.Tech Specialisations Offered (with Programme Codes)</h2>
   <ul>
@@ -107,12 +107,12 @@ include __DIR__ . '/include/components/page-hero.php';
     <li><strong>M.Tech Information Security</strong> &mdash; at USICT</li>
   </ul>
 
-  <h2>Eligibility Criteria for M.Tech at IPU 2026</h2>
+  <h2>Eligibility Criteria for M.Tech at IPU 2027</h2>
   <ul>
     <li><strong>Educational qualification:</strong> B.Tech / B.E. in a relevant discipline with minimum <strong>60% aggregate</strong> (55% for SC/ST/PwD).</li>
     <li><strong>Alternative:</strong> M.Sc in a relevant subject with at least 60% aggregate is also accepted for select specialisations.</li>
     <li><strong>Final-year students:</strong> May apply on a provisional basis subject to clearing the qualifying degree.</li>
-    <li><strong>Entrance test:</strong> GATE 2026 is the primary entrance for most M.Tech specialisations, but per-code variations apply. Code 151 (Industrial Biotech) requires <strong>GAT-B Score only</strong> (no GATE / CET / CUET). Code 141 (AI&amp;DS) is GATE &rarr; Merit of qualifying Exam (no CET / CUET fallback). Codes 139 / 140 / 156 accept GATE &rarr; CET &rarr; CUET#. Codes 147 / 148 accept GATE &rarr; CET &rarr; Last Qualifying Degree Percentage. Code 152 accepts GATE &rarr; CET (no CUET). See PG Brochure 2026-27 Table 1.1 (p.22) for the exact priority per code.</li>
+    <li><strong>Entrance test:</strong> GATE 2027 is the primary entrance for most M.Tech specialisations, but per-code variations apply. Code 151 (Industrial Biotech) requires <strong>GAT-B Score only</strong> (no GATE / CET / CUET). Code 141 (AI&amp;DS) is GATE &rarr; Merit of qualifying Exam (no CET / CUET fallback). Codes 139 / 140 / 156 accept GATE &rarr; CET &rarr; CUET#. Codes 147 / 148 accept GATE &rarr; CET &rarr; Last Qualifying Degree Percentage. Code 152 accepts GATE &rarr; CET (no CUET). See PG Brochure 2026-27 Table 1.1 (p.22) for the exact priority per code.</li>
     <li><strong>Sponsored category:</strong> Minimum 2 years industry experience plus a valid sponsor letter from the employer.</li>
   </ul>
 
@@ -139,9 +139,9 @@ include __DIR__ . '/include/components/page-hero.php';
     </tbody>
   </table>
   </div>
-  <p>GATE 2026 (Graduate Aptitude Test in Engineering) conducted by IIT/IISc in <strong>February 2026</strong> is the primary entrance for most M.Tech codes. Where the brochure lists CET as priority 2, the GGSIPU PG CET fills seats unfilled by GATE merit. CUET PG (marked &lsquo;#&rsquo;) is the vacant-seat fallback per Important Instruction #37 &mdash; applicable only to codes that explicitly list it (139, 140, 156). Code 141 (AI&amp;DS) and Code 151 (Industrial Biotech) follow special rules and do not accept CET / CUET as fallback.</p>
+  <p>GATE 2027 (Graduate Aptitude Test in Engineering) conducted by IIT/IISc in <strong>February 2027</strong> is the primary entrance for most M.Tech codes. Where the brochure lists CET as priority 2, the GGSIPU PG CET fills seats unfilled by GATE merit. CUET PG (marked &lsquo;#&rsquo;) is the vacant-seat fallback per Important Instruction #37 &mdash; applicable only to codes that explicitly list it (139, 140, 156). Code 141 (AI&amp;DS) and Code 151 (Industrial Biotech) follow special rules and do not accept CET / CUET as fallback.</p>
 
-  <h2>Top M.Tech Colleges Under IPU 2026</h2>
+  <h2>Top M.Tech Colleges Under IPU 2027</h2>
   <div style="overflow-x:auto">
   <table style="width:100%;border-collapse:collapse;margin:16px 0;min-width:560px">
     <thead>
@@ -180,9 +180,9 @@ include __DIR__ . '/include/components/page-hero.php';
   </ul>
   <p>M.Tech in Industrial Biotechnology has its own fee: Rs 60,500 in year 1 and Rs 58,500 in year 2. Source: <a href="https://www.ipu.ac.in/adm2026/adm2026br/br280126pgprg/ch14.pdf" target="_blank" rel="noopener">GGSIPU PG Brochure 2026-27, Chapter 14</a>.</p>
 
-  <h2>Admission Process 2026 &ndash; Step by Step</h2>
+  <h2>Admission Process 2027 &ndash; Step by Step</h2>
   <ol>
-    <li>Appear in <strong>GATE 2026</strong> in February 2026.</li>
+    <li>Appear in <strong>GATE 2027</strong> in February 2027.</li>
     <li>Register on the official IPU portal with your GATE score.</li>
     <li>Counselling registration on the IPU PG admission portal.</li>
     <li>Choice filling &mdash; preference order of colleges and specialisations.</li>
@@ -190,12 +190,12 @@ include __DIR__ . '/include/components/page-hero.php';
     <li>Document verification and fee payment at the allotted institute.</li>
   </ol>
 
-  <h2>Important Dates for M.Tech IPU 2026</h2>
+  <h2>Important Dates for M.Tech IPU 2027</h2>
   <ul>
-    <li><strong>GATE 2026:</strong> February 2026</li>
-    <li><strong>IPU Registration:</strong> April&ndash;May 2026</li>
-    <li><strong>Counselling:</strong> June&ndash;July 2026</li>
-    <li><strong>Classes commence:</strong> August 2026</li>
+    <li><strong>GATE 2027:</strong> 6, 7, 13, 14, 20 and 21 February 2027 (<a href="https://www.iitm.ac.in/happenings/press-releases-and-coverages/iit-madras-announces-dates-syllabus-revision-new-paper" target="_blank" rel="noopener">IIT Madras</a>)</li>
+    <li><strong>IPU Registration:</strong> not announced yet; in 2026 it was in April&ndash;May</li>
+    <li><strong>Counselling:</strong> not announced yet; in 2026 it was in June&ndash;July</li>
+    <li><strong>Classes commence:</strong> to be announced by GGSIPU</li>
   </ul>
 
   <h2>Refund Policy</h2>
@@ -209,15 +209,15 @@ include __DIR__ . '/include/components/page-hero.php';
 </div>
 
 <!-- CTA Strip -->
-<?php $cta_heading = "Need Help With M.Tech Admission at IPU?"; $cta_subtext = "Get free expert counselling on GATE 2026, choice filling and M.Tech specialisations at GGSIPU"; include 'include/components/cta-strip.php'; ?>
+<?php $cta_heading = "Need Help With M.Tech Admission at IPU?"; $cta_subtext = "Get free expert counselling on GATE 2027, choice filling and M.Tech specialisations at GGSIPU"; include 'include/components/cta-strip.php'; ?>
 
 <!-- FAQ Section -->
 <?php
 $faqs = [
-  ['question' => 'What is the eligibility for M.Tech at IPU?', 'answer' => 'You need a B.Tech/B.E. in a relevant discipline with minimum 60% aggregate (55% for SC/ST), or M.Sc in a relevant subject with 60%, plus a valid GATE 2026 score. Final-year students can apply provisionally. For free eligibility check call 9899991342.'],
-  ['question' => 'Is GATE mandatory for M.Tech admission at IPU?', 'answer' => 'GATE 2026 is the primary entrance for most M.Tech specialisations but the priority list varies by Programme Code per PG Brochure 2026-27 Table 1.1: Codes 139/140/156 = GATE &rarr; CET &rarr; CUET#; Codes 147/148 = GATE &rarr; CET &rarr; Last Qualifying Degree %; Code 152 = GATE &rarr; CET (no CUET); Code 141 (AI&DS) = GATE &rarr; Merit of qualifying Exam (no CET / CUET); Code 151 (Industrial Biotech) = GAT-B Score only (no GATE). Plan your strategy by Programme Code. Call 9899991342 for guidance.'],
+  ['question' => 'What is the eligibility for M.Tech at IPU?', 'answer' => 'You need a B.Tech/B.E. in a relevant discipline with minimum 60% aggregate (55% for SC/ST), or M.Sc in a relevant subject with 60%, plus a valid GATE 2027 score. Final-year students can apply provisionally. For free eligibility check call 9899991342.'],
+  ['question' => 'Is GATE mandatory for M.Tech admission at IPU?', 'answer' => 'GATE 2027 is the primary entrance for most M.Tech specialisations but the priority list varies by Programme Code per PG Brochure 2026-27 Table 1.1: Codes 139/140/156 = GATE &rarr; CET &rarr; CUET#; Codes 147/148 = GATE &rarr; CET &rarr; Last Qualifying Degree %; Code 152 = GATE &rarr; CET (no CUET); Code 141 (AI&DS) = GATE &rarr; Merit of qualifying Exam (no CET / CUET); Code 151 (Industrial Biotech) = GAT-B Score only (no GATE). Plan your strategy by Programme Code. Call 9899991342 for guidance.'],
   ['question' => 'Which specializations are offered under M.Tech at IPU?', 'answer' => 'IPU offers M.Tech in CSE & IT (Code 139), ECE (140), AI & DS (141), Food Processing (147), Biotechnology (148), Industrial Biotech (151), Chemical Engineering (152), the new Robotics & AI (156), VLSI Design and Information Security. Call 9899991342 for specialisation guidance.'],
-  ['question' => 'What is the M.Tech fee at IPU 2026?', 'answer' => 'For USS schools (USICT/USAR/USCT), M.Tech (Regular) Year 1 fees total Rs 1,80,700 in 2026-27 (tuition Rs 1,45,200 + university Rs 20,000 + exam Rs 3,000 + innovation Rs 500 + development Rs 10,000 + alumni Rs 2,000). Year 2 is Rs 1,93,220. Call 9899991342 for the latest fees.'],
+  ['question' => 'What is the M.Tech fee at IPU?', 'answer' => 'For USS schools (USICT/USAR/USCT), M.Tech (Regular) Year 1 fees total Rs 1,80,700 in 2026-27 (tuition Rs 1,45,200 + university Rs 20,000 + exam Rs 3,000 + innovation Rs 500 + development Rs 10,000 + alumni Rs 2,000). Year 2 is Rs 1,93,220. Call 9899991342 for the latest fees.'],
   ['question' => 'Can I get M.Tech admission without GATE?', 'answer' => 'Depends on Programme Code per PG Brochure 2026-27 Table 1.1. Codes 139/140/147/148/152/156 accept IPU CET as priority 2 (and Codes 139/140/156 also accept CUET# as priority 3, vacant seats only) after the GATE merit list is exhausted. Code 141 (AI&DS) has NO CET / CUET fallback — its second priority is &lsquo;Merit of qualifying Exam&rsquo;. Code 151 (Industrial Biotech) requires GAT-B Score and does NOT accept GATE, CET or CUET at all. Call 9899991342 to plan by Programme Code.']
 ];
 include 'include/components/faq-section.php';
@@ -229,7 +229,7 @@ $related_pages = [
   ['title' => 'B.Tech Admission 2027', 'url' => '/IPU-B-Tech-admission-2026.php', 'desc' => 'Complete IPU B.Tech admission guide with JEE, fees and colleges'],
   ['title' => 'USICT Admission', 'url' => '/usict-admission.php', 'desc' => 'University School of Information & Communication Technology admission'],
   ['title' => 'MCA Admission IPU 2027', 'url' => '/mca-admission-ipu.php', 'desc' => 'MCA admission Programme Code 105 — eligibility, NIMCET and fees'],
-  ['title' => 'IPU Admission Guide 2027', 'url' => '/ipu-admission-guide.php', 'desc' => 'Master guide for all IPU UG and PG courses 2026']
+  ['title' => 'IPU Admission Guide 2027', 'url' => '/ipu-admission-guide.php', 'desc' => 'Master guide for all IPU UG and PG courses 2027']
 ];
 include 'include/components/related-pages.php';
 ?>

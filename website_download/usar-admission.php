@@ -5,7 +5,7 @@
 <link rel="canonical" href="https://ipu.co.in/usar-admission.php">
 
 <!-- Open Graph -->
-<meta property="og:title" content="USAR IPU Admission 2026 – Automation & Design Dual-Degree Courses">
+<meta property="og:title" content="USAR IPU Admission 2027 – Automation & Design Dual-Degree Courses">
 <meta property="og:description" content="University School of Automation & Design (USAR) — IPU's dual-degree (B.Tech/M.Tech) programmes in AI&DS, AI&ML, IIOT, A&R. Per UG Brochure 2026-27 Ch 13 SN 14.">
 <meta property="og:url" content="https://ipu.co.in/usar-admission.php">
 <meta property="og:type" content="article">
@@ -13,7 +13,7 @@
 
 <!-- Twitter Card -->
 <meta name="twitter:card" content="summary_large_image">
-<meta name="twitter:title" content="USAR IPU Admission 2026 – Automation & Design Dual-Degree Courses">
+<meta name="twitter:title" content="USAR IPU Admission 2027 – Automation & Design Dual-Degree Courses">
 <meta name="twitter:description" content="University School of Automation & Design (USAR) — IPU's 4 dual-degree programmes per UG Brochure 2026-27 Ch 13.">
 
 <!-- Article Schema -->
@@ -21,7 +21,7 @@
 {
   "@context": "https://schema.org",
   "@type": "Article",
-  "headline": "USAR IPU Admission 2026 – Automation & Design Dual-Degree Courses",
+  "headline": "USAR IPU Admission 2027 – Automation & Design Dual-Degree Courses",
   "description": "Complete guide to USAR (University School of Automation & Design) admission under IPU including the four B.Tech/M.Tech Dual-Degree programmes (AI&DS, AI&ML, IIOT, A&R) per UG Brochure 2026-27 Ch 13 SN 14.",
   "author": {"@type": "Organization", "name": "IPU Admission Guide"},
   "publisher": {"@type": "Organization", "name": "IPU Admission Guide", "url": "https://ipu.co.in"},
@@ -55,7 +55,7 @@ include 'include/components/breadcrumb-schema.php';
 <?php include_once("include/base-nav.php"); ?>
 
 <?php
-$hero_h1 = "USAR IPU Admission 2026 – Courses, Cutoff & Placements";
+$hero_h1 = "USAR IPU Admission 2027 – Courses, Cutoff & Placements";
 $hero_breadcrumbs = [['Home', '/'], ['Admissions', '/ipu-admission-guide.php'], ['USAR Admission', '']];
 $hero_call_label = 'Call about USAR admission';
 $hero_show_form = false;
@@ -82,7 +82,7 @@ include __DIR__ . '/include/components/page-hero.php';
   </div>
 
   <div class="ipu-body__rest">
-  <h2>USAR IPU Admission 2026 – Complete Guide</h2>
+  <h2>USAR IPU Admission 2027 – Complete Guide</h2>
 
   <p>The University School of Automation & Design (USAR) is one of the specialised constituent schools of Guru Gobind Singh Indraprastha University, listed at Sr. No. 14 in UG Brochure 2026-27 Ch 13. Located on the GGSIPU East Delhi campus (Surajmal Vihar), USAR focuses on emerging fields like AI, machine learning, IoT, robotics and automation through 5-year B.Tech/M.Tech Dual-Degree programmes — disciplines in high demand across technology, manufacturing and defence sectors. For personalised admission advice, call <a href="tel:+919899991342">9899991342</a> for free guidance.</p>
 
@@ -110,10 +110,10 @@ include __DIR__ . '/include/components/page-hero.php';
   </table>
   </div>
 
-  <h2>USAR Admission Process 2026</h2>
+  <h2>USAR Admission Process 2027</h2>
   <p>The four B.Tech/M.Tech Dual-Degree programmes at USAR follow the standard GGSIPU counselling process based on <strong>JEE Main Paper-I scores</strong> per UG Brochure 2026-27 Table 1.1 (Programme Code 131). CUET (UG) is the second-priority pathway for vacant seats per Important Instruction #37. Step-by-step:</p>
   <ol>
-    <li><strong>Appear for JEE Main 2026 (Paper-I)</strong> – NTA conducts JEE Main in January and April sessions.</li>
+    <li><strong>Appear for JEE Main 2027 (Paper-I)</strong> – NTA conducts JEE Main in January and April sessions.</li>
     <li><strong>Register for IPU Counselling</strong> – Complete online registration at ipu.ac.in after JEE results.</li>
     <li><strong>Fill Choices</strong> – Select USAR Dual-Degree streams in order of preference during the choice-filling window.</li>
     <li><strong>Seat Allotment</strong> – Allotment is based on JEE Main rank, category, and preferences. Vacant seats fill from CUET merit (Important Instruction #37).</li>
@@ -183,8 +183,8 @@ include 'include/components/btech-cutoff-rounds-table.php';
 <!-- Related Pages -->
 <?php
 $related_pages = [
-  ['title' => 'USICT IPU Admission 2026', 'url' => '/usict-admission.php', 'desc' => 'Admission guide for IPU\'s flagship engineering school USICT'],
-  ['title' => 'IPU B.Tech Admission 2026', 'url' => '/IPU-B-Tech-admission-2026.php', 'desc' => 'Complete B.Tech admission guide with eligibility and counselling dates'],
+  ['title' => 'USICT IPU Admission 2027', 'url' => '/usict-admission.php', 'desc' => 'Admission guide for IPU\'s flagship engineering school USICT'],
+  ['title' => 'IPU B.Tech Admission 2027', 'url' => '/IPU-B-Tech-admission-2026.php', 'desc' => 'Complete B.Tech admission guide with eligibility and counselling dates'],
   ['title' => 'Top B.Tech Colleges in Delhi', 'url' => '/top-btech-colleges-delhi.php', 'desc' => 'Compare top engineering colleges under IPU in Delhi']
 ];
 include 'include/components/related-pages.php';

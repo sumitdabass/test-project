@@ -83,7 +83,7 @@ include __DIR__ . '/include/components/page-hero.php';
 
 <hr>
 
-<h2>MABS Admission Process 2026</h2>
+<h2>MABS Admission Process 2027</h2>
 
 <p>Admission to the PGDM programme at MABS is conducted through the institute's own admission process, which is independent of the IPU counselling system. Candidates must have valid scores in any of the accepted national-level entrance exams: CAT, MAT, XAT, CMAT, or ATMA.</p>
 
@@ -130,7 +130,7 @@ include __DIR__ . '/include/components/page-hero.php';
 $faqs = [
   ['question' => 'Is MABS PGDM equivalent to MBA?', 'answer' => 'Yes, the PGDM programme at MABS is AICTE-approved and recognised by AIU as equivalent to an MBA. It is valid for employment and higher education purposes.'],
   ['question' => 'Is MABS part of the Maharaja Agrasen group?', 'answer' => 'Yes, MABS is run by the Maharaja Agrasen Education Society, the same trust that manages MAIT (engineering) and MAIMS (management studies) in Rohini.'],
-  ['question' => 'How to apply for MABS admission 2026?', 'answer' => 'Apply directly to MABS with valid CAT/MAT/XAT/CMAT scores. The process includes WAT, GD, and PI rounds. Call 9899991342 for complete admission guidance.'],
+  ['question' => 'How to apply for MABS admission 2027?', 'answer' => 'Apply directly to MABS with valid CAT/MAT/XAT/CMAT scores. The process includes WAT, GD, and PI rounds. Call 9899991342 for complete admission guidance.'],
   ['question' => 'What are the placements like at MABS?', 'answer' => 'MABS has a dedicated placement cell with recruiters from banking, IT, consulting, and FMCG sectors. Graduates are placed in marketing, finance, HR, and business development roles.'],
   ['question' => 'Where is MABS located?', 'answer' => 'MABS is located in PSP Area, Rohini, New Delhi, close to the other Maharaja Agrasen group institutions in the Rohini area.'],
 ];

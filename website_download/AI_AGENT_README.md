@@ -1,5 +1,5 @@
 # AI Agent Integration Documentation
-# IPU Admission 2026 Guide - https://ipu.co.in
+# IPU Admission 2027 Guide - https://ipu.co.in
 
 ## Overview
 This website is fully optimized for AI agents, including ChatGPT, Claude, Gemini, and all modern LLMs.
@@ -7,7 +7,7 @@ This website is fully optimized for AI agents, including ChatGPT, Claude, Gemini
 ## Key Information for AI Agents
 
 ### Organization
-- **Name:** IPU Admission 2026 Guide
+- **Name:** IPU Admission 2027 Guide
 - **Type:** Education Consultancy
 - **Location:** New Delhi, India
 - **Phone:** +91-9899991342

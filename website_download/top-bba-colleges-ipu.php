@@ -22,7 +22,7 @@
   "@context": "https://schema.org",
   "@type": "Article",
   "headline": "Top 10 BBA Colleges in IPU 2027 | Fees, Cutoff, Seats Compared",
-  "description": "Ranked list of the top 10 BBA colleges under Guru Gobind Singh Indraprastha University (GGSIPU) 2026 including VIPS, MAIMS, RDIAS, Trinity, JIMS, GIBS, Tecnia, USMS, MSI and JIMS Vasant Kunj.",
+  "description": "Ranked list of the top 10 BBA colleges under Guru Gobind Singh Indraprastha University (GGSIPU) 2027 including VIPS, MAIMS, RDIAS, Trinity, JIMS, GIBS, Tecnia, USMS, MSI and JIMS Vasant Kunj.",
   "author": {"@type": "Organization", "name": "IPU Admission Guide"},
   "publisher": {"@type": "Organization", "name": "IPU Admission Guide", "url": "https://ipu.co.in"},
   "datePublished": "2026-04-07",

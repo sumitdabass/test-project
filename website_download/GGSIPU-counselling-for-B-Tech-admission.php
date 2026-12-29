@@ -6,7 +6,7 @@
     <?php include_once("include/form-handler.php"); ?>
     <title>IPU B.Tech Counselling 2026: Dates, Registration &amp; Last Date</title>
     <meta name="description" content="IPU / GGSIPU counselling 2026 — registration date, last date, fees, choice filling &amp; B.Tech seat allotment rounds. Updated step-by-step guide. Call 9899991342.">
-    <meta name="keywords" content="ipu counselling 2026, ipu btech counselling 2026, ggsipu counselling 2026, ggsipu counselling date 2026, ipu counselling 2026 last date, ipu counselling registration 2026, ggsipu counselling btech, ipu counselling 2026 for btech, ipu counselling date, when does ipu counselling start, ggsipu counselling registration">
+    <meta name="keywords" content="ipu counselling 2027, ipu btech counselling 2027, ggsipu counselling 2027, ggsipu counselling date 2027, ipu counselling 2027 last date, ipu counselling registration 2027, ggsipu counselling btech, ipu counselling 2027 for btech, ipu counselling date, when does ipu counselling start, ggsipu counselling registration">
     <link rel="canonical" href="https://ipu.co.in/GGSIPU-counselling-for-B-Tech-admission.php" />
     
     <script type="application/ld+json">
@@ -30,9 +30,9 @@
 <?php include_once("include/base-nav.php"); ?>
 
 <?php
-$hero_h1 = 'IPU Counselling 2026';
+$hero_h1 = 'IPU Counselling 2027';
 $hero_intro = 'Step-by-step guide to GGSIPU B.Tech counselling &mdash; registration, choice filling, seat allotment &amp; reporting process';
-$hero_breadcrumbs = [['Home', '/'], ['B.Tech Admission', '/IPU-B-Tech-admission-2026.php'], ['GGSIPU Counselling 2026', '']];
+$hero_breadcrumbs = [['Home', '/'], ['B.Tech Admission', '/IPU-B-Tech-admission-2026.php'], ['GGSIPU Counselling 2027', '']];
 $hero_call_label = 'Call about counselling';
 $hero_show_form = false;
 $hero_show_enquire = true;
@@ -176,7 +176,7 @@ include __DIR__ . '/include/components/page-hero.php';
 
       <!-- Counselling Tips -->
       <div style="background:#fffbf0;border:1px solid #f59e0b;border-radius:10px;padding:22px 24px;margin-bottom:32px;">
-        <h2>&#128161; Tips for GGSIPU Counselling 2026</h2>
+        <h2>&#128161; Tips for GGSIPU Counselling 2027</h2>
         <ul style="padding-left:20px;color:#444;line-height:2;font-size:0.94rem;margin-bottom:0;">
           <li>Register early &mdash; do not wait for the last day to avoid technical issues.</li>
           <li>Fill as many college and branch choices as possible to maximise allotment chances.</li>
@@ -208,7 +208,7 @@ include __DIR__ . '/include/components/page-hero.php';
 
         <div style="border:1px solid #e5e7eb;border-radius:8px;padding:18px 20px;margin-bottom:12px;">
           <h3 style="color:#0d1b6e;font-size:1rem;font-weight:700;margin-bottom:7px;">Is CUET accepted for IPU B.Tech counselling?</h3>
-          <p style="color:#555;font-size:0.93rem;line-height:1.7;margin:0;">Yes. GGSIPU accepts CUET scores as an alternative to JEE Main for B.Tech admission. A separate merit list is prepared for CUET applicants. See our guide on <a href="/ipu-btech-via-cuet.php" style="color:#0d1b6e;">IPU B.Tech via CUET 2026</a>.</p>
+          <p style="color:#555;font-size:0.93rem;line-height:1.7;margin:0;">Yes. GGSIPU accepts CUET scores as an alternative to JEE Main for B.Tech admission. A separate merit list is prepared for CUET applicants. See our guide on <a href="/ipu-btech-via-cuet.php" style="color:#0d1b6e;">IPU B.Tech via CUET 2027</a>.</p>
         </div>
       </div>
 
@@ -216,9 +216,9 @@ include __DIR__ . '/include/components/page-hero.php';
       <div style="background:#f0f4ff;border-radius:10px;padding:20px 24px;margin-bottom:32px;">
         <h3 style="color:#0d1b6e;font-size:1.1rem;font-weight:700;margin-bottom:12px;">Related Guides</h3>
         <ul style="padding-left:20px;color:#0d1b6e;line-height:2.1;font-size:0.94rem;margin-bottom:0;">
-          <li><a href="/IPU-B-Tech-admission-2026.php" style="color:#0d1b6e;">IPU B.Tech Admission 2026 &mdash; Complete Guide</a></li>
-          <li><a href="/ipu-btech-via-jee-main.php" style="color:#0d1b6e;">IPU B.Tech via JEE Main 2026</a></li>
-          <li><a href="/ipu-btech-via-cuet.php" style="color:#0d1b6e;">IPU B.Tech via CUET 2026</a></li>
+          <li><a href="/IPU-B-Tech-admission-2026.php" style="color:#0d1b6e;">IPU B.Tech Admission 2027 &mdash; Complete Guide</a></li>
+          <li><a href="/ipu-btech-via-jee-main.php" style="color:#0d1b6e;">IPU B.Tech via JEE Main 2027</a></li>
+          <li><a href="/ipu-btech-via-cuet.php" style="color:#0d1b6e;">IPU B.Tech via CUET 2027</a></li>
           <li><a href="/best-btech-colleges-ipu.php" style="color:#0d1b6e;">Best B.Tech Colleges under IP University</a></li>
           <li><a href="/btech-management-quota-ipu.php" style="color:#0d1b6e;">B.Tech Management Quota Admission at IPU</a></li>
         </ul>
@@ -232,26 +232,26 @@ include __DIR__ . '/include/components/page-hero.php';
       ?>
 <!-- ===== FAQ section — Phase B Day 2 ===== -->
 <section class="ipu-faq">
-    <h2>Frequently Asked Questions — IPU B.Tech Counselling 2026</h2>
+    <h2>Frequently Asked Questions — IPU B.Tech Counselling 2027</h2>
 
     <details>
-      <summary><h3>When does GGSIPU counselling start in 2026?</h3></summary>
-      <div class="ipu-faq__a">B.Tech counselling for 2026-27 started on 10 June 2026, when online enrolment opened. Choice filling opened on 11 June and the Round 1 result came on 2 July. GGSIPU has not published the 2027-28 dates yet. For help, call <a href="tel:+919899991342" style="color:#e65c00;font-weight:600">9899991342</a>.</div>
+      <summary><h3>When does GGSIPU counselling start in 2027?</h3></summary>
+      <div class="ipu-faq__a">GGSIPU has not published the 2027-28 dates yet. B.Tech counselling for 2026-27 started on 10 June 2026, when online enrolment opened. Choice filling opened on 11 June and the Round 1 result came on 2 July. For help, call <a href="tel:+919899991342" style="color:#e65c00;font-weight:600">9899991342</a>.</div>
     </details>
 
     <details>
-      <summary><h3>What is the GGSIPU counselling registration date for 2026?</h3></summary>
-      <div class="ipu-faq__a">Round 1 registration for B.Tech ran from 10 to 29 June 2026, after two extensions. New candidates could also register for Round 2 from 13 to 15 July and for Round 3 on 22 and 23 July. The application fee was Rs. 2,500, non-refundable. For help, call <a href="tel:+919899991342" style="color:#e65c00;font-weight:600">9899991342</a>.</div>
+      <summary><h3>What is the GGSIPU counselling registration date for 2027?</h3></summary>
+      <div class="ipu-faq__a">GGSIPU has not announced the 2027 dates yet. In 2026, round 1 registration for B.Tech ran from 10 to 29 June, after two extensions. New candidates could also register for Round 2 from 13 to 15 July and for Round 3 on 22 and 23 July. The application fee was Rs. 2,500, non-refundable. For help, call <a href="tel:+919899991342" style="color:#e65c00;font-weight:600">9899991342</a>.</div>
     </details>
 
     <details>
-      <summary><h3>What is the last date for GGSIPU counselling registration 2026?</h3></summary>
-      <div class="ipu-faq__a">The last date for Round 1 was 29 June 2026. It was first 17 June, then 22 June, then 29 June. Online spot round 2 was the last online round open to new candidates, and its registration closed on 18 August. Do not count on extensions: register in the first few days. For help, call <a href="tel:+919899991342" style="color:#e65c00;font-weight:600">9899991342</a>.</div>
+      <summary><h3>What is the last date for GGSIPU counselling registration 2027?</h3></summary>
+      <div class="ipu-faq__a">GGSIPU has not announced the 2027 dates yet. In 2026, the last date for Round 1 was 29 June. It was first 17 June, then 22 June, then 29 June. Online spot round 2 was the last online round open to new candidates, and its registration closed on 18 August. Do not count on extensions: register in the first few days. For help, call <a href="tel:+919899991342" style="color:#e65c00;font-weight:600">9899991342</a>.</div>
     </details>
 
     <details>
-      <summary><h3>How do I register for GGSIPU B.Tech counselling 2026?</h3></summary>
-      <div class="ipu-faq__a">To register: (1) Visit the official GGSIPU counselling portal once it opens. (2) Create a candidate login with your JEE Main 2026 application number. (3) Enrol for counselling; the online rounds have no participation fee. (4) Fill choice list of preferred colleges + branches in priority order. (5) Lock choices before the deadline. (6) Download counselling letter once seat is allotted. Our team walks you through every step free — call <a href="tel:+919899991342" style="color:#e65c00;font-weight:600">9899991342</a>.</div>
+      <summary><h3>How do I register for GGSIPU B.Tech counselling 2027?</h3></summary>
+      <div class="ipu-faq__a">To register: (1) Visit the official GGSIPU counselling portal once it opens. (2) Create a candidate login with your JEE Main 2027 application number. (3) Enrol for counselling; the online rounds have no participation fee. (4) Fill choice list of preferred colleges + branches in priority order. (5) Lock choices before the deadline. (6) Download counselling letter once seat is allotted. Our team walks you through every step free — call <a href="tel:+919899991342" style="color:#e65c00;font-weight:600">9899991342</a>.</div>
     </details>
 
     <details>
@@ -261,16 +261,16 @@ include __DIR__ . '/include/components/page-hero.php';
 
     <details>
       <summary><h3>What documents are required for GGSIPU counselling?</h3></summary>
-      <div class="ipu-faq__a">Documents to keep ready: JEE Main 2026 admit card + scorecard, Class 10 + 12 mark sheets, Class 12 passing certificate, Aadhaar card, passport-size photo (digital), category certificate (if applicable), Delhi region certificate (for Delhi quota), and a valid email + phone. Have all scans (PDF, &lt;2 MB each) ready before registration opens. Need a checklist? Call <a href="tel:+919899991342" style="color:#e65c00;font-weight:600">9899991342</a>.</div>
+      <div class="ipu-faq__a">Documents to keep ready: JEE Main 2027 admit card + scorecard, Class 10 + 12 mark sheets, Class 12 passing certificate, Aadhaar card, passport-size photo (digital), category certificate (if applicable), Delhi region certificate (for Delhi quota), and a valid email + phone. Have all scans (PDF, &lt;2 MB each) ready before registration opens. Need a checklist? Call <a href="tel:+919899991342" style="color:#e65c00;font-weight:600">9899991342</a>.</div>
     </details>
 
     <details>
       <summary><h3>What is the GGSIPU counselling process for B.Tech?</h3></summary>
-      <div class="ipu-faq__a">Process in order: (1) JEE Main 2026 result declared. (2) GGSIPU notifies counselling schedule. (3) Online registration opens (10 to 29 June in 2026). (4) Candidates fill choice list + lock. (5) Round 1 allotment based on JEE rank + choice + category. (6) Candidates accept and report to allotted college. (7) Rounds 2 and 3 for vacant seats. (8) Internal sliding round between colleges. In 2026 the rounds ran from 10 June to 14 September. Need round-by-round guidance? Call <a href="tel:+919899991342" style="color:#e65c00;font-weight:600">9899991342</a>.</div>
+      <div class="ipu-faq__a">Process in order: (1) JEE Main 2027 result declared. (2) GGSIPU notifies counselling schedule. (3) Online registration opens (10 to 29 June in 2026). (4) Candidates fill choice list + lock. (5) Round 1 allotment based on JEE rank + choice + category. (6) Candidates accept and report to allotted college. (7) Rounds 2 and 3 for vacant seats. (8) Internal sliding round between colleges. In 2026 the rounds ran from 10 June to 14 September. Need round-by-round guidance? Call <a href="tel:+919899991342" style="color:#e65c00;font-weight:600">9899991342</a>.</div>
     </details>
 
     <details>
-      <summary><h3>How many rounds are in GGSIPU counselling 2026?</h3></summary>
+      <summary><h3>How many rounds are in GGSIPU counselling?</h3></summary>
       <div class="ipu-faq__a">In 2026, B.Tech had three main online rounds, with a sliding round after Round 3. Two online spot rounds followed in August. An offline spot round ran from 25 August to 1 September, and a last offline round was held on 14 September 2026. For help, call <a href="tel:+919899991342" style="color:#e65c00;font-weight:600">9899991342</a>.</div>
     </details>
 
@@ -282,7 +282,7 @@ include __DIR__ . '/include/components/page-hero.php';
 
 <?php
 $related_pages = [
-    ['title' => 'IPU B.Tech Admission 2026', 'url' => '/IPU-B-Tech-admission-2026.php', 'desc' => 'JEE Main eligibility, top colleges, cutoffs & counselling process'],
+    ['title' => 'IPU B.Tech Admission 2027', 'url' => '/IPU-B-Tech-admission-2026.php', 'desc' => 'JEE Main eligibility, top colleges, cutoffs & counselling process'],
     ['title' => 'IPU Management Quota Admission', 'url' => '/IP-University-management-quota-admission-eligibility-criteria.php', 'desc' => 'Direct admission to B.Tech, BBA, Law & MBA at IPU colleges'],
     ['title' => 'IPU Helpline – Call 9899991342', 'url' => '/ipu-helpline-contact-number.php', 'desc' => 'Free admission guidance from our expert team. Mon-Sat 9AM-7PM'],
 ];
@@ -298,14 +298,14 @@ include 'include/components/related-pages.php';
   "@context": "https://schema.org",
   "@type": "FAQPage",
   "mainEntity": [
-    {"@type":"Question","name":"When does GGSIPU counselling start in 2026?","acceptedAnswer":{"@type":"Answer","text":"B.Tech counselling for 2026-27 started on 10 June 2026, when online enrolment opened. Choice filling opened on 11 June and the Round 1 result came on 2 July. GGSIPU has not published the 2027-28 dates yet. For help, call 9899991342."}},
-    {"@type":"Question","name":"What is the GGSIPU counselling registration date for 2026?","acceptedAnswer":{"@type":"Answer","text":"Round 1 registration for B.Tech ran from 10 to 29 June 2026, after two extensions. New candidates could also register for Round 2 from 13 to 15 July and for Round 3 on 22 and 23 July. The application fee was Rs. 2,500, non-refundable. For help, call 9899991342."}},
-    {"@type":"Question","name":"What is the last date for GGSIPU counselling registration 2026?","acceptedAnswer":{"@type":"Answer","text":"The last date for Round 1 was 29 June 2026. It was first 17 June, then 22 June, then 29 June. Online spot round 2 was the last online round open to new candidates, and its registration closed on 18 August. Do not count on extensions: register in the first few days. For help, call 9899991342."}},
-    {"@type":"Question","name":"How do I register for GGSIPU B.Tech counselling 2026?","acceptedAnswer":{"@type":"Answer","text":"Visit the official GGSIPU counselling portal, create a candidate login with your JEE Main 2026 application number, enrol for counselling, fill choice list of preferred colleges + branches in priority order, lock choices before the deadline, and download the counselling letter once seat is allotted."}},
+    {"@type":"Question","name":"When does GGSIPU counselling start in 2027?","acceptedAnswer":{"@type":"Answer","text":"GGSIPU has not published the 2027-28 dates yet. B.Tech counselling for 2026-27 started on 10 June 2026, when online enrolment opened. Choice filling opened on 11 June and the Round 1 result came on 2 July. For help, call 9899991342."}},
+    {"@type":"Question","name":"What is the GGSIPU counselling registration date for 2027?","acceptedAnswer":{"@type":"Answer","text":"GGSIPU has not announced the 2027 dates yet. In 2026, round 1 registration for B.Tech ran from 10 to 29 June, after two extensions. New candidates could also register for Round 2 from 13 to 15 July and for Round 3 on 22 and 23 July. The application fee was Rs. 2,500, non-refundable. For help, call 9899991342."}},
+    {"@type":"Question","name":"What is the last date for GGSIPU counselling registration 2027?","acceptedAnswer":{"@type":"Answer","text":"GGSIPU has not announced the 2027 dates yet. In 2026, the last date for Round 1 was 29 June. It was first 17 June, then 22 June, then 29 June. Online spot round 2 was the last online round open to new candidates, and its registration closed on 18 August. Do not count on extensions: register in the first few days. For help, call 9899991342."}},
+    {"@type":"Question","name":"How do I register for GGSIPU B.Tech counselling 2027?","acceptedAnswer":{"@type":"Answer","text":"Visit the official GGSIPU counselling portal, create a candidate login with your JEE Main 2027 application number, enrol for counselling, fill choice list of preferred colleges + branches in priority order, lock choices before the deadline, and download the counselling letter once seat is allotted."}},
     {"@type":"Question","name":"What are the GGSIPU counselling fees in 2026?","acceptedAnswer":{"@type":"Answer","text":"The 2026-27 brochure charges no participation fee for the online rounds. Each spot round costs Rs. 500, non-refundable. After you get a seat, you pay a part academic fee of Rs. 96,000 or Rs. 60,000, depending on the course."}},
-    {"@type":"Question","name":"What documents are required for GGSIPU counselling?","acceptedAnswer":{"@type":"Answer","text":"Required documents: JEE Main 2026 admit card and scorecard, Class 10 and 12 mark sheets, Class 12 passing certificate, Aadhaar card, passport-size photo (digital), category certificate (if applicable), Delhi region certificate (for Delhi quota), and a valid email and phone."}},
-    {"@type":"Question","name":"What is the GGSIPU counselling process for B.Tech?","acceptedAnswer":{"@type":"Answer","text":"JEE Main 2026 result declared, GGSIPU notifies counselling schedule, online registration opens, candidates fill choice list and lock, Round 1 allotment based on JEE rank and choice and category, candidates accept and report to allotted college, Rounds 2 and 3 for vacant seats, then internal sliding round between colleges."}},
-    {"@type":"Question","name":"How many rounds are in GGSIPU counselling 2026?","acceptedAnswer":{"@type":"Answer","text":"In 2026, B.Tech had three main online rounds, with a sliding round after Round 3. Two online spot rounds followed in August. An offline spot round ran from 25 August to 1 September, and a last offline round was held on 14 September 2026. For help, call 9899991342."}}
+    {"@type":"Question","name":"What documents are required for GGSIPU counselling?","acceptedAnswer":{"@type":"Answer","text":"Required documents: JEE Main 2027 admit card and scorecard, Class 10 and 12 mark sheets, Class 12 passing certificate, Aadhaar card, passport-size photo (digital), category certificate (if applicable), Delhi region certificate (for Delhi quota), and a valid email and phone."}},
+    {"@type":"Question","name":"What is the GGSIPU counselling process for B.Tech?","acceptedAnswer":{"@type":"Answer","text":"JEE Main 2027 result declared, GGSIPU notifies counselling schedule, online registration opens, candidates fill choice list and lock, Round 1 allotment based on JEE rank and choice and category, candidates accept and report to allotted college, Rounds 2 and 3 for vacant seats, then internal sliding round between colleges."}},
+    {"@type":"Question","name":"How many rounds are in GGSIPU counselling?","acceptedAnswer":{"@type":"Answer","text":"In 2026, B.Tech had three main online rounds, with a sliding round after Round 3. Two online spot rounds followed in August. An offline spot round ran from 25 August to 1 September, and a last offline round was held on 14 September 2026. For help, call 9899991342."}}
   ]
 }
 </script>
@@ -314,14 +314,14 @@ include 'include/components/related-pages.php';
 {
   "@context": "https://schema.org",
   "@type": "HowTo",
-  "name": "How to register for GGSIPU B.Tech counselling 2026",
-  "description": "Step-by-step process for GGSIPU B.Tech counselling registration 2026 — from JEE Main result to final seat allotment.",
+  "name": "How to register for GGSIPU B.Tech counselling 2027",
+  "description": "Step-by-step process for GGSIPU B.Tech counselling registration 2027 — from JEE Main result to final seat allotment.",
   "totalTime": "PT45M",
   "estimatedCost": {"@type":"MonetaryAmount","currency":"INR","value":"1500"},
   "step": [
-    {"@type":"HowToStep","position":1,"name":"Wait for JEE Main 2026 result","text":"GGSIPU counselling registration opens only after NTA declares the JEE Main 2026 Paper-I result."},
+    {"@type":"HowToStep","position":1,"name":"Wait for JEE Main 2027 result","text":"GGSIPU counselling registration opens only after NTA declares the JEE Main 2027 Paper-I result."},
     {"@type":"HowToStep","position":2,"name":"Visit the GGSIPU counselling portal","text":"Go to the official counselling portal once registration opens (date announced on ipu.ac.in)."},
-    {"@type":"HowToStep","position":3,"name":"Create candidate login","text":"Register using your JEE Main 2026 application number and a valid email and phone."},
+    {"@type":"HowToStep","position":3,"name":"Create candidate login","text":"Register using your JEE Main 2027 application number and a valid email and phone."},
     {"@type":"HowToStep","position":4,"name":"Enrol for counselling","text":"Enrol for online counselling on the portal. The 2026-27 brochure charges no participation fee for the online rounds."},
     {"@type":"HowToStep","position":5,"name":"Fill choice list","text":"Add preferred colleges and branches in priority order. Order matters — Round 1 allots based on this."},
     {"@type":"HowToStep","position":6,"name":"Lock choices","text":"Lock your choices before the registration close date. Locked choices cannot be edited later."},

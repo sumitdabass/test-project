@@ -65,7 +65,7 @@ if (!empty($cd['pf'])) { $pf = $cd['pf']; include 'include/templates/page-frame.
     <!-- Admission Process -->
     <?php if (!empty($cd['admission_text'])): ?>
     <section>
-      <h2><?= htmlspecialchars($short_name) ?> Admission Process 2026</h2>
+      <h2><?= htmlspecialchars($short_name) ?> Admission Process 2027</h2>
       <?= str_replace('\n', "\n", $cd['admission_text']) ?>
     </section>
     <?php endif; ?>

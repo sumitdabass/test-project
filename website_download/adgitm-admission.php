@@ -3,12 +3,12 @@
 <title>ADGIPS Delhi (formerly ADGITM) Admission 2026 – Fees, Cutoff & Courses</title>
 <meta name="description" content="ADGIPS Delhi (formerly ADGITM) under IPU: B.Tech, BBA, MBA, BA LLB and BBA LLB courses, fees and cutoff. Free admission guidance at 9899991342.">
 <link rel="canonical" href="https://ipu.co.in/adgitm-admission.php">
-<meta property="og:title" content="ADGITM Admission 2026 | IPU B.Tech, BBA, MBA, Law Courses">
-<meta property="og:description" content="ADGITM admission 2026 under IPU. B.Tech, BBA, MBA and law courses, placements & fees. Call 9899991342 for free guidance.">
+<meta property="og:title" content="ADGITM Admission 2027 | IPU B.Tech, BBA, MBA, Law Courses">
+<meta property="og:description" content="ADGITM admission 2027 under IPU. B.Tech, BBA, MBA and law courses, placements & fees. Call 9899991342 for free guidance.">
 <meta property="og:url" content="https://ipu.co.in/adgitm-admission.php">
 <meta property="og:type" content="article">
 <meta name="twitter:card" content="summary_large_image">
-<meta name="twitter:title" content="ADGITM Admission 2026 | IPU B.Tech, BBA, MBA, Law Courses">
+<meta name="twitter:title" content="ADGITM Admission 2027 | IPU B.Tech, BBA, MBA, Law Courses">
 <?php
 $breadcrumbs = [['Home', '/'], ['Admissions', '/ipu-admission-guide.php'], ['ADGITM Admission', '']];
 include 'include/components/breadcrumb-schema.php';
@@ -29,7 +29,7 @@ include 'include/components/breadcrumb-schema.php';
 <?php include_once("include/base-nav.php"); ?>
 
 <?php
-$hero_h1 = "ADGITM Admission 2026 &ndash; Courses, Fees &amp; Placements";
+$hero_h1 = "ADGITM Admission 2027 &ndash; Courses, Fees &amp; Placements";
 $hero_breadcrumbs = [['Home', '/'], ['Colleges', '/ipu-colleges-list.php'], ['ADGITM', '']];
 $hero_call_label = 'Call about ADGIPS admission';
 $hero_show_form = false;
@@ -76,7 +76,7 @@ require_once __DIR__ . '/include/components/official-tables.php';
 
 <?php off_seats('adgips'); ?>
 
-<h2>ADGITM Admission Process 2026</h2>
+<h2>ADGITM Admission Process 2027</h2>
 
 <p>Admission to B.Tech programmes at ADGITM is conducted through the centralised IPU counselling process. Candidates must appear for JEE Main and register for GGSIPU counselling. Seats are allotted based on JEE Main rank, category, and preference order during the counselling rounds.</p>
 
@@ -118,7 +118,7 @@ require_once __DIR__ . '/include/components/official-tables.php';
 $faqs = [
   ['question' => 'Is ADGITM a good college under IPU?', 'answer' => 'Yes, ADGITM is an AICTE-approved college affiliated to GGSIPU with good infrastructure, experienced faculty, and a consistent placement record, especially for CSE and IT branches.'],
   ['question' => 'What courses does ADGITM offer?', 'answer' => 'ADGIPS (formerly ADGITM) offers B.Tech in nine branches (CSE, AI and Machine Learning, AI and Data Science, IT, Computer Science, Computer Science and Technology, ECE, Civil and Mechanical), BBA, MBA, BA LLB and BBA LLB under IP University.'],
-  ['question' => 'How can I get admission in ADGITM 2026?', 'answer' => 'B.Tech admission requires JEE Main score and registration in IPU counselling. MBA uses CAT first, then CMAT, GGSIPU CET and CUET PG. BBA uses the GGSIPU CET, and BA LLB and BBA LLB use CLAT. Call 9899991342 for detailed guidance.'],
+  ['question' => 'How can I get admission in ADGITM 2027?', 'answer' => 'B.Tech admission requires JEE Main score and registration in IPU counselling. MBA uses CAT first, then CMAT, GGSIPU CET and CUET PG. BBA uses the GGSIPU CET, and BA LLB and BBA LLB use CLAT. Call 9899991342 for detailed guidance.'],
   ['question' => 'What is the placement record at ADGITM?', 'answer' => 'ADGITM has a dedicated placement cell that invites companies from IT, consulting, and manufacturing sectors. CSE and IT students generally receive the best placement offers.'],
   ['question' => 'Where is ADGITM located?', 'answer' => 'ADGITM is located at FC-26, Shastri Park, New Delhi-110053, close to Shastri Park Metro Station on the Red Line.'],
 ];
@@ -135,7 +135,7 @@ include 'include/components/btech-cutoff-rounds-table.php';
 
 <?php
 $related_pages = [
-  ['title' => 'IPU B.Tech Admission 2026', 'url' => '/IPU-B-Tech-admission-2026.php', 'desc' => 'Complete guide to B.Tech admission process at IP University'],
+  ['title' => 'IPU B.Tech Admission 2027', 'url' => '/IPU-B-Tech-admission-2026.php', 'desc' => 'Complete guide to B.Tech admission process at IP University'],
   ['title' => 'Best B.Tech Colleges in IPU', 'url' => '/best-btech-colleges-ipu.php', 'desc' => 'Compare top engineering colleges under GGSIPU'],
   ['title' => 'BPIT College Profile', 'url' => '/BPIT.php', 'desc' => 'Explore Bhagwan Parshuram Institute of Technology'],
 ];

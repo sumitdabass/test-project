@@ -2,7 +2,7 @@
 <?php include_once("include/base-head.php"); ?>
 <title>IPU Counselling 2027: Registration, Fees, Rounds &amp; Process</title>
 <meta name="description" content="IPU (GGSIPU) counselling 2027: registration, fee, choice filling and seat allotment rounds, with 2026 dates as a guide. Call 9899991342.">
-<meta name="keywords" content="ipu counselling 2026, ggsipu counselling 2026, ipu counselling date, ggsipu counselling date 2026, ipu counselling registration, ipu counselling last date, ipu counselling fees, when will ipu counselling start 2026, what is ipu counselling, ggsipu counselling registration">
+<meta name="keywords" content="ipu counselling 2027, ggsipu counselling 2027, ipu counselling date, ggsipu counselling date 2027, ipu counselling registration, ipu counselling last date, ipu counselling fees, when will ipu counselling start 2027, what is ipu counselling, ggsipu counselling registration">
 <link rel="canonical" href="https://ipu.co.in/ipu-counselling.php">
 
 <!-- Open Graph -->

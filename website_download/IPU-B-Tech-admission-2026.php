@@ -161,7 +161,7 @@ $pf = [
 "itemListElement":[
 {"@type":"ListItem","position":1,"name":"Home","item":"https://ipu.co.in/"},
 {"@type":"ListItem","position":2,"name":"IPU Admission Guide","item":"https://ipu.co.in/ipu-admission-guide.php"},
-{"@type":"ListItem","position":3,"name":"B.Tech Admission 2026","item":"https://ipu.co.in/IPU-B-Tech-admission-2026.php"}
+{"@type":"ListItem","position":3,"name":"B.Tech Admission 2027","item":"https://ipu.co.in/IPU-B-Tech-admission-2026.php"}
 ]
 }
 </script>

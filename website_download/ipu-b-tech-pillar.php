@@ -39,7 +39,7 @@ include __DIR__ . '/include/components/page-hero.php';
 
 <p>
 This pillar page connects all important B.Tech admission resources under
-Guru Gobind Singh Indraprastha University (GGSIPU) for the 2026–27 session.
+Guru Gobind Singh Indraprastha University (GGSIPU) for the 2027–28 session.
 Students can navigate eligibility, counselling process, top colleges,
 cutoff trends and admission strategy from one centralized hub.
 </p>
@@ -56,7 +56,7 @@ cutoff trends and admission strategy from one centralized hub.
 
 <li>
 <a href="IPU-B-Tech-admission-2026.php">
-<strong>IPU B.Tech Admission 2026–27 – Eligibility, JEE Main & CUET Guide</strong>
+<strong>IPU B.Tech Admission 2027–28 – Eligibility, JEE Main & CUET Guide</strong>
 </a>
 </li>
 

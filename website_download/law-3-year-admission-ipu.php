@@ -39,14 +39,14 @@ include __DIR__ . '/include/components/page-hero.php';
 <p>The Law (3-Year) Programme at GGSIPU (<strong>Programme Code 238</strong>) is a 3-year LLB course for candidates who have already completed graduation. Per the GGSIPU UG Admission Brochure 2026-27 (Chapter 2, Sr. No. 35, page 63), admission is conducted exclusively through the <strong>GGSIPU Common Entrance Test (CET)</strong> — CUET is NOT accepted for this programme, and there is no National Level Test pathway. Eligibility: graduation in any discipline with <strong>50% marks</strong> from a recognized University, with reserved-category relaxation per the brochure. CET pattern: Language &amp; Comprehension 25% + General Knowledge &amp; Current Affairs 25% + Basic Understanding of Law and Legal Reasoning 50%. USLLS USS tuition for 2026-27 is <strong>Rs. 1,45,200 per annum</strong> (Year 1 total Rs. 1,80,700 incl. university charges and one-time alumni/security per Chapter 14). Affiliated colleges follow the 6th SFRC notification F.No. DHE.18(1)/6th SFRC/2023/3205-15 dated 14th July 2025. BCI bar applies: Open School candidates without basic qualification are not eligible (BCI Letter BCI:D:1823/2010 dated 31.11.2010). Helpline 9899991342 for free admission guidance.</p>
 </section>
 
-<h2>How Admission Works for Law (3-Year) at IPU 2026-27</h2>
+<h2>How Admission Works for Law (3-Year) at IPU: 2027 Admission</h2>
 
 <p>
 Per Section 1.1 ("At a Glance — Details of Graduation Programmes offered and applicable Entrance Test") of the GGSIPU UG Admission Brochure 2026-27, the Law (3-Year) Programme — listed at Sr. No. 35, <strong>Programme Code 238</strong> — has a <strong>single admission pathway</strong>:
 </p>
 
 <ul>
-<li><strong>GGSIPU CET 2026</strong> — the Common Entrance Test conducted by Guru Gobind Singh Indraprastha University. This is the <strong>only</strong> route. Per Chapter 2 of the brochure: <em>"Admissions in this programme will be held on the basis of Common Merit Rank (CML) obtained in the Common Entrance Test (CET) to be conducted by the University."</em></li>
+<li><strong>GGSIPU CET</strong> — the Common Entrance Test conducted by Guru Gobind Singh Indraprastha University. This is the <strong>only</strong> route. Per Chapter 2 of the brochure: <em>"Admissions in this programme will be held on the basis of Common Merit Rank (CML) obtained in the Common Entrance Test (CET) to be conducted by the University."</em></li>
 </ul>
 
 <p style="font-size:13px;background:#fff8e6;padding:12px 16px;border-left:4px solid #f59e0b;border-radius:4px;color:#7c5410">
@@ -126,7 +126,7 @@ Per Chapter 12 of the brochure, every unaided affiliated Law college reserves <s
 </p>
 
 <ul>
-<li><strong>Eligibility:</strong> Graduation in any discipline with 50% aggregate <em>plus</em> a valid GGSIPU CET 2026 (Programme Code 238) score (Important Instruction #21 + Chapter 12).</li>
+<li><strong>Eligibility:</strong> Graduation in any discipline with 50% aggregate <em>plus</em> a valid GGSIPU CET (Programme Code 238) score (Important Instruction #21 + Chapter 12).</li>
 <li><strong>BCI bar still applies</strong> &mdash; Open School candidates without basic qualification cannot apply, even via management quota.</li>
 <li><strong>Application:</strong> Apply directly to the affiliated college during the 18-day window advertised in 2 newspapers (Hindi + English).</li>
 <li><strong>Registration fee cap:</strong> Rs. 2,500 per the Admission Regulatory Committee.</li>
@@ -160,8 +160,8 @@ Per Chapter 12 of the brochure, every unaided affiliated Law college reserves <s
 
 <ol>
 <li><strong>Confirm graduation eligibility</strong> &mdash; minimum 50% in any discipline from a recognized University. If your Class 12 or graduation was through Open Schooling without a regular pre-qualification, the BCI bar applies.</li>
-<li><strong>Register for GGSIPU CET 2026</strong> at <a href="https://ipu.admissions.nic.in" target="_blank" rel="noopener">ipu.admissions.nic.in</a> &mdash; select Programme Code <strong>238</strong> (LLB Three Years Programme).</li>
-<li>Appear in the GGSIPU CET 2026 on the scheduled date. Test pattern: Language &amp; Comprehension 25% + GK &amp; Current Affairs 25% + Law &amp; Legal Reasoning 50%.</li>
+<li><strong>Register for GGSIPU CET 2027</strong> at <a href="https://ipu.admissions.nic.in" target="_blank" rel="noopener">ipu.admissions.nic.in</a> &mdash; select Programme Code <strong>238</strong> (LLB Three Years Programme).</li>
+<li>Appear in the GGSIPU CET 2027 on the scheduled date. Test pattern: Language &amp; Comprehension 25% + GK &amp; Current Affairs 25% + Law &amp; Legal Reasoning 50%.</li>
 <li>Wait for the result and the GGSIPU Common Merit Rank (CML).</li>
 <li><strong>Register for centralized online counselling</strong> on ipu.admissions.nic.in, fill college choices in order of preference, lock preferences.</li>
 <li>If allotted, pay the Part Academic Fee, complete online document verification, report to the allotted college.</li>
@@ -188,10 +188,10 @@ We help graduates check their eligibility, compare the four colleges that offer 
 <!-- FAQ Section (sourced from GGSIPU UG Admission Brochure 2026-27 + PG Brochure Ch 14) -->
 <?php
 $faqs = [
-  ['question' => 'What is Programme Code 238 at GGSIPU?', 'answer' => 'Programme Code <strong>238</strong> is the <strong>LLB (Three Years) Programme</strong> at GGSIPU — a 3-year Bachelor of Laws degree for candidates who have already completed graduation. Per the GGSIPU UG Admission Brochure 2026-27 (Chapter 2, Sr. No. 35), admission is exclusively through the GGSIPU CET 2026. CUET is NOT accepted for this programme.'],
+  ['question' => 'What is Programme Code 238 at GGSIPU?', 'answer' => 'Programme Code <strong>238</strong> is the <strong>LLB (Three Years) Programme</strong> at GGSIPU — a 3-year Bachelor of Laws degree for candidates who have already completed graduation. Per the GGSIPU UG Admission Brochure 2026-27 (Chapter 2, Sr. No. 35), admission is exclusively through the GGSIPU CET. CUET is NOT accepted for this programme.'],
   ['question' => 'Who is eligible for Law (3-Year) admission at IPU?', 'answer' => 'Per Chapter 2 of the brochure: <em>"The candidate must have passed graduation in any discipline with 50% marks from a recognized University or Institutions recognized by University/UGC/Governments."</em> Reserved categories (SC/ST/defence/PwD) get relaxation per the brochure. Marks are not rounded off. Open School candidates without a basic qualification are barred per BCI Letter BCI:D:1823/2010 dated 31.11.2010.'],
-  ['question' => 'Which entrance test is required for Programme Code 238?', 'answer' => 'Only the <strong>GGSIPU CET 2026</strong> conducted by Guru Gobind Singh Indraprastha University. The CET paper has three sections: Language &amp; Comprehension 25%, General Knowledge &amp; Current Affairs 25%, Basic Understanding of Law and Legal Reasoning 50%. Admission is on the basis of Common Merit Rank (CML) drawn from this CET.'],
-  ['question' => 'Is CUET accepted for the 3-year LLB at IPU?', 'answer' => '<strong>No.</strong> Per Section 1.1 and Chapter 2 of the GGSIPU UG Admission Brochure 2026-27, the "Domain Specific Subjects under CUET 2026" column is blank for Programme Code 238. CUET, CLAT and other national-level law tests do NOT apply to the 3-year LLB at IPU. The only pathway is GGSIPU CET 2026.'],
+  ['question' => 'Which entrance test is required for Programme Code 238?', 'answer' => 'Only the <strong>GGSIPU CET</strong> conducted by Guru Gobind Singh Indraprastha University. The CET paper has three sections: Language &amp; Comprehension 25%, General Knowledge &amp; Current Affairs 25%, Basic Understanding of Law and Legal Reasoning 50%. Admission is on the basis of Common Merit Rank (CML) drawn from this CET.'],
+  ['question' => 'Is CUET accepted for the 3-year LLB at IPU?', 'answer' => '<strong>No.</strong> Per Section 1.1 and Chapter 2 of the GGSIPU UG Admission Brochure 2026-27, the "Domain Specific Subjects under CUET 2026" column is blank for Programme Code 238. CUET, CLAT and other national-level law tests do NOT apply to the 3-year LLB at IPU. The only pathway is the GGSIPU CET.'],
   ['question' => 'What is the fee structure for IPU Law (3-Year) 2026-27?', 'answer' => 'Per Chapter 14 (Section 14.1 (F)) of the GGSIPU PG Admission Brochure 2026-27: USLLS USS tuition for 3-year LLB is <strong>Rs. 1,45,200 per annum</strong> for A.Y. 2026-27 (Total Year 1: Rs. 1,80,700 including university charges, exam fee, alumni and infrastructure components). Year 2 total: Rs. 1,93,220. Year 3 total: Rs. 2,09,192. Affiliated colleges charge as per the 6th SFRC notification F.No. DHE.18(1)/6th SFRC/2023/3205-15 dated 14th July 2025, plus university and welfare charges.'],
   ['question' => 'Which colleges offer the 3-year LLB under IPU?', 'answer' => 'Four colleges, with 210 seats in 2026-27: USLLS on the Dwarka campus (60), GIBS Rohini (60), CPJ Narela (60) and VIPS-TC Pitampura (30). MAIMS, DME, Fairfield and Ideal offer five-year law courses, not the 3-year LLB. The 2027-28 seats will come in a new GGSIPU notice.'],
   ['question' => 'How is the 3-year LLB different from the 5-year Integrated BA-LLB / BBA-LLB?', 'answer' => '<strong>Code 238 (3-year LLB)</strong> is a graduate-entry programme: requires bachelor degree + 50%, admission only via GGSIPU CET, duration 3 years. <strong>Code 121 (5-year Integrated BA-LLB / BBA-LLB)</strong> is a Class-12-entry programme: requires 10+2 with 50% (best of 4 incl. English), admission via CLAT (primary) + CUET (vacant-seat), duration 5 years. Both lead to BCI-recognised LLB enrolment subject to BCI rules.']
@@ -220,7 +220,7 @@ include 'include/components/related-pages.php';
   "@context": "https://schema.org",
   "@type": "Course",
   "name": "Law (3-Year) at GGSIPU — Programme Code 238",
-  "description": "3-year Bachelor of Laws (LLB) programme at Guru Gobind Singh Indraprastha University for graduate-entry candidates. Programme Code 238. Admission exclusively through GGSIPU CET 2026 per the 2026-27 admission brochure. CUET is not accepted for this programme.",
+  "description": "3-year Bachelor of Laws (LLB) programme at Guru Gobind Singh Indraprastha University for graduate-entry candidates. Programme Code 238. Admission exclusively through GGSIPU CET per the 2026-27 admission brochure. CUET is not accepted for this programme.",
   "provider": {
     "@type": "CollegeOrUniversity",
     "name": "Guru Gobind Singh Indraprastha University (GGSIPU)",

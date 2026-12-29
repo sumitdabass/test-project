@@ -75,7 +75,7 @@ include __DIR__ . '/include/components/page-hero.php';
 
 <hr>
 
-<h2>Trinity Law Admission Process 2026</h2>
+<h2>Trinity Law Admission Process 2027</h2>
 
 <p>Admission to the BA LLB and BBA LLB programmes at Trinity Institute is conducted through the centralised GGSIPU counselling process. Candidates must appear for CLAT UG and register on the GGSIPU counselling portal. Seats left vacant after CLAT are filled on CUET scores. Seat allotment is based on entrance exam rank, category, and the preference order submitted during counselling.</p>
 

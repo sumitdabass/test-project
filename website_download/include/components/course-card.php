@@ -27,7 +27,7 @@ $icons = [
 
 <section style="padding:50px 0">
   <div class="container">
-    <h2 style="text-align:center;margin-bottom:12px">IPU Courses & Admissions 2026</h2>
+    <h2 style="text-align:center;margin-bottom:12px">IPU Courses & Admissions 2027</h2>
     <p style="text-align:center;color:#4a5568;margin-bottom:36px;max-width:600px;margin-left:auto;margin-right:auto">
       Explore admission guides for all IP University programs with eligibility, process, and college details.
     </p>
