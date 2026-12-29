@@ -4,8 +4,8 @@
 <head><meta charset="utf-8">
     <?php include_once("include/base-head.php"); ?>
     <?php include_once("include/form-handler.php"); ?>
-    <title>IPU B.Tech Counselling 2026: Dates, Registration &amp; Last Date</title>
-    <meta name="description" content="IPU / GGSIPU counselling 2026 — registration date, last date, fees, choice filling &amp; B.Tech seat allotment rounds. Updated step-by-step guide. Call 9899991342.">
+    <title>IPU B.Tech Counselling 2027: Dates, Registration &amp; Last Date</title>
+    <meta name="description" content="IPU / GGSIPU counselling 2027 — registration date, last date, fees, choice filling &amp; B.Tech seat allotment rounds. Updated step-by-step guide. Call 9899991342.">
     <meta name="keywords" content="ipu counselling 2027, ipu btech counselling 2027, ggsipu counselling 2027, ggsipu counselling date 2027, ipu counselling 2027 last date, ipu counselling registration 2027, ggsipu counselling btech, ipu counselling 2027 for btech, ipu counselling date, when does ipu counselling start, ggsipu counselling registration">
     <link rel="canonical" href="https://ipu.co.in/GGSIPU-counselling-for-B-Tech-admission.php" />
     

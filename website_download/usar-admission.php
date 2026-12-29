@@ -1,6 +1,6 @@
 <?php session_cache_limiter('public'); session_cache_expire(30); session_start(); ob_start(); include_once("include/form-handler.php"); ?>
 <?php include_once("include/base-head.php"); ?>
-<title>USAR IPU Delhi 2026 – Admission, Cutoff & Placements</title>
+<title>USAR IPU Delhi 2027 – Admission, Cutoff & Placements</title>
 <meta name="description" content="USAR IPU Delhi: dual-degree B.Tech/M.Tech in AI&DS, AI&ML, IIOT and A&R with 132 seats each. Cutoff, placements and admission process. Call 9899991342.">
 <link rel="canonical" href="https://ipu.co.in/usar-admission.php">
 
