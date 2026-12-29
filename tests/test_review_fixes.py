@@ -51,8 +51,9 @@ def test_usar_is_not_labelled_dwarka_anywhere_public():
     for page in ("ipu-btech-cutoff-2025.php", "best-btech-colleges-ipu.php", "ipu-colleges-list.php"):
         t = read(page)
         assert "USAR Dwarka" not in t and "USAR, Dwarka" not in t, page
-    lst = read("ipu-colleges-list.php")
-    m = re.search(r'usar-admission\.php[^\n]*</a></td>\s*<td[^>]*>([^<]*)</td>', lst)
+    import subprocess
+    out = subprocess.run(["php", "ipu-colleges-list.php"], cwd=WEB, capture_output=True, text=True).stdout
+    m = re.search(r'usar-admission\.php"[^\n]*class="cl-area">([^<]*)<', out)
     assert m and "Dwarka" not in m.group(1), m and m.group(1)
 
 

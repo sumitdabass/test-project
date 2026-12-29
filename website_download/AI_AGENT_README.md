@@ -58,7 +58,7 @@ GET https://ipu.co.in/api/agent-data.php?action=colleges
 Returns: Detailed information on top IPU affiliated colleges
 - MSIT (Maharaja Surajmal Institute of Technology)
 - MAIT (Maharaja Agrasen Institute of Technology)
-- BVP (Bharatiya Vidya Bhavan)
+- BVP (Bharati Vidyapeeth's College of Engineering)
 - VIPS (Vivekananda Institute of Professional Studies)
 - BPIT and 55+ more
 

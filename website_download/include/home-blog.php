@@ -102,7 +102,7 @@
 				<div class="blog-item blog-item-two mt-30">
 					<div class="blog-thumb">
 						<a href="exploring-MAIT-and-MAIMS.php">
-							<?php webp_img('assets/images/exploring-MAIT-and-MAIMS.jpg', 'MAIT and MAIMS Colleges', '', true); ?>
+							<?php webp_img('assets/images/college-mait.jpg', 'MAIT administrative block, Rohini, Delhi', '', true); ?>
 						</a>
 					</div>
 					<div class="blog-content">
