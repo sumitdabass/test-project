@@ -65,8 +65,8 @@ $cl_dwarka = ['college-ggsipu', 'GGSIPU Dwarka campus, New Delhi', 'GGSIPU Dwark
 $cl_east = ['college-usar', 'GGSIPU East Delhi campus, Surajmal Vihar', 'GGSIPU East Delhi campus'];
 $cl_surajmal = ['explore-MSIT-and-MSI-janakpuri', 'Maharaja Surajmal Group of Institutions gate, Janakpuri, Delhi', ''];
 $cl_photos = [ // key => [file, alt, caption]
-    'usict' => $cl_dwarka, 'uslls' => $cl_dwarka, 'usms' => $cl_dwarka, 'ushss' => $cl_dwarka,
-    'usar' => $cl_east, 'usmc' => $cl_east,
+    'usict' => $cl_dwarka, 'uslls' => $cl_dwarka, 'usms' => $cl_dwarka,
+    'usar' => $cl_east,
     'msit' => $cl_surajmal, 'msi' => $cl_surajmal,
     'mait' => ['college-mait', 'MAIT administrative block, Rohini, Delhi', ''],
     'bpit' => ['college-bpit', 'Bhagwan Parshuram Institute of Technology, Rohini, Delhi', ''],
