@@ -6,7 +6,6 @@ Photos on the college cards (`include/components/college-list-cards.php`). All w
 |---|---|---|
 | adgips | college-adgips | https://adgips.ac.in/wp-content/uploads/2025/05/hdr-final-1.jpg.webp |
 | bcips | college-bcips | https://www.bcips.ac.in/admin/img/PHOTO-2026-01-30-18-57-39_(1)(1)(1)_10Apr26_121304.png |
-| bvicam | college-bvicam | https://bvicam.in/Content/ForntEnd/images/Slider6.webp |
 | cpj | college-cpj | https://cdn-ikpimfl.nitrocdn.com/RAGVYOEPFhMKFFvPkHIJiqbBwdEfDPSS/assets/images/optimized/rev-a7c4558/www.cpj.edu.in/wp-content/uploads/2022/08/virtualcamturimg.jpg |
 | dias | college-dias | https://dias.ac.in/wp-content/themes/dias/images/footer-pic-01.webp |
 | dme | college-dme | https://dme.ac.in/wp-content/uploads/2025/11/home.jpg |
@@ -37,9 +36,9 @@ Photos on the college cards (`include/components/college-list-cards.php`). All w
 | tiips | college-tiips | https://tiips.ac.in/wp-content/uploads/2026/06/TIIPSMainBuildingImage.jpg |
 | tips | college-tips | https://www.tips.edu.in/images/trinity-dwarka-campus.jpg |
 | tribhuvan | college-tribhuvan | https://edunext-main-storage-cf.edunexttechnologies.com/tcn/school___static/1778839381083_WhatsApp_Image_20260515_at_13.14.20.jpeg |
-| mait, bvcoe, vips | college-mait, college-bvp, college-vips | See the credits on the colleges list page (BVP and VIPS from Wikimedia Commons) |
+| mait, bvcoe, bvicam, vips | college-mait, college-bvp, college-vips | See the credits on the colleges list page (BVP and VIPS from Wikimedia Commons) |
 | bpit, usar, usmc | college-bpit, college-usar | Sent by the site owner |
 | usict, uslls, usms, ushss | college-ggsipu | Sent by the site owner |
 
-KCC: the photo comes from KCC ITM, which shares the campus. TIIPS: the college's own picture looks like a computer drawing of the building.
+BVICAM: same building as BVP, confirmed by the site owner on 2026-12-29. KCC: the photo comes from KCC ITM, which shares the campus. TIIPS: the college's own picture looks like a computer drawing of the building.
 No photo: IITM (Institute of Information Technology & Management), its website blocks automated visits.

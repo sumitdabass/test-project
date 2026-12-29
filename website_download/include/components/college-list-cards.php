@@ -73,6 +73,7 @@ $cl_photos = [ // key => [file, alt, caption]
     'mait' => ['college-mait', 'MAIT administrative block, Rohini, Delhi', ''],
     'bpit' => ['college-bpit', 'Bhagwan Parshuram Institute of Technology, Rohini, Delhi', ''],
     'bvcoe' => ['college-bvp', 'Bharati Vidyapeeth\'s College of Engineering, Paschim Vihar, Delhi', ''],
+    'bvicam' => ['college-bvp', 'BVICAM building, shared with Bharati Vidyapeeth\'s College of Engineering, Paschim Vihar, Delhi', ''],
     'vips' => ['college-vips', 'VIPS-TC campus, Pitampura, Delhi', ''],
     // Below: from each college's own website, sources in docs/college-photo-sources.md
     'echelon' => ['college-echelon', 'Echelon Institute of Technology campus, Faridabad', ''],
@@ -107,7 +108,6 @@ $cl_photos = [ // key => [file, alt, caption]
     'sgtbimit' => ['college-sgtbimit', 'Students in the SGTBIMIT library, Delhi', ''],
     'bcips' => ['college-bcips', 'Conference at Banarsidas Chandiwala Institute of Professional Studies, Delhi', ''],
     'maims' => ['college-maims', 'MAIMS auditorium building, Rohini, Delhi', ''],
-    'bvicam' => ['college-bvicam', 'Computer lab at BVICAM, Paschim Vihar, Delhi', ''],
 ];
 
 function college_list_courses(array $c, string $group): string {
@@ -151,7 +151,7 @@ function college_list_cards(string $group, array $keys): void {
 }
 
 function college_list_credits(): void { ?>
-<p class="cl-credit">Photos, cropped: BVP by <a href="https://commons.wikimedia.org/wiki/File:Bvcoe_main.JPG" target="_blank" rel="nofollow noopener">Sumit Dhawan</a> (<a href="https://creativecommons.org/licenses/by-sa/3.0" target="_blank" rel="nofollow noopener">CC BY-SA 3.0</a>), <a href="https://commons.wikimedia.org/wiki/File:VIPS-TC_Campus.jpg" target="_blank" rel="nofollow noopener">VIPS</a> by ThePerfectYellow (<a href="https://creativecommons.org/licenses/by/4.0" target="_blank" rel="nofollow noopener">CC BY 4.0</a>).</p>
+<p class="cl-credit">Photos, cropped: BVP and BVICAM (same building) by <a href="https://commons.wikimedia.org/wiki/File:Bvcoe_main.JPG" target="_blank" rel="nofollow noopener">Sumit Dhawan</a> (<a href="https://creativecommons.org/licenses/by-sa/3.0" target="_blank" rel="nofollow noopener">CC BY-SA 3.0</a>), <a href="https://commons.wikimedia.org/wiki/File:VIPS-TC_Campus.jpg" target="_blank" rel="nofollow noopener">VIPS</a> by ThePerfectYellow (<a href="https://creativecommons.org/licenses/by/4.0" target="_blank" rel="nofollow noopener">CC BY 4.0</a>).</p>
 <?php } ?>
 <style>
 .cl-tools{margin:8px 0 20px}
